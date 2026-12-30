@@ -27,7 +27,7 @@ Saber's position is a 3-minute daily ritual with **no forced ads, no lives, no a
 
 ## 3. Impact on page weight, performance and privacy
 
-Today the app is **zero-dependency and self-contained**: ~250 KB of JS/CSS/HTML/question data on the solo app, ~280 KB of self-hosted fonts, no external requests, no cookies, no analytics, no build step. That is a real differentiator and part of the brand promise ("no ad spam", no tracking).
+Today the app is **zero-dependency and self-contained**: ~230 KB of JS/CSS/HTML/question data on this groups branch (~182 KB solo), ~280 KB of self-hosted fonts, no external requests, no cookies, no analytics, no build step. That is a real differentiator and part of the brand promise ("no ad spam", no tracking).
 
 A real ad integration changes that picture:
 
