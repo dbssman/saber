@@ -119,7 +119,7 @@
       },
       "question": {
         "en": "How many people called Spain home around 2025?",
-        "es": "¿Cuántas personas vivían en España alrededor de 2025?"
+        "es": "¿Cuántos habitantes tenía España alrededor de 2025?"
       },
       "hint": {
         "en": "Somewhere between 20 and 100 million.",
@@ -455,7 +455,7 @@
       "dimension": "length",
       "question": {
         "en": "How long is the Great Wall of China in total, including its branches and trenches, in kilometres?",
-        "es": "¿Cuántos kilómetros mide en total la Gran Muralla China, incluidos sus ramales y trincheras?"
+        "es": "¿Cuántos kilómetros mide en total la Gran Muralla China, incluidos sus ramales y zanjas?"
       },
       "hint": {
         "en": "Between 5,000 and 50,000 km.",
@@ -558,7 +558,7 @@
       "dimension": "time",
       "question": {
         "en": "How long is the original 1972 film The Godfather, in minutes?",
-        "es": "¿Cuánto dura la película original de 1972 El padrino, en minutos?"
+        "es": "¿Cuánto dura «El padrino» (1972), en minutos?"
       },
       "hint": {
         "en": "Between 90 and 300 min.",

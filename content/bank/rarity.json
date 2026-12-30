@@ -15,7 +15,7 @@
       },
       "hint": {
         "en": "A dozen countries count — Ecuador is a sneaky pick; the Guianas are deep-cut territory.",
-        "es": "Valen una docena: Ecuador es una elección astuta; las Guayanas son terreno de expertos."
+        "es": "Hay doce: Ecuador es una elección astuta; las Guayanas son para expertos."
       },
       "answers": [
         {
@@ -504,7 +504,7 @@
       },
       "hint": {
         "en": "34 instruments are listed — the theremin is the weird and wonderful deep cut.",
-        "es": "Hay 34 instrumentos: el theremín es la rareza más fascinante."
+        "es": "Hay 34 instrumentos: el teremín es la rareza más fascinante."
       },
       "answers": [
         {
@@ -844,7 +844,7 @@
       "addedAt": "2026-12-30",
       "prompt": {
         "en": "Name a planet or dwarf planet in our Solar System.",
-        "es": "Di un planeta o planeta enano del sistema solar."
+        "es": "Di un planeta del sistema solar (o un planeta enano)."
       },
       "hint": {
         "en": "13 worlds are listed — Haumea is the true deep cut.",
@@ -1132,7 +1132,7 @@
       },
       "hint": {
         "en": "Five seats hold a veto — France and the UK are the ones people forget.",
-        "es": "Cinco escaños tienen veto: Francia y Reino Unido son los que más se olvidan."
+        "es": "Cinco países tienen derecho a veto: Francia y Reino Unido son los que más se olvidan."
       },
       "answers": [
         {
@@ -1195,7 +1195,7 @@
       "addedAt": "2026-12-30",
       "prompt": {
         "en": "Name a country that has won the men's FIFA World Cup.",
-        "es": "Di un país que haya ganado la Copa Mundial de Fútbol masculino de la FIFA."
+        "es": "Di un país que haya ganado un Mundial de Fútbol masculino."
       },
       "hint": {
         "en": "Eight nations have lifted the trophy — Uruguay won the very first edition in 1930.",
@@ -1528,7 +1528,7 @@
       },
       "hint": {
         "en": "Six pieces make the set — the bishop is the one people blank on.",
-        "es": "Hay seis piezas: el alfil es la que más se atasca."
+        "es": "Hay seis piezas: el alfil es el que más se atasca."
       },
       "answers": [
         {
