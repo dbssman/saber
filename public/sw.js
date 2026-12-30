@@ -14,7 +14,7 @@
    Bump SW_VERSION whenever PRECACHE or the caching logic changes. */
 'use strict';
 
-const SW_VERSION = 'v2';
+const SW_VERSION = 'v3';
 const CACHE_NAME = 'saber-shell-' + SW_VERSION;
 const INDEX_PATH = '/index.html';
 
@@ -35,8 +35,11 @@ const PRECACHE = [
   '/fonts/fraunces-italic-latin-ext.woff2',
   '/icons/icon-192.png',
   '/icons/icon-512.png',
+  '/icons/icon-maskable-192.png',
   '/icons/icon-maskable-512.png',
+  '/favicon.ico',
   '/favicon.svg',
+  '/favicon-16.png',
   '/favicon-32.png',
   '/apple-touch-icon.png'
 ];
