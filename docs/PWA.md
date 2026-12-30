@@ -8,11 +8,12 @@ build-time `rsvg-convert` call for the icon PNGs.
 
 | Area | Where | Notes |
 |---|---|---|
-| Web app manifest | `public/manifest.webmanifest` | `id`/`scope` `/`, `start_url` `/?source=pwa`, `display: standalone`, `orientation: portrait-primary`, cream `#f5efe3` theme/background, `lang: en`, `dir: ltr`, `categories: ["games","education"]`, 4 icons (192, 512, maskable 512, 1024) and 2 shortcuts (`?start=daily`, `?start=practice`) |
-| Icon sources | `assets/icon.svg`, `assets/icon-maskable.svg` | Espresso `#1b1510` tile, serif "S", persimmon gradient `#ff8a55 → #d4431f`; the maskable source is full-bleed with the glyph scaled inside the 80 % safe circle |
-| Generated icons | `public/icons/icon-192.png`, `icon-512.png`, `icon-maskable-512.png`, `icon-1024.png` | Committed PNGs, rendered + dimension-checked by `scripts/build-icons.js` (`npm run icons:build`) |
-| Existing icons | `public/favicon.svg`, `favicon-32.png`, `apple-touch-icon.png` | Kept from the SEO workstream; linked in `index.html` alongside the manifest |
-| Service worker | `public/sw.js` | Versioned precache (`saber-shell-v1`), network-first navigation with cached `index.html` fallback, stale-while-revalidate static assets, `/api/health` offline JSON, UI-controlled `SKIP_WAITING` |
+| Web app manifest | `public/manifest.webmanifest` | `id`/`scope` `/`, `start_url` `/?source=pwa`, `display: standalone`, `orientation: portrait-primary`, cream `#f5efe3` theme/background, `lang: en`, `dir: ltr`, `categories: ["games","education"]`, 5 icons (192, 512, maskable 192, maskable 512, 1024) and 2 shortcuts (`?start=daily`, `?start=practice`) |
+| Logo master | `assets/logo/saber-logo.vectorcraft` | Native VectorCraft document with two artboards (rounded app tile + full-bleed maskable); the Saber mark is a custom cream `S`, a persimmon slash and a 4-point spark, drawn as pure vector paths (no font dependency) |
+| Icon sources | `assets/icon.svg`, `assets/icon-maskable.svg` | Exported from the VectorCraft master: espresso `#1b1510` tile, cream `#fbf4e6` S, persimmon gradients `#ff8a55 → #d4431f`; the maskable source is full-bleed with the glyph scaled inside the 80 % safe circle |
+| Generated icons | `public/icons/icon-192.png`, `icon-512.png`, `icon-1024.png`, `icon-maskable-192.png`, `icon-maskable-512.png`, `public/apple-touch-icon.png`, `public/favicon-16.png`, `favicon-32.png`, `favicon-48.png`, `favicon.ico`, `favicon.svg` | PNGs exported from VectorCraft (and reproducible via `scripts/build-icons.js` / `npm run icons:build`, which also packs the 16/32/48 PNGs into `favicon.ico` and mirrors `favicon.svg`) |
+| Head wiring | `public/index.html` | `<link rel="icon" href="favicon.ico" sizes="any">`, SVG favicon, 16/32 PNG favicons, `apple-touch-icon` 180×180 (opaque full-bleed), manifest link |
+| Service worker | `public/sw.js` | Versioned precache (`saber-shell-v3`), network-first navigation with cached `index.html` fallback, stale-while-revalidate static assets, `/api/health` offline JSON, UI-controlled `SKIP_WAITING` |
 | Client PWA module | `public/pwa.js` | Secure-context SW registration, update bar, install pill (`beforeinstallprompt` + iOS Share hint), offline pill; owns `#pwa-ui` outside `#app` |
 | Copy | `public/i18n.js` | `pwa*` keys in EN + ES (parity-checked by `tests/logic.test.js`) |
 | Styles | `public/styles.css` | `.pwa-*` components using the design tokens, safe-area insets, below modal z-index, reduced-motion friendly |
@@ -51,7 +52,7 @@ precedence over `start`.
 
 | Request | Strategy |
 |---|---|
-| `install` | `cache.addAll(PRECACHE)` into `saber-shell-<SW_VERSION>`: `/`, `/index.html`, `/styles.css`, `/app.js`, `/logic.js`, `/questions.js`, `/i18n.js`, `/pwa.js`, `/manifest.webmanifest`, all 4 Fraunces woff2 files, icons 192/512/maskable, `favicon.svg`, `favicon-32.png`, `apple-touch-icon.png`. **No `skipWaiting()`** — a new version waits for the UI prompt. |
+| `install` | `cache.addAll(PRECACHE)` into `saber-shell-<SW_VERSION>`: `/`, `/index.html`, `/styles.css`, `/app.js`, `/logic.js`, `/questions.js`, `/i18n.js`, `/pwa.js`, `/manifest.webmanifest`, all 4 Fraunces woff2 files, icons 192/512/maskable 192+512, `favicon.ico`, `favicon.svg`, `favicon-16.png`, `favicon-32.png`, `apple-touch-icon.png`. **No `skipWaiting()`** — a new version waits for the UI prompt. |
 | `activate` | Delete every cache whose name is not the current `CACHE_NAME`, then `self.clients.claim()`. |
 | Navigation (`request.mode === 'navigate'`) | **Network-first**: a successful HTML response is returned and copied into the cache under `/index.html` (so online visitors pick up a deploy immediately). On network failure, fall back to cached `/index.html` (then `/`), then a minimal offline HTML page (503). `/?lang=es` and `/?start=…` are served by the same cached shell; `app.js` handles language/start client-side. |
 | `/api/health` | **Network-first**; when offline returns `503` JSON `{ "ok": false, "offline": true }` (`application/json`, `no-store`). |
@@ -135,26 +136,37 @@ on the `online` event.
 ## Icons: regeneration
 
 ```bash
-npm run icons:build   # scripts/build-icons.js → public/icons/*.png
+npm run icons:build   # scripts/build-icons.js → favicons, apple touch icon, PWA icons, favicon.ico, favicon.svg
 ```
 
-Needs `rsvg-convert` (librsvg) on `PATH`, at `/opt/homebrew/bin/rsvg-convert`
-or `/usr/bin/rsvg-convert`, or set `RSVG_CONVERT=/path/to/rsvg-convert`. The
-script renders:
+The logo was designed in **VectorCraft** (the `vectorcraft` MCP server) and
+exported from its two artboards: `assets/logo/saber-logo.vectorcraft` → SVG
+sources `assets/icon.svg` / `assets/icon-maskable.svg` plus the PNG sizes below.
+The build script needs `rsvg-convert` (librsvg) on `PATH`, at
+`/opt/homebrew/bin/rsvg-convert` or `/usr/bin/rsvg-convert`, or set
+`RSVG_CONVERT=/path/to/rsvg-convert`. It renders:
 
 | Output | Source | Size |
 |---|---|---|
+| `public/favicon-16.png` | `assets/icon.svg` | 16×16 |
+| `public/favicon-32.png` | `assets/icon.svg` | 32×32 |
+| `public/favicon-48.png` | `assets/icon.svg` | 48×48 |
+| `public/apple-touch-icon.png` | `assets/icon-maskable.svg` (full-bleed) | 180×180 |
 | `public/icons/icon-192.png` | `assets/icon.svg` | 192×192 |
 | `public/icons/icon-512.png` | `assets/icon.svg` | 512×512 |
 | `public/icons/icon-1024.png` | `assets/icon.svg` | 1024×1024 |
+| `public/icons/icon-maskable-192.png` | `assets/icon-maskable.svg` | 192×192 |
 | `public/icons/icon-maskable-512.png` | `assets/icon-maskable.svg` | 512×512 |
+| `public/favicon.ico` | PNG favicons 16/32/48 | multi-size ICO |
+| `public/favicon.svg` | `assets/icon.svg` (copy) | vector |
 
-Each output is checked for the PNG signature (`89504e47…`) and IHDR
-dimensions; the script exits non-zero on a mismatch. Commit the regenerated
-PNGs. The existing `favicon.svg`, `favicon-32.png` and `apple-touch-icon.png`
-(full-bleed) are unchanged from the SEO workstream.
-`tests/pwa.test.js` independently parses the PNG IHDR of every manifest icon
-and checks sizes, purposes and disk presence.
+Each PNG output is checked for the PNG signature (`89504e47…`) and IHDR
+dimensions; the script exits non-zero on a mismatch. The committed PNGs are
+the direct VectorCraft exports (visually identical to `rsvg-convert` renders of
+the exported SVGs; running the script regenerates them from the SVG sources and
+rebuilds `favicon.ico`). `tests/pwa.test.js` independently parses the PNG IHDR
+of every manifest icon and favicon, validates the ICO directory (16/32/48 PNG
+entries), and checks the VectorCraft source/SVG structure.
 
 ## How to verify
 
