@@ -375,7 +375,7 @@
       isDaily: !!opts.isDaily, date: date, preset: preset, mode: opts.mode || 'practice',
       blitz: !!opts.blitz, archive: opts.archive || null, challenge: opts.challenge || null,
       mix: mix, idx: 0, answers: [], hintShown: false, hintHidden: [],
-      _draftMag: '', _draftRar: '', _deadline: null, _deadlineIdx: -1, _timer: null
+      _draftMag: '', _draftUnit: '', _draftRar: '', _deadline: null, _deadlineIdx: -1, _timer: null
     };
     formError = '';
     view = 'play';
@@ -391,15 +391,71 @@
     render();
   }
 
+  function magUnitText(unitId, item) {
+    if (unitId && L.unitInfo(unitId)) return L.unitLabel(unitId, S.lang);
+    return item ? pick(item.unit) : '';
+  }
+
+  function currentMagUnit(item) {
+    if (!run) return null;
+    var units = L.unitsForItem(item);
+    if (!units.length) return null;
+    if (run._draftUnit && units.indexOf(run._draftUnit) !== -1) return run._draftUnit;
+    var base = L.itemBaseUnit(item);
+    return (base && units.indexOf(base) !== -1) ? base : units[0];
+  }
+
+  function magEquivText(raw, unitId, item) {
+    if (!item || !unitId) return '';
+    var base = L.itemBaseUnit(item);
+    if (!base || unitId === base) return '';
+    var n = L.parseNumber(raw, S.lang);
+    if (!isFinite(n) || n <= 0) return '';
+    var val = L.convertUnit(n, unitId, base);
+    if (!isFinite(val) || val <= 0) return '';
+    return tpl('magEquiv', { value: L.formatNumber(val, S.lang), unit: magUnitText(base, item) });
+  }
+
+  /* Display a stored estimate guess in the unit the player entered (or the
+     canonical item unit for legacy answers saved before units existed). */
+  function magGuessDisplay(ans, item, withEquiv) {
+    var base = L.itemBaseUnit(item);
+    var entered = ans.entered != null ? ans.entered : ans.guess;
+    var unitId = ans.unitId || null;
+    var displayUnit = (unitId && unitId !== base) ? magUnitText(unitId, item) : (item ? pick(item.unit) : magUnitText(unitId, item));
+    var txt = L.formatNumber(entered, S.lang) + (displayUnit ? ' ' + displayUnit : '');
+    if (withEquiv && base && unitId && unitId !== base) {
+      txt += ' (' + tpl('magEquiv', { value: L.formatNumber(ans.guess, S.lang), unit: magUnitText(base, item) }) + ')';
+    }
+    return txt;
+  }
+
+  function updateMagHint() {
+    var el = document.getElementById('mag-equiv');
+    if (!el || !run) return;
+    var cur = run.mix[run.idx];
+    if (!cur || cur.kind !== 'mag') return;
+    var inp = document.getElementById('mag-input');
+    var sel = document.getElementById('mag-unit');
+    if (!inp || !sel) return;
+    var text = magEquivText(inp.value, sel.value, cur.item);
+    if (el.textContent !== text) el.textContent = text;
+  }
+
   function submitMag() {
     var inp = document.getElementById('mag-input');
     if (!inp) return;
-    var n = L.parseNumber(inp.value);
-    if (!isFinite(n) || n <= 0) { formError = 'formErrMag'; render(); return; }
+    var cur = run.mix[run.idx], item = cur.item;
+    var sel = document.getElementById('mag-unit');
+    var unitId = sel ? sel.value : null;
+    var res = L.resolveMagnitudeGuess(inp.value, unitId, item, S.lang);
+    run._draftMag = inp.value;
+    if (sel) run._draftUnit = sel.value;
+    if (!res.ok) { formError = res.error || 'formErrMag'; render(); return; }
     formError = '';
     clearTimer();
-    var cur = run.mix[run.idx], item = cur.item;
-    run.answers[run.idx] = { kind: 'mag', id: item.id, pts: L.magPoints(n, item.answer), max: 5, guess: n };
+    run.answers[run.idx] = { kind: 'mag', id: item.id, pts: L.magPoints(res.value, item.answer), max: 5,
+      guess: res.value, entered: res.entered, unitId: res.unitId, raw: res.raw };
     render();
   }
 
@@ -464,7 +520,7 @@
     clearTimer();
     if (run.idx + 1 >= run.mix.length) { finishRun(); return; }
     run.idx += 1; run.hintShown = false; run.hintHidden = []; formError = '';
-    run._draftMag = ''; run._draftRar = '';
+    run._draftMag = ''; run._draftUnit = ''; run._draftRar = '';
     render();
   }
 
@@ -548,7 +604,7 @@
       } else {
         var f = L.magFactor(ans.guess, item.answer);
         html += '<div class="fb-answer"><small>' + esc(t('fbYourGuess')) + '</small>' +
-          esc(L.formatNumber(ans.guess, S.lang) + ' ' + pick(item.unit)) + '</div>';
+          esc(magGuessDisplay(ans, item, true)) + '</div>';
         html += '<div class="fb-answer"><small>' + esc(t('fbActual')) + '</small>' +
           esc(L.formatNumber(item.answer, S.lang) + ' ' + pick(item.unit)) + ' · ' + esc(tpl('fbOffBy', { f: L.formatNumber(f, S.lang) })) + '</div>';
       }
@@ -627,11 +683,29 @@
       if (kind === 'mc') {
         html += optionRows(item, 'live', null);
       } else if (kind === 'mag') {
+        var magUnits = L.unitsForItem(item);
+        var magUnit = currentMagUnit(item);
+        var magInputHtml = '<input id="mag-input" inputmode="decimal" autocomplete="off" placeholder="' + esc(t('phMag')) + '" value="' +
+          esc(run._draftMag || '') + '" aria-label="' + esc(t('fbYourGuess')) + '"' +
+          (magUnits.length ? ' aria-describedby="mag-equiv"' : '') + '>';
+        var magRowHtml;
+        if (magUnits.length) {
+          var magOpts = '';
+          for (var mu = 0; mu < magUnits.length; mu++) {
+            var magUid = magUnits[mu];
+            magOpts += '<option value="' + esc(magUid) + '"' + (magUid === magUnit ? ' selected' : '') + '>' +
+              esc(magUnitText(magUid, item)) + '</option>';
+          }
+          magRowHtml = '<div class="input-row"><div class="input-wrap no-unit-pill">' + magInputHtml + '</div>' +
+            '<span class="unit-select-wrap"><select id="mag-unit" class="unit-select" aria-label="' + esc(t('unitAria')) + '">' +
+            magOpts + '</select></span></div>' +
+            '<div class="mag-equiv" id="mag-equiv" aria-live="polite">' + esc(magEquivText(run._draftMag || '', magUnit, item)) + '</div>';
+        } else {
+          magRowHtml = '<div class="input-row"><div class="input-wrap">' + magInputHtml +
+            '<span class="input-unit">' + esc(pick(item.unit)) + '</span></div></div>';
+        }
         html += '<p class="q-sub">' + esc(t('qSubMag')) + '</p>' +
-          '<form id="mag-form" autocomplete="off" novalidate><div class="input-row"><div class="input-wrap">' +
-          '<input id="mag-input" inputmode="decimal" autocomplete="off" placeholder="' + esc(t('phMag')) + '" value="' +
-          esc(run._draftMag || '') + '" aria-label="' + esc(t('fbYourGuess')) + '">' +
-          '<span class="input-unit">' + esc(pick(item.unit)) + '</span></div></div>' +
+          '<form id="mag-form" autocomplete="off" novalidate>' + magRowHtml +
           '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
           '<button class="btn" type="submit">' + esc(t('lockIn')) + '</button></form>';
       } else {
@@ -651,6 +725,12 @@
     }
     html += '</section>';
     paintApp(html);
+    if (!ans && kind === 'mag') {
+      var magSel = document.getElementById('mag-unit');
+      var wantMagUnit = currentMagUnit(item);
+      if (magSel && wantMagUnit && magSel.value !== wantMagUnit) magSel.value = wantMagUnit;
+      updateMagHint();
+    }
     if (!ans && run.blitz) {
       if (run._deadlineIdx !== run.idx || !run._deadline) { run._deadlineIdx = run.idx; run._deadline = Date.now() + BLITZ_MS; }
       clearTimer();
@@ -814,7 +894,7 @@
       } else if (a.kind === 'mag') {
         html += '<div class="dl-stat">' + esc(tpl('crowdMag', { p: stat.within2xPct })) + '</div>' +
           '<div class="dl-you">' + esc(t('fbActual')) + ': ' + esc(L.formatNumber(item.answer, S.lang) + ' ' + pick(item.unit)) +
-          (a.guess != null ? ' · ' + esc(t('fbYourGuess').toLowerCase()) + ': ' + esc(L.formatNumber(a.guess, S.lang)) : '') + '</div>';
+          (a.guess != null ? ' · ' + esc(t('fbYourGuess').toLowerCase()) + ': ' + esc(magGuessDisplay(a, item, true)) : '') + '</div>';
       } else {
         var shares = L.rarityShares(item);
         var top = shares.slice(0, 6);
@@ -1174,8 +1254,18 @@
     }
   });
 
+  document.addEventListener('change', function (ev) {
+    if (ev.target && ev.target.id === 'mag-unit' && run) {
+      run._draftUnit = ev.target.value;
+      updateMagHint();
+    }
+  });
+
   document.addEventListener('input', function (ev) {
-    if (ev.target && ev.target.id === 'mag-input' && run) run._draftMag = ev.target.value;
+    if (ev.target && ev.target.id === 'mag-input' && run) {
+      run._draftMag = ev.target.value;
+      updateMagHint();
+    }
     if (ev.target && ev.target.id === 'rar-input' && run) run._draftRar = ev.target.value;
     if (ev.target && ev.target.id === 'ch-name' && chModal) {
       var link = document.getElementById('ch-link');

@@ -205,15 +205,17 @@ function toRuntimeItem(kind, item) {
     };
   }
   if (kind === 'magnitude') {
-    return {
+    const out = {
       id: item.id,
       category: item.category,
       answer: item.answer,
-      unit: bilingual(item.unit),
-      question: bilingual(item.question),
-      hint: bilingual(item.hint),
-      explain: bilingual(item.explain)
+      unit: bilingual(item.unit)
     };
+    if (item.dimension !== undefined) out.dimension = item.dimension;
+    out.question = bilingual(item.question);
+    out.hint = bilingual(item.hint);
+    out.explain = bilingual(item.explain);
+    return out;
   }
   return {
     id: item.id,

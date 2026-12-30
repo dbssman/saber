@@ -1566,6 +1566,7 @@
         "en": "km",
         "es": "km"
       },
+      "dimension": "length",
       "question": {
         "en": "On average, how many kilometres separate Earth from the Moon?",
         "es": "De media, ¿a cuántos kilómetros está la Luna de la Tierra?"
@@ -1608,6 +1609,7 @@
         "en": "litres",
         "es": "litros"
       },
+      "dimension": "volume",
       "question": {
         "en": "How many litres of blood does an average adult carry?",
         "es": "¿Cuántos litros de sangre tiene de media un adulto?"
@@ -1629,6 +1631,7 @@
         "en": "m",
         "es": "m"
       },
+      "dimension": "length",
       "question": {
         "en": "How many metres above sea level does Everest’s summit stand?",
         "es": "¿Cuántos metros sobre el nivel del mar mide la cima del Everest?"
@@ -1671,6 +1674,7 @@
         "en": "km",
         "es": "km"
       },
+      "dimension": "length",
       "question": {
         "en": "What’s the straight-line distance from Madrid to Barcelona, in kilometres?",
         "es": "¿Cuál es la distancia en línea recta entre Madrid y Barcelona, en kilómetros?"
@@ -1692,6 +1696,7 @@
         "en": "s",
         "es": "s"
       },
+      "dimension": "time",
       "question": {
         "en": "How many seconds are packed into a non-leap year?",
         "es": "¿Cuántos segundos caben en un año no bisiesto?"
@@ -1734,6 +1739,7 @@
         "en": "km/h",
         "es": "km/h"
       },
+      "dimension": "speed",
       "question": {
         "en": "How fast does the International Space Station orbit Earth, in km/h?",
         "es": "¿A qué velocidad orbita la Tierra la Estación Espacial Internacional, en km/h?"
@@ -1755,6 +1761,7 @@
         "en": "litres",
         "es": "litros"
       },
+      "dimension": "volume",
       "question": {
         "en": "How many litres of water fill an Olympic-size swimming pool?",
         "es": "¿Cuántos litros de agua caben en una piscina olímpica?"
@@ -1797,6 +1804,7 @@
         "en": "m",
         "es": "m"
       },
+      "dimension": "length",
       "question": {
         "en": "How tall is the Eiffel Tower including its antennas, in metres?",
         "es": "¿Cuántos metros mide la Torre Eiffel con sus antenas incluidas?"
@@ -1818,6 +1826,7 @@
         "en": "km",
         "es": "km"
       },
+      "dimension": "length",
       "question": {
         "en": "How many kilometres is Earth’s circumference around the equator?",
         "es": "¿Cuántos kilómetros mide la circunferencia de la Tierra en el ecuador?"
@@ -1839,6 +1848,7 @@
         "en": "m/s",
         "es": "m/s"
       },
+      "dimension": "speed",
       "question": {
         "en": "What is the speed of light in a vacuum, in metres per second?",
         "es": "¿Cuál es la velocidad de la luz en el vacío, en metros por segundo?"
@@ -1860,6 +1870,7 @@
         "en": "kg",
         "es": "kg"
       },
+      "dimension": "mass",
       "question": {
         "en": "Roughly how much does an adult blue whale’s heart weigh, in kilograms?",
         "es": "¿Cuánto pesa aproximadamente el corazón de una ballena azul adulta, en kilogramos?"
@@ -1881,6 +1892,7 @@
         "en": "km²",
         "es": "km²"
       },
+      "dimension": "area",
       "question": {
         "en": "What is the total area of Spain, including its islands, in square kilometres?",
         "es": "¿Cuál es la superficie total de España, incluidas sus islas, en kilómetros cuadrados?"
@@ -1902,6 +1914,7 @@
         "en": "s",
         "es": "s"
       },
+      "dimension": "time",
       "question": {
         "en": "On average, how many seconds does sunlight take to travel from the Sun to Earth?",
         "es": "De media, ¿cuántos segundos tarda la luz del Sol en llegar a la Tierra?"
@@ -1923,6 +1936,7 @@
         "en": "km",
         "es": "km"
       },
+      "dimension": "length",
       "question": {
         "en": "How long is the Great Wall of China in total, including its branches and trenches, in kilometres?",
         "es": "¿Cuántos kilómetros mide en total la Gran Muralla China, incluidos sus ramales y trincheras?"
@@ -1965,6 +1979,7 @@
         "en": "km",
         "es": "km"
       },
+      "dimension": "length",
       "question": {
         "en": "How long was the Berlin Wall’s border around West Berlin, in kilometres?",
         "es": "¿Cuántos kilómetros medía el Muro de Berlín alrededor de Berlín Occidental?"
@@ -1986,6 +2001,7 @@
         "en": "km",
         "es": "km"
       },
+      "dimension": "length",
       "question": {
         "en": "What is the official distance of a marathon, in kilometres?",
         "es": "¿Cuál es la distancia oficial de un maratón, en kilómetros?"
@@ -2007,6 +2023,7 @@
         "en": "min",
         "es": "min"
       },
+      "dimension": "time",
       "question": {
         "en": "How long is the original 1972 film The Godfather, in minutes?",
         "es": "¿Cuánto dura la película original de 1972 El padrino, en minutos?"
@@ -2028,6 +2045,7 @@
         "en": "g",
         "es": "g"
       },
+      "dimension": "mass",
       "question": {
         "en": "How many grams does 1 litre of pure water weigh at its maximum density, around 4 °C?",
         "es": "¿Cuántos gramos pesa 1 litro de agua pura a su máxima densidad, unos 4 °C?"
@@ -2049,6 +2067,7 @@
         "en": "L",
         "es": "L"
       },
+      "dimension": "volume",
       "question": {
         "en": "At 0 °C and 1 atm, how many litres does one mole of an ideal gas occupy?",
         "es": "A 0 °C y 1 atm, ¿cuántos litros ocupa un mol de gas ideal?"

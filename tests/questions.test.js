@@ -171,6 +171,39 @@ try {
     assert.ok(hasError(r, /positive finite number/), 'string magnitude answer rejected');
   }
   {
+    // optional dimension enum + convertible-unit compatibility warnings
+    const b = clone(baseBanks);
+    const mag13 = b.magnitude.items.find((it) => it.id === 'mag-13');
+    mag13.dimension = 'temperature';
+    let r = validator.validateBanks(b);
+    assert.strictEqual(r.ok, false);
+    assert.ok(hasError(r, /invalid dimension/), 'invalid dimension enum rejected');
+    mag13.dimension = 'length';
+    r = validator.validateBanks(b);
+    assert.strictEqual(r.ok, true);
+    assert.ok(!r.warnings.some((w) => /mag-13/.test(w)), 'valid dimension has no warning');
+
+    const b2 = clone(baseBanks);
+    delete b2.magnitude.items.find((it) => it.id === 'mag-13').dimension;
+    const relaxed = validator.validateBanks(b2);
+    assert.strictEqual(relaxed.ok, true);
+    assert.ok(relaxed.warnings.some((w) => /mag-13.*dimension/.test(w)), 'missing dimension warning');
+    const strictDim = validator.validateBanks(b2, { strict: true });
+    assert.strictEqual(strictDim.ok, false);
+    assert.ok(strictDim.errors.some((e) => /^strict:.*mag-13.*dimension/.test(e)));
+
+    const b3 = clone(baseBanks);
+    b3.magnitude.items.find((it) => it.id === 'mag-13').dimension = 'mass';
+    const mismatch = validator.validateBanks(b3);
+    assert.strictEqual(mismatch.ok, true);
+    assert.ok(mismatch.warnings.some((w) => /mag-13.*belongs to "length"/.test(w)), 'dimension mismatch warning');
+
+    const b4 = clone(baseBanks);
+    b4.magnitude.items.find((it) => it.id === 'mag-02').dimension = 'length';
+    const countMismatch = validator.validateBanks(b4);
+    assert.ok(countMismatch.warnings.some((w) => /mag-02.*not a recognised unit/.test(w)), 'unknown unit with dimension warns');
+  }
+  {
     const b = clone(baseBanks);
     b.mc.items[0].status = 'archived';
     let r = validator.validateBanks(b);
@@ -251,8 +284,19 @@ try {
       assert.deepStrictEqual(Object.keys(q), ['id', 'category', 'correct', 'question', 'options', 'explain']);
     });
     runtime.magnitude.forEach((q) => {
-      assert.deepStrictEqual(Object.keys(q), ['id', 'category', 'answer', 'unit', 'question', 'hint', 'explain']);
+      const keys = ['id', 'category', 'answer', 'unit'];
+      if (q.dimension !== undefined) keys.push('dimension');
+      keys.push('question', 'hint', 'explain');
+      assert.deepStrictEqual(Object.keys(q), keys);
     });
+    const runtimeMag = {};
+    runtime.magnitude.forEach((q) => { runtimeMag[q.id] = q; });
+    assert.strictEqual(runtimeMag['mag-01'].dimension, 'length');
+    assert.strictEqual(runtimeMag['mag-09'].dimension, 'speed');
+    assert.strictEqual(runtimeMag['mag-16'].dimension, 'area');
+    assert.strictEqual(runtimeMag['mag-24'].dimension, 'volume');
+    assert.strictEqual('dimension' in runtimeMag['mag-02'], false, 'count unit has no dimension');
+    assert.strictEqual('dimension' in runtimeMag['mag-19'], false, 'count unit has no dimension');
     runtime.rarity.forEach((q) => {
       assert.ok(!('status' in q) && !('source' in q) && !('difficulty' in q) && !('addedAt' in q));
     });

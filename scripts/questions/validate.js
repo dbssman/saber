@@ -6,6 +6,9 @@
 
 const path = require('path');
 const lib = require('./lib');
+const logic = require('../../public/logic.js');
+
+const DIMENSION_IDS = Object.keys(logic.DIMENSIONS);
 
 const KINDS = lib.KINDS;
 const STATUSES = lib.STATUSES;
@@ -159,6 +162,28 @@ function validateItem(kind, item, errors, warnings) {
     checkLengthWarnings(item.explain, tag + ' explain', LIMITS.explain, warnings);
     if (typeof item.answer !== 'number' || !isFinite(item.answer) || item.answer <= 0) {
       errors.push(tag + ': answer must be a positive finite number');
+    }
+    // Optional convertible-unit metadata (`dimension`). Count-like items omit it.
+    if (item.dimension !== undefined) {
+      if (typeof item.dimension !== 'string' || DIMENSION_IDS.indexOf(item.dimension) === -1) {
+        errors.push(tag + ': invalid dimension ' + JSON.stringify(item.dimension) +
+          ' (expected one of ' + DIMENSION_IDS.join(', ') + ')');
+      } else if (!logic.itemBaseUnit(item)) {
+        const guessed = logic.itemDimension({ unit: item.unit });
+        if (guessed && guessed !== item.dimension) {
+          warnings.push(tag + ': unit ' + JSON.stringify(item.unit && item.unit.en) +
+            ' belongs to "' + guessed + '" but dimension is "' + item.dimension + '"');
+        } else {
+          warnings.push(tag + ': dimension "' + item.dimension + '" has unit ' +
+            JSON.stringify(item.unit && item.unit.en) + ' which is not a recognised unit of that dimension');
+        }
+      }
+    } else {
+      const inferred = logic.itemDimension({ unit: item.unit });
+      if (inferred) {
+        warnings.push(tag + ': convertible unit ' + JSON.stringify(item.unit && item.unit.en) +
+          ' looks like "' + inferred + '" — declare "dimension": "' + inferred + '"');
+      }
     }
     return;
   }
