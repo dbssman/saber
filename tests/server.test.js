@@ -36,7 +36,8 @@ function checkConfig() {
 
 async function main() {
   checkConfig();
-  const { server } = createSaberServer();
+  const silentLogger = { debug() {}, info() {}, warn() {}, error() {} };
+  const { server } = createSaberServer({ logger: silentLogger });
   await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
   const base = 'http://127.0.0.1:' + server.address().port;
   try {
