@@ -10,30 +10,31 @@ A small, testable **web PoC** of the trivia concept picked from the 13-genre sca
 
 Max 40 points per day. Bilingual **EN / ES**, mobile-first, self-contained (self-hosted fonts, no external requests), **no build step, zero npm dependencies**.
 
-> **Branches / worktrees:** this checkout (`main`, `~/source/saber`) is the playable solo app. The live **Groups** work lives on the `groups` branch in its own worktree at `~/source/saber-groups` so copy/UI work here and groups work cannot collide. See [WORKTREES.md](WORKTREES.md) for how to run/preview each branch and the rules for porting shared fixes.
+> **Branches / worktrees:** this checkout (`main`, `~/source/saber`) is the playable solo app. The live **Groups** work lives on the `groups` branch in its own worktree at `~/source/saber-groups` so copy/UI work here and groups work cannot collide. See [docs/WORKTREES.md](docs/WORKTREES.md) for how to run/preview each branch and the rules for porting shared fixes.
 
 ## Run it
 
 ```bash
 cd ~/source/saber
-node server.js            # http://localhost:4173 — static app (+ /api/health)
-# or: npm start
+npm start                 # node src/server.js → http://localhost:4173 — static app (+ /api/health)
+# or: node src/server.js
 ```
 
-- `server.js` is a zero-dependency Node static server (built-ins only). Any static host works too.
-- Groups & live sessions are not part of `main` — run the `groups` branch worktree for `/api/groups` and `groups.js` (`cd ~/source/saber-groups && PORT=4180 node server.js`; see [WORKTREES.md](WORKTREES.md)).
+- `src/server.js` is a zero-dependency Node static server (built-ins only) serving `public/` only. `src/config.js` reads runtime settings (`PORT`, `HOST`, `NODE_ENV`, `SITE_URL`, `SUPABASE_URL`, `SUPABASE_ANON_KEY`; see `.env.example`). Any static host can serve `public/` too.
+- Groups & live sessions are not part of `main` — run the `groups` branch worktree for `/api/groups` and `groups.js` (`cd ~/source/saber-groups && PORT=4180 node server.js`; see [docs/WORKTREES.md](docs/WORKTREES.md)). The groups worktree still uses the old root-level layout until its restructure is ported separately.
 
 Dev helpers: `?date=2026-12-31` (another day's mix), `?lang=es|en`, `?reset=1` (wipe local state), `?ads=1|banner|native` (layout-only ad-slot mock on the result screen; the default app has no ads and makes no external requests).
 
 ### Tests
 
 ```bash
-node tests/logic.test.js    # pure logic + content integrity + matcher v2 + i18n parity
-node tests/server.test.js   # static server + /api/health (solo main)
-npm test                    # both
+node scripts/check-syntax.js  # node --check over src/, public/, scripts/, tests/
+node tests/logic.test.js      # pure logic + content integrity + matcher v2 + i18n parity
+node tests/server.test.js     # static server + /api/health (solo main)
+npm test                      # syntax check + both suites
 ```
 
-`server.test.js` needs Node 18+ (global `fetch`).
+Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:server`, `npm run dev` (same as `start`). `server.test.js` needs Node 18+ (global `fetch`). CI runs `npm test` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
 
 ## Follow-up pass (Dec 30, 2026)
 
@@ -50,14 +51,14 @@ Reviewed every UI string (`i18n.js`), the content bank (`questions.js`), share c
 - Existing content-integrity, matcher and i18n parity tests still pass (216 solo keys EN/ES).
 
 ### 3. Ads assessment + flag-gated layout mock
-See [ADS_ASSESSMENT.md](ADS_ASSESSMENT.md) for the full assessment (formats, placements, page-weight/privacy impact, web/PWA vs packaged app, rollout + kill criteria). Short version: keep the default ad-free; best first formats are opt-in rewarded video (hint/streak repair) and a height-reserved banner at the bottom of the result screen; direct-sold “sponsored question” cards are the best brand fit; avoid interstitials and never interrupt a question/Blitz; real ad SDKs add 150–500 KB+ JS + consent/tracking obligations.
+See [docs/ADS_ASSESSMENT.md](docs/ADS_ASSESSMENT.md) for the full assessment (formats, placements, page-weight/privacy impact, web/PWA vs packaged app, rollout + kill criteria). Short version: keep the default ad-free; best first formats are opt-in rewarded video (hint/streak repair) and a height-reserved banner at the bottom of the result screen; direct-sold “sponsored question” cards are the best brand fit; avoid interstitials and never interrupt a question/Blitz; real ad SDKs add 150–500 KB+ JS + consent/tracking obligations.
 
 Layout-only mock (no network, no SDK) is available for judging on the result screen:
 - `?ads=1` — both slots · `?ads=banner` — banner between rounds · `?ads=native` — sponsored question card. Omit the flag for the normal ad-free experience.
 - Strings are in `i18n.js` (`adSlot*`), styles in `styles.css` (`.ad-slot*`), markup in `renderResult()` (`app.js`).
 
 ### 4. Web/PWA vs packaged app vs rebuild
-See [WEB_VS_NATIVE.md](WEB_VS_NATIVE.md). Recommendation: **stay web-first (PWA)** and, when store distribution/rewarded ads/IAP justify it, wrap the same code with **Capacitor** (AdMob + Play Billing); do **not** rebuild in a game engine/native stack. The app is ~180 KB of dependency-free code + ~280 KB self-hosted fonts, DOM/CSS is ideal, share/challenge links are URL-native, and groups already use a plain same-origin JSON API.
+See [docs/WEB_VS_NATIVE.md](docs/WEB_VS_NATIVE.md). Recommendation: **stay web-first (PWA)** and, when store distribution/rewarded ads/IAP justify it, wrap the same code with **Capacitor** (AdMob + Play Billing); do **not** rebuild in a game engine/native stack. The app is ~180 KB of dependency-free code + ~280 KB self-hosted fonts, DOM/CSS is ideal, share/challenge links are URL-native, and groups already use a plain same-origin JSON API.
 
 ## Existing features (kept working)
 - **Daily mix** — 8 deterministic prompts from the local date; same for everyone; **Practice** random mix; **Blitz** 25 s/prompt timed practice; **Archive** replays the last 7 classic dailies without touching the streak.
@@ -70,17 +71,27 @@ See [WEB_VS_NATIVE.md](WEB_VS_NATIVE.md). Recommendation: **stay web-first (PWA)
 ## Architecture (files)
 
 ```
-index.html   shell (one #app root, cache-busted script tags, inline SVG favicon)
-styles.css   design system v4 (Fraunces @font-face, tokens, components, motion, responsive, ad-slot mock)
-i18n.js      EN/ES UI copy (window.SABER_I18N) — loaded before app.js
-questions.js content bank (EN/ES) — SABER_DATA
-logic.js     PURE logic: seeded mixes, number parsing, Fermi scoring, matcher v2, share text, Dive Log simulation
-app.js       solo game: state + morphing renderer + events (localStorage)
-server.js    zero-dependency Node static server (+ /api/health)
-fonts/       self-hosted Fraunces woff2 (latin + latin-ext, regular + italic)
-tests/       logic.test.js (logic + content + matcher + i18n parity) · server.test.js (static + health)
-ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md
+public/                  static assets — the only directory the server exposes
+  index.html             shell (one #app root, cache-busted script tags, inline SVG favicon)
+  styles.css             design system v4 (Fraunces @font-face, tokens, components, motion, responsive, ad-slot mock)
+  i18n.js                EN/ES UI copy (window.SABER_I18N) — loaded before app.js
+  questions.js           runtime content bank (EN/ES) — SABER_DATA
+  logic.js               PURE logic: seeded mixes, number parsing, Fermi scoring, matcher v2, share text, Dive Log simulation
+  app.js                 solo game: state + morphing renderer + events (localStorage)
+  fonts/                 self-hosted Fraunces woff2 (latin + latin-ext, regular + italic)
+src/
+  server.js              zero-dependency Node static server (serves public/ only, + /api/health)
+  config.js              loadConfig(env) — PORT, HOST, NODE_ENV, SITE_URL, SUPABASE_URL, SUPABASE_ANON_KEY
+content/                 reserved for the editable question source bank (see content/README.md)
+scripts/
+  check-syntax.js        zero-dependency node --check over src/, public/, scripts/, tests/
+tests/                   logic.test.js (logic + content + matcher + i18n parity) · server.test.js (static + health + config)
+docs/                    ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
+.github/workflows/ci.yml CI — npm test on Node 22 for push/PR to main (no install step)
+.env.example             documented runtime env vars (no secrets)
 ```
+
+URLs are unchanged: `public/index.html` is served at `/`, and `public/<file>` at `/<file>` (for example `/app.js`, `/logic.js`, `/fonts/...`). Root files such as `package.json`, `README.md` and `src/` are not served (404).
 
 Groups client/server/API/tests are on the `groups` branch (`~/source/saber-groups`).
 
@@ -93,4 +104,4 @@ Groups client/server/API/tests are on the `groups` branch (`~/source/saber-group
 
 ## Product direction
 
-See [ROADMAP.md](ROADMAP.md) for the evidence-based backlog. v4 shipped matcher v2, the copy passes and design v4; live groups are developed on the `groups` branch. Next up: persistence/accounts and real (non-simulated) crowd data for the solo app, more content per language, and PWA polish.
+See [docs/ROADMAP.md](docs/ROADMAP.md) for the evidence-based backlog. v4 shipped matcher v2, the copy passes and design v4; live groups are developed on the `groups` branch. Next up: persistence/accounts and real (non-simulated) crowd data for the solo app, more content per language, and PWA polish.
