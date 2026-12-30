@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node src/server.js",
-    "test": "node scripts/check-syntax.js && node tests/logic.test.js && node tests/units.test.js && node tests/server.test.js && node tests/seo.test.js && node tests/pwa.test.js && node tests/questions.test.js && node tests/auth.test.js && node tests/supabase.test.js",
+    "test": "node scripts/check-syntax.js && node tests/logic.test.js && node tests/units.test.js && node tests/server.test.js && node tests/seo.test.js && node tests/pwa.test.js && node tests/questions.test.js && node tests/auth.test.js && node tests/supabase.test.js && node tests/production.test.js",
     "test:logic": "node tests/logic.test.js",
     "test:units": "node tests/units.test.js",
     "test:server": "node tests/server.test.js",
@@ -15,6 +15,7 @@
     "test:questions": "node tests/questions.test.js",
     "test:auth": "node tests/auth.test.js",
     "test:supabase": "node tests/supabase.test.js",
+    "test:production": "node tests/production.test.js",
     "smoke": "node scripts/smoke.js",
     "supabase:provision": "node scripts/supabase/provision.js",
     "check": "node scripts/check-syntax.js",
