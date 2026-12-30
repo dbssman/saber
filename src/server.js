@@ -1,16 +1,16 @@
 #!/usr/bin/env node
-/* Saber PoC — zero-dependency static server for the solo app.
-   Run: node server.js   (PORT env or 4173, HOST env or 127.0.0.1)
-   Groups & live sessions live on the `groups` branch in ~/source/saber-groups — see WORKTREES.md. */
+/* Saber — zero-dependency static server for the solo app.
+   Run: node src/server.js   (PORT env or 4173, HOST env or 127.0.0.1)
+   Static assets are served from public/ only. Groups & live sessions live on the
+   `groups` branch in ~/source/saber-groups — see docs/WORKTREES.md. */
 'use strict';
 
 const http = require('http');
 const fs = require('fs');
 const path = require('path');
+const { loadConfig } = require('./config');
 
-const ROOT = __dirname;
-const PORT = Number(process.env.PORT || 4173);
-const HOST = process.env.HOST || '127.0.0.1';
+const PUBLIC_ROOT = path.join(__dirname, '..', 'public');
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
@@ -54,8 +54,8 @@ function serveStatic(req, res, url) {
   if (pathname === '/') pathname = '/index.html';
   if (pathname.indexOf('\0') !== -1) { res.writeHead(400); return res.end('Bad request'); }
 
-  const target = path.normalize(path.join(ROOT, pathname));
-  const within = target === ROOT || target.startsWith(ROOT + path.sep);
+  const target = path.normalize(path.join(PUBLIC_ROOT, pathname));
+  const within = target === PUBLIC_ROOT || target.startsWith(PUBLIC_ROOT + path.sep);
   const hidden = pathname.split('/').some((seg) => seg.startsWith('.'));
   if (!within || hidden) {
     res.writeHead(403, { 'Content-Type': 'text/plain; charset=utf-8' });
@@ -97,9 +97,10 @@ function createSaberServer() {
 }
 
 if (require.main === module) {
+  const config = loadConfig();
   const { server } = createSaberServer();
-  server.listen(PORT, HOST, () => {
-    console.log('Saber server listening on http://' + HOST + ':' + PORT + ' (static solo app; live groups: see WORKTREES.md)');
+  server.listen(config.port, config.host, () => {
+    console.log('Saber server listening on http://' + config.host + ':' + config.port + ' (static app; live groups: see docs/WORKTREES.md)');
   });
 }
 

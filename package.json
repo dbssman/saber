@@ -4,7 +4,7 @@
   "private": true,
   "description": "Saber — daily knowledge mix (vanilla JS PoC, zero dependencies)",
   "scripts": {
-    "start": "node server.js",
+    "start": "node src/server.js",
     "test": "node tests/logic.test.js && node tests/server.test.js",
     "test:logic": "node tests/logic.test.js",
     "test:server": "node tests/server.test.js"
