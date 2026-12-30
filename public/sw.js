@@ -14,7 +14,7 @@
    Bump SW_VERSION whenever PRECACHE or the caching logic changes. */
 'use strict';
 
-const SW_VERSION = 'v2';
+const SW_VERSION = 'v3';
 const CACHE_NAME = 'saber-shell-' + SW_VERSION;
 const INDEX_PATH = '/index.html';
 
@@ -23,6 +23,7 @@ const PRECACHE = [
   '/index.html',
   '/styles.css',
   '/app.js',
+  '/groups.js',
   '/logic.js',
   '/questions.js',
   '/i18n.js',

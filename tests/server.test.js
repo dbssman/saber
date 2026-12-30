@@ -1,6 +1,6 @@
-/* Node integration test for the static solo server on main.
+/* Node integration test for the static server + groups route wiring.
    Run: node tests/server.test.js   (uses global fetch + an ephemeral port)
-   Groups API tests live on the `groups` branch (~/source/saber-groups). */
+   Full live-groups API coverage lives in tests/groups.test.js. */
 'use strict';
 const assert = require('assert');
 const path = require('path');
@@ -46,12 +46,13 @@ async function main() {
     assert.ok(r.headers.get('content-type').includes('text/html'));
     const html = await r.text();
     assert.ok(html.includes('Saber'), 'index served');
-    assert.ok(!html.includes('groups.js'), 'main serves the solo app only');
+    assert.ok(html.includes('groups.js'), 'groups client served in the shell');
     r = await fetch(base + '/logic.js');
     assert.strictEqual(r.status, 200);
     assert.ok(r.headers.get('content-type').includes('javascript'));
     r = await fetch(base + '/groups.js');
-    assert.strictEqual(r.status, 404, 'groups client is not on main');
+    assert.strictEqual(r.status, 200, 'groups client served from public/');
+    assert.ok(r.headers.get('content-type').includes('javascript'));
     r = await fetch(base + '/.git/config');
     assert.ok(r.status === 403 || r.status === 404, 'hidden files blocked');
     r = await fetch(base + '/package.json');
@@ -65,10 +66,12 @@ async function main() {
     const health = await r.json();
     assert.strictEqual(health.ok, true);
     assert.strictEqual(health.app, 'saber');
+    assert.strictEqual(health.groups, 0);
+    assert.strictEqual(health.features.groups, true);
     r = await fetch(base + '/api/groups');
-    assert.strictEqual(r.status, 404);
-    assert.strictEqual((await r.json()).error, 'not_found');
-    console.log('ok static + health (solo main)');
+    assert.strictEqual(r.status, 405);
+    assert.strictEqual((await r.json()).error, 'method_not_allowed');
+    console.log('ok static + health + groups route wiring');
     console.log('SERVER-TESTS-OK');
   } finally {
     server.close();

@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-/* Saber — zero-dependency static server for the solo app.
+/* Saber — zero-dependency static server for the solo app + live groups.
    Run: node src/server.js   (PORT env or 4173, HOST env or 127.0.0.1 in dev,
    0.0.0.0 when NODE_ENV=production)
-   Static assets are served from public/ only. Groups & live sessions live on the
-   `groups` branch in ~/source/saber-groups — see docs/WORKTREES.md.
+   Static assets are served from public/ only. Live groups (in-memory rooms,
+   host-paced sessions) are implemented in src/groups.js and mounted at /api/groups...
 
    SEO: GET / and /index.html render public/index.html with SITE_URL injected into
    canonical/hreflang/Open Graph/Twitter/JSON-LD (and a Spanish head for ?lang=es),
@@ -15,10 +15,11 @@
    request timeouts and graceful shutdown. See docs/DEPLOYMENT.md.
 
    APIs (zero dependencies):
-     GET  /api/health       liveness/readiness probe (version, uptime, features)
+     GET  /api/health       liveness/readiness probe (version, uptime, features, groups count)
      GET  /api/config       public Supabase URL + anon key only when both env vars are set
      POST /api/suggestions  validate + relay name-one suggestions to Supabase REST
-                            (202 local-only when Supabase is unconfigured). See docs/SUPABASE.md. */
+                            (202 local-only when Supabase is unconfigured). See docs/SUPABASE.md.
+     POST /api/groups ...   live groups & sessions API (src/groups.js, in-memory) */
 'use strict';
 
 const http = require('http');
@@ -27,6 +28,7 @@ const path = require('path');
 const zlib = require('zlib');
 const crypto = require('crypto');
 const { loadConfig, getSupabaseConfig } = require('./config');
+const { createGroupsApi, createGroupsStore } = require('./groups');
 const seo = require('./seo');
 const APP_VERSION = require('../package.json').version;
 
@@ -550,6 +552,10 @@ function createSaberServer(options) {
   });
   const fetchImpl = opts.fetchImpl || ((url, init) => fetch(url, init));
   const now = typeof opts.now === 'function' ? opts.now : () => Date.now();
+  const groupsApi = createGroupsApi({
+    store: opts.groupsStore || createGroupsStore(),
+    sendJson
+  });
   const timeoutMs = Number(opts.upstreamTimeoutMs) > 0 ? Number(opts.upstreamTimeoutMs) : DEFAULT_UPSTREAM_TIMEOUT_MS;
   const rateRule = opts.suggestionsRateLimit !== undefined
     ? opts.suggestionsRateLimit
@@ -697,15 +703,18 @@ function createSaberServer(options) {
   async function handleApi(req, res, url) {
     if (url.pathname === '/api/health') {
       if (req.method !== 'GET') return sendJson(req, res, 405, { error: 'method_not_allowed' }, { Allow: 'GET' });
+      groupsApi.store.cleanup();
       return sendJson(req, res, 200, {
         ok: true,
         app: 'saber',
         now: Date.now(),
         version: APP_VERSION,
         uptime: Math.round(process.uptime()),
+        groups: groupsApi.store.size(),
         features: {
           auth: publicSupabase.authEnabled,
-          suggestions: true
+          suggestions: true,
+          groups: true
         }
       });
     }
@@ -714,6 +723,9 @@ function createSaberServer(options) {
     }
     if (url.pathname === '/api/suggestions') {
       return handleSuggestions(req, res);
+    }
+    if (url.pathname === '/api/groups' || url.pathname.startsWith('/api/groups/')) {
+      return groupsApi.handle(req, res, url);
     }
     return sendJson(req, res, 404, { error: 'not_found' });
   }
@@ -817,7 +829,11 @@ function createSaberServer(options) {
     }
   });
 
-  return { server, config, logger };
+  server.on('close', () => {
+    if (groupsApi.store && typeof groupsApi.store.stop === 'function') groupsApi.store.stop();
+  });
+
+  return { server, config, logger, groups: groupsApi.store, storeGroups: groupsApi.store.groups };
 }
 
 /* ---------------- graceful shutdown / start helper ---------------- */
@@ -964,7 +980,7 @@ if (require.main === module) {
     // The structured "listening" log already includes the bound URL; keep a
     // short human-readable line for local operators as well.
     if (instance.logger && instance.logger.enabled) {
-      console.log('Saber server listening on ' + instance.url + ' (static app; live groups: see docs/WORKTREES.md)');
+      console.log('Saber server listening on ' + instance.url + ' (static app + /api/groups)');
     }
   }).catch((err) => {
     console.error('Saber failed to start: ' + (err && err.message ? err.message : err));
