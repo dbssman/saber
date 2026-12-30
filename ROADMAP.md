@@ -1,6 +1,6 @@
 # Saber — product roadmap (from trends & player evidence, Dec 2026)
 
-> **Status:** PoC v2 implements items 1–6 below in simulated/local form (Dive Log, challenge links, Mix Lab naming preset, archive + Blitz, fuzzy matching + suggestions, Fair Play bundle demo) and adds a local stats/export dashboard. Remaining: real backend counts/percentiles, accounts, persistence across devices, real ads/IAP.
+> **Status:** PoC v4 ships items 1–6 below in simulated/local form **plus live groups** (rooms with codes/invite links, host-paced synchronized 8-prompt sessions, reveal with everyone's answers, final leaderboard + points matrix, rematch, sharing), matcher v2 (accents, word order, articles, abbreviations, plurals, aliases/synonyms, typo tolerance, tappable “did you mean”, rejection of nonsense), a full EN/ES copy pass and design v4. Remaining: real backend crowd counts/percentiles across devices, accounts, persistent group storage, real ads/IAP, more content.
 
 Evidence: `game-miner/studies/daily-trends/TRENDS_BRIEF.md` (review mining of 3,000 word-trivia reviews + 1,903 reviews of trending daily apps + Wordle / NYT Games / Krillion facts). Tags: `[FACT]` from the data, `[SOURCE]` external, `[H]` hypothesis to test.
 
@@ -39,7 +39,8 @@ Krillion's Daily Dive is **7 prompts, almost all naming**; our 4/2/2 mix is more
 - **Blitz (optional 25 s timer):** a separate streamer-friendly mode; Krillion's 25-second loop produced **1.5M TikTok clips**. `[SOURCE: Wikipedia Krillion]` Default daily stays untimed (timers were 4.8% of Daily Themed Crossword reviews, mostly negative `[FACT]`).
 
 ### 5. Answer-quality pipeline (trust moat)
-- Aliases/synonyms + "did you mean" near-match suggestions; **"we didn't have X — suggest it"** button.
+- **Shipped in v4 (matcher v2):** layered matching (diacritics/case/punctuation → word order/articles/plurals → per-token typos, partials and context → whole-string edit distance → distinctive prefixes), abbreviation expansion, per-answer aliases/synonyms, confidence threshold separating accepts from suggestions, and a tappable “Did you mean …?” card. Nonsense/wrong-domain answers are rejected by tests.
+- Still open: **"we didn't have X — suggest it"** is captured locally (button) but has no review backend yet.
 - Show **source/fact-check link** for every fact; human edit all content; declare AI content; avoid generic AI art. `"Please don't make AI slop ads!"`, `"probably made over a weekend with AI"` `[FACT: word-trivia AI mentions 1.3%, 30− vs 4+; Farout wrong/ambiguous 11.4%, 13− vs 1+]`
 - Bigger bank + rotation (repeat complaints: `"still repeating the same words"`, `"clues are already starting to repeat"`). `[FACT: word-trivia repeat 1.1%, 25− vs 4+]`
 
@@ -48,9 +49,16 @@ Krillion's Daily Dive is **7 prompts, almost all naming**; our 4/2/2 mix is more
 - Why: players repeatedly ask to **buy once** and reject subscriptions: `"If it were a one time purchase, I'd have bought premium. But I'm not paying a subscription"`, `"ad free for the year was $6 now it's that a month"`. Subscription/pay mentions: word-trivia 7.6% (168−/32+), Farout 28.2% (23−/12+), NYT Games 20.4% (73−/22+). `[FACT]`
 - Never: locked daily, wait timers (`"wait 9 hrs"`), "5 levels then pay", premium upsells mid-game, subscription-only remove-ads. `[FACT: Farout / Krillion-clone reviews]`
 
+### 7. Groups & live trivia sessions — **shipped in PoC v4 (local server)**
+- Named group/room with a 6-letter code + invite link (`?group=CODE`); lobby with players and host controls; host picks Classic or Naming and starts a **synchronized 8-prompt session** (same mix/order for everyone).
+- Everyone answers the same question; **server-authoritative scoring** (same logic as solo, including matcher v2 and estimate parsing); answers/points stay hidden until the host reveals; reveal shows the correct answer, your result and **every player's answer + points**; host advances.
+- **Final leaderboard** with winner headline (ties handled), ranked bars and a question-by-question points matrix; host can *Play again* (same mix) or *New mix*; everyone can share the group result + code/link.
+- Bilingual EN/ES, styled with the v4 design; zero-dependency Node `server.js` (static + `/api/groups`, in-memory rooms with 12 h TTL, 40 players/room), client polls every 1.5 s so it works through the Tailscale HTTPS proxy too.
+- Next for this pillar: persistent storage (SQLite/Postgres), accounts + device-independent identity, WebSocket/push for instant updates, async duels for friends in different time zones, spectator/chat, and a curated “live pack” of faster questions.
+
 ## Later — after retention is proven
 
-- **Party / async duels:** Krillion's "Puffer Party" multiplayer (hot-potato naming) and Wordscapes teams → async friend duels, weekly league among friends, or 2–4 player party mode.
+- **Party / async duels:** extend v4's live groups with async friend duels, weekly leagues among friends, and 2–4 player party variants (Krillion's "Puffer Party" hot-potato naming, Wordscapes teams).
 - **Themed daily packs / niches:** fútbol, cine, música, historia de España — ownable keywords, ES-first + EN (then more languages).
 - **Word/trivia hybrid mode** (crossword-style answer grid) reusing the same content bank.
 - **Stats profile & badges** — Wordle-style "played / win% / max streak" plus rarity collection (deep-cut answers collected).

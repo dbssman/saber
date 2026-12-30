@@ -41,7 +41,7 @@ D.rarity.forEach((q) => {
     checkBilingual(a, q.id + ' answer');
     assert.ok(a.tier >= 2 && a.tier <= 5, q.id + ' tier ' + a.tier);
     const own = new Set();
-    [a.en, a.es].concat(a.aliases || []).forEach((nm) => { own.add(L.normalizeText(nm)); });
+    [a.en, a.es].concat(a.aliases || []).concat(a.synonyms || []).forEach((nm) => { own.add(L.normalizeText(nm)); });
     own.forEach((n) => {
       assert.ok(!seen.has(n), q.id + ' duplicate answer "' + n + '"');
       seen.add(n);
@@ -221,5 +221,145 @@ const popFloor = new Array(249).fill(1).concat([99]);
 assert.strictEqual(L.percentileOf(99, popFloor), 99);
 assert.strictEqual(L.percentileOf(40, [40, 40, 35, 20]), 50);
 console.log('ok simulated dive log: shares, deterministic simulation, percentile, histogram');
+
+/* ---------- matcher v2: accents, word order, articles, abbreviations,
+   plurals/stems, typos, aliases/synonyms, suggestions, nonsense ---------- */
+const R = (id) => D.rarity.find((x) => x.id === id);
+function expectMatch(pid, input, enFragment) {
+  const a = L.findRarityAnswer(R(pid), input);
+  assert.ok(a, pid + ' should accept ' + JSON.stringify(input));
+  if (enFragment) assert.ok(a.en.indexOf(enFragment) !== -1,
+    pid + ' ' + JSON.stringify(input) + ' -> ' + a.en + ' (expected ~' + enFragment + ')');
+  return a;
+}
+function expectReject(pid, input) {
+  assert.strictEqual(L.findRarityAnswer(R(pid), input), null,
+    pid + ' should reject nonsense ' + JSON.stringify(input));
+}
+
+// Every curated name (EN, ES, aliases, synonyms) must map back to its own answer.
+let canonicalNames = 0;
+D.rarity.forEach((p) => p.answers.forEach((a) => {
+  [a.en, a.es].concat(a.aliases || []).concat(a.synonyms || []).forEach((nm) => {
+    canonicalNames++;
+    const got = L.findRarityAnswer(p, nm);
+    assert.ok(got, p.id + ' canonical name rejected: ' + nm);
+    assert.strictEqual(got.en, a.en, p.id + ' canonical name "' + nm + '" mapped to ' + got.en);
+  });
+}));
+console.log('ok matcher canonical round-trip:', canonicalNames, 'names');
+
+// accents / diacritics / case / special latin letters
+expectMatch('rar-06', 'MÉXICO', 'Mexico');
+expectMatch('rar-06', 'méxico', 'Mexico');
+expectMatch('rar-06', 'ESPANA', 'Spain');
+expectMatch('rar-02', 'Cataluña', 'Catalonia');
+expectMatch('rar-05', 'Violín', 'Violin');
+expectMatch('rar-07', 'Plutón', 'Pluto');
+expectMatch('rar-03', 'Neón', 'Neon');
+expectMatch('rar-05', 'BODHRÁN', 'Bodhrán');
+assert.strictEqual(L.normalizeText('København'), 'kobenhavn');
+assert.strictEqual(L.normalizeText('Łódź'), 'lodz');
+assert.strictEqual(L.normalizeText('Zürich'), 'zurich');
+
+// word order
+expectMatch('rar-06', 'dominicana republica', 'Dominican');
+expectMatch('rar-02', 'leon castilla', 'Castile and León');
+expectMatch('rar-04', 'last crusade indiana jones', 'Last Crusade');
+
+// articles / filler words
+expectMatch('rar-02', 'rioja', 'La Rioja');
+expectMatch('rar-04', 'bfg', 'BFG');
+expectMatch('rar-04', 'post', 'The Post');
+expectMatch('rar-06', 'salvador', 'El Salvador');
+
+// common abbreviations (domain symbols + generic expansion)
+[['he', 'Helium'], ['ne', 'Neon'], ['ar', 'Argon'], ['kr', 'Krypton'], ['xe', 'Xenon'], ['rn', 'Radon'], ['og', 'Oganesson']]
+  .forEach(([q, en]) => expectMatch('rar-03', q, en));
+expectMatch('rar-05', 'sax', 'Saxophone');
+expectMatch('rar-05', 'uke', 'Ukulele');
+expectMatch('rar-06', 'rd', 'Dominican');
+expectMatch('rar-06', 'dr', 'Dominican');
+expectMatch('rar-04', 'ai', 'A.I.');
+expectMatch('rar-04', 'et', 'E.T.');
+const synthPrompt = { answers: [
+  { en: 'Mount Everest', tier: 3 },
+  { en: 'The United States of America', tier: 2 },
+  { en: 'Saint Petersburg', tier: 4 }
+] };
+assert.ok(L.findRarityAnswer(synthPrompt, 'mt everest'), 'mt expansion');
+assert.ok(L.findRarityAnswer(synthPrompt, 'usa'), 'usa acronym');
+assert.ok(L.findRarityAnswer(synthPrompt, 'u.s.a.'), 'u.s.a. punctuation acronym');
+assert.ok(L.findRarityAnswer(synthPrompt, 'st petersburg'), 'st expansion');
+
+// plurals / stems
+assert.strictEqual(L.stemToken('guitars'), 'guitar');
+assert.strictEqual(L.stemToken('boxes'), 'box');
+assert.strictEqual(L.stemToken('dishes'), 'dish');
+assert.strictEqual(L.stemToken('cases'), 'case');
+assert.strictEqual(L.stemToken('venus'), 'venus');
+assert.strictEqual(L.stemToken('eris'), 'eris');
+expectMatch('rar-05', 'guitars', 'Guitar');
+expectMatch('rar-05', 'violins', 'Violin');
+expectMatch('rar-05', 'flutes', 'Flute');
+expectMatch('rar-05', 'trumpets', 'Trumpet');
+expectMatch('rar-05', 'cellos', 'Cello');
+expectMatch('rar-07', 'earths', 'Earth');
+
+// typos / edit distance
+expectMatch('rar-01', 'argentinna', 'Argentina');
+expectMatch('rar-01', 'argentin', 'Argentina');
+expectMatch('rar-03', 'kripton', 'Krypton');
+expectMatch('rar-07', 'plutoo', 'Pluto');
+expectMatch('rar-01', 'columbia', 'Colombia');
+expectMatch('rar-05', 'xylaphone', 'Xylophone');
+expectMatch('rar-05', 'accordian', 'Accordion');
+
+// aliases / synonyms / alternate names
+expectMatch('rar-02', 'catalunya', 'Catalonia');
+expectMatch('rar-02', 'euskadi', 'Basque');
+expectMatch('rar-02', 'murcia', 'Murcia');
+expectMatch('rar-02', 'canarias', 'Canary');
+expectMatch('rar-04', 'tintin', 'Tintin');
+expectMatch('rar-04', 'raiders', 'Raiders');
+expectMatch('rar-04', 'schindler', 'Schindler');
+expectMatch('rar-04', 'private ryan', 'Saving Private Ryan');
+expectMatch('rar-05', 'fiddle', 'Violin');
+expectMatch('rar-05', 'mouth organ', 'Harmonica');
+expectMatch('rar-05', 'didge', 'Didgeridoo');
+expectMatch('rar-01', 'british guiana', 'Guyana');
+expectMatch('rar-07', 'terra', 'Earth');
+expectMatch('rar-07', 'red planet', 'Mars');
+
+// nonsense / wrong-domain answers must be rejected for scoring
+[
+  ['rar-01', 'narnia'], ['rar-01', 'xyz'], ['rar-01', 'qqqqqq'], ['rar-01', 'asdfgh'],
+  ['rar-01', 'banana'], ['rar-01', 'pokemon'], ['rar-01', 'africa'],
+  ['rar-05', 'pizza'], ['rar-05', 'qwerty'],
+  ['rar-07', 'moon'], ['rar-07', 'sun'], ['rar-07', 'star'],
+  ['rar-06', 'united states'], ['rar-06', 'puerto rico'],
+  ['rar-02', 'spain'], ['rar-02', 'france'],
+  ['rar-04', 'star wars'], ['rar-04', 'nolan'],
+  ['rar-03', 'oxygen'], ['rar-03', 'hydrogen']
+].forEach(([pid, q]) => expectReject(pid, q));
+
+// did-you-mean suggestions
+const sugArg = L.closestRarityName(R('rar-01'), 'argentin');
+assert.ok(sugArg && /Argentina/.test(sugArg.en), 'suggest Argentina for argentin');
+const sugBarzil = L.closestRarityName(R('rar-01'), 'barzil');
+assert.ok(sugBarzil && /Brazil/.test(sugBarzil.en), 'suggest Brazil for barzil');
+assert.strictEqual(L.findRarityAnswer(R('rar-01'), 'barzil'), null, 'barzil is suggestion-only');
+assert.strictEqual(L.closestRarityName(R('rar-01'), 'qqqqqq'), null);
+assert.strictEqual(L.closestRarityName(R('rar-06'), 'banana'), null, 'no silly suggestion for banana');
+
+// match metadata + confidence
+const exactM = L.matchRarity(R('rar-01'), 'Brazil');
+assert.strictEqual(exactM.kind, 'exact');
+const typoM = L.matchRarity(R('rar-01'), 'argentinna');
+assert.strictEqual(typoM.kind, 'typo');
+assert.ok(typoM.score >= L.ACCEPT_MIN);
+assert.strictEqual(L.matchRarity(R('rar-01'), 'narnia'), null);
+assert.strictEqual(L.findRarityAnswer(R('rar-01'), 'surinam').tier, 5);
+console.log('ok matcher v2: accents, order, articles, abbrev, stems, typos, aliases, suggestions, rejection');
 
 console.log('LOGIC-TESTS-OK');

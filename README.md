@@ -1,6 +1,6 @@
-# Saber — PoC (daily knowledge mix)
+# Saber — PoC (daily knowledge mix + live trivia groups)
 
-A small, testable **web PoC** of the trivia concept picked from the 13-genre scan (`game-miner/studies/word-trivia/CONCEPTS.md`, concept #1) — with a twist: it mixes three formats in one 3-minute daily ritual:
+A small, testable **web PoC** of the trivia concept picked from the 13-genre scan (`game-miner/studies/word-trivia/CONCEPTS.md`, concept #1) — mixing three formats in one 3-minute daily ritual, now with **live group sessions**:
 
 | Format | Count/day | Reference feel | Scoring |
 |---|---|---|---|
@@ -8,91 +8,125 @@ A small, testable **web PoC** of the trivia concept picked from the 13-genre sca
 | **Estimate** (Fermi / magnitude) | 2 | Magnitudle-style daily estimation games | 0–5 by how close (within 1.15× = 5, 1.5× = 4, 2.5× = 3, 5× = 2, 10× = 1) |
 | **Name one** (rarity) | 2 | Krillion / Pointless-style open prompts | 2–5 pts by answer rarity tier (common → deep cut) |
 
-Max 40 points per day. Bilingual **EN / ES**, mobile-first, offline-capable, no dependencies, no build step.
+Max 40 points per day. Bilingual **EN / ES**, mobile-first, offline-capable, **no build step, zero npm dependencies**.
 
 ## Run it
 
 ```bash
 cd ~/source/saber
-python3 -m http.server 4173
-# open http://localhost:4173
+node server.js            # http://localhost:4173 — static app + Groups API
+# or: npm start
 ```
 
-(`file://` also works, but `localhost` enables clipboard/share and is the right way to test.)
-Dev helpers: `?date=2026-12-31` (test another day's mix), `?lang=es|en`, `?reset=1` (wipe local state).
+- `server.js` is a zero-dependency Node server (built-ins only) that serves the folder **and** the `/api/groups` endpoints. It is required for **Groups & live sessions**.
+- Static-only still works for the solo game (`python3 -m http.server 4173` or `file://`): the Groups screen then shows a friendly “server unreachable” message and everything else keeps working.
+- The existing Tailscale proxy (`https://…:4174 → http://127.0.0.1:4173`) serves both static files and `/api` unchanged. Share links use whatever origin you opened the app on, so create/join from the Tailscale URL when playing across devices.
 
-Tests (pure logic + content integrity): `node tests/logic.test.js`
+Dev helpers: `?date=2026-12-31` (another day's mix), `?lang=es|en`, `?reset=1` (wipe solo local state), `?group=CODE` (join a group; the app also adds it to the URL when you create/open one).
 
-## Look & feel (design v3)
+### Tests
 
-- Warm "paper" palette, serif display headings (Iowan/Palatino/Georgia), layered card shadows, soft ambient glows.
-- Hand-drawn-style inline **SVG icon set** (no font-dependent glyphs) shared across chips, buttons, stats, hints and feedback.
-- **Play:** segmented 8-step progress bar, score pill, option letter keys with correct/wrong fills, focused input with inline unit chip, amber hint callout, gold Blitz timer that turns red under 10 s.
-- **Result:** animated conic-gradient **score ring**; Dive Log gets a matching green percentile ring, highlighted histogram bucket and share bars.
-- **Home:** two-line Mix Lab selector (`Classic 4·2·2` / `Naming 2·2·4`), icon stat tiles, archive day badges, bottom-sheet modals with drag handle.
-- Subtle staggered entrance motion, tactile press states, `focus-visible` rings and `prefers-reduced-motion` support.
-- Fixed display edge cases: simulated crowd shares now read `5.2%` / `<1%` (never a misleading `0%`), percentile is floored so ties never show `100%`.
+```bash
+node tests/logic.test.js    # pure logic + content integrity + matcher v2
+node tests/server.test.js   # static server + Groups API end-to-end (ephemeral port, global fetch)
+npm test                    # both
+```
 
-## PoC v2 — what's new (implemented from the trends brief)
+`server.test.js` needs Node 18+ (global `fetch`); the app server itself has no version-specific dependency.
 
-- **Dive Log** (`Open dive log →` on any result): simulated percentile ("you outscored X% of simulated players"), score histogram, and per-prompt crowd stats — % who got each trivia question right, % who came within 2× on estimates, and the **answer distribution for every Name-one prompt** (your answer highlighted, top answers with shares). The crowd is **simulated client-side** from seeded assumptions + curated rarity weights (no server yet; labelled as simulated).
-- **Mix Lab (A/B):** switch the daily between **Classic 4 trivia · 2 estimate · 2 name-one** and **Naming 2 trivia · 2 estimate · 4 name-one**; both count for the streak once per day and results are tracked per mix.
-- **Challenge a friend:** creates a link like `?ch=28&chdate=2026-12-30&chmix=naming&chn=Dani`; the friend plays the same mix (even from a past date) and sees "You win by X / lose by X".
-- **Archive:** replay the last 7 daily mixes (Classic) without touching the streak.
-- **Blitz · 25 s:** optional timed practice — countdown bar per prompt, auto-submit with "Time's up" at zero.
-- **Answer quality:** tolerant Name-one matching (accents, aliases, whole-word containment, one-character typos), "Did you mean…?" hints, **Suggest this answer** (stored locally for review).
-- **Fun vote** after each run (👍/👎) and a **Stats & data** screen (runs, dailies, shares, challenges sent/won, hints, dive logs, suggestions, daily scores & fun rate per mix, recent runs, **export JSON**) so the experiment is objectively measurable.
-- **Fair Play bundle** (€12.99 one-time: remove ads + 10 hints + full archive) added to the simulated store next to Remove-ads and Club.
+## What's new in v4 (this iteration)
 
-Navigation: home → Mix Lab / Daily / Practice / Blitz / Archive / Stats; result → Dive log / Challenge / Share / Fun vote.
+### 1. Look & feel — stronger, warmer editorial identity
+- **Self-hosted Fraunces** variable serif (regular + italic, latin + latin-ext, ~280 KB in `fonts/`, two `@font-face` subsets). Works offline; no external requests. Body stays on the system UI stack.
+- **Espresso “cover” cards:** the home hero, result, Dive Log and group-final screens are deep espresso gradients with warm glows, cream text and an orange italic accent line (“Know it. *Estimate it.* Name it.” / “Sábelo. *Estímalo.* Nómbralo.”); the **Groups CTA** on home is a forest-green cover with a live pulse.
+- **Persimmon primary CTAs**, richer layered cards, unified stats strip, kind-coloured question cards (blue trivia / amber estimate / emerald name-one) with a top accent bar, tactile option rows, animated feedback badges, conic score rings, inline SVG icon set.
+- **Motion:** staggered title lines, card entrances, option stagger, button sheen, badge pop, trophy pop, floaty hero glows, pulsing live dot, waiting dots — all disabled under `prefers-reduced-motion`.
+- **Desktop:** ambient mesh backdrop + wider 520 px stage + pointer-hover states (lift, borders, shadows). **Mobile:** safe-area padding, tuned layouts down to 320–380 px, matrix/table overflow contained.
+- Verified with scripted screenshots at **390×844** and **1440×900** on every surface (home EN/ES, play, feedback, suggestion, result EN/ES, Dive Log, stats, Blitz, modals, groups menu/lobby/live/reveal/final/rematch/error) in `shots/` (`50-v4…` to `94-v4…`) — zero console errors, zero horizontal overflow.
 
-## What's in the PoC
+### 2. Copy — rewritten in both languages (one warm, sharp, playful voice)
+- All UI copy now lives in **`i18n.js`** (`window.SABER_I18N`, EN + ES). Every string was rewritten: onboarding, hero, buttons, hints, feedback, results, share, Dive Log, stats, shop/ad demo, challenges, empty states, errors + the new groups strings. Spanish is idiomatic peninsular Spanish, not a translation (e.g. rank “Sabelotodo / Espabilado / Curioso / Novato”, tier 5 “Joya oculta”, “Tengo un código”).
+- Every question, explanation, estimate hint, name-one prompt/hint and option in **`questions.js`** was rewritten with voice while keeping facts, IDs, answers, tiers and correct indices intact.
+- **Share text** (`logic.shareText` + `app.js`): emoji grid + score + streak + a score-aware quip + call to action + app URL (EN/ES).
+- Content integrity checks still pass (bilingual fields, unique IDs/answers, `>= 5` answers per prompt, tier bounds, exact counts).
 
-- **Daily mix** — 8 prompts (4 trivia · 2 estimates · 2 name-one), deterministic from the local date; same mix for everyone; **Practice** mode gives a random mix.
-- **No lives, no timers, no forced ads.** You can stop and come back (state is saved per question while the tab lives; completed daily result is persisted in `localStorage`).
-- **Streak + best + days** stats, saved locally. Missed yesterday with a streak of 2+? The results screen offers a **streak repair via a simulated rewarded ad**.
-- **Feedback** after every prompt: correct answer, explanation, your guess vs actual with error factor, rarity tier + valid-answers cloud.
-- **Share** result as an emoji grid (`🟩🟨⬜`) + score + streak.
-- **Fair-monetisation demo** (clearly labelled *simulated* — no real payments/ads):
-  - opt-in **rewarded ad** for a hint (3 s countdown) — trivia: 50/50; estimate: range hint; name-one: rare-answer hint;
-  - **Remove ads · €4.99 one-time** and **Saber Club · €5.99/mo** offers (simulated purchases → "PoC demo only" sheet).
-- **Language toggle** EN ↔ ES (all questions, prompts, UI and share text are bilingual).
+### 3. “Name one” matcher v2 (`logic.js`)
+A layered matcher with an explicit confidence threshold (accept ≥ 68, suggest ≥ 48), returning the best answer across EN, ES, `aliases` (and optional `synonyms`):
 
-## Content
+| Layer | Handles | Score |
+|---|---|---|
+| exact normalised | case, accents/diacritics, punctuation, special Latin (`ø ł đ æ œ ß þ …`) | 100 |
+| compact exact | punctuation/spacing (`E.T.` = `ET`, `u.s.a.` = `usa`) | 99 |
+| token set | **word order**, **articles/filler** (`the`, `a`, `el`, `la`, `de`, `of`, `and`…), **plurals/stems** (`guitars→guitar`, `boxes→box`) | 96 |
+| token alignment | partial titles (`artificial intelligence` → *A.I. Artificial Intelligence*), extra context words (`munich film`), per-token typos (1 edit; 2 on ≥8-char tokens) | 70–88 |
+| whole-string edit | typos on compact forms (1 edit for ≥5 chars; 2 edits for ≥8 chars at ≤25%) | 86 / 72 |
+| distinctive prefix | `argentin` → Argentina (≥6 chars, ≥70% of the word) | 70 |
 
-- **14 quiz questions** (geography, science, Spain, film & TV, music, sport, history, space) with explanations.
-- **12 estimate questions** (space, biology, Spain, time, everyday, landmark) with real values, sources-in-text and hint ranges.
-- **7 name-one prompts** with **140 curated valid answers**, each with a rarity tier (South America countries, Spanish autonomous communities, noble gases, Spielberg films, musical instruments, Spanish-speaking countries, planets/dwarf planets).
-- Content lives in `questions.js` as plain data (`SABER_DATA`) — the port to a mobile engine can export the same JSON to a content DB/remote config.
+- **Abbreviations:** per-answer aliases (chemical symbols `He … Og`, `sax`, `uke`, `didge`, `RD`/`DR`, `BFG`, `AI`, `ET`, `Tintin`, `Raiders`, `Private Ryan`…) plus a small generic expansion map (`st→saint`, `mt→mount`, `usa→united states…`, `eeuu→estados unidos`, `ave`, `blvd`, `rd`, `dr`…).
+- **Aliases/synonyms added** (~35): `Valencia`, `Rioja`, `Catalunya`, `Euskadi`, `Columbia`, `British Guiana`, `Fiddle`, `Mouth organ`, `Terra`, `Red Planet`, `Schindler`, `Artificial Intelligence`, `Violoncello`, chemical symbols, etc. Optional `synonyms` arrays are supported and included in integrity checks.
+- **Suggestions:** `closestRarityName()` reuses the scorer plus a loose typo net (distance-2/3 guesses must share the first letter, so `banana` doesn't suggest Panama). The feedback card is now a **tappable “Did you mean X?” button** that accepts that answer.
+- **Nonsense / wrong-domain rejected:** `Narnia`, `xyz`, `qqqqqq`, `asdfgh`, `banana`, `pokemon`, `pizza`, `qwerty`, `moon`/`sun`/`star` (not planets), `united states`/`puerto rico` (not on the official-Spanish list), `spain`/`france` (not communities), `star wars`/`nolan`, `oxygen`/`hydrogen` (not noble gases), etc.
+- **Tests added** to `tests/logic.test.js`: 323 canonical names round-trip (every EN/ES/alias/synonym maps back to its own answer) + ~90 assertions covering accents, word order, articles, abbreviations (domain + synthetic), plurals/stems, typos, aliases/synonyms, suggestions, rejection, match metadata.
 
-## Why these three formats
+### 4. Groups & live sessions (new feature)
+Create a named room, share a **6-character code** or **invite link** (`?group=CODE`), and play a **host-paced live session** where everyone answers the **same 8 prompts** at the same time.
 
-From the `word-trivia` study (heuristic-baseline, directional): incumbents are weakly loved (avg ★ 2.71, 52.6% negative) and the #1 complaint is **ads** (`ad_frequency` 14.1%; Trivia Crack 24.2%), followed by popups and subscription creep. Our wedge is **trust**: few, opt-in ads; honest one-time remove-ads; no lives/paywalls; short sessions. Adding **estimation** (low-content, very replayable, "you can't Google it") and **rarity naming** (Krillion-style virality; open-ended, shareable) gives two hooks the classic quiz apps don't have, while keeping the daily habit + shareable result of Wordle-style games.
+- **Create / join:** name + your name → room lobby. Copy code / copy invite link. Recent groups are remembered per device and reconnect automatically. Joining mid-session drops you into the current question; you can still answer it.
+- **Lobby:** player list with host star, host picks the mix (**Classic 4·2·2** or **Naming 2·2·4**) and starts; non-hosts see a waiting state.
+- **Live question:** identical mix and order for everyone (server-generated once). Trivia options, estimate input with unit, or name-one input with skip — same scoring as solo. After answering you see “Locked in” + who has answered; the host can reveal at any time. **Answers and points stay hidden until reveal.**
+- **Reveal:** correct answer, your points and result row, every player's answer + points for that question, plus valid-name-one chips. Host advances to the next question (or sees the leaderboard on the last).
+- **Final leaderboard:** winner headline (ties → “It’s a tie!”), ranked rows with score bars, a **question-by-question points matrix**, host actions **Play again** (same mix, new session) and **New mix**, and **Share group result** (your score + group + code + invite link).
+- **Errors & resilience:** invalid/expired codes, name validation, group full (40), server unreachable (retry card), reconnect banner, a stale poll can’t overwrite newer state, optimistic locked state after answering.
+- **Bilingual & styled** matching the rest of the app; verified with two isolated browser contexts (host + guest): create → join via link → start → both answer → reveal → finish 8 questions → leaderboard → share → rematch, plus the bad-code path.
 
-## Architecture (meant to port)
+#### Groups API (JSON, same origin)
+| Method & path | Who | Purpose |
+|---|---|---|
+| `POST /api/groups` `{name, hostName, preset?}` | anyone | create room → `{code, playerId, group}` |
+| `POST /api/groups/:code/join` `{name, playerId?}` | anyone | join or reconnect → `{code, playerId, group}` |
+| `GET /api/groups/:code?pid=` | anyone | poll public state (no unrevealed answers/points) |
+| `POST /api/groups/:code/start` `{playerId, preset?, rematch?}` | host | new session (fresh mix or same mix for rematch) |
+| `POST /api/groups/:code/answer` `{playerId, sessionId, qIndex, raw}` | player | submit one answer (server scores it) |
+| `POST /api/groups/:code/reveal` `{playerId}` | host | reveal current question for everyone |
+| `POST /api/groups/:code/next` `{playerId}` | host | next question, or finish → final leaderboard |
+| `GET /api/health` | anyone | `{ok, app:'saber', groups, now}` |
+
+#### Architecture (and honest tradeoffs)
+- **`server.js`** (zero deps): static files + JSON API, **in-memory** `Map` of groups, 12 h inactivity TTL, max 40 players/group, 64 KB body cap, host actions checked against the creator's player ID, player ids are 96-bit random bearer tokens stored in `localStorage`. Scoring is **authoritative on the server** using the same `logic.js` / `questions.js` (including the new matcher and `parseNumber`).
+- **`groups.js`** (client module): polls every 1.5 s (no WebSocket dependency, works through the Tailscale proxy), paints into `#app`, delegates its own events (`data-g`), and talks to `app.js` through a tiny `window.SaberUI` bridge so the solo game’s code paths are untouched. `i18n.js` holds all strings.
+- **Tradeoffs / limits:** rooms live in memory (they disappear if the server restarts), no accounts/auth beyond the host token, no chat, no per-question timer (the host paces), and polling gives ~1.5 s worst-case latency instead of push. A production version would swap the store for SQLite/Postgres/Redis, add accounts + push, and add reconnect/presence cleanly — the API surface is small enough to keep.
+
+## Existing features (kept working)
+- **Daily mix** — 8 deterministic prompts from the local date; same for everyone; **Practice** random mix; **Blitz** 25 s/prompt timed practice; **Archive** replays the last 7 classic dailies without touching the streak.
+- **Dive Log** — simulated crowd percentile (floored so ties never read 100%), score histogram, per-prompt crowd stats and name-one answer distributions; labelled simulated.
+- **Mix Lab** — Classic 4·2·2 vs Naming 2·2·4; streak counts once per day either way; stats per mix.
+- **Challenge a friend** — `?ch=28&chdate=…&chmix=…&chn=…` links; same mix, win/lose/tie banner.
+- **Streaks / repair / stats** — streak, best, days; streak repair via simulated rewarded ad; fun votes; local experiment stats + JSON export; simulated fair-monetisation shop and rewarded-ad hint flow.
+- **Content** — 14 trivia · 12 estimate · 7 name-one prompts · **128 curated name-one answers** (plus ~35 added aliases/synonyms), all bilingual. Facts remain PoC-curated (second editorial pass + sources before production).
+
+## Architecture (files)
 
 ```
-index.html   shell (one #app root)
-styles.css   mobile-first design system (CSS variables)
-logic.js     PURE logic: seeded daily mix, number parsing, Fermi scoring, rarity matching, share text (browser + Node)
+index.html   shell (one #app root, cache-busted script tags, inline SVG favicon)
+styles.css   design system v4 (Fraunces @font-face, tokens, components, groups, motion, responsive)
+i18n.js      EN/ES UI copy (window.SABER_I18N) — loaded before app.js
 questions.js content bank (EN/ES) — SABER_DATA
-app.js       state + rendering + events (localStorage), no framework
-tests/       node tests/logic.test.js
+logic.js     PURE logic: seeded mixes, number parsing, Fermi scoring, matcher v2, share text, Dive Log simulation
+app.js       solo game: state + rendering + events (localStorage) + window.SaberUI bridge
+groups.js    Groups & live sessions client (rooms, lobby, live session, leaderboard, polling)
+server.js    zero-dependency Node static + Groups API server (npm start)
+fonts/       self-hosted Fraunces woff2 (latin + latin-ext, regular + italic)
+tests/       logic.test.js (logic + content + matcher) · server.test.js (static + API integration)
+shots/       iteration screenshots (v4 = 50-v4…94-v4)
 ```
-
-For the mobile engine (Godot / Unity / Phaser — my suggestion: **Godot 4**, small 2D UI-heavy game, exports to Android/iOS/Web):
-- `logic.js` functions map 1:1 to engine utility functions; `questions.js` → JSON resource/remote config.
-- Port order: Daily Mix screen → quiz flow (3 prompt widgets) → result/share → streak/repair → store + rewarded-ad SDK (AdMob/Unity LevelPlay) → Play Billing (remove-ads product + subscription) → analytics events (`session_start`, `prompt_shown`, `prompt_answered`, `hint_granted`, `ad_rewarded`, `purchase`, `share_clicked`, `streak_broken`).
-- Before publishing: Google Play closed test 12 testers × 14 days (personal account) or org account (D-U-N-S), privacy policy, Data safety form, content rating (Teen/13+ to keep Families ad rules out), Billing Library 8+, target API 36, odds-free deterministic IAP.
 
 ## Known PoC limits (on purpose)
-
-- Local-only state (localStorage); no accounts, no backend, no analytics, no real payments/ads.
-- Curated answer lists for name-one prompts (a missing valid answer scores 0 and shows "not in our list" — production needs a generation/validation pipeline or loose acceptance + rarity estimate).
-- Facts are curated for the PoC and should get a second editorial pass + sources before production (Spanish INE population 2025, etc.).
-- Only two languages, ~33 prompts total; the daily mix repeats after ~8 days (trivia bank cycles).
-- No sound/haptics yet; accessibility basics only (big targets, contrast, aria-live on root).
+- Local-only solo state (localStorage); **groups are in-memory** on the server and reset on restart.
+- Curated name-one lists: missing valid answers still score 0 → the suggestion button + tappable “Did you mean” + “Suggest this answer” mitigate it; production needs a validation/rarity pipeline.
+- Facts and funny copy are curated for the PoC; verify sources before production.
+- Two languages, 33 prompts; daily mix repeats after roughly a week and groups always use 8 prompts from the same bank.
+- No sound/haptics; accessibility basics only (big targets, `focus-visible`, reduced-motion, aria-live root).
 
 ## Product direction
 
-See [ROADMAP.md](ROADMAP.md) for the evidence-based backlog (dive log, friend challenge, more name-one, archive/blitz, answer quality, Fair Play bundle) derived from `../game-miner/studies/daily-trends/TRENDS_BRIEF.md`.
+See [ROADMAP.md](ROADMAP.md) for the evidence-based backlog. v4 ships **live groups**, matcher v2, the copy pass and design v4; next up are persistence/accounts for groups, more content per language, and real (non-simulated) crowd data.

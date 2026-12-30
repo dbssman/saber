@@ -14,215 +14,8 @@
   var RESET = PARAMS.get('reset');
   var BLITZ_MS = 25000;
 
-  /* ---------------- i18n ---------------- */
-  var I18N = {
-    en: {
-      brandTag: 'daily knowledge, no noise',
-      heroEyebrow: 'Daily mix · #{day} · {date}',
-      heroTitle: 'Know it. Estimate it. Name it.',
-      heroSub: '8 prompts: trivia, Fermi estimates and name-one challenges. Three minutes. No lives, no forced ads.',
-      playToday: 'Play today’s mix',
-      seeResult: 'See today’s result',
-      seeResultOther: 'See today’s result ({mix})',
-      practice: 'Practice',
-      blitz: 'Blitz · 25s',
-      blitzNote: 'Each prompt has 25 s',
-      statStreak: 'Streak', statBest: 'Best', statDays: 'Days',
-      mixLabTitle: 'Mix Lab · A/B experiment',
-      mixClassic: 'Classic · 4✎ 2≈ 2◆',
-      mixNaming: 'Naming · 2✎ 2≈ 4◆',
-      mixName_classic: 'Classic', mixName_naming: 'Naming',
-      mixLabNote: 'Same ritual, different recipe. The streak counts once per day whichever you play.',
-      archiveTitle: 'Archive · past dailies',
-      archiveEmpty: 'Earlier mixes will appear here.',
-      playArrow: 'Play →',
-      howTitle: 'Three flavours, one daily habit',
-      how1t: 'Trivia', how1d: 'Multiple-choice questions across six categories.',
-      how2t: 'Estimate', how2d: 'Fermi-style numbers. A rough number counts — within 1.5× is a good estimate.',
-      how3t: 'Name one', how3d: 'Open prompts. Only valid answers count, and rarer answers score higher.',
-      fairNote: 'PoC demo · monetisation shows are simulated and optional. No real payments, no real ads.',
-      storeBtn: 'Fair-monetisation demo', statsLink: 'Stats & data',
-      kind_mc: 'Trivia', kind_mag: 'Estimate', kind_rarity: 'Name one',
-      scoreLabel: 'Score {s}',
-      hintBtn: 'Hint · short (demo) ad',
-      hintMc: 'Hint applied: two wrong options removed.',
-      formErrMag: 'Type a number to lock in.', formErrRar: 'Type an answer, or skip.',
-      qSubMag: 'A rough number is fine — closer is better.',
-      qSubRar: 'Valid answers only; rarer answers score higher.',
-      lockIn: 'Lock in', skip: "I don't know — skip",
-      phMag: '?', phRar: 'Type your answer',
-      fbNailed: 'Nailed it', fbClose: 'Close', fbMissed: 'Missed', fbTimeUp: 'Time’s up',
-      fbYourGuess: 'Your guess', fbActual: 'Actual', fbCorrect: 'Correct answer', fbYourAnswer: 'Your answer',
-      fbOffBy: '{f}× off', fbSkipped: 'Skipped', fbNotListed: 'Not in our list', fbNoAnswer: 'No answer',
-      fbValidCount: '{n} valid answers', fbMore: '+{n} more', fbTier: 'Tier: {tier}',
-      tier2: 'Common', tier3: 'Uncommon', tier4: 'Rare', tier5: 'Deep cut',
-      fbCrowdShare: '≈{p} of players gave this answer (simulated)',
-      fbFuzzyNote: 'Accepted despite a small typo.',
-      suggestBtn: 'Suggest this answer', suggestThanks: 'Thanks! Saved for review.',
-      didYouMean: 'Did you mean {name}? Check the spelling — unmatched answers score 0.',
-      next: 'Next', finish: 'See result',
-      resDaily: 'Daily mix complete', resPractice: 'Practice complete', resBlitz: 'Blitz complete',
-      resArchive: 'Archive · #{day}', resChallenge: 'Challenge complete',
-      resPracticeSub: 'Practice runs don’t change your streak.',
-      resBlitzSub: '25 s per prompt · practice run, streak unchanged.',
-      resArchiveSub: 'Past daily mix · streak unchanged.',
-      resChallengeSub: 'Challenge run · your streak is unchanged.',
-      resRank4: 'Savant', resRank3: 'Sharp', resRank2: 'Curious', resRank1: 'Rookie',
-      resStreak: '{n}-day streak', resStreakNone: 'Start a streak today',
-      resBreakdown: 'Breakdown',
-      repairText: 'You missed yesterday — keep your {n}-day streak with a short (demo) ad?',
-      repairBtn: 'Repair streak · demo ad', repaired: 'Streak repaired 🔥',
-      share: 'Share result', copied: 'Result copied', playAgain: 'Practice again', home: 'Back to home',
-      diveLogBtn: 'Open dive log',
-      diveTitle: 'Dive log', backToResult: '← Back to result',
-      diveSub: 'Simulated crowd (no server yet): how your score compares and how others answered.',
-      outscored: 'You outscored {p}% of simulated players',
-      you: 'You', crowdHist: 'Where your score lands',
-      crowdMc: '{p}% of simulated players got it right',
-      crowdMag: '{p}% came within 2× (simulated)',
-      crowdRar: '{p} of players gave your answer (simulated)',
-      crowdTop: 'Top answers (simulated)', crowdYou: 'yours',
-      diveYourPts: 'You: +{pts}/5',
-      storeTitle: 'Fair-monetisation demo',
-      storeBody: 'No forced ads, ever. In this PoC these offers are simulated; in the real game they would be an opt-in rewarded ad, a one-time remove-ads unlock and an optional Club subscription.',
-      adsToday: 'Rewarded ads watched today (simulated): {n}',
-      offerRemove: 'Remove ads · one-time', offerRemoveD: 'Permanent and honest — no subscription needed', priceRemove: '€4.99',
-      offerClub: 'Saber Club · monthly', offerClubD: 'Daily bonus hints, streak freezes, exclusive packs', priceClub: '€5.99/mo',
-      offerFair: 'Fair Play bundle · one-time', offerFairD: 'Remove ads + 10 hints + full archive', priceFair: '€12.99',
-      demoBuyTitle: 'PoC demo only', demoBuyBody: 'No payment was taken. In the real game this would open Google Play Billing (15% platform fee in the new structure).',
-      close: 'Close',
-      adTitle: 'Simulated rewarded ad', adLabel: 'Rewarded video · demo', adWait: 'Get hint in {s}s', getHint: 'Get hint',
-      adNote: 'In the real game: a 15–30 s opt-in video.',
-      adWhyHint: 'You chose to watch this to unlock a hint. Nothing plays unless you tap.',
-      adWhyRepair: 'You chose to watch this to keep your streak alive. Nothing plays unless you tap.',
-      cancel: 'Cancel',
-      quitTitle: 'Leave this run?', quitBody: 'Your progress in this run will be lost.', quitStay: 'Keep playing', quitLeave: 'Leave',
-      dateLabelPractice: 'Practice', dateLabelBlitz: 'Blitz',
-      timerLabel: '⏱ {s}s',
-      challengeBanner: '{name} challenges you: beat {score}/40 · {mix} · {date}',
-      acceptChallenge: 'Accept challenge', dismiss: 'Dismiss',
-      challengeBtn: 'Challenge a friend',
-      challengeTitle: 'Challenge a friend',
-      challengeBody: 'Send a link. They play the same mix and see if they beat your score.',
-      challengeNamePh: 'Your name (optional)', copyLink: 'Copy challenge link', linkCopied: 'Challenge link copied',
-      challengeVs: 'Challenge vs {name}',
-      challengeLine: '{name}: {score} · You: {you}',
-      winBy: 'You win by {d}!', loseBy: 'You lose by {d}', tie: 'It’s a tie!',
-      funQ: 'Was this mix fun?', funYes: '👍 Fun', funNo: '👎 Not for me', funThanks: 'Thanks — recorded.',
-      statsTitle: 'Your stats & experiment data',
-      statRuns: 'Runs', statDailies: 'Daily mixes', statShares: 'Shares', statChallenges: 'Challenges sent',
-      statWins: 'Challenge wins', statHints: 'Rewarded hints', statDive: 'Dive logs opened', statSuggestions: 'Suggestions',
-      statsByMix: 'Daily results by mix', statsNoData: 'No runs yet — play a mix to start collecting data.',
-      colMix: 'Mix', colRuns: 'Runs', colAvg: 'Avg score', colFun: 'Fun votes',
-      statsHistory: 'Recent runs', colDate: 'Date', colMode: 'Mode', colScore: 'Score', colHints: 'Fun',
-      mode_daily: 'Daily', mode_practice: 'Practice', mode_blitz: 'Blitz', mode_archive: 'Archive', mode_challenge: 'Challenge',
-      exportData: 'Export experiment data (JSON)', exportTitle: 'Experiment data (JSON)', exported: 'Data copied',
-      yes: 'Yes', no: 'No', dash: '—'
-    },
-    es: {
-      brandTag: 'saber diario, sin ruido',
-      heroEyebrow: 'Mezcla diaria · #{day} · {date}',
-      heroTitle: 'Sábelo. Estímalo. Nómbralo.',
-      heroSub: '8 retos: trivia, estimaciones tipo Fermi y de nombrar. Tres minutos. Sin vidas ni anuncios forzados.',
-      playToday: 'Jugar la mezcla de hoy',
-      seeResult: 'Ver el resultado de hoy',
-      seeResultOther: 'Ver el resultado de hoy ({mix})',
-      practice: 'Practicar',
-      blitz: 'Blitz · 25 s',
-      blitzNote: '25 s por reto',
-      statStreak: 'Racha', statBest: 'Récord', statDays: 'Días',
-      mixLabTitle: 'Laboratorio de mezclas · experimento A/B',
-      mixClassic: 'Clásica · 4✎ 2≈ 2◆',
-      mixNaming: 'Nombrar · 2✎ 2≈ 4◆',
-      mixName_classic: 'Clásica', mixName_naming: 'Nombrar',
-      mixLabNote: 'Mismo ritual, otra receta. La racha cuenta una vez al día juegues la que juegues.',
-      archiveTitle: 'Archivo · días anteriores',
-      archiveEmpty: 'Aquí aparecerán las mezclas anteriores.',
-      playArrow: 'Jugar →',
-      howTitle: 'Tres sabores, un hábito diario',
-      how1t: 'Trivia', how1d: 'Preguntas tipo test de seis categorías.',
-      how2t: 'Estima', how2d: 'Cifras tipo Fermi. Un número aproximado vale: acertar dentro de 1,5× es un buen resultado.',
-      how3t: 'Nombra uno', how3d: 'Retos abiertos. Solo valen respuestas válidas, y cuanto más rara sea tu respuesta, más puntos.',
-      fairNote: 'Demo PoC · la monetización mostrada es simulada y opcional. Sin pagos ni anuncios reales.',
-      storeBtn: 'Demo de monetización justa', statsLink: 'Datos y estadísticas',
-      kind_mc: 'Trivia', kind_mag: 'Estimación', kind_rarity: 'Nombra uno',
-      scoreLabel: 'Puntos {s}',
-      hintBtn: 'Pista · anuncio corto (demo)',
-      hintMc: 'Pista aplicada: eliminadas dos opciones incorrectas.',
-      formErrMag: 'Escribe un número para confirmar.', formErrRar: 'Escribe una respuesta o pasa.',
-      qSubMag: 'Un número aproximado vale; cuanto más cerca, mejor.',
-      qSubRar: 'Solo respuestas válidas; las más raras puntúan más.',
-      lockIn: 'Confirmar', skip: 'No lo sé — pasar',
-      phMag: '?', phRar: 'Escribe tu respuesta',
-      fbNailed: '¡Clavado!', fbClose: 'Cerca', fbMissed: 'Fallo', fbTimeUp: 'Tiempo agotado',
-      fbYourGuess: 'Tu apuesta', fbActual: 'Valor real', fbCorrect: 'Respuesta correcta', fbYourAnswer: 'Tu respuesta',
-      fbOffBy: '{f}× de diferencia', fbSkipped: 'Pasado', fbNotListed: 'No está en la lista', fbNoAnswer: 'Sin respuesta',
-      fbValidCount: '{n} respuestas válidas', fbMore: '+{n} más', fbTier: 'Nivel: {tier}',
-      tier2: 'Común', tier3: 'Poco común', tier4: 'Rara', tier5: 'Muy rara',
-      fbCrowdShare: '≈{p} de los jugadores dio esta respuesta (simulado)',
-      fbFuzzyNote: 'Aceptada con una pequeña errata.',
-      suggestBtn: 'Sugerir esta respuesta', suggestThanks: '¡Gracias! Guardada para revisar.',
-      didYouMean: '¿Querías decir {name}? Revisa la ortografía: las respuestas no válidas puntúan 0.',
-      next: 'Siguiente', finish: 'Ver resultado',
-      resDaily: 'Mezcla diaria completada', resPractice: 'Práctica completada', resBlitz: 'Blitz completado',
-      resArchive: 'Archivo · #{day}', resChallenge: 'Reto completado',
-      resPracticeSub: 'Las prácticas no cambian tu racha.',
-      resBlitzSub: '25 s por reto · práctica, la racha no cambia.',
-      resArchiveSub: 'Mezcla de un día anterior · la racha no cambia.',
-      resChallengeSub: 'Reto · tu racha no cambia.',
-      resRank4: 'Sabio', resRank3: 'Despierto', resRank2: 'Curioso', resRank1: 'Novato',
-      resStreak: 'Racha de {n} días', resStreakNone: 'Empieza tu racha hoy',
-      resBreakdown: 'Desglose',
-      repairText: 'Ayer no jugaste: ¿mantienes tu racha de {n} días con un anuncio corto (demo)?',
-      repairBtn: 'Reparar racha · anuncio demo', repaired: 'Racha recuperada 🔥',
-      share: 'Compartir resultado', copied: 'Resultado copiado', playAgain: 'Practicar otra vez', home: 'Volver al inicio',
-      diveLogBtn: 'Abrir el dive log',
-      diveTitle: 'Dive log', backToResult: '← Volver al resultado',
-      diveSub: 'Multitud simulada (aún sin servidor): cómo va tu puntuación y qué respondió la gente.',
-      outscored: 'Has superado al {p} % de los jugadores simulados',
-      you: 'Tú', crowdHist: 'Dónde cae tu puntuación',
-      crowdMc: '{p} % de los jugadores simulados acertó',
-      crowdMag: '{p} % se acercó a menos de 2× (simulado)',
-      crowdRar: '{p} de los jugadores dio tu respuesta (simulado)',
-      crowdTop: 'Respuestas más dadas (simulado)', crowdYou: 'tuya',
-      diveYourPts: 'Tú: +{pts}/5',
-      storeTitle: 'Demo de monetización justa',
-      storeBody: 'Sin anuncios forzados, nunca. En este PoC las ofertas son simuladas; en el juego real serían un anuncio recompensado opcional, un pago único para quitar anuncios y una suscripción Club opcional.',
-      adsToday: 'Anuncios recompensados vistos hoy (simulados): {n}',
-      offerRemove: 'Quitar anuncios · pago único', offerRemoveD: 'Para siempre y sin suscripción', priceRemove: '4,99 €',
-      offerClub: 'Club Saber · mensual', offerClubD: 'Pistas diarias extra, congeladores de racha y packs exclusivos', priceClub: '5,99 €/mes',
-      offerFair: 'Pack Fair Play · pago único', offerFairD: 'Quitar anuncios + 10 pistas + archivo completo', priceFair: '12,99 €',
-      demoBuyTitle: 'Solo demo del PoC', demoBuyBody: 'No se ha realizado ningún pago. En el juego real se abriría Google Play Billing (15 % de comisión de plataforma en la nueva estructura).',
-      close: 'Cerrar',
-      adTitle: 'Anuncio recompensado simulado', adLabel: 'Vídeo recompensado · demo', adWait: 'Pista en {s} s', getHint: 'Obtener pista',
-      adNote: 'En el juego real: un vídeo opcional de 15–30 s.',
-      adWhyHint: 'Has elegido verlo para desbloquear una pista. No se reproduce nada si no tocas.',
-      adWhyRepair: 'Has elegido verlo para mantener viva tu racha. No se reproduce nada si no tocas.',
-      cancel: 'Cancelar',
-      quitTitle: '¿Salir de esta partida?', quitBody: 'Perderás el progreso de esta partida.', quitStay: 'Seguir jugando', quitLeave: 'Salir',
-      dateLabelPractice: 'Práctica', dateLabelBlitz: 'Blitz',
-      timerLabel: '⏱ {s} s',
-      challengeBanner: '{name} te reta: supera {score}/40 · {mix} · {date}',
-      acceptChallenge: 'Aceptar reto', dismiss: 'Descartar',
-      challengeBtn: 'Retar a un amigo',
-      challengeTitle: 'Retar a un amigo',
-      challengeBody: 'Envía un enlace. Jugará la misma mezcla y verá si te supera.',
-      challengeNamePh: 'Tu nombre (opcional)', copyLink: 'Copiar enlace del reto', linkCopied: 'Enlace del reto copiado',
-      challengeVs: 'Reto contra {name}',
-      challengeLine: '{name}: {score} · Tú: {you}',
-      winBy: '¡Ganas por {d}!', loseBy: 'Pierdes por {d}', tie: '¡Empate!',
-      funQ: '¿Te ha gustado esta mezcla?', funYes: '👍 Sí', funNo: '👎 No', funThanks: 'Gracias, registrado.',
-      statsTitle: 'Tus datos y los del experimento',
-      statRuns: 'Partidas', statDailies: 'Mezclas diarias', statShares: 'Compartidos', statChallenges: 'Retos enviados',
-      statWins: 'Retos ganados', statHints: 'Pistas por anuncio', statDive: 'Dive logs abiertos', statSuggestions: 'Sugerencias',
-      statsByMix: 'Resultados diarios por mezcla', statsNoData: 'Aún no hay partidas: juega una mezcla para empezar a recoger datos.',
-      colMix: 'Mezcla', colRuns: 'Veces', colAvg: 'Media', colFun: 'Votos de diversión',
-      statsHistory: 'Partidas recientes', colDate: 'Fecha', colMode: 'Modo', colScore: 'Puntos', colHints: 'Diversión',
-      mode_daily: 'Diaria', mode_practice: 'Práctica', mode_blitz: 'Blitz', mode_archive: 'Archivo', mode_challenge: 'Reto',
-      exportData: 'Exportar datos del experimento (JSON)', exportTitle: 'Datos del experimento (JSON)', exported: 'Datos copiados',
-      yes: 'Sí', no: 'No', dash: '—'
-    }
-  };
+  /* ---------------- i18n (copy lives in i18n.js) ---------------- */
+  var I18N = window.SABER_I18N || { en: {}, es: {} };
 
   function t(key) {
     return (I18N[S.lang] && I18N[S.lang][key]) || I18N.en[key] || key;
@@ -282,6 +75,7 @@
 
   var S = loadState();
   var view = 'home';
+  var groupRoute = null;
   var run = null;
   var resultView = null;
   var diveView = null;
@@ -422,13 +216,27 @@
     }
 
     html += '<section class="card hero">' +
+      '<div class="hero-orbit" aria-hidden="true"><span class="orbit-dot d1"></span><span class="orbit-dot d2"></span><span class="orbit-dot d3"></span></div>' +
       '<div class="eyebrow">' + esc(tpl('heroEyebrow', { day: day, date: formatDateLabel(tk) })) + '</div>' +
-      '<h1>' + esc(t('heroTitle')) + '</h1>' +
-      '<p>' + esc(t('heroSub')) + '</p>' +
+      '<h1 class="hero-title"><span class="ht-line ht-1">' + esc(t('heroA')) + '</span><em class="ht-line ht-2">' + esc(t('heroB')) + '</em><span class="ht-line ht-3">' + esc(t('heroC')) + '</span></h1>' +
+      '<p class="hero-sub">' + esc(t('heroSub')) + '</p>' +
       '<div class="mix-chips">' +
       '<span class="chip mc">' + icon('quiz') + L.PRESETS[S.mix].counts.mc + ' ' + esc(t('kind_mc')) + '</span>' +
       '<span class="chip mag">' + icon('estimate') + L.PRESETS[S.mix].counts.mag + ' ' + esc(t('kind_mag')) + '</span>' +
       '<span class="chip rar">' + icon('name') + L.PRESETS[S.mix].counts.rarity + ' ' + esc(t('kind_rarity')) + '</span>' +
+      '</div></section>';
+
+    // Groups / live sessions entry
+    html += '<section class="group-cta">' +
+      '<div class="gc-glow" aria-hidden="true"></div>' +
+      '<div class="gc-head"><span class="gc-icon">' + icon('users') + '</span>' +
+      '<div class="gc-titles"><div class="gc-eyebrow">' + esc(t('gEyebrow')) + '</div>' +
+      '<div class="gc-title">' + esc(t('gTitle')) + '</div></div>' +
+      '<span class="gc-pulse" title="Live"></span></div>' +
+      '<p class="gc-sub">' + esc(t('gSub')) + '</p>' +
+      '<div class="gc-actions">' +
+      '<button class="btn gc-primary" data-action="go-groups" data-mode="create">' + icon('users') + esc(t('gCreateBtn')) + '</button>' +
+      '<button class="btn gc-ghost" data-action="go-groups" data-mode="join">' + esc(t('gJoinTab')) + '</button>' +
       '</div></section>';
 
     html += '<div class="stats">' +
@@ -447,7 +255,7 @@
     if (samePreset) {
       html += '<button class="btn accent" data-action="see-result">' + esc(t('seeResult')) + ' · ' + todayRes.score + '/' + todayRes.max + '</button>';
     } else {
-      html += '<button class="btn" data-action="start-daily">' + esc(t('playToday')) + '</button>';
+      html += '<button class="btn accent btn-hero" data-action="start-daily">' + icon('play') + esc(t('playToday')) + '</button>';
       if (todayRes) {
         html += '<button class="text-link" data-action="see-result" style="width:100%">' + esc(tpl('seeResultOther', { mix: mixName(todayRes.preset) })) + '</button>';
       }
@@ -531,11 +339,25 @@
     if (!txt) { formError = t('formErrRar'); render(); return; }
     formError = '';
     clearTimer();
-    var n = L.normalizeText(txt);
-    var matched = L.findRarityAnswer(item, txt);
-    var exact = matched && [matched.en, matched.es].concat(matched.aliases || []).some(function (x) { return L.normalizeText(x) === n; });
+    var m = L.matchRarity(item, txt);
+    var matched = m ? m.answer : null;
+    var matchKind = m ? m.kind : null;
     run.answers[run.idx] = { kind: 'rarity', id: item.id, pts: matched ? L.rarityPoints(matched.tier) : 0, max: 5,
-      matched: matched, text: txt, fuzzy: !!(matched && !exact) };
+      matched: matched, text: txt, fuzzy: !!(m && matchKind !== 'exact'), matchKind: matchKind,
+      typoish: !!(m && /typo|fuzzy/.test(matchKind)) };
+    render();
+  }
+
+  function acceptSuggestion(ai) {
+    if (!run) return;
+    var cur = run.mix[run.idx], item = cur && cur.item;
+    if (!item || cur.kind !== 'rarity') return;
+    var prev = run.answers[run.idx];
+    if (!prev || prev.matched) return;
+    var a = item.answers && item.answers[Number(ai)];
+    if (!a) return;
+    run.answers[run.idx] = { kind: 'rarity', id: item.id, pts: L.rarityPoints(a.tier), max: 5,
+      matched: a, text: prev.text, fuzzy: true, matchKind: 'suggestion', viaSuggestion: true };
     render();
   }
 
@@ -664,7 +486,10 @@
         var share = L.formatShare(L.rarityShareFor(item, ans.matched));
         html += '<div class="fb-answer" style="font-size:13.5px;color:var(--muted)">' + esc(tpl('fbCrowdShare', { p: share })) + '</div>';
       }
-      if (ans.fuzzy) html += '<div class="hint-box">' + icon('bulb') + '<span>' + esc(t('fbFuzzyNote')) + '</span></div>';
+      if (ans.fuzzy && ans.matchKind !== 'suggestion') {
+        var noteKey = ans.matchKind ? (/typo|fuzzy/.test(ans.matchKind) ? 'fbMatchTypo' : 'fbMatchVariant') : 'fbFuzzyNote';
+        html += '<div class="hint-box">' + icon('bulb') + '<span>' + esc(t(noteKey)) + '</span></div>';
+      }
       var sorted = item.answers.slice().sort(function (a, b) { return b.tier - a.tier || pick(a).localeCompare(pick(b)); });
       var shown = sorted.slice(0, 12);
       html += '<div class="fb-answer"><small>' + esc(tpl('fbValidCount', { n: item.answers.length })) + '</small></div><div class="answers-cloud">';
@@ -676,7 +501,13 @@
       html += '</div>';
       if (!ans.matched && ans.text) {
         var sug = L.closestRarityName(item, ans.text);
-        if (sug) html += '<div class="hint-box">' + icon('bulb') + '<span>' + esc(tpl('didYouMean', { name: sug.en })) + '</span></div>';
+        var sugIdx = sug ? item.answers.indexOf(sug.answer) : -1;
+        if (sug && sugIdx >= 0) {
+          html += '<button class="suggest-card" data-action="accept-suggest" data-ai="' + sugIdx + '">' +
+            '<span class="sg-ic">' + icon('bulb') + '</span>' +
+            '<span class="sg-txt"><b>' + esc(tpl('didYouMean', { name: pick(sug.answer) })) + '</b>' +
+            '<small>' + esc(t('didYouMeanHint')) + '</small></span>' + icon('arrow') + '</button>';
+        }
         html += '<button class="text-link" data-action="suggest" data-id="' + esc(item.id) + '" style="width:100%">' + esc(t('suggestBtn')) + '</button>';
       }
     }
@@ -702,9 +533,9 @@
     var html = topbar('<button class="pill-btn round" data-action="quit" aria-label="Quit run">' + icon('x') + '</button>');
     html += '<div class="play-top"><span class="progress-meta">' + (run.idx + 1) + ' / ' + run.mix.length + '</span>' +
       '<span class="score-pill">' + esc(tpl('scoreLabel', { s: score })) + '</span></div>' +
-      '<div class="steps">' + steps + '</div>';
+      '<div class="steps steps-' + (kind === 'rarity' ? 'rar' : kind) + '">' + steps + '</div>';
     var kindCls = kind === 'mc' ? 'mc' : (kind === 'mag' ? 'mag' : 'rar');
-    html += '<section class="card q-card">' +
+    html += '<section class="card q-card q-' + kindCls + '">' +
       '<div class="q-tags"><span class="chip ' + kindCls + '">' + kindIcon(kind) + ' ' + esc(kindLabel(kind)) + '</span>' +
       '<span class="chip plain">' + esc(pick(CAT[item.category] || { en: item.category, es: item.category })) + '</span>' + modeTag + '</div>' +
       '<h2 class="q-text">' + esc(kind === 'rarity' ? pick(item.prompt) : pick(item.question)) + '</h2>';
@@ -786,7 +617,7 @@
     var html = topbar();
     html += '<section class="card result-hero">' +
       '<div class="eyebrow">' + resultEyebrow(r) + '</div>' +
-      '<h1 style="font-family:var(--serif);font-size:24px;margin:8px 0 2px">' + esc(resultTitle(r)) + '</h1>' +
+      '<h1 class="res-title">' + esc(resultTitle(r)) + '</h1>' +
       '<div class="score-ring" style="--p:' + Math.round(100 * r.score / Math.max(1, r.max)) + '"><div class="score-ring-in">' +
       '<div class="result-score">' + r.score + '<small>/' + r.max + '</small></div></div></div>' +
       '<div class="result-rank">' + esc(rankFor(r.score)) + '</div>' +
@@ -811,7 +642,8 @@
     html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('resBreakdown')) + '</div><div class="breakdown">';
     r.items.forEach(function (it) {
       var item = findItem(it.kind, it.id);
-      html += '<div class="bd-row"><div class="bd-kind ' + it.kind + '">' + kindIcon(it.kind) + '</div>' +
+      var bdScoreCls = it.pts >= 4 ? 'good' : (it.pts > 0 ? 'partial' : 'bad');
+      html += '<div class="bd-row ' + bdScoreCls + '"><div class="bd-kind ' + it.kind + '">' + kindIcon(it.kind) + '</div>' +
         '<div class="bd-label">' + esc(itemTitle(it.kind, item)) + '</div>' +
         '<div class="bd-pts">' + it.pts + '/5</div></div>';
     });
@@ -862,7 +694,7 @@
     var html = topbar();
     html += '<section class="card hero result-hero"><div class="eyebrow">' + esc(t('diveTitle')) + ' · ' + esc(resultEyebrow(dv)) + '</div>' +
       '<div class="score-ring dive" style="--p:' + pct + '"><div class="score-ring-in"><div class="result-score">' + pct + '<small>%</small></div></div></div>' +
-      '<div class="result-sub" style="font-weight:700;color:var(--ink);max-width:290px;margin:0 auto">' + esc(tpl('outscored', { p: pct })) + '</div>' +
+      '<div class="result-sub dive-outscored">' + esc(tpl('outscored', { p: pct })) + '</div>' +
       '<div class="result-sub" style="margin-top:8px">' + dv.score + '/' + dv.max + ' · ' + esc(rankFor(dv.score)) + '</div>' +
       '</section>';
     // histogram
@@ -1088,6 +920,8 @@
     if (!r) return;
     var label = r.mode === 'daily' ? ('#' + L.dayIndex(r.date) + ' · ' + formatDateLabel(r.date)) : t('mode_' + r.mode);
     var text = L.shareText({ date: r.date, dateLabel: label, score: r.score, max: r.max, marks: r.marks, streak: r.mode === 'daily' ? S.streak : 0, lang: S.lang });
+    var shareUrl = baseUrl();
+    if (shareUrl && shareUrl.indexOf('http') === 0) text += '\n' + shareUrl;
     S.metrics.shares += 1; saveState();
     copyText(text, t('copied'), function () {
       openModal('<h2>' + esc(t('share')) + '</h2><div class="fb-explain" style="white-space:pre-wrap">' + esc(text) +
@@ -1144,9 +978,21 @@
   }
 
   /* ---------------- render + events ---------------- */
+  function openGroups(mode) {
+    groupRoute = { mode: mode || 'menu' };
+    view = 'groups';
+    render();
+  }
+
   function render() {
     document.documentElement.lang = S.lang;
     if (view !== 'play') clearTimer();
+    if (view === 'groups' && window.SaberGroups) {
+      window.SaberGroups.render(groupRoute);
+      groupRoute = null;
+      return;
+    }
+    if (window.SaberGroups) window.SaberGroups.stop();
     if (view === 'play' && run) renderPlay();
     else if (view === 'result' && resultView) renderResult();
     else if (view === 'divelog' && diveView) renderDiveLog();
@@ -1202,6 +1048,8 @@
     if (a === 'stats') { view = 'stats'; render(); return; }
     if (a === 'export') { onExport(); return; }
     if (a === 'suggest') { onSuggest(el.getAttribute('data-id')); return; }
+    if (a === 'accept-suggest') { acceptSuggestion(el.getAttribute('data-ai')); return; }
+    if (a === 'go-groups') { openGroups(el.getAttribute('data-mode')); return; }
     if (a === 'home') { run = null; view = 'home'; render(); return; }
     if (a === 'quit') { openQuit(); return; }
     if (a === 'quit-confirm') { closeModal(); run = null; view = 'home'; render(); return; }
@@ -1227,6 +1075,17 @@
       if (link) link.textContent = challengeLink(ev.target.value.trim());
     }
   });
+
+  /* Shared bridge for the groups module (groups.js loads right after app.js). */
+  window.SaberUI = {
+    t: t, tpl: tpl, pick: pick, esc: esc, icon: icon, kindIcon: kindIcon,
+    topbar: topbar, toast: toast, copyText: copyText, baseUrl: baseUrl,
+    L: L, D: D,
+    lang: function () { return S.lang; },
+    openGroups: openGroups,
+    goHome: function () { run = null; view = 'home'; render(); },
+    refresh: render
+  };
 
   render();
 })();

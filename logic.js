@@ -107,15 +107,174 @@
     return 0;
   }
 
-  /* ---------------- text + rarity matching ---------------- */
+  /* Matching pipeline (EN + ES):
+     1. char fold (ø/ł/ð/æ/ß…) + NFD diacritic strip + lowercase
+     2. punctuation → spaces (E.T. == "E T"; hyphens/apostrophes safe)
+     3. compact form (spaces removed) for abbreviation / typo scans
+     4. tokens: article/filler removal, abbreviation expansion, stemming
+     5. scoring: exact → compact → token-set (order/articles/plurals)
+        → token alignment (fuzzy tokens) → whole-string edit distance
+        → distinctive prefix. A confidence threshold separates accept
+        from "did you mean" suggestions; nonsense scores nothing. */
+
+  var CHAR_FOLD = {
+    ø: 'o', Ø: 'o', ł: 'l', Ł: 'l', đ: 'd', Đ: 'd', ð: 'd', Ð: 'd',
+    þ: 'th', Þ: 'th', æ: 'ae', Æ: 'ae', œ: 'oe', Œ: 'oe', ß: 'ss', ẞ: 'ss',
+    ħ: 'h', Ħ: 'h', ŧ: 't', Ŧ: 't', ĸ: 'k', ŋ: 'n', Ŋ: 'n', ĳ: 'ij', Ĳ: 'ij'
+  };
+
+  /* Articles + filler words that should not decide a match. */
+  var STOP_WORDS = {
+    the: 1, a: 1, an: 1,
+    el: 1, la: 1, los: 1, las: 1, un: 1, una: 1, unos: 1, unas: 1, al: 1, del: 1,
+    of: 1, and: 1, or: 1, de: 1, y: 1, en: 1, van: 1, von: 1, der: 1, die: 1, das: 1
+  };
+
+  /* Common abbreviations expanded before comparison (tokens + compact acronyms). */
+  var ABBREV = {
+    st: 'saint', sts: 'saints', ft: 'fort', mt: 'mount', mts: 'mount',
+    ave: 'avenue', av: 'avenue', blvd: 'boulevard', rd: 'road', dr: 'drive',
+    jr: 'junior', sr: 'senior',
+    usa: 'united states america', uk: 'united kingdom', uae: 'united arab emirates',
+    drc: 'democratic republic congo', eu: 'european union', eeuu: 'estados unidos'
+  };
+
   function normalizeText(s) {
-    return String(s == null ? '' : s)
-      .normalize('NFD')
-      .replace(/[\u0300-\u036f]/g, '')
-      .toLowerCase()
-      .replace(/[^a-z0-9 ]/g, ' ')
-      .replace(/\s+/g, ' ')
-      .trim();
+    if (s == null) return '';
+    var str = String(s).toLowerCase();
+    var folded = '';
+    for (var i = 0; i < str.length; i++) {
+      var ch = str.charAt(i);
+      folded += CHAR_FOLD[ch] != null ? CHAR_FOLD[ch] : ch;
+    }
+    str = folded.normalize('NFD').replace(/[̀-ͯ]/g, '');
+    return str.replace(/[^a-z0-9]+/g, ' ').replace(/\s+/g, ' ').trim();
+  }
+
+  function compactText(s) { return normalizeText(s).replace(/ /g, ''); }
+
+  /* Conservative plural/stem normaliser: guitars→guitar, boxes→box,
+     dishes→dish, cases→case. Words like Venus / Eris / bass are guarded. */
+  function stemToken(w) {
+    if (!w || w.length <= 3) return w;
+    if (/(xes|zes|ches|shes)$/.test(w)) return w.slice(0, -2);
+    if (/s$/.test(w) && !/(ss|us|is)$/.test(w)) return w.slice(0, -1);
+    return w;
+  }
+
+  function tokenize(s) {
+    var words = normalizeText(s).split(' ').filter(Boolean);
+    var out = [];
+    words.forEach(function (w) {
+      if (STOP_WORDS[w]) return;
+      var exp = ABBREV[w];
+      if (exp) {
+        exp.split(' ').forEach(function (e) { if (e && !STOP_WORDS[e]) out.push(stemToken(e)); });
+      } else {
+        out.push(stemToken(w));
+      }
+    });
+    return out;
+  }
+
+  function prepareQuery(input) {
+    var norm = normalizeText(input);
+    if (!norm) return null;
+    var compact = norm.replace(/ /g, '');
+    var toks = ABBREV[compact] ? tokenize(ABBREV[compact]) : tokenize(input);
+    return { norm: norm, compact: compact, toks: toks };
+  }
+
+  /* Can one token stand in for another via a small typo? */
+  function tokenFuzzyOK(a, b) {
+    if (a === b) return true;
+    var len = Math.max(a.length, b.length);
+    if (len < 4) return false;
+    var d = levenshtein(a, b);
+    if (d === 1 && Math.abs(a.length - b.length) <= 1) return true;
+    if (d <= 2 && len >= 8 && d / len <= 0.25 && Math.abs(a.length - b.length) <= 2) return true;
+    return false;
+  }
+
+  /* Greedy minimum-distance alignment of two token lists (each token used once). */
+  function alignTokens(qToks, cToks) {
+    var pairs = [];
+    for (var i = 0; i < qToks.length; i++) {
+      for (var j = 0; j < cToks.length; j++) {
+        var q = qToks[i], c = cToks[j];
+        var d = levenshtein(q, c);
+        if (q === c || tokenFuzzyOK(q, c)) pairs.push({ i: i, j: j, d: d });
+      }
+    }
+    pairs.sort(function (a, b) { return a.d - b.d || a.i - b.i || a.j - b.j; });
+    var usedQ = {}, usedC = {}, matched = 0, fuzzy = 0, dist = 0;
+    pairs.forEach(function (p) {
+      if (usedQ[p.i] || usedC[p.j]) return;
+      usedQ[p.i] = 1; usedC[p.j] = 1;
+      matched++; dist += p.d; if (p.d > 0) fuzzy++;
+    });
+    return { matched: matched, fuzzy: fuzzy, dist: dist };
+  }
+
+  var ACCEPT_MIN = 68;
+  var SUGGEST_MIN = 48;
+
+  /** Score one candidate name against a prepared query. Returns {score,kind,dist} or null. */
+  function scoreCandidate(q, name) {
+    var cNorm = normalizeText(name);
+    if (!cNorm) return null;
+    var cCompact = cNorm.replace(/ /g, '');
+    var cToks = tokenize(name);
+
+    if (q.norm === cNorm) return { score: 100, kind: 'exact', dist: 0 };
+    if (q.compact.length >= 2 && q.compact === cCompact) return { score: 99, kind: 'exact', dist: 0 };
+
+    var qt = q.toks, ct = cToks;
+    var qSet = qt.slice().sort().join('|');
+    var cSet = ct.slice().sort().join('|');
+    if (qt.length && ct.length && qSet === cSet) return { score: 96, kind: 'tokens', dist: 0 };
+
+    var best = null;
+    function consider(score, kind, dist) { if (!best || score > best.score) best = { score: score, kind: kind, dist: dist || 0 }; }
+
+    if (qt.length && ct.length) {
+      // Every query token found in the candidate (partial title / extra candidate words).
+      var al = alignTokens(qt, ct);
+      if (al.matched === qt.length) {
+        var cCover = al.matched / ct.length;
+        var strongSingle = qt.length === 1 && qt[0].length >= 6;
+        var enough = cCover >= 0.5 || (ct.length - al.matched) <= 1 || strongSingle;
+        if (enough) consider(88 - al.fuzzy * 6 - (cCover < 0.5 ? 6 : 0), al.fuzzy ? 'fuzzy-tokens' : 'tokens', al.dist);
+      }
+      // Every candidate token found in the query (player added context words).
+      var al2 = alignTokens(ct, qt);
+      if (al2.matched === ct.length) {
+        var specific = ct.length >= 2 || (ct[0] && ct[0].length >= 5);
+        if (specific) consider(82 - al2.fuzzy * 6, al2.fuzzy ? 'context-fuzzy' : 'context', al2.dist);
+      }
+    }
+
+    // Whole-string edit distance on compact forms.
+    if (q.compact.length >= 5 && cCompact.length >= 3) {
+      var len = Math.max(q.compact.length, cCompact.length);
+      var diff = Math.abs(q.compact.length - cCompact.length);
+      var d = levenshtein(q.compact, cCompact);
+      if (d === 1 && diff <= 1 && len >= 5) consider(86, 'typo', 1);
+      else if (d <= 2 && diff <= 2 && len >= 8 && d / len <= 0.25) consider(72, 'typo', d);
+    }
+
+    // Distinctive prefix completion (argentin → argentina).
+    if (qt.length === 1) {
+      var qw = qt[0];
+      for (var k = 0; k < ct.length; k++) {
+        var cw = ct[k];
+        if (qw.length >= 6 && cw.length > qw.length && cw.indexOf(qw) === 0 && qw.length / cw.length >= 0.7) {
+          consider(70, 'prefix', cw.length - qw.length);
+        }
+      }
+    }
+
+    return best;
   }
 
   function levenshtein(a, b) {
@@ -136,51 +295,78 @@
     return prev[lb];
   }
 
-  function answerNames(a) { return [a.en, a.es].concat(a.aliases || []); }
+  function answerNames(a) {
+    return [a.en, a.es].concat(a.aliases || []).concat(a.synonyms || []);
+  }
 
   /**
-   * Find the rarity answer for the player's input.
-   * Exact normalised match first (EN name, ES name, aliases); then tolerant matching:
-   * whole-word containment (>= 5 chars) or a single-character typo (>= 6 chars).
+   * Score the best answer for the player's input across every name
+   * (EN, ES, aliases, synonyms). Returns {answer, score, kind, dist, name}
+   * or null when nothing clears the acceptance threshold.
    */
-  function findRarityAnswer(prompt, input) {
-    var n = normalizeText(input);
-    if (!n) return null;
-    var answers = prompt.answers || [], i, j;
-    for (i = 0; i < answers.length; i++) {
-      var names = answerNames(answers[i]);
-      for (j = 0; j < names.length; j++) if (normalizeText(names[j]) === n) return answers[i];
-    }
-    if (n.length < 5) return null;
-    for (i = 0; i < answers.length; i++) {
-      var nm2 = answerNames(answers[i]);
-      for (j = 0; j < nm2.length; j++) {
-        var nn = normalizeText(nm2[j]);
-        if (nn.length >= 5 && ((' ' + nn + ' ').indexOf(' ' + n + ' ') !== -1 ||
-            (' ' + n + ' ').indexOf(' ' + nn + ' ') !== -1)) return answers[i];
-        if (n.length >= 6 && Math.abs(nn.length - n.length) <= 1 && levenshtein(n, nn) <= 1) return answers[i];
+  function matchRarity(prompt, input) {
+    var q = prepareQuery(input);
+    if (!q) return null;
+    var answers = prompt.answers || [];
+    var best = null;
+    for (var i = 0; i < answers.length; i++) {
+      var ans = answers[i];
+      var names = answerNames(ans);
+      for (var j = 0; j < names.length; j++) {
+        var sc = scoreCandidate(q, names[j]);
+        if (sc && (!best || sc.score > best.score)) {
+          best = { answer: ans, score: sc.score, kind: sc.kind, dist: sc.dist, name: names[j] };
+        }
       }
     }
+    if (best && best.score >= ACCEPT_MIN) return best;
     return null;
   }
 
-  /** "Did you mean …?" suggestion for a non-matching answer. Returns {en, es, dist} or null. */
+  /** Find the rarity answer for the player's input, or null. */
+  function findRarityAnswer(prompt, input) {
+    var m = matchRarity(prompt, input);
+    return m ? m.answer : null;
+  }
+
+  /**
+   * "Did you mean …?" suggestion for a non-matching answer. Reuses the scorer
+   * and adds a looser typo net so near misses still get a suggestion while
+   * gibberish (qqqqqq, Narnia for countries) returns null.
+   * Returns {answer, en, es, name, dist, score} or null.
+   */
   function closestRarityName(prompt, input) {
-    var n = normalizeText(input);
-    if (n.length < 4) return null;
-    var best = null, answers = prompt.answers || [];
+    var q = prepareQuery(input);
+    if (!q || q.norm.length < 3) return null;
+    var answers = prompt.answers || [];
+    var best = null;
+    function keep(cand) { if (cand && (!best || cand.score > best.score)) best = cand; }
+
     for (var i = 0; i < answers.length; i++) {
-      var names = answerNames(answers[i]);
+      var ans = answers[i];
+      var names = answerNames(ans);
       for (var j = 0; j < names.length; j++) {
-        var nn = normalizeText(names[j]);
-        if (nn.length < 4) continue;
-        var d = levenshtein(n, nn);
-        var contained = (' ' + nn + ' ').indexOf(' ' + n + ' ') !== -1 || (' ' + n + ' ').indexOf(' ' + nn + ' ') !== -1;
-        if (contained) d = Math.min(d, 1);
-        if (d <= 2 && (!best || d < best.dist)) best = { en: names[j], es: names[j], dist: d };
+        var nm = names[j];
+        var sc = scoreCandidate(q, nm);
+        if (sc) keep({ answer: ans, name: nm, score: sc.score, dist: sc.dist });
+
+        // Loose typo net for suggestions only (never used for acceptance).
+        var cc = compactText(nm);
+        if (cc.length >= 4 && q.compact.length >= 3) {
+          var d = levenshtein(q.compact, cc);
+          var len = Math.max(q.compact.length, cc.length);
+          var diff = Math.abs(q.compact.length - cc.length);
+          var sameStart = q.compact.charAt(0) === cc.charAt(0);
+          var loose = false;
+          if (d <= 1 && diff <= 1 && len >= 4) loose = true;
+          else if (d <= 2 && diff <= 2 && len >= 5 && sameStart) loose = true;
+          else if (len >= 9 && d <= 3 && diff <= 2 && d / len <= 0.3 && sameStart) loose = true;
+          if (loose) keep({ answer: ans, name: nm, score: SUGGEST_MIN + 6 - d * 2 - diff, dist: d, loose: true });
+        }
       }
     }
-    return best;
+    if (!best || best.score < SUGGEST_MIN) return null;
+    return { answer: best.answer, en: best.answer.en, es: best.answer.es, name: best.name, dist: best.dist, score: best.score };
   }
 
   function rarityPoints(tier) { return Math.max(2, Math.min(5, Number(tier) || 2)); }
@@ -199,11 +385,33 @@
     } catch (e) { return String(n); }
   }
 
+  var SHARE_COPY = {
+    en: {
+      high: 'A near-perfect run. The trivia gods approve.',
+      mid: 'A properly satisfying mix of smarts.',
+      low: 'Warm-up done. Tomorrow’s mix is mine.',
+      cta: 'Think you can beat my mix? Play Saber:'
+    },
+    es: {
+      high: 'Casi perfecto. Los dioses del trivia aprueban.',
+      mid: 'Una mezcla de ingenio de las que enganchan.',
+      low: 'Solo era el calentamiento. La de mañana es mía.',
+      cta: '¿Te atreves a superar mi mezcla? Juega a Saber:'
+    }
+  };
+
   function shareText(opts) {
+    var lang = opts.lang === 'es' ? 'es' : 'en';
+    var c = SHARE_COPY[lang];
     var lines = [];
-    lines.push('Saber \u00B7 ' + (opts.dateLabel || opts.date));
+    lines.push('Saber · ' + (opts.dateLabel || opts.date));
     lines.push((opts.marks || []).join(''));
-    lines.push(opts.score + '/' + opts.max + (opts.streak ? ' \u00B7 \uD83D\uDD25' + opts.streak : ''));
+    lines.push(opts.score + '/' + opts.max + (opts.streak ? ' · 🔥' + opts.streak : ''));
+    if (opts.max && typeof opts.score === 'number') {
+      var ratio = opts.score / opts.max;
+      lines.push(ratio >= 0.85 ? c.high : (ratio >= 0.5 ? c.mid : c.low));
+    }
+    lines.push(c.cta);
     return lines.join('\n');
   }
 
@@ -341,7 +549,10 @@
     PRESETS: PRESETS, presetOf: presetOf, buildMix: buildMix,
     dailyMix: dailyMix, practiceMix: practiceMix,
     parseNumber: parseNumber, magFactor: magFactor, magPoints: magPoints,
-    normalizeText: normalizeText, levenshtein: levenshtein,
+    normalizeText: normalizeText, compactText: compactText, tokenize: tokenize,
+    stemToken: stemToken, prepareQuery: prepareQuery, scoreCandidate: scoreCandidate,
+    matchRarity: matchRarity, levenshtein: levenshtein,
+    ACCEPT_MIN: ACCEPT_MIN, SUGGEST_MIN: SUGGEST_MIN,
     findRarityAnswer: findRarityAnswer, closestRarityName: closestRarityName,
     rarityPoints: rarityPoints, maxPointsFor: maxPointsFor, emojiFor: emojiFor,
     formatNumber: formatNumber, shareText: shareText, dayIndex: dayIndex, dateKey: dateKey,
