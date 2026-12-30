@@ -10,11 +10,23 @@ A small, testable **web PoC** of the trivia concept picked from the 13-genre sca
 
 Max 40 points per day. Bilingual **EN / ES**, mobile-first, self-contained (self-hosted fonts, no external requests), **no build step, zero npm dependencies**.
 
+## Branch & worktree (groups work lives here)
+
+**This checkout is the `groups` branch**, checked out in its own worktree at `~/source/saber-groups`. The `main` branch at `~/source/saber` is the playable solo app and no longer carries groups code, so restyling/copy work on main and groups work here cannot collide. See [WORKTREES.md](WORKTREES.md) for the full rules.
+
+```bash
+cd ~/source/saber-groups
+PORT=4180 node server.js    # http://127.0.0.1:4180 — static app + Groups API
+npm test                    # logic + static/Groups API integration tests
+```
+
+Use a different port from main's server (main usually runs on `4173`). Share links use whatever origin you open the app on, so create/join from the URL your testers will use (`?group=CODE` joins a room).
+
 ## Run it
 
 ```bash
-cd ~/source/saber
-node server.js            # http://localhost:4173 — static app + Groups API
+cd ~/source/saber-groups
+node server.js            # http://localhost:4173 (or PORT=4180) — static app + Groups API
 # or: npm start
 ```
 
@@ -22,7 +34,7 @@ node server.js            # http://localhost:4173 — static app + Groups API
 - Static-only still works for the solo game (`python3 -m http.server 4173` or `file://`): the Groups screen then shows a friendly “server unreachable” message and everything else keeps working.
 - The existing Tailscale proxy (`https://…:4174 → http://127.0.0.1:4173`) serves both static files and `/api` unchanged. Share links use whatever origin you opened the app on, so create/join from the Tailscale URL when playing across devices.
 
-Dev helpers: `?date=2026-12-31` (another day's mix), `?lang=es|en`, `?reset=1` (wipe solo local state), `?group=CODE` (join a group; the app also adds it to the URL when you create/open one).
+Dev helpers: `?date=2026-12-31` (another day's mix), `?lang=es|en`, `?reset=1` (wipe solo local state), `?group=CODE` (join a group; the app also adds it to the URL when you create/open one), `?ads=1|banner|native` (layout-only ad-slot mock on the result screen; default stays ad-free).
 
 ### Tests
 
@@ -34,7 +46,13 @@ npm test                    # both
 
 `server.test.js` needs Node 18+ (global `fetch`); the app server itself has no version-specific dependency.
 
-## What's new in v4 (this iteration)
+## Follow-up pass (Dec 30, 2026)
+
+- **Smooth rendering (no flicker):** `#app` is now updated by morphing the existing DOM in place (`paintApp` in `app.js`, used by `groups.js` via `window.SaberUI.morph`) instead of replacing `innerHTML` on every state change. Entrance animations are gated behind `#app.enter` (real screen/question transitions) and `#app.answered` (answer → feedback), so hint reveal, validation errors, fun votes, language switches and 1.5 s group poll updates no longer replay the card/option/topbar animations or reset focus/scroll. The simulated rewarded-ad countdown updates its number/button in place instead of rebuilding the modal each second (the modal used to re-slide every tick). Group errors are stored as i18n keys and re-translated on language switch.
+- **Copy pass 2:** EN/ES strings polished again (natural Spain Spanish, “6-character code” instead of “6-letter” since codes can contain digits, “question” instead of “prompt”, `Mi amigo el gigante` for the Spain title of *The BFG*, tense/grammar fixes, clearer “Pulp Fiction” question, share copy). See commit `copy: natural EN/ES pass…`.
+- **Ads & platform assessments:** [ADS_ASSESSMENT.md](ADS_ASSESSMENT.md) and [WEB_VS_NATIVE.md](WEB_VS_NATIVE.md). Layout-only ad placeholder mock is available on the result screen with `?ads=1` (or `?ads=banner` / `?ads=native`); default experience is ad-free and no network is contacted.
+
+## What's new in v4
 
 ### 1. Look & feel — stronger, warmer editorial identity
 - **Self-hosted Fraunces** variable serif (regular + italic, latin + latin-ext, ~280 KB in `fonts/`, two `@font-face` subsets). No external requests or CDN dependency. Body stays on the system UI stack.
@@ -93,7 +111,7 @@ Create a named room, share a **6-character code** or **invite link** (`?group=CO
 
 #### Architecture (and honest tradeoffs)
 - **`server.js`** (zero deps): static files + JSON API, **in-memory** `Map` of groups, 12 h inactivity TTL (polling refreshes it), max 40 players/group, 64 KB body cap with a proper 413 JSON response, hostile/malformed inputs rejected with 400/409. Host actions are checked against the creator's secret player ID, which is a 96-bit random bearer token stored only in `localStorage`; public room payloads expose a separate random **public player id** (`selfId` + `players[].id`) and never include bearer tokens, so reading the room state cannot be used to impersonate the host. A host cannot start a new session while one is still live (`session_active`). Scoring is **authoritative on the server** using the same `logic.js` / `questions.js` (including the new matcher and `parseNumber`).
-- **`groups.js`** (client module): polls every 1.5 s (no WebSocket dependency, works through the Tailscale proxy), paints into `#app`, resets scroll on screen/question transitions (not on same-view poll repaints), restores focus/selection in inputs, delegates its own events (`data-g`), and talks to `app.js` through a tiny `window.SaberUI` bridge so the solo game’s code paths are untouched. Network failures show the friendly “server unreachable” message for create/join/host actions; the reconnect banner clears as soon as polling recovers. `i18n.js` holds all strings.
+- **`groups.js`** (client module): polls every 1.5 s (no WebSocket dependency, works through the Tailscale proxy), morphs state updates into `#app` in place via `window.SaberUI.morph` (same-view poll updates touch only changed chips/counts — no re-animation, focus/scroll preserved), toggles `#app.enter` only on screen/question/phase transitions, resets scroll only on those transitions, delegates its own events (`data-g`), and talks to `app.js` through a tiny `window.SaberUI` bridge so the solo game’s code paths are untouched. Network failures show the friendly “server unreachable” message for create/join/host actions; the reconnect banner clears as soon as polling recovers. `i18n.js` holds all strings.
 - **Tradeoffs / limits:** rooms live in memory (they disappear if the server restarts), no accounts/auth beyond the host bearer token, no server-side leave/kick or host reassignment (leaving locally forgets the room and its recents entry; the player row stays until TTL/restart), no chat, no per-question timer (the host paces), and polling gives ~1.5 s worst-case latency instead of push. A production version would swap the store for SQLite/Postgres/Redis, add accounts + push, and add reconnect/presence cleanly — the API surface is small enough to keep.
 
 ## Existing features (kept working)

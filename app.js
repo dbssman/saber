@@ -1217,6 +1217,7 @@
     L: L, D: D,
     lang: function () { return S.lang; },
     openGroups: openGroups,
+    morph: paintApp,
     goHome: function () { run = null; view = 'home'; render(); },
     refresh: render
   };

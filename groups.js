@@ -88,15 +88,15 @@
   }
   function errorMsg(err, joining) {
     var c = err && err.code;
-    if (!c) return t('gUnavailable'); // fetch/network failure — no server response at all
-    if (c === 'not_found') return joining ? t('gCodeNotFound') : t('gGroupGone');
-    if (c === 'name_required') return t('gErrName');
-    if (c === 'group_name_required') return t('gErrGroupName');
-    if (c === 'group_full') return t('gErrFull');
-    if (c === 'session_active') return t('gErrActive');
-    if (c === 'invalid_code') return t('gErrCode');
-    if (err instanceof TypeError) return t('gUnavailable');
-    return t('gErrGeneric');
+    if (!c) return 'gUnavailable'; // fetch/network failure — no server response at all
+    if (c === 'not_found') return joining ? 'gCodeNotFound' : 'gGroupGone';
+    if (c === 'name_required') return 'gErrName';
+    if (c === 'group_name_required') return 'gErrGroupName';
+    if (c === 'group_full') return 'gErrFull';
+    if (c === 'session_active') return 'gErrActive';
+    if (c === 'invalid_code') return 'gErrCode';
+    if (err instanceof TypeError) return 'gUnavailable';
+    return 'gErrGeneric';
   }
 
   /* ---------------- content helpers ---------------- */
@@ -174,9 +174,8 @@
         if (G.data && res.group.updatedAt < G.data.updatedAt) return;
         var wasReconnecting = G.reconnecting;
         G.reconnecting = false;
-        var unavail = t('gUnavailable');
-        if (G.formError === unavail) G.formError = '';
-        if (G.error === unavail) G.error = '';
+        if (G.formError === 'gUnavailable') G.formError = '';
+        if (G.error === 'gUnavailable') G.error = '';
         var sig = JSON.stringify(res.group);
         if (sig !== G._sig || !G.data || wasReconnecting) { adoptGroup(res.group); G._sig = sig; paint(); }
       })
@@ -188,7 +187,7 @@
           delete mem[G.code]; saveMem(mem);
           stopPolling();
           G.code = null; G.pid = null; G.data = null; G._sig = '';
-          G.error = t('gGroupGone');
+          G.error = 'gGroupGone';
           clearGroupParam();
           paint();
           return;
@@ -227,14 +226,18 @@
       html = menuHtml();
       paintKey = 'menu';
     }
-    // Reset scroll on screen/question transitions (not on same-view poll repaints).
-    if (paintKey !== G._paintKey) {
+    // Reset scroll only on real screen/question/phase transitions; poll updates
+    // morph the existing DOM in place so inputs, scroll and animations stay put.
+    var transition = paintKey !== G._paintKey;
+    if (transition) {
       G._paintKey = paintKey;
       try { window.scrollTo(0, 0); } catch (e) {}
     }
-    app.innerHTML = html;
+    if (UI.morph) UI.morph(html); else app.innerHTML = html;
+    app.classList.remove('enter', 'answered');
+    if (transition) { void app.offsetWidth; app.classList.add('enter'); }
 
-    if (focusId) {
+    if (focusId && document.activeElement !== document.getElementById(focusId)) {
       var el = document.getElementById(focusId);
       if (el) {
         try { el.focus({ preventScroll: true }); } catch (e) { try { el.focus(); } catch (e2) {} }
@@ -259,7 +262,7 @@
       '<span class="chip mc">' + icon('quiz') + esc(tpl('gRounds', { n: 8 })) + '</span>' +
       '<span class="chip gold">' + icon('trophy') + esc(t('gLeaderboard')) + '</span></div>' +
       '</section>';
-    if (G.error) html += errorBox(G.error);
+    if (G.error) html += errorBox(t(G.error));
 
     html += '<section class="card tight g-panel">' +
       '<div class="seg g-tabs" role="tablist">' +
@@ -329,7 +332,7 @@
     var s = g.session;
     var html = UI.topbar('<button class="pill-btn round" data-action="home" aria-label="' + esc(t('home')) + '">' + icon('x') + '</button>');
     if (G.reconnecting) html += '<div class="g-reconnect">' + icon('refresh') + '<span>' + esc(t('gReconnect')) + '</span></div>';
-    if (G.formError || G.error) html += errorBox(G.formError || G.error);
+    if (G.formError || G.error) html += errorBox(t(G.formError || G.error));
     if (s && (s.phase === 'answer' || s.phase === 'reveal')) {
       return html + sessionHtml(g, s);
     }
@@ -448,13 +451,13 @@
           '<form id="g-mag-form" autocomplete="off" novalidate><div class="input-row"><div class="input-wrap">' +
           '<input id="g-mag-input" inputmode="decimal" autocomplete="off" placeholder="' + esc(t('phMag')) + '" value="' + esc(G.draft.mag) + '" aria-label="' + esc(t('fbYourGuess')) + '">' +
           '<span class="input-unit">' + esc(pick(item.unit)) + '</span></div></div>' +
-          '<div class="form-error">' + esc(G.formError || '') + '</div>' +
+          '<div class="form-error">' + esc(G.formError ? t(G.formError) : '') + '</div>' +
           '<button class="btn" type="submit"' + (G.busy ? ' disabled' : '') + '>' + esc(t('gSubmit')) + '</button></form>';
       } else {
         html += '<p class="q-sub">' + esc(t('qSubRar')) + '</p>' +
           '<form id="g-rar-form" autocomplete="off" novalidate><div class="input-wrap text">' +
           '<input id="g-rar-input" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" placeholder="' + esc(t('phRar')) + '" value="' + esc(G.draft.rar) + '"></div>' +
-          '<div class="form-error">' + esc(G.formError || '') + '</div>' +
+          '<div class="form-error">' + esc(G.formError ? t(G.formError) : '') + '</div>' +
           '<button class="btn" type="submit"' + (G.busy ? ' disabled' : '') + '>' + esc(t('gSubmit')) + '</button>' +
           '<button class="text-link" type="button" data-g="skip-rar" style="width:100%">' + esc(t('gSkip')) + '</button></form>';
       }
@@ -601,8 +604,8 @@
     if (G.busy) return;
     var name = (G.draft.groupName || '').trim();
     var hostName = (G.draft.yourName || '').trim();
-    if (!name) { G.error = t('gErrGroupName'); paint(); return; }
-    if (!hostName) { G.error = t('gErrName'); paint(); return; }
+    if (!name) { G.error = 'gErrGroupName'; paint(); return; }
+    if (!hostName) { G.error = 'gErrName'; paint(); return; }
     G.busy = true; G.error = ''; paint();
     api('POST', '/api/groups', { name: name, hostName: hostName, preset: 'classic' })
       .then(function (res) {
@@ -623,8 +626,8 @@
     if (G.busy) return;
     var code = normalizeCode(G.draft.code);
     var name = (G.draft.joinName || '').trim();
-    if (code.length !== 6) { G.error = t('gErrCode'); paint(); return; }
-    if (!name) { G.error = t('gErrName'); paint(); return; }
+    if (code.length !== 6) { G.error = 'gErrCode'; paint(); return; }
+    if (!name) { G.error = 'gErrName'; paint(); return; }
     G.busy = true; G.error = ''; paint();
     api('POST', '/api/groups/' + code + '/join', { name: name })
       .then(function (res) {
@@ -644,7 +647,7 @@
 
   function openCode(rawCode) {
     var code = normalizeCode(rawCode);
-    if (code.length !== 6) { G.error = t('gErrCode'); G.code = null; G.pid = null; paint(); return; }
+    if (code.length !== 6) { G.error = 'gErrCode'; G.code = null; G.pid = null; paint(); return; }
     var mem = loadMem();
     var m = mem[code];
     if (!m) {
@@ -695,12 +698,12 @@
     var payload = raw;
     if (ref.kind === 'mag' && raw !== null) {
       var n = L.parseNumber(raw);
-      if (!isFinite(n) || n <= 0) { G.formError = t('formErrMag'); paint(); return; }
+      if (!isFinite(n) || n <= 0) { G.formError = 'formErrMag'; paint(); return; }
       payload = n;
     }
     if (ref.kind === 'rarity') {
       if (raw === null) payload = '';
-      else if (String(raw).trim() === '') { G.formError = t('formErrRar'); paint(); return; }
+      else if (String(raw).trim() === '') { G.formError = 'formErrRar'; paint(); return; }
     }
     G.busy = true; G.formError = ''; G.error = ''; paint();
     api('POST', '/api/groups/' + G.code + '/answer', {
@@ -808,6 +811,7 @@
 
   /* ---------------- public module ---------------- */
   function render(route) {
+    if (route) G._paintKey = '';
     if (route && route.menu) {
       // Explicit "Create group"/"Join with code" CTA from home: always show the menu,
       // even if this device already has a remembered room (it stays in Recents).
