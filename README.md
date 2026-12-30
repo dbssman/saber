@@ -20,7 +20,8 @@ npm start                 # node src/server.js → http://localhost:4173 — sta
 # or: node src/server.js
 ```
 
-- `src/server.js` is a zero-dependency Node static server (built-ins only) serving `public/` only. `src/config.js` reads runtime settings (`PORT`, `HOST`, `NODE_ENV`, `SITE_URL`, `SUPABASE_URL`, `SUPABASE_ANON_KEY`; see `.env.example`). Any static host can serve `public/` too.
+- `src/server.js` is a zero-dependency Node static server (built-ins only) serving `public/` only. `src/config.js` reads runtime settings (`NODE_ENV`, `HOST`, `PORT`, `SITE_URL`, `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `LOG_LEVEL`; see `.env.example`). Production hardening: security headers + CSP (auto-includes the configured Supabase origin), gzip, cache policy, structured JSON request logs, request timeouts and graceful shutdown. Any static host can serve `public/` too.
+- **Deploy (Docker + Railway):** `Dockerfile` (`node:22-alpine`, non-root, `EXPOSE 8080`, healthcheck), `.dockerignore`, `railway.json` (Dockerfile builder, `/api/health` healthcheck, `ON_FAILURE` restart policy) and `scripts/smoke.js` (`npm run smoke -- <baseUrl>`). See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for Railway setup, env matrix, custom domain/static hosts, rollback and scaling, and [docs/OPERATIONS.md](docs/OPERATIONS.md) for the runbook. Live deployment is performed by the orchestrator after merge.
 - **SEO:** `GET /`, `/index.html`, `/robots.txt` and `/sitemap.xml` are generated at runtime from `SITE_URL` (`src/seo.js`), including `?lang=es` Spanish metadata and JSON-LD for crawlers. The share image `public/og-image.png` is built from `assets/og-image.svg` (`npm run og:build`); static crawler fallbacks are regenerated with `npm run seo:build`. See [docs/SEO.md](docs/SEO.md).
 - **PWA:** installable app (manifest, generated 192/512/maskable/1024 icons, shortcut actions `?start=daily|practice`), offline service worker (`public/sw.js`: network-first navigation with cached app-shell fallback, stale-while-revalidate static assets, `/api/health` offline JSON) and install/update/offline UI (`public/pwa.js`, EN/ES). `npm run icons:build` regenerates the icon PNGs from `assets/icon*.svg`. See [docs/PWA.md](docs/PWA.md).
 - **Accounts & suggestions (optional, Supabase):** when `SUPABASE_URL` + `SUPABASE_ANON_KEY` are set, the topbar shows an account pill with Google login via Supabase Auth (PKCE, no SDK), a session stored in localStorage, and the account modal explains that local progress stays on device. `GET /api/config` exposes only the public anon key; `POST /api/suggestions` validates/rate-limits and relays suggestions to Supabase REST (202 local-only when unconfigured); suggestions are also kept in localStorage. `npm run supabase:provision` creates/reuses the `saber` project and writes `~/.config/saber/supabase.env` (mode 600). Without credentials the app stays local-only: no account pill, no external requests, zero console errors. Schema/RLS, provisioning, Google OAuth setup and current quota blocker are documented in [docs/SUPABASE.md](docs/SUPABASE.md).
@@ -40,10 +41,11 @@ node tests/pwa.test.js        # manifest/icons, SW precache + offline strategies
 node tests/questions.test.js  # question bank validator/compiler/generator/rework tests
 node tests/auth.test.js       # client auth module: PKCE vector, callback, refresh, sign-out, mocks
 node tests/supabase.test.js   # migration/config checks, provisioning script mocks, /api/config + /api/suggestions
-npm test                      # syntax check + logic + units + server + SEO + PWA + questions + auth + supabase suites
+node tests/production.test.js # security headers/CSP, gzip/HEAD, caching, logs, shutdown, deploy config + smoke script
+npm test                      # syntax check + logic + units + server + SEO + PWA + questions + auth + supabase + production suites
 ```
 
-Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:units`, `npm run test:server`, `npm run test:seo`, `npm run test:pwa`, `npm run test:questions`, `npm run test:auth`, `npm run test:supabase`, `npm run supabase:provision` (`-- --dry-run` to preview Management API calls; see [docs/SUPABASE.md](docs/SUPABASE.md)), `npm run seo:build` (static `robots.txt`/`sitemap.xml` from `SITE_URL`), `npm run og:build` (share image via `rsvg-convert`), `npm run icons:build` (PWA icon PNGs via `rsvg-convert`), `npm run dev` (same as `start`). `server.test.js`, `seo.test.js`, `pwa.test.js`, `auth.test.js` and `supabase.test.js` need Node 18+ (global `fetch`, and `crypto.subtle` for the auth tests — pure-JS SHA-256 fallback is also tested). CI runs `npm test` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
+Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:units`, `npm run test:server`, `npm run test:seo`, `npm run test:pwa`, `npm run test:questions`, `npm run test:auth`, `npm run test:supabase`, `npm run test:production`, `npm run smoke -- <baseUrl>` (live deployment smoke checks), `npm run supabase:provision` (`-- --dry-run` to preview Management API calls; see [docs/SUPABASE.md](docs/SUPABASE.md)), `npm run seo:build` (static `robots.txt`/`sitemap.xml` from `SITE_URL`), `npm run og:build` (share image via `rsvg-convert`), `npm run icons:build` (PWA icon PNGs via `rsvg-convert`), `npm run dev` (same as `start`). `server.test.js`, `seo.test.js`, `pwa.test.js`, `auth.test.js`, `supabase.test.js` and `production.test.js` need Node 18+ (global `fetch`, and `crypto.subtle` for the auth tests — pure-JS SHA-256 fallback is also tested). CI runs `npm test` plus `npm run questions:validate -- --strict` and `npm run questions:rework -- --check --strict` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
 
 ### Question pipeline
 
@@ -122,8 +124,8 @@ supabase/
   config.toml            Supabase CLI config (project_id "saber", API/DB/Auth + local Google provider section)
   migrations/            SQL migrations (20261230000001_saber_init.sql: profiles, question_suggestions, RLS, triggers, indexes)
 src/
-  server.js              zero-dependency Node static server (serves public/ only, + /api/health, /api/config, /api/suggestions, SEO head injection, robots/sitemap, PWA MIME/cache headers)
-  config.js              loadConfig(env) — PORT, HOST, NODE_ENV, SITE_URL, SUPABASE_URL, SUPABASE_ANON_KEY + getSupabaseConfig public-only helper
+  server.js              zero-dependency Node static server (serves public/ only, + /api/health, /api/config, /api/suggestions, SEO head injection, robots/sitemap, PWA MIME/cache headers, security headers/CSP, gzip, structured logs, graceful shutdown, startServer helper)
+  config.js              loadConfig(env) — NODE_ENV, HOST (0.0.0.0 in production), PORT (defensive parse), SITE_URL, SUPABASE_URL, SUPABASE_ANON_KEY, LOG_LEVEL + getSupabaseConfig public-only helper
 content/                 question pipeline sources (see content/README.md)
   bank/                  mc.json · magnitude.json · rarity.json — source of truth (90 published items + metadata)
   seeds/                 bilingual fact seeds for the draft generator
@@ -132,15 +134,19 @@ content/                 question pipeline sources (see content/README.md)
 assets/                  source artwork (og-image.svg, apple-touch-icon.svg, icon.svg, icon-maskable.svg)
 scripts/
   check-syntax.js        zero-dependency node --check over src/, public/, scripts/, tests/
+  smoke.js               live smoke checks for a deployed URL (`npm run smoke -- <baseUrl>`)
   supabase/provision.js  Management API provisioning (create/reuse "saber", poll ACTIVE_HEALTHY, write ~/.config/saber/supabase.env 0600; --dry-run)
   questions/             lib.js · validate.js · build.js · generate.js · promote.js · rework.js
   build-seo.js           generates static public/robots.txt + public/sitemap.xml from SITE_URL
   build-og.js            renders assets/og-image.svg → public/og-image.png via rsvg-convert
   build-icons.js         renders assets/icon*.svg → public/icons/*.png via rsvg-convert + validates PNG IHDR
-tests/                   logic.test.js · units.test.js · server.test.js · seo.test.js · pwa.test.js · questions.test.js · auth.test.js · supabase.test.js
-docs/                    QUESTIONS_PIPELINE.md · ANSWER_UNITS.md · SEO.md · PWA.md · SUPABASE.md · PLAN.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
-.github/workflows/ci.yml CI — npm test on Node 22 for push/PR to main (no install step)
-.env.example             documented runtime env vars (no secrets)
+tests/                   logic.test.js · units.test.js · server.test.js · seo.test.js · pwa.test.js · questions.test.js · auth.test.js · supabase.test.js · production.test.js
+docs/                    QUESTIONS_PIPELINE.md · ANSWER_UNITS.md · SEO.md · PWA.md · SUPABASE.md · DEPLOYMENT.md · OPERATIONS.md · PLAN.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
+Dockerfile               node:22-alpine production image (non-root, EXPOSE 8080, HEALTHCHECK /api/health, no install step)
+.dockerignore            excludes .git/node_modules/shots/.env*/content/docs/tests/assets/supabase/scripts from image context
+railway.json             Railway config-as-code — DOCKERFILE builder, /api/health healthcheck, ON_FAILURE restart (3 retries)
+.github/workflows/ci.yml CI — npm test + strict question validation/rework on Node 22 for push/PR to main (no install step)
+.env.example             documented runtime env vars (NODE_ENV, HOST, PORT, SITE_URL, LOG_LEVEL, SUPABASE_URL/ANON_KEY; no secrets)
 ```
 
 URLs are unchanged: `public/index.html` is served at `/`, and `public/<file>` at `/<file>` (for example `/app.js`, `/logic.js`, `/fonts/...`). Root files such as `package.json`, `README.md` and `src/` are not served (404).
