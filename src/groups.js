@@ -112,7 +112,12 @@ function normalizeCode(raw) {
 /* ---------- scoring (authoritative, reuses pure logic) ---------- */
 function isPlainScalar(raw) { return typeof raw === 'number' || typeof raw === 'string'; }
 
-function scoreAnswer(kind, item, raw) {
+/* `unitId` is optional: legacy payloads omit it and are scored in the item's
+   canonical unit; convertible estimate items can send any unit offered by
+   L.unitsForItem(item) and are converted to the canonical unit before scoring.
+   The stored result keeps both the raw/entered value + unit and the canonical
+   guess so reveal can display what the player actually typed. */
+function scoreAnswer(kind, item, raw, unitId, lang) {
   if (kind === 'mc') {
     // Reject null / '' / booleans / objects: Number(null) and Number('') are 0 (option A).
     if (!isPlainScalar(raw) || (typeof raw === 'string' && raw.trim() === '')) return { error: 'bad_answer' };
@@ -123,11 +128,24 @@ function scoreAnswer(kind, item, raw) {
     return { pts: chosen === item.correct ? 5 : 0, chosen };
   }
   if (kind === 'mag') {
-    if (raw == null || (typeof raw === 'string' && raw.trim() === '')) return { pts: 0, guess: null, skipped: true };
+    if (raw == null || (typeof raw === 'string' && raw.trim() === '')) {
+      return { pts: 0, guess: null, entered: null, unitId: null, skipped: true };
+    }
     if (!isPlainScalar(raw)) return { error: 'bad_answer' };
-    const guess = L.parseNumber(raw);
-    if (!isFinite(guess) || guess <= 0) return { error: 'bad_answer' };
-    return { pts: L.magPoints(guess, item.answer), guess };
+    let selectedUnit = null;
+    if (unitId != null && unitId !== '') {
+      if (typeof unitId !== 'string') return { error: 'bad_answer' };
+      selectedUnit = unitId;
+    }
+    const resolved = L.resolveMagnitudeGuess(raw, selectedUnit, item, lang === 'es' ? 'es' : 'en');
+    if (!resolved.ok) return { error: 'bad_answer' };
+    return {
+      pts: L.magPoints(resolved.value, item.answer),
+      guess: resolved.value,
+      entered: resolved.entered,
+      unitId: resolved.unitId,
+      raw: resolved.raw
+    };
   }
   if (raw != null && !isPlainScalar(raw)) return { error: 'bad_answer' };
   const txt = String(raw == null ? '' : raw).trim().replace(/\s+/g, ' ').slice(0, 80);
@@ -411,7 +429,7 @@ function createGroupsApi(options) {
       const ref = s.mix[qi];
       const item = findItem(ref.kind, ref.id);
       if (!item) return sendJson(req, res, 500, { error: 'bad_content' });
-      const scored = scoreAnswer(ref.kind, item, body.raw);
+      const scored = scoreAnswer(ref.kind, item, body.raw, body.unitId, body.lang);
       if (scored.error) return sendJson(req, res, 400, { error: scored.error });
       scored.at = store.now();
       s.answers[qi][player.id] = scored;
