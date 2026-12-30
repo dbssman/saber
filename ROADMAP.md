@@ -1,5 +1,7 @@
 # Saber — product roadmap (from trends & player evidence, Dec 2026)
 
+> **Status:** PoC v2 implements items 1–6 below in simulated/local form (Dive Log, challenge links, Mix Lab naming preset, archive + Blitz, fuzzy matching + suggestions, Fair Play bundle demo) and adds a local stats/export dashboard. Remaining: real backend counts/percentiles, accounts, persistence across devices, real ads/IAP.
+
 Evidence: `game-miner/studies/daily-trends/TRENDS_BRIEF.md` (review mining of 3,000 word-trivia reviews + 1,903 reviews of trending daily apps + Wordle / NYT Games / Krillion facts). Tags: `[FACT]` from the data, `[SOURCE]` external, `[H]` hypothesis to test.
 
 ## What we're betting on (one line)

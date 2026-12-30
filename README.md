@@ -23,6 +23,19 @@ Dev helpers: `?date=2026-12-31` (test another day's mix), `?lang=es|en`, `?reset
 
 Tests (pure logic + content integrity): `node tests/logic.test.js`
 
+## PoC v2 — what's new (implemented from the trends brief)
+
+- **Dive Log** (`Open dive log →` on any result): simulated percentile ("you outscored X% of simulated players"), score histogram, and per-prompt crowd stats — % who got each trivia question right, % who came within 2× on estimates, and the **answer distribution for every Name-one prompt** (your answer highlighted, top answers with shares). The crowd is **simulated client-side** from seeded assumptions + curated rarity weights (no server yet; labelled as simulated).
+- **Mix Lab (A/B):** switch the daily between **Classic 4 trivia · 2 estimate · 2 name-one** and **Naming 2 trivia · 2 estimate · 4 name-one**; both count for the streak once per day and results are tracked per mix.
+- **Challenge a friend:** creates a link like `?ch=28&chdate=2026-12-30&chmix=naming&chn=Dani`; the friend plays the same mix (even from a past date) and sees "You win by X / lose by X".
+- **Archive:** replay the last 7 daily mixes (Classic) without touching the streak.
+- **Blitz · 25 s:** optional timed practice — countdown bar per prompt, auto-submit with "Time's up" at zero.
+- **Answer quality:** tolerant Name-one matching (accents, aliases, whole-word containment, one-character typos), "Did you mean…?" hints, **Suggest this answer** (stored locally for review).
+- **Fun vote** after each run (👍/👎) and a **Stats & data** screen (runs, dailies, shares, challenges sent/won, hints, dive logs, suggestions, daily scores & fun rate per mix, recent runs, **export JSON**) so the experiment is objectively measurable.
+- **Fair Play bundle** (€12.99 one-time: remove ads + 10 hints + full archive) added to the simulated store next to Remove-ads and Club.
+
+Navigation: home → Mix Lab / Daily / Practice / Blitz / Archive / Stats; result → Dive log / Challenge / Share / Fun vote.
+
 ## What's in the PoC
 
 - **Daily mix** — 8 prompts (4 trivia · 2 estimates · 2 name-one), deterministic from the local date; same mix for everyone; **Practice** mode gives a random mix.

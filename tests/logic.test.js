@@ -81,6 +81,29 @@ console.log('ok daily mix: deterministic, 4/2/2, varied, full coverage over 30 d
 const pm = L.practiceMix(D, L.mulberry32(7));
 assert.deepStrictEqual(counts(pm), { mc: 4, mag: 2, rarity: 2 });
 
+/* ---------- Mix Lab presets (A/B) ---------- */
+const n1 = L.dailyMix(D, '2026-12-30', 'naming');
+const n2 = L.dailyMix(D, '2026-12-30', 'naming');
+assert.deepStrictEqual(n1.map((x) => x.item.id), n2.map((x) => x.item.id), 'naming daily deterministic');
+assert.deepStrictEqual(counts(n1), { mc: 2, mag: 2, rarity: 4 }, 'naming preset = 2 trivia / 2 estimate / 4 name-one');
+assert.strictEqual(new Set(n1.map((x) => x.item.id)).size, 8);
+assert.notDeepStrictEqual(n1.map((x) => x.item.id), m1.map((x) => x.item.id), 'presets produce different mixes');
+assert.deepStrictEqual(counts(L.practiceMix(D, L.mulberry32(3), 'naming')), { mc: 2, mag: 2, rarity: 4 });
+// 30 days of naming: every rarity prompt + estimate appears (4 rarity/day of 7, 2 mag/day of 12)
+const usedN = new Set(); const usedRar = new Set(); const usedMag = new Set();
+for (let i = 0; i < 30; i++) {
+  const key = new Date(Date.UTC(2026, 11, 1 + i)).toISOString().slice(0, 10);
+  L.dailyMix(D, key, 'naming').forEach((x) => {
+    usedN.add(x.item.id);
+    if (x.kind === 'rarity') usedRar.add(x.item.id);
+    if (x.kind === 'mag') usedMag.add(x.item.id);
+  });
+}
+assert.strictEqual(usedRar.size, D.rarity.length, 'naming covers every rarity prompt in 30 days');
+assert.strictEqual(usedMag.size, D.magnitude.length, 'naming covers every estimate in 30 days');
+assert.ok(usedN.size >= 28, 'naming cycles through most of the bank in 30 days');
+console.log('ok mix presets: classic 4/2/2 · naming 2/2/4, deterministic, coverage');
+
 /* ---------- number parsing (EN + ES formats) ---------- */
 assert.strictEqual(L.parseNumber('384,400'), 384400);
 assert.strictEqual(L.parseNumber('384.400'), 384400);
@@ -136,5 +159,59 @@ assert.strictEqual(L.dayIndex('2026-01-01'), 1);
 assert.strictEqual(L.dayIndex('2026-01-02'), 2);
 assert.strictEqual(L.dateKey(new Date(2026, 0, 5)), '2026-01-05');
 console.log('ok share/dates/emoji');
+
+/* ---------- fuzzy / tolerant rarity matching ---------- */
+assert.strictEqual(L.levenshtein('kitten', 'sitting'), 3);
+assert.strictEqual(L.findRarityAnswer(byId('rar-05'), 'violoncelo').en, 'Cello', 'one-char typo accepted (violoncelo → Violonchelo)');
+assert.strictEqual(L.findRarityAnswer(byId('rar-03'), 'kriptonn').en, 'Krypton', 'one-char typo accepted');
+assert.strictEqual(L.findRarityAnswer(byId('rar-04'), 'artificial intelligence').en, 'A.I. Artificial Intelligence', 'containment accepted');
+assert.strictEqual(L.findRarityAnswer(byId('rar-01'), 'Narnia'), null);
+assert.strictEqual(L.findRarityAnswer(byId('rar-01'), 'xyz'), null);
+const rar06 = byId('rar-06');
+const cloned = JSON.parse(JSON.stringify(rar06.answers[0]));
+assert.ok(L.rarityShareFor(rar06, cloned) > 0, 'share lookup works for cloned answer objects');
+assert.ok(L.sameRarityAnswer(cloned, rar06.answers[0]) && !L.sameRarityAnswer(cloned, rar06.answers[5]));
+const sug = L.closestRarityName(byId('rar-01'), 'argentin');
+assert.ok(sug && /Argentina/.test(sug.en), 'closestRarityName suggests Argentina');
+assert.strictEqual(L.closestRarityName(byId('rar-01'), 'qqqqqq'), null);
+console.log('ok fuzzy rarity matching + suggestions');
+
+/* ---------- simulated Dive Log ---------- */
+for (const pid of Object.keys(D.rarity.reduce((a, x) => { a[x.id] = x; return a; }, {}))) {
+  const prompt = D.rarity.find((x) => x.id === pid);
+  const shares = L.rarityShares(prompt);
+  assert.strictEqual(shares.length, prompt.answers.length);
+  const sum = shares.reduce((s, x) => s + x.share, 0);
+  assert.ok(Math.abs(sum - 100) < 1e-6, pid + ' shares sum to 100');
+  for (let i = 1; i < shares.length; i++) assert.ok(shares[i - 1].share >= shares[i].share, 'shares sorted desc');
+  const t2 = shares.find((x) => x.answer.tier === 2), t5 = shares.find((x) => x.answer.tier === 5);
+  assert.ok(t2.share > t5.share, 'common answers are more frequent than deep cuts');
+}
+const simMix = L.dailyMix(D, '2026-12-30', 'classic');
+const sA = L.simulateDive(simMix, '2026-12-30:classic', 2000);
+const sB = L.simulateDive(simMix, '2026-12-30:classic', 2000);
+assert.deepStrictEqual(sA.scores, sB.scores, 'simulation deterministic for a seed');
+assert.strictEqual(sA.scores.length, 2000);
+assert.strictEqual(sA.perIndex.length, 8);
+sA.perIndex.forEach((d, i) => {
+  assert.strictEqual(d.kind, simMix[i].kind);
+  assert.ok(d.correctPct >= 0 && d.correctPct <= 100);
+  assert.ok(d.within2xPct >= 0 && d.within2xPct <= 100);
+  assert.ok(d.answeredPct >= 0 && d.answeredPct <= 100);
+});
+assert.ok(sA.scores.every((s) => s >= 0 && s <= 40));
+assert.strictEqual(L.percentileOf(0, sA.scores), 0);
+assert.ok(L.percentileOf(40, sA.scores) >= 90, 'perfect score beats almost everyone');
+assert.ok(L.percentileOf(20, sA.scores) > 10 && L.percentileOf(20, sA.scores) < 90);
+const hist = L.scoreHistogram(sA.scores, 40, 5);
+assert.strictEqual(hist.length, 9);
+assert.strictEqual(hist.reduce((s, b) => s + b.count, 0), 2000, 'histogram covers all simulated players');
+assert.strictEqual(hist[0].lo, 0); assert.strictEqual(hist[0].hi, 4); assert.strictEqual(hist[8].lo, 40); assert.strictEqual(hist[8].hi, 40);
+// crowd accuracy assumptions hold approximately
+const simMc = sA.perIndex.find((d) => d.kind === 'mc');
+assert.ok(simMc.correctPct >= 45 && simMc.correctPct <= 65, 'mc crowd accuracy ~55%');
+const simRar = sA.perIndex.find((d) => d.kind === 'rarity');
+assert.ok(simRar.answeredPct >= 80 && simRar.answeredPct <= 95, 'rarity crowd answers ~88%');
+console.log('ok simulated dive log: shares, deterministic simulation, percentile, histogram');
 
 console.log('LOGIC-TESTS-OK');
