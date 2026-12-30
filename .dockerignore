@@ -1,0 +1,25 @@
+# Saber Docker build context — only package.json, src/ and public/ are copied
+# into the image. Keep git metadata, local env files, tests, docs, content and
+# tooling junk out of the build context.
+.git
+.gitignore
+.github
+.editorconfig
+node_modules
+shots
+.playwright-mcp
+.env*
+content
+docs
+tests
+assets
+supabase
+scripts
+README.md
+railway.json
+*.log
+*.tmp
+*.swp
+.DS_Store
+~*
+*~

@@ -18,3 +18,5 @@ jobs:
         with:
           node-version: 22
       - run: npm test
+      - run: npm run questions:validate -- --strict
+      - run: npm run questions:rework -- --check --strict

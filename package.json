@@ -15,6 +15,7 @@
     "test:questions": "node tests/questions.test.js",
     "test:auth": "node tests/auth.test.js",
     "test:supabase": "node tests/supabase.test.js",
+    "smoke": "node scripts/smoke.js",
     "supabase:provision": "node scripts/supabase/provision.js",
     "check": "node scripts/check-syntax.js",
     "seo:build": "node scripts/build-seo.js",
