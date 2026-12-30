@@ -49,11 +49,14 @@ Item metadata (required for `status: "published"`):
 Runtime fields per kind (preserved exactly by the bank and copied to output):
 
 - **mc** (multiple choice): `correct` (0–3 index into `options`), `question {en,es}`, `options` — exactly 4 bilingual `{en,es}` objects, `explain {en,es}`. Options must be unique after normalization (both languages, per option).
-- **magnitude** (Fermi estimate): `answer` (positive finite number in the canonical unit), `unit {en,es}`, `question {en,es}`, `hint {en,es}`, `explain {en,es}`.
+- **magnitude** (Fermi estimate): `answer` (positive finite number in the canonical unit), `unit {en,es}`, optional `dimension` (`length` | `mass` | `time` | `volume` | `area` | `speed`) for convertible units, `question {en,es}`, `hint {en,es}`, `explain {en,es}`.
 - **rarity** (name one): `prompt {en,es}`, `hint {en,es}`, `answers` — at least 5 entries `{en, es, tier, aliases?, synonyms?}`. `tier` is an integer 2–5 (2 common → 5 deep cut). Normalized answer names (`en`, `es`, `aliases`, `synonyms`) must be unique across the whole prompt.
 
-`dimension` / `allowedUnits` for convertible estimate units are **not** part of
-this pipeline yet — a later answer-input PR adds them.
+`dimension` is emitted to the runtime bank only when present in the source item
+(see [ANSWER_UNITS.md](ANSWER_UNITS.md)). Implemented items set `dimension` on
+all convertible estimates and omit it on count-like items; `allowedUnits` is
+supported by `logic.js` if present at runtime but is not emitted by the compiler
+yet (the selector defaults to all units of the dimension).
 
 ### Generated runtime files (`public/`)
 
@@ -77,7 +80,7 @@ Errors (always fail):
 - duplicate ids across all kinds
 - missing/empty bilingual `en`/`es` on any text field
 - mc: exactly 4 options, unique normalized options, integer `correct` in bounds
-- magnitude: positive finite numeric `answer`, bilingual `unit`/`hint`/`explain`
+- magnitude: positive finite numeric `answer`, bilingual `unit`/`hint`/`explain`; invalid `dimension` enum (when present)
 - rarity: ≥5 answers, integer tiers 2–5, unique normalized answer names across the prompt
 - invalid `status` enum; published item missing `source`, integer `difficulty` 1–3, or `addedAt`
 - invalid alias/synonym types
@@ -88,6 +91,7 @@ Warnings (printed, exit 0 unless `--strict`, which promotes them to errors):
 - text length limits: question/prompt ≤160 chars per language, mc option / rarity answer name ≤60, explain ≤240
 - near-duplicate published prompts in the same kind (normalized content-token Jaccard ≥ 0.65)
 - published `source` that is not an `http(s)` URL
+- magnitude `dimension`/unit compatibility: convertible-looking units without `dimension`, or a declared dimension that does not match/recognise the unit (count-like items stay silent)
 
 Report: item counts per kind (published/retired/total), category distribution,
 correct-index distribution, near-duplicate pairs. CLI exits non-zero on any

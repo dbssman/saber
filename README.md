@@ -31,13 +31,14 @@ Dev helpers: `?date=2026-12-31` (another day's mix), `?lang=es|en` (also the Spa
 ```bash
 node scripts/check-syntax.js  # node --check over src/, public/, scripts/, tests/
 node tests/logic.test.js      # pure logic + content integrity + matcher v2 + i18n parity
+node tests/units.test.js      # number formats, unit conversions, estimate answer validation
 node tests/server.test.js     # static server + /api/health (solo main)
 node tests/seo.test.js        # SEO meta/JSON-LD, SITE_URL injection, robots/sitemap, og-image
 node tests/questions.test.js  # question bank validator/compiler/generator/rework tests
-npm test                      # syntax check + logic + server + SEO + question pipeline suites
+npm test                      # syntax check + logic + units + server + SEO + question pipeline suites
 ```
 
-Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:server`, `npm run test:seo`, `npm run test:questions`, `npm run seo:build` (static `robots.txt`/`sitemap.xml` from `SITE_URL`), `npm run og:build` (share image via `rsvg-convert`), `npm run dev` (same as `start`). `server.test.js` and `seo.test.js` need Node 18+ (global `fetch`). CI runs `npm test` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
+Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:units`, `npm run test:server`, `npm run test:seo`, `npm run test:questions`, `npm run seo:build` (static `robots.txt`/`sitemap.xml` from `SITE_URL`), `npm run og:build` (share image via `rsvg-convert`), `npm run dev` (same as `start`). `server.test.js` and `seo.test.js` need Node 18+ (global `fetch`). CI runs `npm test` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
 
 ### Question pipeline
 
@@ -53,6 +54,10 @@ npm run questions:rework -- --apply          # balance mc option positions / ret
 ```
 
 See [docs/QUESTIONS_PIPELINE.md](docs/QUESTIONS_PIPELINE.md) for schemas, the review/fact-check policy and the full workflow.
+
+### Estimate units & number formats
+
+Convertible estimate questions (length, mass, time, volume, area, speed) show a unit selector beside the answer input, default to the question's canonical unit, and display a live `= …` conversion hint when another unit is picked. The input accepts EN/ES separators and space grouping, suffixes (`1.5k`, `2,5 M`, `3 millones`, `2 billones`, `1,5 mil millones`), fractions/mixed numbers (`1 1/2`, `1½`) and scientific notation (`1.5 × 10^6`); answers are stored with entered value + unit + canonical value, and feedback/Dive Log show both. Count-like estimates keep the static unit pill. See [docs/ANSWER_UNITS.md](docs/ANSWER_UNITS.md) for the unit table, grammar, UI behaviour and how to add dimensions to new questions.
 
 ## Follow-up pass (Dec 30, 2026)
 
@@ -98,7 +103,7 @@ public/                  static assets — the only directory the server exposes
   i18n.js                EN/ES UI copy (window.SABER_I18N) — loaded before app.js
   questions.js           GENERATED runtime content bank (EN/ES) — SABER_DATA (from content/bank)
   questions.json         GENERATED published runtime data as JSON (same content as questions.js)
-  logic.js               PURE logic: seeded mixes, number parsing, Fermi scoring, matcher v2, share text, Dive Log simulation
+  logic.js               PURE logic: seeded mixes, number parsing, unit registry/conversions, Fermi scoring, matcher v2, share text, Dive Log simulation
   app.js                 solo game: state + morphing renderer + events (localStorage)
   fonts/                 self-hosted Fraunces woff2 (latin + latin-ext, regular + italic)
 src/
@@ -115,8 +120,8 @@ scripts/
   questions/             lib.js · validate.js · build.js · generate.js · promote.js · rework.js
   build-seo.js           generates static public/robots.txt + public/sitemap.xml from SITE_URL
   build-og.js            renders assets/og-image.svg → public/og-image.png via rsvg-convert
-tests/                   logic.test.js · server.test.js · seo.test.js · questions.test.js
-docs/                    QUESTIONS_PIPELINE.md · SEO.md · PLAN.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
+tests/                   logic.test.js · units.test.js · server.test.js · seo.test.js · questions.test.js
+docs/                    QUESTIONS_PIPELINE.md · ANSWER_UNITS.md · SEO.md · PLAN.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
 .github/workflows/ci.yml CI — npm test on Node 22 for push/PR to main (no install step)
 .env.example             documented runtime env vars (no secrets)
 ```
