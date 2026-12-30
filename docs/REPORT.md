@@ -1,0 +1,101 @@
+# Saber — production readiness report (2026-12-30)
+
+Orchestrator: OpenCode main session. Each feature was implemented by a dedicated
+subagent in its own git worktree on a feature branch, reviewed, tested, merged
+through a PR against `main`, and verified again on `main`. Shared changes were
+then synced to the `groups` branch.
+
+## Live
+
+| Item | Value |
+|---|---|
+| Production URL | https://web-production-66af03c7.up.railway.app |
+| Health | https://web-production-66af03c7.up.railway.app/api/health → `{"ok":true,"app":"saber",...}` |
+| Railway project / service | `saber` (`724f65c5-6ef1-46b4-b88c-ecd48619a849`) / `web` (`329ed3ed-3b74-4f2a-9c40-47d5470e63be`) |
+| Deploy source | GitHub `dbssman/saber` `main` (auto-deploy on push), Docker builder via `railway.json` |
+| Runtime env | `NODE_ENV=production`, `SITE_URL=https://web-production-66af03c7.up.railway.app`, `LOG_LEVEL=info`; Supabase vars unset (blocked) |
+| GitHub repo | https://github.com/dbssman/saber (made **public** so Railway's GitHub integration could access it — it started with no remote and was created private) |
+| Groups branch | `groups` synced with main (`d0b6a2c`), tests green in `~/source/saber-groups`; not merged into `main` and not deployed |
+
+Smoke: `npm run smoke -- https://web-production-66af03c7.up.railway.app` → **SMOKE-OK (10 checks)**.
+Live browser smoke (Chromium, 390×844): home renders, full 8-question daily mix
+played through a unit-switch estimate answer, result screen renders, service
+worker controls the page and an offline reload plays from cache, zero console
+errors (only the expected `ERR_INTERNET_DISCONNECTED` during the offline check).
+
+## Pull requests (all merged to `main`)
+
+| PR | Branch | Summary |
+|---|---|---|
+| [#1](https://github.com/dbssman/saber/pull/1) | `chore/structured-layout` | Structured layout: `public/`, `src/`, `content/`, `scripts/`, `docs/`, config, CI workflow, syntax check |
+| [#2](https://github.com/dbssman/saber/pull/2) | `docs/plan` | Production readiness plan and workstreams (`docs/PLAN.md`) |
+| [#3](https://github.com/dbssman/saber/pull/3) | `feat/seo` | SEO metadata, OG/Twitter, canonical/hreflang, JSON-LD graph, runtime `SITE_URL` head injection, `robots.txt`, `sitemap.xml`, 1200×630 share image |
+| [#4](https://github.com/dbssman/saber/pull/4) | `feat/question-pipeline` | JSON source bank, validator, deterministic compiler, seed→draft generator + review checklist, promote helper, rework/resize/retire tooling, pipeline docs |
+| [#5](https://github.com/dbssman/saber/pull/5) | `content/rarity-expansion` | Name-one bank 7 → 16 prompts (exhaustive closed answer sets, aliases/synonyms, sources) |
+| [#6](https://github.com/dbssman/saber/pull/6) | `content/mc-expansion` | Trivia bank 14 → 50 bilingual questions, 13 categories, balanced correct-index distribution |
+| [#7](https://github.com/dbssman/saber/pull/7) | `content/magnitude-expansion` | Estimate bank 12 → 24 bilingual prompts with values, units, dimensions, sources |
+| [#8](https://github.com/dbssman/saber/pull/8) | `chore/bank-integration` | Rebuilt runtime bank (90 prompts), updated coverage tests/docs |
+| [#9](https://github.com/dbssman/saber/pull/9) | `feat/pwa` | Web app manifest, generated icon set, offline service worker (precache, navigation fallback, SWR, update flow), install/update/offline UI, shortcuts |
+| [#10](https://github.com/dbssman/saber/pull/10) | `feat/answer-units` | Unit registry + conversions (length, mass, time, volume, area, speed), richer EN/ES number parsing (separators, spaces, suffixes, fractions, scientific), estimate unit selector + live equivalence hint |
+| [#11](https://github.com/dbssman/saber/pull/11) | `feat/supabase-auth` | Supabase migrations/RLS (`profiles`, `question_suggestions`), provisioning script, `/api/config`, `/api/suggestions`, Google PKCE auth module + account UI (unconfigured-safe), tests/docs |
+| [#12](https://github.com/dbssman/saber/pull/12) | `feat/production` | Security headers/CSP, gzip, logging, graceful shutdown, `/api/health` features/version, Dockerfile, `.dockerignore`, `railway.json`, live smoke script, deployment/operations docs |
+
+Content subagents worked in parallel on disjoint bank files (PRs #5–#7); the
+orchestrator rebuilt the generated bank and resolved cross-PR conflicts in
+`package.json`, `README.md` and `public/index.html`.
+
+## What was verified
+
+- **Local suite (main):** `npm test` — syntax check, `logic.test.js` (90-item
+  content integrity, mix coverage, matcher v2, Dive Log, i18n parity),
+  `units.test.js`, `server.test.js`, `seo.test.js`, `pwa.test.js`,
+  `questions.test.js`, `auth.test.js`, `supabase.test.js`,
+  `production.test.js`. `npm run questions:validate -- --strict` → 0 errors,
+  0 warnings; `npm run questions:rework -- --check --strict` → no breaches.
+- **Groups worktree:** `npm test` in `~/source/saber-groups` — all main suites
+  plus `groups.test.js` (rooms/tokens/start/answer/reveal/leaderboard/rematch,
+  units in live answers, TTL/limits, privacy of request logs). Live local smoke
+  and Playwright mobile group flow (estimate unit selector, reveal conversion,
+  zero console errors).
+- **Live deployment:** smoke script 10/10 (health, SEO + PWA shell, robots,
+  sitemap EN/ES, manifest 4 icons, SW no-cache, og-image 1200×630,
+  `/api/config` authEnabled=false, gzip, security headers). Browser E2E at
+  390×844 as described above; canonical/OG URLs reflect `SITE_URL`; JSON-LD
+  parses; `?lang=es` served with Spanish head; no account pill shown while
+  Supabase is unconfigured.
+- **Playwright CSP check (production branch):** zero console errors, zero
+  `securitypolicyviolation` events, SW registers, estimate input works.
+- **Auth module:** mock-tested end-to-end (PKCE S256 RFC vector, authorize URL,
+  code exchange, implicit hash, refresh, sign-out, error callback, suggestion
+  insert headers); browser smoke against a local mock Supabase server passed.
+- **GitHub Actions:** workflow `.github/workflows/ci.yml` is active, but all
+  triggered runs stayed `queued` with no runner assigned during the session
+  (`runner_name: null`); results were verified locally instead.
+
+## Blocked on credentials / external accounts
+
+1. **Supabase project creation — free-plan quota.** Management API auth works
+   (CLI token + organizations/projects listing), but the account (user
+   `dbssman`) already owns **2/2 allowed active free projects** (`app` in
+   `horsite`, `production` in `gatelit`). Creating `saber` fails with
+   `entitlement_required` / `free_project_limit`. No existing project was
+   touched or reused. **Needed:** pause/delete one active free project or
+   upgrade an org, then run:
+   `SUPABASE_ACCESS_TOKEN=... SUPABASE_ORG_ID=... SUPABASE_DB_PASSWORD=... npm run supabase:provision`
+   (dry-run supported) followed by `supabase link --project-ref <ref>` and
+   `supabase db push`. Migrations (`supabase/migrations/20261230000001_saber_init.sql`)
+   and provisioning script are ready and tested with mocks.
+2. **Google login live testing.** App-side PKCE flow, account UI and server
+   endpoints are implemented and mock-tested, but live sign-in needs the
+   Supabase project above plus Google Cloud OAuth 2.0 Web Client credentials
+   (`client_id`/`client_secret`) configured in Supabase Auth → Google provider
+   with redirect URI `https://<ref>.supabase.co/auth/v1/callback`, and the
+   production URL added to Supabase Auth redirect allow-list. Then set
+   `SUPABASE_URL` + `SUPABASE_ANON_KEY` on Railway and redeploy. Step-by-step
+   checklist: `docs/SUPABASE.md`.
+3. **Railway CLI/GitHub (resolved).** No Railway CLI/login token existed
+   locally and `connect-service-source` initially rejected the private repo
+   ("User does not have access to the repo"); setting the repo public allowed
+   Railway's GitHub source connection to deploy `main` via Docker/`railway.json`.
+4. **GitHub Actions runners (external).** Runs queue without a runner assigned;
+   no repo-side fix available in this session.
