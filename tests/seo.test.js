@@ -201,6 +201,8 @@ function checkStaticIndexAndAssets() {
   const icons = linkTags(html, 'icon');
   assert.ok(icons.some((i) => i.type === 'image/svg+xml' && i.href === 'favicon.svg'), 'SVG favicon link');
   assert.ok(icons.some((i) => i.type === 'image/png' && i.sizes === '32x32' && i.href === 'favicon-32.png'), 'PNG favicon link');
+  assert.ok(icons.some((i) => i.type === 'image/png' && i.sizes === '16x16' && i.href === 'favicon-16.png'), '16px PNG favicon link');
+  assert.ok(icons.some((i) => i.href === 'favicon.ico' && i.sizes === 'any'), 'ICO favicon link');
   const apple = linkTags(html, 'apple-touch-icon');
   assert.ok(apple.some((i) => i.sizes === '180x180' && i.href === 'apple-touch-icon.png'), 'apple touch icon link');
 
@@ -241,6 +243,11 @@ function checkStaticIndexAndAssets() {
     (() => { const p = readPngInfo(path.join(PUBLIC, 'apple-touch-icon.png')); return { width: p.width, height: p.height }; })(),
     { width: 180, height: 180 }
   );
+  assert.deepStrictEqual(
+    (() => { const p = readPngInfo(path.join(PUBLIC, 'favicon-16.png')); return { width: p.width, height: p.height }; })(),
+    { width: 16, height: 16 }
+  );
+  assert.ok(fs.existsSync(path.join(PUBLIC, 'favicon.ico')) && fs.readFileSync(path.join(PUBLIC, 'favicon.ico')).readUInt16LE(2) === 1, 'favicon.ico is an ICO container');
   const og = readPngInfo(path.join(PUBLIC, 'og-image.png'));
   assert.strictEqual(og.width, 1200);
   assert.strictEqual(og.height, 630);
