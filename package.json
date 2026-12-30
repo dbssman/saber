@@ -13,6 +13,7 @@
     "questions:validate": "node scripts/questions/validate.js",
     "questions:generate": "node scripts/questions/generate.js --seed 2026 --out content/drafts",
     "questions:promote": "node scripts/questions/promote.js",
+    "questions:rework": "node scripts/questions/rework.js",
     "check": "node scripts/check-syntax.js"
   },
   "engines": {

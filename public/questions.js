@@ -9,20 +9,12 @@
     {
       "id": "mc-01",
       "category": "geography",
-      "correct": 0,
+      "correct": 2,
       "question": {
         "en": "The Tagus and the Ebro run neck and neck. Which is the longest river in Iberia?",
         "es": "El Tajo y el Ebro van casi a la par. ¿Cuál es el río más largo de la península ibérica?"
       },
       "options": [
-        {
-          "en": "Tagus (Tajo)",
-          "es": "Tajo"
-        },
-        {
-          "en": "Ebro",
-          "es": "Ebro"
-        },
         {
           "en": "Duero",
           "es": "Duero"
@@ -30,6 +22,14 @@
         {
           "en": "Guadalquivir",
           "es": "Guadalquivir"
+        },
+        {
+          "en": "Tagus (Tajo)",
+          "es": "Tajo"
+        },
+        {
+          "en": "Ebro",
+          "es": "Ebro"
         }
       ],
       "explain": {
@@ -40,20 +40,12 @@
     {
       "id": "mc-02",
       "category": "science",
-      "correct": 1,
+      "correct": 3,
       "question": {
         "en": "One gas quietly dominates every breath you take. Which is it?",
         "es": "Un gas domina en silencio cada respiración. ¿Cuál es?"
       },
       "options": [
-        {
-          "en": "Oxygen",
-          "es": "Oxígeno"
-        },
-        {
-          "en": "Nitrogen",
-          "es": "Nitrógeno"
-        },
         {
           "en": "Carbon dioxide",
           "es": "Dióxido de carbono"
@@ -61,6 +53,14 @@
         {
           "en": "Argon",
           "es": "Argón"
+        },
+        {
+          "en": "Oxygen",
+          "es": "Oxígeno"
+        },
+        {
+          "en": "Nitrogen",
+          "es": "Nitrógeno"
         }
       ],
       "explain": {
@@ -71,12 +71,16 @@
     {
       "id": "mc-03",
       "category": "science",
-      "correct": 2,
+      "correct": 3,
       "question": {
         "en": "Which vitamin does your skin start making the moment sunlight hits it?",
         "es": "¿Qué vitamina empieza a fabricar tu piel en cuanto le da el sol?"
       },
       "options": [
+        {
+          "en": "Vitamin K",
+          "es": "Vitamina K"
+        },
         {
           "en": "Vitamin A",
           "es": "Vitamina A"
@@ -88,10 +92,6 @@
         {
           "en": "Vitamin D",
           "es": "Vitamina D"
-        },
-        {
-          "en": "Vitamin K",
-          "es": "Vitamina K"
         }
       ],
       "explain": {
@@ -102,12 +102,16 @@
     {
       "id": "mc-04",
       "category": "film",
-      "correct": 1,
+      "correct": 2,
       "question": {
         "en": "Who directed “Pulp Fiction” (1994)?",
         "es": "¿Quién dirigió “Pulp Fiction” (1994)?"
       },
       "options": [
+        {
+          "en": "Wes Anderson",
+          "es": "Wes Anderson"
+        },
         {
           "en": "Martin Scorsese",
           "es": "Martin Scorsese"
@@ -119,10 +123,6 @@
         {
           "en": "David Fincher",
           "es": "David Fincher"
-        },
-        {
-          "en": "Wes Anderson",
-          "es": "Wes Anderson"
         }
       ],
       "explain": {
@@ -133,16 +133,12 @@
     {
       "id": "mc-05",
       "category": "film",
-      "correct": 1,
+      "correct": 0,
       "question": {
         "en": "What was the first non-English-language film to win the Oscar for Best Picture?",
         "es": "¿Cuál fue la primera película en lengua no inglesa en ganar el Óscar a la mejor película?"
       },
       "options": [
-        {
-          "en": "Roma",
-          "es": "Roma"
-        },
         {
           "en": "Parasite",
           "es": "Parásitos"
@@ -154,6 +150,10 @@
         {
           "en": "Amélie",
           "es": "Amélie"
+        },
+        {
+          "en": "Roma",
+          "es": "Roma"
         }
       ],
       "explain": {
@@ -164,16 +164,12 @@
     {
       "id": "mc-06",
       "category": "music",
-      "correct": 1,
+      "correct": 0,
       "question": {
         "en": "Which band gave the world “The Dark Side of the Moon” (1973)?",
         "es": "¿Qué banda regaló al mundo “The Dark Side of the Moon” (1973)?"
       },
       "options": [
-        {
-          "en": "Led Zeppelin",
-          "es": "Led Zeppelin"
-        },
         {
           "en": "Pink Floyd",
           "es": "Pink Floyd"
@@ -185,6 +181,10 @@
         {
           "en": "Queen",
           "es": "Queen"
+        },
+        {
+          "en": "Led Zeppelin",
+          "es": "Led Zeppelin"
         }
       ],
       "explain": {
@@ -195,16 +195,12 @@
     {
       "id": "mc-07",
       "category": "music",
-      "correct": 1,
+      "correct": 0,
       "question": {
         "en": "How many strings does a standard violin have?",
         "es": "¿Cuántas cuerdas tiene un violín estándar?"
       },
       "options": [
-        {
-          "en": "3",
-          "es": "3"
-        },
         {
           "en": "4",
           "es": "4"
@@ -216,6 +212,10 @@
         {
           "en": "6",
           "es": "6"
+        },
+        {
+          "en": "3",
+          "es": "3"
         }
       ],
       "explain": {
@@ -257,16 +257,12 @@
     {
       "id": "mc-09",
       "category": "sport",
-      "correct": 0,
+      "correct": 3,
       "question": {
         "en": "In tennis, what word is used for a score of zero?",
         "es": "En tenis, ¿qué palabra se usa para una puntuación de cero?"
       },
       "options": [
-        {
-          "en": "Love",
-          "es": "Love"
-        },
         {
           "en": "Deuce",
           "es": "Deuce"
@@ -278,6 +274,10 @@
         {
           "en": "Break",
           "es": "Break"
+        },
+        {
+          "en": "Love",
+          "es": "Love"
         }
       ],
       "explain": {
@@ -288,20 +288,12 @@
     {
       "id": "mc-10",
       "category": "spain",
-      "correct": 2,
+      "correct": 0,
       "question": {
         "en": "How many autonomous communities make up Spain?",
         "es": "¿Cuántas comunidades autónomas forman España?"
       },
       "options": [
-        {
-          "en": "15",
-          "es": "15"
-        },
-        {
-          "en": "16",
-          "es": "16"
-        },
         {
           "en": "17",
           "es": "17"
@@ -309,6 +301,14 @@
         {
           "en": "19",
           "es": "19"
+        },
+        {
+          "en": "15",
+          "es": "15"
+        },
+        {
+          "en": "16",
+          "es": "16"
         }
       ],
       "explain": {
@@ -319,12 +319,16 @@
     {
       "id": "mc-11",
       "category": "history",
-      "correct": 1,
+      "correct": 2,
       "question": {
         "en": "In which year did the Berlin Wall open?",
         "es": "¿En qué año se abrió el Muro de Berlín?"
       },
       "options": [
+        {
+          "en": "1993",
+          "es": "1993"
+        },
         {
           "en": "1987",
           "es": "1987"
@@ -336,10 +340,6 @@
         {
           "en": "1991",
           "es": "1991"
-        },
-        {
-          "en": "1993",
-          "es": "1993"
         }
       ],
       "explain": {
@@ -350,16 +350,12 @@
     {
       "id": "mc-12",
       "category": "geography",
-      "correct": 2,
+      "correct": 1,
       "question": {
         "en": "Which ocean covers more of the planet than all the land combined?",
         "es": "¿Qué océano cubre más superficie que toda la tierra firme junta?"
       },
       "options": [
-        {
-          "en": "Atlantic",
-          "es": "Atlántico"
-        },
         {
           "en": "Indian",
           "es": "Índico"
@@ -371,6 +367,10 @@
         {
           "en": "Arctic",
           "es": "Ártico"
+        },
+        {
+          "en": "Atlantic",
+          "es": "Atlántico"
         }
       ],
       "explain": {
