@@ -311,7 +311,15 @@
     if (!population || !population.length) return 0;
     var lower = 0;
     for (var i = 0; i < population.length; i++) if (population[i] < score) lower++;
-    return Math.round(100 * lower / population.length);
+    return Math.floor(100 * lower / population.length);
+  }
+
+  /** Display a simulated answer share: 13% · 5.2% · <1% (never a misleading 0% for a real answer). */
+  function formatShare(share) {
+    if (!(share > 0)) return '0%';
+    if (share < 1) return '<1%';
+    if (share < 10) return (Math.round(share * 10) / 10) + '%';
+    return Math.round(share) + '%';
   }
 
   /** Score histogram with fixed bucket width (default 5): [{lo, hi, count}]. */
@@ -339,7 +347,7 @@
     formatNumber: formatNumber, shareText: shareText, dayIndex: dayIndex, dateKey: dateKey,
     TIER_WEIGHTS: TIER_WEIGHTS, rarityShares: rarityShares, rarityShareFor: rarityShareFor,
     sameRarityAnswer: sameRarityAnswer,
-    simulateDive: simulateDive, percentileOf: percentileOf, scoreHistogram: scoreHistogram
+    simulateDive: simulateDive, percentileOf: percentileOf, scoreHistogram: scoreHistogram, formatShare: formatShare
   };
 
   root.SaberLogic = api;

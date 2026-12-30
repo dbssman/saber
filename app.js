@@ -25,7 +25,7 @@
       seeResult: 'See today’s result',
       seeResultOther: 'See today’s result ({mix})',
       practice: 'Practice',
-      blitz: '⚡ Blitz · 25s',
+      blitz: 'Blitz · 25s',
       blitzNote: 'Each prompt has 25 s',
       statStreak: 'Streak', statBest: 'Best', statDays: 'Days',
       mixLabTitle: 'Mix Lab · A/B experiment',
@@ -56,7 +56,7 @@
       fbOffBy: '{f}× off', fbSkipped: 'Skipped', fbNotListed: 'Not in our list', fbNoAnswer: 'No answer',
       fbValidCount: '{n} valid answers', fbMore: '+{n} more', fbTier: 'Tier: {tier}',
       tier2: 'Common', tier3: 'Uncommon', tier4: 'Rare', tier5: 'Deep cut',
-      fbCrowdShare: '≈{p}% of players gave this answer (simulated)',
+      fbCrowdShare: '≈{p} of players gave this answer (simulated)',
       fbFuzzyNote: 'Accepted despite a small typo.',
       suggestBtn: 'Suggest this answer', suggestThanks: 'Thanks! Saved for review.',
       didYouMean: 'Did you mean {name}? Check the spelling — unmatched answers score 0.',
@@ -73,14 +73,14 @@
       repairText: 'You missed yesterday — keep your {n}-day streak with a short (demo) ad?',
       repairBtn: 'Repair streak · demo ad', repaired: 'Streak repaired 🔥',
       share: 'Share result', copied: 'Result copied', playAgain: 'Practice again', home: 'Back to home',
-      diveLogBtn: 'Open dive log →',
+      diveLogBtn: 'Open dive log',
       diveTitle: 'Dive log', backToResult: '← Back to result',
       diveSub: 'Simulated crowd (no server yet): how your score compares and how others answered.',
       outscored: 'You outscored {p}% of simulated players',
       you: 'You', crowdHist: 'Where your score lands',
       crowdMc: '{p}% of simulated players got it right',
       crowdMag: '{p}% came within 2× (simulated)',
-      crowdRar: '{p}% of players gave your answer (simulated)',
+      crowdRar: '{p} of players gave your answer (simulated)',
       crowdTop: 'Top answers (simulated)', crowdYou: 'yours',
       diveYourPts: 'You: +{pts}/5',
       storeTitle: 'Fair-monetisation demo',
@@ -99,9 +99,9 @@
       quitTitle: 'Leave this run?', quitBody: 'Your progress in this run will be lost.', quitStay: 'Keep playing', quitLeave: 'Leave',
       dateLabelPractice: 'Practice', dateLabelBlitz: 'Blitz',
       timerLabel: '⏱ {s}s',
-      challengeBanner: '⚔️ {name} challenges you: beat {score}/40 · {mix} · {date}',
+      challengeBanner: '{name} challenges you: beat {score}/40 · {mix} · {date}',
       acceptChallenge: 'Accept challenge', dismiss: 'Dismiss',
-      challengeBtn: '⚔️ Challenge a friend',
+      challengeBtn: 'Challenge a friend',
       challengeTitle: 'Challenge a friend',
       challengeBody: 'Send a link. They play the same mix and see if they beat your score.',
       challengeNamePh: 'Your name (optional)', copyLink: 'Copy challenge link', linkCopied: 'Challenge link copied',
@@ -128,7 +128,7 @@
       seeResult: 'Ver el resultado de hoy',
       seeResultOther: 'Ver el resultado de hoy ({mix})',
       practice: 'Practicar',
-      blitz: '⚡ Blitz · 25 s',
+      blitz: 'Blitz · 25 s',
       blitzNote: '25 s por reto',
       statStreak: 'Racha', statBest: 'Récord', statDays: 'Días',
       mixLabTitle: 'Laboratorio de mezclas · experimento A/B',
@@ -159,7 +159,7 @@
       fbOffBy: '{f}× de diferencia', fbSkipped: 'Pasado', fbNotListed: 'No está en la lista', fbNoAnswer: 'Sin respuesta',
       fbValidCount: '{n} respuestas válidas', fbMore: '+{n} más', fbTier: 'Nivel: {tier}',
       tier2: 'Común', tier3: 'Poco común', tier4: 'Rara', tier5: 'Muy rara',
-      fbCrowdShare: '≈{p}% de los jugadores dio esta respuesta (simulado)',
+      fbCrowdShare: '≈{p} de los jugadores dio esta respuesta (simulado)',
       fbFuzzyNote: 'Aceptada con una pequeña errata.',
       suggestBtn: 'Sugerir esta respuesta', suggestThanks: '¡Gracias! Guardada para revisar.',
       didYouMean: '¿Querías decir {name}? Revisa la ortografía: las respuestas no válidas puntúan 0.',
@@ -176,14 +176,14 @@
       repairText: 'Ayer no jugaste: ¿mantienes tu racha de {n} días con un anuncio corto (demo)?',
       repairBtn: 'Reparar racha · anuncio demo', repaired: 'Racha recuperada 🔥',
       share: 'Compartir resultado', copied: 'Resultado copiado', playAgain: 'Practicar otra vez', home: 'Volver al inicio',
-      diveLogBtn: 'Abrir el dive log →',
+      diveLogBtn: 'Abrir el dive log',
       diveTitle: 'Dive log', backToResult: '← Volver al resultado',
       diveSub: 'Multitud simulada (aún sin servidor): cómo va tu puntuación y qué respondió la gente.',
       outscored: 'Has superado al {p} % de los jugadores simulados',
       you: 'Tú', crowdHist: 'Dónde cae tu puntuación',
       crowdMc: '{p} % de los jugadores simulados acertó',
       crowdMag: '{p} % se acercó a menos de 2× (simulado)',
-      crowdRar: '{p} % de los jugadores dio tu respuesta (simulado)',
+      crowdRar: '{p} de los jugadores dio tu respuesta (simulado)',
       crowdTop: 'Respuestas más dadas (simulado)', crowdYou: 'tuya',
       diveYourPts: 'Tú: +{pts}/5',
       storeTitle: 'Demo de monetización justa',
@@ -202,9 +202,9 @@
       quitTitle: '¿Salir de esta partida?', quitBody: 'Perderás el progreso de esta partida.', quitStay: 'Seguir jugando', quitLeave: 'Salir',
       dateLabelPractice: 'Práctica', dateLabelBlitz: 'Blitz',
       timerLabel: '⏱ {s} s',
-      challengeBanner: '⚔️ {name} te reta: supera {score}/40 · {mix} · {date}',
+      challengeBanner: '{name} te reta: supera {score}/40 · {mix} · {date}',
       acceptChallenge: 'Aceptar reto', dismiss: 'Descartar',
-      challengeBtn: '⚔️ Retar a un amigo',
+      challengeBtn: 'Retar a un amigo',
       challengeTitle: 'Retar a un amigo',
       challengeBody: 'Envía un enlace. Jugará la misma mezcla y verá si te supera.',
       challengeNamePh: 'Tu nombre (opcional)', copyLink: 'Copiar enlace del reto', linkCopied: 'Enlace del reto copiado',
@@ -321,6 +321,37 @@
       return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c];
     });
   }
+  /* ---------------- icons (inline SVG, currentColor) ---------------- */
+  var ICONS = {
+    spark: '<path d="M12 3v18M4.2 7.5l15.6 9M19.8 7.5L4.2 16.5"/>',
+    quiz: '<circle cx="12" cy="12" r="9"/><path d="M9.4 9.3a2.7 2.7 0 1 1 3.9 2.4c-.8.4-1.3 1-1.3 1.9"/><circle cx="12" cy="17.1" r=".8" fill="currentColor" stroke="none"/>',
+    estimate: '<path d="M4 9c2.5-2.1 5-2.1 7.5 0s5 2.1 7.5 0"/><path d="M4 15c2.5-2.1 5-2.1 7.5 0s5 2.1 7.5 0"/>',
+    name: '<path d="M12 3l2.5 6.5L21 12l-6.5 2.5L12 21l-2.5-6.5L3 12l6.5-2.5z"/>',
+    flame: '<path d="M12 3c.6 3.2 4.6 5 4.6 9.6A4.6 4.6 0 0 1 12 17.2a4.6 4.6 0 0 1-4.6-4.6c0-2 .9-3.4 2-4.6.2 1.6 1 2.6 2 3.2C11 8.6 11.4 5.6 12 3z"/>',
+    star: '<path d="M12 3.5l2.6 5.6 6 .7-4.5 4.1 1.2 6L12 17l-5.3 2.9 1.2-6L3.4 9.8l6-.7z"/>',
+    calendar: '<rect x="4" y="5" width="16" height="15" rx="3"/><path d="M8 3v4M16 3v4M4 10h16"/>',
+    bolt: '<path d="M13 2L5 13.5h6L10 22l8-11.5h-6z"/>',
+    refresh: '<path d="M4.5 12a7.5 7.5 0 0 1 13-5.1L20 9.5M20 4.5v5h-5"/><path d="M19.5 12a7.5 7.5 0 0 1-13 5.1L4 14.5M4 19.5v-5h5"/>',
+    play: '<path d="M7 4.5v15l12-7.5z"/>',
+    arrow: '<path d="M5 12h14M13 6l6 6-6 6"/>',
+    users: '<circle cx="9" cy="8" r="3"/><path d="M3 19.5c0-3.2 2.6-5.2 6-5.2s6 2 6 5.2"/><circle cx="17" cy="9.2" r="2.2"/><path d="M16.4 14.6c2.6.2 4.6 1.9 4.6 4.6"/>',
+    share: '<path d="M12 15V4M8.5 7.5L12 4l3.5 3.5"/><path d="M5 13.5v5.5h14v-5.5"/>',
+    dive: '<path d="M12 4v10.5M8.2 10.8L12 14.6l3.8-3.8"/><path d="M4 18.5c2-1.6 4-1.6 6 0s4 1.6 6 0 4-1.6 4 0"/>',
+    clock: '<circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 2"/>',
+    bulb: '<path d="M9.5 18h5M10.3 21h3.4"/><path d="M12 3.2a5.8 5.8 0 0 0-3.4 10.5c.6.5 1 1.1 1 1.8v.5h4.8v-.5c0-.7.4-1.3 1-1.8A5.8 5.8 0 0 0 12 3.2z"/>',
+    chart: '<path d="M5 20V11M12 20V4M19 20v-6"/>',
+    bag: '<path d="M5.5 8h13l1 12.5h-15z"/><path d="M9 8a3 3 0 0 1 6 0"/>',
+    check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
+    x: '<path d="M6 6l12 12M18 6L6 18"/>',
+    trophy: '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5.5H5.2a2.8 2.8 0 0 0 2.9 3M16 5.5h2.8a2.8 2.8 0 0 1-2.9 3M12 13v3.5M8.5 20h7M10 16.5h4v3.5h-4z"/>',
+    edit: '<path d="M4 20h4l10.5-10.5-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>'
+  };
+  function icon(name, cls) {
+    return '<svg class="ic' + (cls ? ' ' + cls : '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" ' +
+      'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONS[name] || '') + '</svg>';
+  }
+  function kindIcon(kind) { return icon(kind === 'mc' ? 'quiz' : (kind === 'mag' ? 'estimate' : 'name')); }
+
   function $app() { return document.getElementById('app'); }
   function daysBetween(a, b) {
     var pa = a.split('-').map(Number), pb = b.split('-').map(Number);
@@ -367,7 +398,7 @@
   }
   function topbar(extra) {
     return '<div class="topbar">' +
-      '<div class="brand"><div class="brand-mark">S</div><div><div class="brand-name">Saber</div>' +
+      '<div class="brand"><div class="brand-mark">' + icon('spark') + '</div><div><div class="brand-name">Saber</div>' +
       '<div class="brand-tag">' + esc(t('brandTag')) + '</div></div></div>' +
       '<div class="top-actions">' + (extra || '') +
       '<button class="pill-btn" data-action="lang" aria-label="Language">' + (S.lang === 'en' ? 'ES' : 'EN') + '</button>' +
@@ -384,9 +415,9 @@
     var html = topbar();
 
     if (CH && !dismissedChallenge) {
-      html += '<div class="banner"><div>' + esc(tpl('challengeBanner', {
+      html += '<div class="banner"><div class="banner-main">' + icon('users') + '<span>' + esc(tpl('challengeBanner', {
         name: CH.name, score: CH.score, mix: mixName(CH.mix), date: formatDateLabel(CH.date)
-      })) + '</div><div class="btn-row"><button class="btn small" data-action="accept-challenge">' + esc(t('acceptChallenge')) +
+      })) + '</span></div><div class="btn-row"><button class="btn small" data-action="accept-challenge">' + esc(t('acceptChallenge')) +
         '</button><button class="btn small secondary" data-action="dismiss-challenge">' + esc(t('dismiss')) + '</button></div></div>';
     }
 
@@ -395,22 +426,22 @@
       '<h1>' + esc(t('heroTitle')) + '</h1>' +
       '<p>' + esc(t('heroSub')) + '</p>' +
       '<div class="mix-chips">' +
-      '<span class="chip mc">✎ ' + L.PRESETS[S.mix].counts.mc + ' ' + esc(t('kind_mc')) + '</span>' +
-      '<span class="chip mag">≈ ' + L.PRESETS[S.mix].counts.mag + ' ' + esc(t('kind_mag')) + '</span>' +
-      '<span class="chip rar">◆ ' + L.PRESETS[S.mix].counts.rarity + ' ' + esc(t('kind_rarity')) + '</span>' +
+      '<span class="chip mc">' + icon('quiz') + L.PRESETS[S.mix].counts.mc + ' ' + esc(t('kind_mc')) + '</span>' +
+      '<span class="chip mag">' + icon('estimate') + L.PRESETS[S.mix].counts.mag + ' ' + esc(t('kind_mag')) + '</span>' +
+      '<span class="chip rar">' + icon('name') + L.PRESETS[S.mix].counts.rarity + ' ' + esc(t('kind_rarity')) + '</span>' +
       '</div></section>';
 
     html += '<div class="stats">' +
-      '<div class="stat"><div class="num">' + esc(streakTxt) + '</div><div class="lbl">' + esc(t('statStreak')) + '</div></div>' +
-      '<div class="stat"><div class="num">' + (S.best || 0) + '<span style="font-size:14px;color:var(--muted)">/40</span></div><div class="lbl">' + esc(t('statBest')) + '</div></div>' +
-      '<div class="stat"><div class="num">' + (S.days || 0) + '</div><div class="lbl">' + esc(t('statDays')) + '</div></div>' +
+      '<div class="stat' + (S.streak > 0 ? ' hot' : '') + '"><span class="sic">' + icon('flame') + '</span><div class="num">' + esc(streakTxt) + '</div><div class="lbl">' + esc(t('statStreak')) + '</div></div>' +
+      '<div class="stat"><span class="sic">' + icon('star') + '</span><div class="num">' + (S.best || 0) + '<small>/40</small></div><div class="lbl">' + esc(t('statBest')) + '</div></div>' +
+      '<div class="stat"><span class="sic">' + icon('calendar') + '</span><div class="num">' + (S.days || 0) + '</div><div class="lbl">' + esc(t('statDays')) + '</div></div>' +
       '</div>';
 
     // Mix Lab (A/B)
     html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('mixLabTitle')) + '</div>' +
       '<div class="seg" role="group">' +
-      '<button class="seg-btn' + (S.mix === 'classic' ? ' active' : '') + '" data-action="mix" data-mix="classic">' + esc(t('mixClassic')) + '</button>' +
-      '<button class="seg-btn' + (S.mix === 'naming' ? ' active' : '') + '" data-action="mix" data-mix="naming">' + esc(t('mixNaming')) + '</button>' +
+      '<button class="seg-btn' + (S.mix === 'classic' ? ' active' : '') + '" data-action="mix" data-mix="classic"><span class="seg-t">' + esc(t('mixName_classic')) + '</span><span class="seg-s">4 · 2 · 2</span></button>' +
+      '<button class="seg-btn' + (S.mix === 'naming' ? ' active' : '') + '" data-action="mix" data-mix="naming"><span class="seg-t">' + esc(t('mixName_naming')) + '</span><span class="seg-s">2 · 2 · 4</span></button>' +
       '</div><div class="fineprint" style="text-align:left;padding:8px 0 0">' + esc(t('mixLabNote')) + '</div></section>';
 
     if (samePreset) {
@@ -421,27 +452,27 @@
         html += '<button class="text-link" data-action="see-result" style="width:100%">' + esc(tpl('seeResultOther', { mix: mixName(todayRes.preset) })) + '</button>';
       }
     }
-    html += '<div class="btn-row"><button class="btn secondary" data-action="start-practice">' + esc(t('practice')) + '</button>' +
-      '<button class="btn secondary" data-action="start-blitz">' + esc(t('blitz')) + '</button></div>' +
+    html += '<div class="btn-row"><button class="btn secondary" data-action="start-practice">' + icon('refresh') + esc(t('practice')) + '</button>' +
+      '<button class="btn secondary" data-action="start-blitz">' + icon('bolt') + esc(t('blitz')) + '</button></div>' +
       '<div class="fineprint">' + esc(t('blitzNote')) + '</div>';
 
     // Archive (past 7 days, classic mix)
     html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('archiveTitle')) + '</div><div class="arch">';
     for (var i = 1; i <= 7; i++) {
       var d = addDays(tk, -i);
-      html += '<div class="arch-row"><div><b>#' + L.dayIndex(d) + '</b> <span>' + esc(formatDateLabel(d)) + ' · ' + esc(mixName('classic')) + '</span></div>' +
+      html += '<div class="arch-row"><div class="arch-day">#' + L.dayIndex(d) + '</div><div class="arch-info"><b>' + esc(formatDateLabel(d)) + '</b><span>' + esc(mixName('classic')) + ' · 4 · 2 · 2</span></div>' +
         '<button class="btn small secondary" data-action="archive" data-date="' + d + '">' + esc(t('playArrow')) + '</button></div>';
     }
     html += '</div></section>';
 
     html += '<section class="card"><div class="eyebrow" style="margin-bottom:10px">' + esc(t('howTitle')) + '</div><div class="how">' +
-      '<div class="how-row"><div class="how-icon mc">✎</div><div><b>' + esc(t('how1t')) + '</b><span>' + esc(t('how1d')) + '</span></div></div>' +
-      '<div class="how-row"><div class="how-icon mag">≈</div><div><b>' + esc(t('how2t')) + '</b><span>' + esc(t('how2d')) + '</span></div></div>' +
-      '<div class="how-row"><div class="how-icon rar">◆</div><div><b>' + esc(t('how3t')) + '</b><span>' + esc(t('how3d')) + '</span></div></div>' +
+      '<div class="how-row"><div class="how-icon mc">' + icon('quiz') + '</div><div><b>' + esc(t('how1t')) + '</b><span>' + esc(t('how1d')) + '</span></div></div>' +
+      '<div class="how-row"><div class="how-icon mag">' + icon('estimate') + '</div><div><b>' + esc(t('how2t')) + '</b><span>' + esc(t('how2d')) + '</span></div></div>' +
+      '<div class="how-row"><div class="how-icon rar">' + icon('name') + '</div><div><b>' + esc(t('how3t')) + '</b><span>' + esc(t('how3d')) + '</span></div></div>' +
       '</div></section>';
 
-    html += '<div class="footer-nav"><button class="text-link" data-action="stats">' + esc(t('statsLink')) + '</button>' +
-      '<button class="text-link" data-action="store">' + esc(t('storeBtn')) + '</button></div>' +
+    html += '<div class="footer-nav"><button class="text-link" data-action="stats">' + icon('chart') + esc(t('statsLink')) + '</button>' +
+      '<button class="text-link" data-action="store">' + icon('bag') + esc(t('storeBtn')) + '</button></div>' +
       '<div class="fineprint">' + esc(t('fairNote')) + '</div>';
     $app().innerHTML = html;
   }
@@ -522,9 +553,11 @@
     if (!cur || run.answers[run.idx] || !run.blitz) { clearTimer(); return; }
     var remaining = run._deadline - Date.now();
     var sec = Math.max(0, Math.ceil(remaining / 1000));
-    var te = document.getElementById('blitz-time');
+    var te = document.getElementById('blitz-sec');
     var fe = document.getElementById('blitz-fill');
-    if (te) te.textContent = tpl('timerLabel', { s: sec });
+    var be = document.getElementById('blitz');
+    if (te) te.textContent = sec + ' s';
+    if (be) be.classList.toggle('low', remaining <= 10000 && remaining > 0);
     if (fe) fe.style.width = Math.max(0, Math.min(100, remaining / BLITZ_MS * 100)) + '%';
     if (remaining <= 0) { clearTimer(); recordTimeout(); render(); }
   }
@@ -604,8 +637,9 @@
     var html = '<div class="fb">';
     var badgeCls = ans.pts >= 4 ? 'good' : (ans.pts > 0 ? 'partial' : 'bad');
     var badgeTxt = ans.timeout ? t('fbTimeUp') : (ans.pts >= 4 ? t('fbNailed') : (ans.pts > 0 ? t('fbClose') : t('fbMissed')));
-    html += '<div class="fb-head"><span class="fb-badge ' + badgeCls + '">' + esc(badgeTxt) + '</span>' +
-      '<span class="fb-pts">+' + ans.pts + '<span style="font-size:14px;color:var(--muted)">/5</span></span></div>';
+    var badgeIcon = ans.timeout ? 'clock' : (ans.pts >= 4 ? 'check' : (ans.pts > 0 ? 'estimate' : 'x'));
+    html += '<div class="fb-head"><span class="fb-badge ' + badgeCls + '">' + icon(badgeIcon) + esc(badgeTxt) + '</span>' +
+      '<span class="fb-pts">+' + ans.pts + '<small>/5</small></span></div>';
 
     if (kind === 'mc') {
       html += optionRows(item, 'review', ans);
@@ -627,10 +661,10 @@
       else if (ans.text) line += ' — ' + esc(t('fbNotListed'));
       html += '<div class="fb-answer"><small>' + esc(t('fbYourAnswer')) + '</small>' + line + '</div>';
       if (ans.matched) {
-        var share = Math.round(L.rarityShareFor(item, ans.matched));
+        var share = L.formatShare(L.rarityShareFor(item, ans.matched));
         html += '<div class="fb-answer" style="font-size:13.5px;color:var(--muted)">' + esc(tpl('fbCrowdShare', { p: share })) + '</div>';
       }
-      if (ans.fuzzy) html += '<div class="hint-box">' + esc(t('fbFuzzyNote')) + '</div>';
+      if (ans.fuzzy) html += '<div class="hint-box">' + icon('bulb') + '<span>' + esc(t('fbFuzzyNote')) + '</span></div>';
       var sorted = item.answers.slice().sort(function (a, b) { return b.tier - a.tier || pick(a).localeCompare(pick(b)); });
       var shown = sorted.slice(0, 12);
       html += '<div class="fb-answer"><small>' + esc(tpl('fbValidCount', { n: item.answers.length })) + '</small></div><div class="answers-cloud">';
@@ -642,13 +676,13 @@
       html += '</div>';
       if (!ans.matched && ans.text) {
         var sug = L.closestRarityName(item, ans.text);
-        if (sug) html += '<div class="hint-box">' + esc(tpl('didYouMean', { name: sug.en })) + '</div>';
+        if (sug) html += '<div class="hint-box">' + icon('bulb') + '<span>' + esc(tpl('didYouMean', { name: sug.en })) + '</span></div>';
         html += '<button class="text-link" data-action="suggest" data-id="' + esc(item.id) + '" style="width:100%">' + esc(t('suggestBtn')) + '</button>';
       }
     }
     if (kind !== 'rarity' && item.explain) html += '<div class="fb-explain">' + esc(pick(item.explain)) + '</div>';
     var last = run.idx + 1 >= run.mix.length;
-    html += '<button class="btn" data-action="next">' + esc(t(last ? 'finish' : 'next')) + '</button></div>';
+    html += '<button class="btn" data-action="next">' + esc(t(last ? 'finish' : 'next')) + icon('arrow') + '</button></div>';
     return html;
   }
 
@@ -656,29 +690,32 @@
     var cur = run.mix[run.idx], kind = cur.kind, item = cur.item;
     var ans = run.answers[run.idx];
     var score = 0; run.answers.forEach(function (a) { if (a) score += a.pts; });
-    var pos = run.idx + (ans ? 1 : 0);
-    var pct = Math.round(100 * pos / run.mix.length);
     var modeTag = '';
-    if (run.blitz) modeTag = '<span class="chip mag">⚡ ' + esc(t('mode_blitz')) + '</span>';
-    else if (run.mode === 'archive') modeTag = '<span class="chip">' + esc(t('mode_archive')) + ' · #' + L.dayIndex(run.date) + '</span>';
-    else if (run.mode === 'challenge' && run.challenge) modeTag = '<span class="chip rar">' + esc(tpl('challengeVs', { name: run.challenge.name })) + '</span>';
-    var html = topbar('<button class="pill-btn" data-action="quit" aria-label="Quit run">✕</button>');
+    if (run.blitz) modeTag = '<span class="chip gold">' + icon('bolt') + esc(t('mode_blitz')) + '</span>';
+    else if (run.mode === 'archive') modeTag = '<span class="chip plain">' + icon('calendar') + esc(t('mode_archive')) + ' · #' + L.dayIndex(run.date) + '</span>';
+    else if (run.mode === 'challenge' && run.challenge) modeTag = '<span class="chip rar">' + icon('users') + esc(tpl('challengeVs', { name: run.challenge.name })) + '</span>';
+    var steps = '';
+    for (var di = 0; di < run.mix.length; di++) {
+      var dcls = 'pdot' + (run.answers[di] ? ' done' : '') + (di === run.idx ? (ans ? ' current done' : ' current') : '');
+      steps += '<i class="' + dcls + '"></i>';
+    }
+    var html = topbar('<button class="pill-btn round" data-action="quit" aria-label="Quit run">' + icon('x') + '</button>');
     html += '<div class="play-top"><span class="progress-meta">' + (run.idx + 1) + ' / ' + run.mix.length + '</span>' +
-      '<span class="score-so-far">' + esc(tpl('scoreLabel', { s: score })) + '</span></div>' +
-      '<div class="progress"><i style="width:' + pct + '%"></i></div>';
+      '<span class="score-pill">' + esc(tpl('scoreLabel', { s: score })) + '</span></div>' +
+      '<div class="steps">' + steps + '</div>';
     var kindCls = kind === 'mc' ? 'mc' : (kind === 'mag' ? 'mag' : 'rar');
     html += '<section class="card q-card">' +
-      '<div class="q-tags"><span class="chip ' + kindCls + '">' + esc(kindLabel(kind)) + '</span>' +
-      '<span class="chip">' + esc(pick(CAT[item.category] || { en: item.category, es: item.category })) + '</span>' + modeTag + '</div>' +
+      '<div class="q-tags"><span class="chip ' + kindCls + '">' + kindIcon(kind) + ' ' + esc(kindLabel(kind)) + '</span>' +
+      '<span class="chip plain">' + esc(pick(CAT[item.category] || { en: item.category, es: item.category })) + '</span>' + modeTag + '</div>' +
       '<h2 class="q-text">' + esc(kind === 'rarity' ? pick(item.prompt) : pick(item.question)) + '</h2>';
     if (!ans) {
       if (run.blitz) {
-        html += '<div class="blitz"><span id="blitz-time">' + esc(tpl('timerLabel', { s: 25 })) + '</span>' +
+        html += '<div class="blitz" id="blitz"><span class="blitz-time">' + icon('clock') + '<b id="blitz-sec">25 s</b></span>' +
           '<div class="blitz-bar"><i id="blitz-fill" style="width:100%"></i></div></div>';
       }
       if (run.hintShown) {
         var hintTxt = kind === 'mc' ? t('hintMc') : pick(item.hint);
-        html += '<div class="hint-box' + (kind === 'rarity' ? ' green' : '') + '">💡 ' + esc(hintTxt) + '</div>';
+        html += '<div class="hint-box' + (kind === 'rarity' ? ' green' : '') + '">' + icon('bulb') + '<span>' + esc(hintTxt) + '</span></div>';
       }
       if (kind === 'mc') {
         html += optionRows(item, 'live', null);
@@ -700,7 +737,7 @@
           '<button class="text-link" type="button" data-action="skip" style="width:100%">' + esc(t('skip')) + '</button></form>';
       }
       if (!run.hintShown) {
-        html += '<div class="hint-row"><span></span><button class="hint-btn" data-action="hint">💡 ' + esc(t('hintBtn')) + '</button></div>';
+        html += '<div class="hint-row"><span></span><button class="hint-btn" data-action="hint">' + icon('bulb') + esc(t('hintBtn')) + '</button></div>';
       }
     } else {
       html += feedbackHtml(kind, item, ans);
@@ -750,7 +787,8 @@
     html += '<section class="card result-hero">' +
       '<div class="eyebrow">' + resultEyebrow(r) + '</div>' +
       '<h1 style="font-family:var(--serif);font-size:24px;margin:8px 0 2px">' + esc(resultTitle(r)) + '</h1>' +
-      '<div class="result-score">' + r.score + '<small>/' + r.max + '</small></div>' +
+      '<div class="score-ring" style="--p:' + Math.round(100 * r.score / Math.max(1, r.max)) + '"><div class="score-ring-in">' +
+      '<div class="result-score">' + r.score + '<small>/' + r.max + '</small></div></div></div>' +
       '<div class="result-rank">' + esc(rankFor(r.score)) + '</div>' +
       '<div class="result-marks">' + r.marks.join('') + '</div>' +
       '<div class="result-sub">' + esc(resultSubtitle(r)) + '</div>' +
@@ -759,8 +797,8 @@
     if (r.challenge) {
       var c = r.challenge;
       var verdict = c.result === 'win' ? tpl('winBy', { d: c.diff }) : (c.result === 'lose' ? tpl('loseBy', { d: c.diff }) : t('tie'));
-      html += '<div class="banner"><div><b>' + esc(tpl('challengeVs', { name: c.name })) + '</b><br>' +
-        esc(tpl('challengeLine', { name: c.name, score: c.score, you: c.you })) + ' — ' + esc(verdict) + '</div></div>';
+      html += '<div class="banner"><div class="banner-main">' + icon('users') + '<div><b>' + esc(tpl('challengeVs', { name: c.name })) + '</b><br>' +
+        esc(tpl('challengeLine', { name: c.name, score: c.score, you: c.you })) + ' — ' + esc(verdict) + '</div></div></div>';
     }
 
     if (r.mode === 'daily' && S.today && S.today.date === tk && S.today.repair) {
@@ -768,13 +806,12 @@
         '<button class="btn small" data-action="repair">' + esc(t('repairBtn')) + '</button></div>';
     }
 
-    html += '<button class="btn accent" data-action="dive-log">' + esc(t('diveLogBtn')) + '</button>';
+    html += '<button class="btn accent" data-action="dive-log">' + icon('dive') + esc(t('diveLogBtn')) + '</button>';
 
     html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('resBreakdown')) + '</div><div class="breakdown">';
     r.items.forEach(function (it) {
       var item = findItem(it.kind, it.id);
-      var icon = it.kind === 'mc' ? '✎' : (it.kind === 'mag' ? '≈' : '◆');
-      html += '<div class="bd-row"><div class="bd-kind ' + it.kind + '">' + icon + '</div>' +
+      html += '<div class="bd-row"><div class="bd-kind ' + it.kind + '">' + kindIcon(it.kind) + '</div>' +
         '<div class="bd-label">' + esc(itemTitle(it.kind, item)) + '</div>' +
         '<div class="bd-pts">' + it.pts + '/5</div></div>';
     });
@@ -790,9 +827,9 @@
     }
     html += '</section>';
 
-    html += '<button class="btn" data-action="share">' + esc(t('share')) + '</button>' +
-      '<div class="btn-row"><button class="btn secondary" data-action="challenge">' + esc(t('challengeBtn')) + '</button>' +
-      '<button class="btn secondary" data-action="start-practice">' + esc(t('playAgain')) + '</button></div>' +
+    html += '<button class="btn" data-action="share">' + icon('share') + esc(t('share')) + '</button>' +
+      '<div class="btn-row"><button class="btn secondary" data-action="challenge">' + icon('users') + esc(t('challengeBtn')) + '</button>' +
+      '<button class="btn secondary" data-action="start-practice">' + icon('refresh') + esc(t('playAgain')) + '</button></div>' +
       '<button class="btn ghost" data-action="home">' + esc(t('home')) + '</button>';
 
     html += '<section class="card tight">' +
@@ -823,9 +860,9 @@
     var maxCount = Math.max.apply(null, hist.map(function (b) { return b.count; })) || 1;
 
     var html = topbar();
-    html += '<section class="card result-hero"><div class="eyebrow">' + esc(t('diveTitle')) + ' · ' + esc(resultEyebrow(dv)) + '</div>' +
-      '<div class="result-score" style="font-size:44px">' + pct + '<small>%</small></div>' +
-      '<div class="result-sub" style="font-weight:700;color:var(--ink);max-width:280px;margin:0 auto">' + esc(tpl('outscored', { p: pct })) + '</div>' +
+    html += '<section class="card hero result-hero"><div class="eyebrow">' + esc(t('diveTitle')) + ' · ' + esc(resultEyebrow(dv)) + '</div>' +
+      '<div class="score-ring dive" style="--p:' + pct + '"><div class="score-ring-in"><div class="result-score">' + pct + '<small>%</small></div></div></div>' +
+      '<div class="result-sub" style="font-weight:700;color:var(--ink);max-width:290px;margin:0 auto">' + esc(tpl('outscored', { p: pct })) + '</div>' +
       '<div class="result-sub" style="margin-top:8px">' + dv.score + '/' + dv.max + ' · ' + esc(rankFor(dv.score)) + '</div>' +
       '</section>';
     // histogram
@@ -842,9 +879,9 @@
     dv.answers.forEach(function (a, i) {
       var item = findItem(a.kind, a.id);
       var kindCls = a.kind === 'mc' ? 'mc' : (a.kind === 'mag' ? 'mag' : 'rar');
-      var icon = a.kind === 'mc' ? '✎' : (a.kind === 'mag' ? '≈' : '◆');
+      var kIcon = kindIcon(a.kind);
       var stat = sim.perIndex[i];
-      html += '<section class="card tight dl-card"><div class="q-tags"><span class="chip ' + kindCls + '">' + icon + ' ' + esc(kindLabel(a.kind)) + '</span>' +
+      html += '<section class="card tight dl-card"><div class="q-tags"><span class="chip ' + kindCls + '">' + kIcon + ' ' + esc(kindLabel(a.kind)) + '</span>' +
         '<span class="bd-pts" style="margin-left:auto">+' + a.pts + '/5</span></div>' +
         '<div class="dl-title">' + esc(itemTitle(a.kind, item)) + '</div>';
       if (a.kind === 'mc') {
@@ -859,7 +896,7 @@
         var shares = L.rarityShares(item);
         var top = shares.slice(0, 6);
         if (a.matched) {
-          html += '<div class="dl-stat">' + esc(tpl('crowdRar', { p: Math.round(L.rarityShareFor(item, a.matched)) })) + '</div>';
+          html += '<div class="dl-stat">' + esc(tpl('crowdRar', { p: L.formatShare(L.rarityShareFor(item, a.matched)) })) + '</div>';
         } else {
           html += '<div class="dl-stat">' + esc(t('fbYourAnswer')) + ': ' + esc(a.text || t('fbNoAnswer')) + ' (+0)</div>';
         }
@@ -874,7 +911,7 @@
           var w = Math.max(4, Math.round(s.share / Math.max(1, top[0].share) * 100));
           html += '<div class="share-row' + (isYou ? ' you' : '') + '"><div class="share-name">' + esc(pick(s.answer)) +
             (isYou ? ' <small>(' + esc(t('crowdYou')) + ')</small>' : '') + '</div>' +
-            '<div class="share-bar"><i style="width:' + w + '%"></i></div><div class="share-pct">' + Math.round(s.share) + '%</div></div>';
+            '<div class="share-bar"><i style="width:' + w + '%"></i></div><div class="share-pct">' + L.formatShare(s.share) + '</div></div>';
         });
         html += '</div>';
       }
@@ -891,14 +928,14 @@
     var html = topbar();
     html += '<section class="card"><div class="eyebrow" style="margin-bottom:6px">' + esc(t('statsTitle')) + '</div>' +
       '<div class="stat-grid">' +
-      '<div class="stat"><div class="num">' + m.runs + '</div><div class="lbl">' + esc(t('statRuns')) + '</div></div>' +
-      '<div class="stat"><div class="num">' + m.dailies + '</div><div class="lbl">' + esc(t('statDailies')) + '</div></div>' +
-      '<div class="stat"><div class="num">' + m.shares + '</div><div class="lbl">' + esc(t('statShares')) + '</div></div>' +
-      '<div class="stat"><div class="num">' + m.challengesCreated + '</div><div class="lbl">' + esc(t('statChallenges')) + '</div></div>' +
-      '<div class="stat"><div class="num">' + m.challengesWon + '/' + (m.challengesWon + m.challengesLost) + '</div><div class="lbl">' + esc(t('statWins')) + '</div></div>' +
-      '<div class="stat"><div class="num">' + m.hints + '</div><div class="lbl">' + esc(t('statHints')) + '</div></div>' +
-      '<div class="stat"><div class="num">' + m.diveLogs + '</div><div class="lbl">' + esc(t('statDive')) + '</div></div>' +
-      '<div class="stat"><div class="num">' + m.suggestions + '</div><div class="lbl">' + esc(t('statSuggestions')) + '</div></div>' +
+      '<div class="stat"><span class="sic">' + icon('play') + '</span><div class="num">' + m.runs + '</div><div class="lbl">' + esc(t('statRuns')) + '</div></div>' +
+      '<div class="stat"><span class="sic">' + icon('calendar') + '</span><div class="num">' + m.dailies + '</div><div class="lbl">' + esc(t('statDailies')) + '</div></div>' +
+      '<div class="stat"><span class="sic">' + icon('share') + '</span><div class="num">' + m.shares + '</div><div class="lbl">' + esc(t('statShares')) + '</div></div>' +
+      '<div class="stat"><span class="sic">' + icon('users') + '</span><div class="num">' + m.challengesCreated + '</div><div class="lbl">' + esc(t('statChallenges')) + '</div></div>' +
+      '<div class="stat"><span class="sic">' + icon('trophy') + '</span><div class="num">' + m.challengesWon + '/' + (m.challengesWon + m.challengesLost) + '</div><div class="lbl">' + esc(t('statWins')) + '</div></div>' +
+      '<div class="stat"><span class="sic">' + icon('bulb') + '</span><div class="num">' + m.hints + '</div><div class="lbl">' + esc(t('statHints')) + '</div></div>' +
+      '<div class="stat"><span class="sic">' + icon('dive') + '</span><div class="num">' + m.diveLogs + '</div><div class="lbl">' + esc(t('statDive')) + '</div></div>' +
+      '<div class="stat"><span class="sic">' + icon('edit') + '</span><div class="num">' + m.suggestions + '</div><div class="lbl">' + esc(t('statSuggestions')) + '</div></div>' +
       '</div></section>';
 
     // by mix (daily results)
@@ -947,7 +984,7 @@
     document.getElementById('modal-root').innerHTML = '';
   }
   function openModal(inner) {
-    document.getElementById('modal-root').innerHTML = '<div class="modal-backdrop" data-action="modal-close"><div class="modal" data-stop="1">' + inner + '</div></div>';
+    document.getElementById('modal-root').innerHTML = '<div class="modal-backdrop" data-action="modal-close"><div class="modal" data-stop="1"><div class="sheet-handle"></div>' + inner + '</div></div>';
   }
   function openStore() {
     var n = S.adsToday ? S.adsToday.n : 0;

@@ -212,6 +212,14 @@ const simMc = sA.perIndex.find((d) => d.kind === 'mc');
 assert.ok(simMc.correctPct >= 45 && simMc.correctPct <= 65, 'mc crowd accuracy ~55%');
 const simRar = sA.perIndex.find((d) => d.kind === 'rarity');
 assert.ok(simRar.answeredPct >= 80 && simRar.answeredPct <= 95, 'rarity crowd answers ~88%');
+assert.strictEqual(L.formatShare(13.4), '13%');
+assert.strictEqual(L.formatShare(5.23), '5.2%');
+assert.strictEqual(L.formatShare(0.37), '<1%');
+assert.strictEqual(L.formatShare(0), '0%');
+// floor keeps ties honest: 99.6% of the crowd below you reads 99%, not 100%
+const popFloor = new Array(249).fill(1).concat([99]);
+assert.strictEqual(L.percentileOf(99, popFloor), 99);
+assert.strictEqual(L.percentileOf(40, [40, 40, 35, 20]), 50);
 console.log('ok simulated dive log: shares, deterministic simulation, percentile, histogram');
 
 console.log('LOGIC-TESTS-OK');

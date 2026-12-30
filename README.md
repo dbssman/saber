@@ -23,6 +23,16 @@ Dev helpers: `?date=2026-12-31` (test another day's mix), `?lang=es|en`, `?reset
 
 Tests (pure logic + content integrity): `node tests/logic.test.js`
 
+## Look & feel (design v3)
+
+- Warm "paper" palette, serif display headings (Iowan/Palatino/Georgia), layered card shadows, soft ambient glows.
+- Hand-drawn-style inline **SVG icon set** (no font-dependent glyphs) shared across chips, buttons, stats, hints and feedback.
+- **Play:** segmented 8-step progress bar, score pill, option letter keys with correct/wrong fills, focused input with inline unit chip, amber hint callout, gold Blitz timer that turns red under 10 s.
+- **Result:** animated conic-gradient **score ring**; Dive Log gets a matching green percentile ring, highlighted histogram bucket and share bars.
+- **Home:** two-line Mix Lab selector (`Classic 4·2·2` / `Naming 2·2·4`), icon stat tiles, archive day badges, bottom-sheet modals with drag handle.
+- Subtle staggered entrance motion, tactile press states, `focus-visible` rings and `prefers-reduced-motion` support.
+- Fixed display edge cases: simulated crowd shares now read `5.2%` / `<1%` (never a misleading `0%`), percentile is floored so ties never show `100%`.
+
 ## PoC v2 — what's new (implemented from the trends brief)
 
 - **Dive Log** (`Open dive log →` on any result): simulated percentile ("you outscored X% of simulated players"), score histogram, and per-prompt crowd stats — % who got each trivia question right, % who came within 2× on estimates, and the **answer distribution for every Name-one prompt** (your answer highlighted, top answers with shares). The crowd is **simulated client-side** from seeded assumptions + curated rarity weights (no server yet; labelled as simulated).
