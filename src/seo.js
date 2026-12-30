@@ -47,30 +47,30 @@ const META = {
   },
   es: {
     htmlLang: 'es',
-    title: 'Saber — Trivia diaria, estimaciones y nombra uno',
-    description: 'Juega a la mezcla diaria de Saber: trivia rápida, estimaciones tipo Fermi y retos de nombra uno. Tres minutos al día, en español e inglés, sin registro.',
-    imageAlt: 'Saber — Sábelo. Estímalo. Nómbralo. Trivia diaria, estimaciones y nombra uno en español e inglés.',
+    title: 'Saber — Trivia diaria, estimaciones y «nombra uno»',
+    description: 'Juega gratis a la ronda diaria de Saber: trivia rápida, estimaciones a ojo tipo Fermi y «nombra uno». Tres minutos al día, en español e inglés y sin registro.',
+    imageAlt: 'Saber — Sábelo. Estímalo. Nómbralo. Trivia diaria, estimaciones y «nombra uno» en español e inglés.',
     ogLocale: 'es_ES',
     ogLocaleAlternate: 'en_US',
     features: [
-      'Mezcla diaria de 8 preguntas de trivia, estimación y nombra uno',
+      'Ronda diaria de 8 preguntas: trivia, estimación y «nombra uno»',
       'Práctica libre, modo Blitz de 25 segundos y archivo de 7 días',
       'Juego bilingüe en español e inglés',
-      'Rachas, estadísticas, Dive Log y retos con enlace para amigos',
+      'Rachas, estadísticas, análisis de rondas y retos con enlace para amigos',
       'Sin registro, sin descargas y sin anuncios en el juego principal'
     ],
     faq: [
       {
         q: '¿Qué es Saber?',
-        a: 'Saber es una mezcla diaria de conocimiento gratis en el navegador que combina trivia, estimaciones tipo Fermi y retos de nombra uno en un ritual de tres minutos.'
+        a: 'Saber es una ronda diaria de conocimiento gratis en el navegador que combina trivia, estimaciones a ojo tipo Fermi y «nombra uno» en un ritual de tres minutos.'
       },
       {
         q: '¿Cómo se puntúa en Saber?',
-        a: 'Cada mezcla diaria tiene ocho preguntas y un máximo de 40 puntos: 4 de trivia (+5 cada una), 2 estimaciones puntuadas de 0 a 5 según la cercanía (quedarse a menos de 1,5× da 4 o 5 puntos y hasta un error de 10× suma 1) y 2 de nombra uno puntuadas de 2 a 5 según lo rara que sea la respuesta.'
+        a: 'Cada ronda diaria tiene ocho preguntas y un máximo de 40 puntos: 4 de trivia (+5 cada una), 2 estimaciones puntuadas de 0 a 5 según lo cerca que te quedes (a menos de 1,5× se suman 4 o 5 puntos, y hasta un error de 10× suma 1) y 2 de «nombra uno» puntuadas de 2 a 5 según lo rara que sea la respuesta.'
       },
       {
         q: '¿Saber es gratis y se puede jugar en español?',
-        a: 'Sí. Saber se juega gratis en el navegador y sin registro, y todas las mezclas y preguntas están disponibles en español e inglés. También hay práctica libre, un modo Blitz de 25 segundos, archivo de los últimos 7 días y retos con enlace para amigos.'
+        a: 'Sí. Saber se juega gratis en el navegador y sin registro, y todas las rondas y preguntas están disponibles en español e inglés. También puedes jugar en práctica libre, en el modo Blitz de 25 segundos, repetir las rondas de los últimos 7 días y retar a amigos con un enlace.'
       }
     ]
   }
