@@ -1,10 +1,12 @@
 # Saber — Deployment (Railway + Docker)
 
-Status: configuration ships in the `feat/production` PR (Goal 7). **No live
-deployment is performed by the feature branch** — the orchestrator creates /
-updates the Railway service, domain and environment variables after merge and
-then runs the live smoke checks in [`scripts/smoke.js`](../scripts/smoke.js).
-See [docs/OPERATIONS.md](OPERATIONS.md) for the day-2 runbook.
+Status: deployed 2026-12-30 (PR #12). **Live:** https://web-production-66af03c7.up.railway.app
+— Railway project `saber` / service `web`, source GitHub `dbssman/saber` `main`
+(Docker builder via `railway.json`), env `NODE_ENV=production`,
+`SITE_URL=https://web-production-66af03c7.up.railway.app`, `LOG_LEVEL=info`;
+Supabase env vars are not set yet (see `docs/SUPABASE.md`). Verify with
+`npm run smoke -- https://web-production-66af03c7.up.railway.app`; see
+[docs/REPORT.md](REPORT.md) and [docs/OPERATIONS.md](OPERATIONS.md).
 
 ## What ships in this repo
 
