@@ -755,10 +755,10 @@
       cta: 'Think you can beat my mix? Play Saber:'
     },
     es: {
-      high: 'Casi perfecto. Los dioses del trivia aprueban.',
+      high: 'Casi perfecto: hasta los dioses del trivia aplauden.',
       mid: 'Un buen cóctel de ingenio, de los que enganchan.',
-      low: 'Solo era el calentamiento. La de mañana es mía.',
-      cta: '¿Te atreves a superar mi mezcla? Juega a Saber:'
+      low: 'Solo era el calentamiento. La ronda de mañana es mía.',
+      cta: '¿Te atreves a superar mi ronda? Juega a Saber:'
     }
   };
 
@@ -884,12 +884,16 @@
     return Math.floor(100 * lower / population.length);
   }
 
-  /** Display a simulated answer share: 13% · 5.2% · <1% (never a misleading 0% for a real answer). */
-  function formatShare(share) {
-    if (!(share > 0)) return '0%';
-    if (share < 1) return '<1%';
-    if (share < 10) return (Math.round(share * 10) / 10) + '%';
-    return Math.round(share) + '%';
+  /** Display a simulated answer share: 13% · 5.2% · <1% (never a misleading 0% for a real answer).
+      Spanish uses a decimal comma and a space before the percent sign: 13 % · 5,2 % · <1 %. */
+  function formatShare(share, lang) {
+    var es = lang === 'es';
+    var pct = es ? ' %' : '%';
+    var dec = es ? ',' : '.';
+    if (!(share > 0)) return '0' + pct;
+    if (share < 1) return '<1' + pct;
+    if (share < 10) return String(Math.round(share * 10) / 10).replace('.', dec) + pct;
+    return Math.round(share) + pct;
   }
 
   /** Score histogram with fixed bucket width (default 5): [{lo, hi, count}]. */

@@ -133,7 +133,8 @@ h1, h2, h3 { margin: 0; }
 /* ---------- top bar ---------- */
 .topbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
-.brand-text { min-width: 0; }
+.brand-text { min-width: 0; overflow: hidden; }
+.brand-name { white-space: nowrap; }
 .brand-mark {
   width: 40px; height: 40px; border-radius: 13px; flex: none;
   background: linear-gradient(155deg, #ff925f 0%, #e4502a 55%, #c33c19 100%);
@@ -843,6 +844,8 @@ body .app { padding-bottom: calc(max(36px, env(safe-area-inset-bottom)) + var(--
   .brand-mark { width: 36px; height: 36px; border-radius: 12px; }
   .brand-mark .ic { width: 19px; height: 19px; }
   .brand-name { font-size: 22px; }
+  .topbar { gap: 7px; }
+  .top-actions { gap: 5px; }
 }
 @media (max-width: 370px) {
   .top-actions { gap: 5px; }
