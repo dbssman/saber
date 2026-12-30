@@ -923,6 +923,655 @@
           "tier": 5
         }
       ]
+    },
+    {
+      "id": "rar-08",
+      "category": "science",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/List_of_chemical_elements",
+      "difficulty": 3,
+      "addedAt": "2026-12-30",
+      "prompt": {
+        "en": "Name a chemical element whose symbol is a single letter.",
+        "es": "Di un elemento químico cuyo símbolo sea una sola letra."
+      },
+      "hint": {
+        "en": "There are 14 in all — tungsten (W) and yttrium (Y) are the classic stumps.",
+        "es": "Hay 14 en total: el wolframio (W) y el itrio (Y) son los que más cuestan."
+      },
+      "answers": [
+        {
+          "en": "Hydrogen",
+          "es": "Hidrógeno",
+          "tier": 2,
+          "aliases": [
+            "H"
+          ]
+        },
+        {
+          "en": "Carbon",
+          "es": "Carbono",
+          "tier": 2,
+          "aliases": [
+            "C"
+          ]
+        },
+        {
+          "en": "Nitrogen",
+          "es": "Nitrógeno",
+          "tier": 2,
+          "aliases": [
+            "N"
+          ]
+        },
+        {
+          "en": "Oxygen",
+          "es": "Oxígeno",
+          "tier": 2,
+          "aliases": [
+            "O"
+          ]
+        },
+        {
+          "en": "Sulfur",
+          "es": "Azufre",
+          "tier": 3,
+          "aliases": [
+            "S",
+            "Sulphur"
+          ]
+        },
+        {
+          "en": "Phosphorus",
+          "es": "Fósforo",
+          "tier": 3,
+          "aliases": [
+            "P"
+          ]
+        },
+        {
+          "en": "Potassium",
+          "es": "Potasio",
+          "tier": 3,
+          "aliases": [
+            "K"
+          ]
+        },
+        {
+          "en": "Fluorine",
+          "es": "Flúor",
+          "tier": 3,
+          "aliases": [
+            "F"
+          ]
+        },
+        {
+          "en": "Iodine",
+          "es": "Yodo",
+          "tier": 3,
+          "aliases": [
+            "I"
+          ]
+        },
+        {
+          "en": "Uranium",
+          "es": "Uranio",
+          "tier": 4,
+          "aliases": [
+            "U"
+          ]
+        },
+        {
+          "en": "Tungsten",
+          "es": "Wolframio",
+          "tier": 4,
+          "aliases": [
+            "W",
+            "Wolfram",
+            "Tungsteno"
+          ]
+        },
+        {
+          "en": "Boron",
+          "es": "Boro",
+          "tier": 4,
+          "aliases": [
+            "B"
+          ]
+        },
+        {
+          "en": "Vanadium",
+          "es": "Vanadio",
+          "tier": 5,
+          "aliases": [
+            "V"
+          ]
+        },
+        {
+          "en": "Yttrium",
+          "es": "Itrio",
+          "tier": 5,
+          "aliases": [
+            "Y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rar-09",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Austria",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "prompt": {
+        "en": "Name a country that shares a land border with Austria.",
+        "es": "Di un país que comparta frontera terrestre con Austria."
+      },
+      "hint": {
+        "en": "Eight countries qualify — Liechtenstein is the tiny deep cut.",
+        "es": "Valen ocho países: Liechtenstein es la pequeña joya oculta."
+      },
+      "answers": [
+        {
+          "en": "Germany",
+          "es": "Alemania",
+          "tier": 2
+        },
+        {
+          "en": "Italy",
+          "es": "Italia",
+          "tier": 2
+        },
+        {
+          "en": "Switzerland",
+          "es": "Suiza",
+          "tier": 3
+        },
+        {
+          "en": "Czech Republic",
+          "es": "República Checa",
+          "tier": 3,
+          "aliases": [
+            "Czechia",
+            "Chequia"
+          ]
+        },
+        {
+          "en": "Hungary",
+          "es": "Hungría",
+          "tier": 3
+        },
+        {
+          "en": "Slovakia",
+          "es": "Eslovaquia",
+          "tier": 4
+        },
+        {
+          "en": "Slovenia",
+          "es": "Eslovenia",
+          "tier": 4
+        },
+        {
+          "en": "Liechtenstein",
+          "es": "Liechtenstein",
+          "tier": 5
+        }
+      ]
+    },
+    {
+      "id": "rar-10",
+      "category": "world",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "prompt": {
+        "en": "Name a permanent member of the UN Security Council.",
+        "es": "Di un miembro permanente del Consejo de Seguridad de la ONU."
+      },
+      "hint": {
+        "en": "Five seats hold a veto — France and the UK are the ones people forget.",
+        "es": "Cinco escaños tienen veto: Francia y Reino Unido son los que más se olvidan."
+      },
+      "answers": [
+        {
+          "en": "United States",
+          "es": "Estados Unidos",
+          "tier": 2,
+          "aliases": [
+            "US",
+            "USA",
+            "United States of America",
+            "EE.UU.",
+            "EEUU",
+            "Estados Unidos de América"
+          ]
+        },
+        {
+          "en": "China",
+          "es": "China",
+          "tier": 2,
+          "aliases": [
+            "People's Republic of China",
+            "PRC",
+            "República Popular China"
+          ]
+        },
+        {
+          "en": "Russia",
+          "es": "Rusia",
+          "tier": 2,
+          "aliases": [
+            "Russian Federation",
+            "Federación Rusa"
+          ]
+        },
+        {
+          "en": "France",
+          "es": "Francia",
+          "tier": 3
+        },
+        {
+          "en": "United Kingdom",
+          "es": "Reino Unido",
+          "tier": 3,
+          "aliases": [
+            "UK",
+            "Great Britain",
+            "Britain",
+            "Gran Bretaña",
+            "Reino Unido de Gran Bretaña e Irlanda del Norte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rar-11",
+      "category": "sport",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "prompt": {
+        "en": "Name a country that has won the men's FIFA World Cup.",
+        "es": "Di un país que haya ganado la Copa Mundial de Fútbol masculino de la FIFA."
+      },
+      "hint": {
+        "en": "Eight nations have lifted the trophy — Uruguay won the very first edition in 1930.",
+        "es": "Ocho selecciones han levantado el trofeo: Uruguay ganó la primera edición en 1930."
+      },
+      "answers": [
+        {
+          "en": "Brazil",
+          "es": "Brasil",
+          "tier": 2
+        },
+        {
+          "en": "Germany",
+          "es": "Alemania",
+          "tier": 2,
+          "aliases": [
+            "West Germany",
+            "Alemania Occidental",
+            "Alemania Federal",
+            "RFA",
+            "FRG"
+          ]
+        },
+        {
+          "en": "Argentina",
+          "es": "Argentina",
+          "tier": 2
+        },
+        {
+          "en": "France",
+          "es": "Francia",
+          "tier": 2
+        },
+        {
+          "en": "Italy",
+          "es": "Italia",
+          "tier": 3
+        },
+        {
+          "en": "Spain",
+          "es": "España",
+          "tier": 3
+        },
+        {
+          "en": "England",
+          "es": "Inglaterra",
+          "tier": 3
+        },
+        {
+          "en": "Uruguay",
+          "es": "Uruguay",
+          "tier": 4
+        }
+      ]
+    },
+    {
+      "id": "rar-12",
+      "category": "spain",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Canary_Islands",
+      "difficulty": 3,
+      "addedAt": "2026-12-30",
+      "prompt": {
+        "en": "Name one of the seven main Canary Islands.",
+        "es": "Di una de las siete islas principales de Canarias."
+      },
+      "hint": {
+        "en": "Seven islands qualify — El Hierro is the smallest and the deep cut.",
+        "es": "Valen siete islas: El Hierro es la más pequeña y la joya oculta."
+      },
+      "answers": [
+        {
+          "en": "Tenerife",
+          "es": "Tenerife",
+          "tier": 2,
+          "aliases": [
+            "Teneriffe"
+          ]
+        },
+        {
+          "en": "Gran Canaria",
+          "es": "Gran Canaria",
+          "tier": 2,
+          "aliases": [
+            "Grand Canary"
+          ]
+        },
+        {
+          "en": "Lanzarote",
+          "es": "Lanzarote",
+          "tier": 3
+        },
+        {
+          "en": "Fuerteventura",
+          "es": "Fuerteventura",
+          "tier": 3
+        },
+        {
+          "en": "La Palma",
+          "es": "La Palma",
+          "tier": 4
+        },
+        {
+          "en": "La Gomera",
+          "es": "La Gomera",
+          "tier": 4
+        },
+        {
+          "en": "El Hierro",
+          "es": "El Hierro",
+          "tier": 5,
+          "aliases": [
+            "Ferro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rar-13",
+      "category": "history",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Seven_Wonders_of_the_Ancient_World",
+      "difficulty": 3,
+      "addedAt": "2026-12-30",
+      "prompt": {
+        "en": "Name one of the Seven Wonders of the Ancient World.",
+        "es": "Di una de las Siete Maravillas del Mundo Antiguo."
+      },
+      "hint": {
+        "en": "Seven wonders qualify — the Mausoleum at Halicarnassus is the deepest cut.",
+        "es": "Valen siete maravillas: el Mausoleo de Halicarnaso es la respuesta más difícil."
+      },
+      "answers": [
+        {
+          "en": "Great Pyramid of Giza",
+          "es": "Gran Pirámide de Guiza",
+          "tier": 2,
+          "aliases": [
+            "Great Pyramid",
+            "Pyramid of Giza",
+            "Pyramid of Cheops",
+            "Pyramid of Khufu",
+            "Gran Pirámide de Giza",
+            "Pirámide de Guiza",
+            "Pirámide de Keops"
+          ]
+        },
+        {
+          "en": "Hanging Gardens of Babylon",
+          "es": "Jardines Colgantes de Babilonia",
+          "tier": 3,
+          "aliases": [
+            "Hanging Gardens",
+            "Jardines Colgantes",
+            "Jardines de Babilonia"
+          ]
+        },
+        {
+          "en": "Colossus of Rhodes",
+          "es": "Coloso de Rodas",
+          "tier": 3,
+          "aliases": [
+            "Colossus",
+            "Coloso"
+          ]
+        },
+        {
+          "en": "Lighthouse of Alexandria",
+          "es": "Faro de Alejandría",
+          "tier": 3,
+          "aliases": [
+            "Pharos of Alexandria",
+            "Pharos",
+            "Lighthouse of Pharos"
+          ]
+        },
+        {
+          "en": "Statue of Zeus at Olympia",
+          "es": "Estatua de Zeus en Olimpia",
+          "tier": 4,
+          "aliases": [
+            "Statue of Zeus",
+            "Zeus at Olympia",
+            "Estatua de Zeus",
+            "Estatua de Zeus de Olimpia"
+          ]
+        },
+        {
+          "en": "Temple of Artemis at Ephesus",
+          "es": "Templo de Artemisa en Éfeso",
+          "tier": 4,
+          "aliases": [
+            "Temple of Artemis",
+            "Temple of Diana at Ephesus",
+            "Templo de Artemisa",
+            "Templo de Artemisa de Éfeso",
+            "Templo de Diana en Éfeso"
+          ]
+        },
+        {
+          "en": "Mausoleum at Halicarnassus",
+          "es": "Mausoleo de Halicarnaso",
+          "tier": 5,
+          "aliases": [
+            "Mausoleum of Halicarnassus",
+            "Mausoleum of Mausolus",
+            "Tomb of Mausolus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rar-14",
+      "category": "world",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Official_languages_of_the_United_Nations",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "prompt": {
+        "en": "Name an official language of the United Nations.",
+        "es": "Di una lengua oficial de las Naciones Unidas."
+      },
+      "hint": {
+        "en": "Six languages qualify — Arabic and Russian are the ones people forget.",
+        "es": "Valen seis lenguas: el árabe y el ruso son las que más se olvidan."
+      },
+      "answers": [
+        {
+          "en": "English",
+          "es": "Inglés",
+          "tier": 2
+        },
+        {
+          "en": "Spanish",
+          "es": "Español",
+          "tier": 2,
+          "aliases": [
+            "Castilian",
+            "Castellano"
+          ]
+        },
+        {
+          "en": "French",
+          "es": "Francés",
+          "tier": 2
+        },
+        {
+          "en": "Chinese",
+          "es": "Chino",
+          "tier": 3,
+          "aliases": [
+            "Mandarin"
+          ]
+        },
+        {
+          "en": "Russian",
+          "es": "Ruso",
+          "tier": 3
+        },
+        {
+          "en": "Arabic",
+          "es": "Árabe",
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "rar-15",
+      "category": "time",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Month",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "prompt": {
+        "en": "Name a month of the year that has 31 days.",
+        "es": "Di un mes del año que tenga 31 días."
+      },
+      "hint": {
+        "en": "Seven months qualify — October is the one that makes people pause.",
+        "es": "Valen siete meses: octubre es el que más cuesta recordar."
+      },
+      "answers": [
+        {
+          "en": "January",
+          "es": "Enero",
+          "tier": 2
+        },
+        {
+          "en": "July",
+          "es": "Julio",
+          "tier": 2
+        },
+        {
+          "en": "August",
+          "es": "Agosto",
+          "tier": 2
+        },
+        {
+          "en": "March",
+          "es": "Marzo",
+          "tier": 3
+        },
+        {
+          "en": "May",
+          "es": "Mayo",
+          "tier": 3
+        },
+        {
+          "en": "October",
+          "es": "Octubre",
+          "tier": 3
+        },
+        {
+          "en": "December",
+          "es": "Diciembre",
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "rar-16",
+      "category": "everyday",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Chess_piece",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "prompt": {
+        "en": "Name a chess piece.",
+        "es": "Di una pieza de ajedrez."
+      },
+      "hint": {
+        "en": "Six pieces make the set — the bishop is the one people blank on.",
+        "es": "Hay seis piezas: el alfil es la que más se atasca."
+      },
+      "answers": [
+        {
+          "en": "King",
+          "es": "Rey",
+          "tier": 2
+        },
+        {
+          "en": "Queen",
+          "es": "Dama",
+          "tier": 2,
+          "aliases": [
+            "Reina"
+          ]
+        },
+        {
+          "en": "Pawn",
+          "es": "Peón",
+          "tier": 2
+        },
+        {
+          "en": "Rook",
+          "es": "Torre",
+          "tier": 3,
+          "aliases": [
+            "Castle",
+            "Castillo"
+          ]
+        },
+        {
+          "en": "Knight",
+          "es": "Caballo",
+          "tier": 3,
+          "aliases": [
+            "Horse"
+          ]
+        },
+        {
+          "en": "Bishop",
+          "es": "Alfil",
+          "tier": 3
+        }
+      ]
     }
   ]
 }
