@@ -1,0 +1,55 @@
+{
+  "id": "/",
+  "name": "Saber — daily knowledge mix",
+  "short_name": "Saber",
+  "description": "Play Saber's free daily knowledge mix: quick trivia, Fermi-style estimates and name-one prompts. Three minutes a day, in English and Spanish, no sign-up.",
+  "lang": "en",
+  "dir": "ltr",
+  "start_url": "/?source=pwa",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "background_color": "#f5efe3",
+  "theme_color": "#f5efe3",
+  "categories": ["games", "education"],
+  "icons": [
+    {
+      "src": "icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "icons/icon-1024.png",
+      "sizes": "1024x1024",
+      "type": "image/png",
+      "purpose": "any"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Play today's mix",
+      "short_name": "Today's mix",
+      "description": "Jump straight into today's eight-round knowledge mix.",
+      "url": "/?start=daily"
+    },
+    {
+      "name": "Free practice",
+      "short_name": "Practice",
+      "description": "Play a random eight-round practice mix.",
+      "url": "/?start=practice"
+    }
+  ]
+}

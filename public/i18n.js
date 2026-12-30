@@ -119,6 +119,11 @@
       mode_daily: 'Daily', mode_practice: 'Practice', mode_blitz: 'Blitz', mode_archive: 'Archive', mode_challenge: 'Challenge',
       exportData: 'Export experiment data (JSON)', exportTitle: 'Experiment data (JSON)', exported: 'JSON copied to clipboard',
       yes: 'Yes', no: 'No', dash: '—',
+      pwaInstall: 'Install app', pwaInstallAria: 'Install Saber as an app',
+      pwaInstallIos: 'Tap Share, then “Add to Home Screen” to install Saber.',
+      pwaDismiss: 'Dismiss install prompt', pwaClose: 'Close',
+      pwaUpdate: 'A new version of Saber is ready.', pwaUpdateNow: 'Update', pwaUpdateLater: 'Later',
+      pwaOffline: 'Offline — playing from saved cache',
 
     },
 
@@ -238,6 +243,11 @@
       mode_daily: 'Diaria', mode_practice: 'Práctica', mode_blitz: 'Blitz', mode_archive: 'Archivo', mode_challenge: 'Reto',
       exportData: 'Exportar datos del experimento (JSON)', exportTitle: 'Datos del experimento (JSON)', exported: 'JSON copiado al portapapeles',
       yes: 'Sí', no: 'No', dash: '—',
+      pwaInstall: 'Instalar app', pwaInstallAria: 'Instalar Saber como aplicación',
+      pwaInstallIos: 'Toca Compartir y luego “Añadir a pantalla de inicio” para instalar Saber.',
+      pwaDismiss: 'Descartar sugerencia de instalación', pwaClose: 'Cerrar',
+      pwaUpdate: 'Hay una nueva versión de Saber lista.', pwaUpdateNow: 'Actualizar', pwaUpdateLater: 'Más tarde',
+      pwaOffline: 'Sin conexión: juegas desde la caché',
 
     }
   };

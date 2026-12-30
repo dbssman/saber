@@ -22,6 +22,7 @@ npm start                 # node src/server.js → http://localhost:4173 — sta
 
 - `src/server.js` is a zero-dependency Node static server (built-ins only) serving `public/` only. `src/config.js` reads runtime settings (`PORT`, `HOST`, `NODE_ENV`, `SITE_URL`, `SUPABASE_URL`, `SUPABASE_ANON_KEY`; see `.env.example`). Any static host can serve `public/` too.
 - **SEO:** `GET /`, `/index.html`, `/robots.txt` and `/sitemap.xml` are generated at runtime from `SITE_URL` (`src/seo.js`), including `?lang=es` Spanish metadata and JSON-LD for crawlers. The share image `public/og-image.png` is built from `assets/og-image.svg` (`npm run og:build`); static crawler fallbacks are regenerated with `npm run seo:build`. See [docs/SEO.md](docs/SEO.md).
+- **PWA:** installable app (manifest, generated 192/512/maskable/1024 icons, shortcut actions `?start=daily|practice`), offline service worker (`public/sw.js`: network-first navigation with cached app-shell fallback, stale-while-revalidate static assets, `/api/health` offline JSON) and install/update/offline UI (`public/pwa.js`, EN/ES). `npm run icons:build` regenerates the icon PNGs from `assets/icon*.svg`. See [docs/PWA.md](docs/PWA.md).
 - Groups & live sessions are not part of `main` — run the `groups` branch worktree for `/api/groups` and `groups.js` (`cd ~/source/saber-groups && PORT=4180 node server.js`; see [docs/WORKTREES.md](docs/WORKTREES.md)). The groups worktree still uses the old root-level layout until its restructure is ported separately.
 
 Dev helpers: `?date=2026-12-31` (another day's mix), `?lang=es|en` (also the Spanish alternate URL with server-rendered head metadata), `?reset=1` (wipe local state), `?ads=1|banner|native` (layout-only ad-slot mock on the result screen; the default app has no ads and makes no external requests).
@@ -34,11 +35,12 @@ node tests/logic.test.js      # pure logic + content integrity + matcher v2 + i1
 node tests/units.test.js      # number formats, unit conversions, estimate answer validation
 node tests/server.test.js     # static server + /api/health (solo main)
 node tests/seo.test.js        # SEO meta/JSON-LD, SITE_URL injection, robots/sitemap, og-image
+node tests/pwa.test.js        # manifest/icons, SW precache + offline strategies, PWA headers/UI wiring
 node tests/questions.test.js  # question bank validator/compiler/generator/rework tests
-npm test                      # syntax check + logic + units + server + SEO + question pipeline suites
+npm test                      # syntax check + logic + units + server + SEO + PWA + question pipeline suites
 ```
 
-Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:units`, `npm run test:server`, `npm run test:seo`, `npm run test:questions`, `npm run seo:build` (static `robots.txt`/`sitemap.xml` from `SITE_URL`), `npm run og:build` (share image via `rsvg-convert`), `npm run dev` (same as `start`). `server.test.js` and `seo.test.js` need Node 18+ (global `fetch`). CI runs `npm test` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
+Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:units`, `npm run test:server`, `npm run test:seo`, `npm run test:pwa`, `npm run test:questions`, `npm run seo:build` (static `robots.txt`/`sitemap.xml` from `SITE_URL`), `npm run og:build` (share image via `rsvg-convert`), `npm run icons:build` (PWA icon PNGs via `rsvg-convert`), `npm run dev` (same as `start`). `server.test.js`, `seo.test.js` and `pwa.test.js` need Node 18+ (global `fetch`). CI runs `npm test` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
 
 ### Question pipeline
 
@@ -89,39 +91,45 @@ See [docs/WEB_VS_NATIVE.md](docs/WEB_VS_NATIVE.md). Recommendation: **stay web-f
 - **Mix Lab** — Classic 4·2·2 vs Naming 2·2·4; streak counts once per day either way; stats per mix.
 - **Challenge a friend** — `?ch=28&chdate=…&chmix=…&chitems=…&chn=…` links; same exact mix for daily, archive, practice and Blitz (prompt ids encoded in the link, old links still fall back to the daily mix), win/lose/tie banner; copy falls back to a visible-link modal if the clipboard is blocked.
 - **Streaks / repair / stats** — streak, best, days; streak repair via simulated rewarded ad; fun votes; local experiment stats + JSON export; simulated fair-monetisation shop and rewarded-ad hint flow.
+- **PWA** — installable web app: `manifest.webmanifest` (standalone, cream theme, 192/512/maskable/1024 icons, "Play today's mix"/"Free practice" shortcuts), generated icon set from `assets/icon*.svg`, offline service worker (versioned app-shell precache, network-first navigation with cached `index.html` fallback incl. `?lang=es`, stale-while-revalidate static assets, `/api/health` offline JSON `{ok:false, offline:true}`, network-only other APIs), in-app update bar (Update/Later → `SKIP_WAITING` + single reload), install pill/`beforeinstallprompt` + iOS Share hint, offline pill, EN/ES copy. See [docs/PWA.md](docs/PWA.md).
 - **Content** — 90 published bilingual prompts: 50 trivia · 24 estimate · 16 name-one (with curated answer lists, aliases/synonyms and sources), compiled from the JSON source bank in `content/bank/` via the question pipeline.
 
 ## Architecture (files)
 
 ```
 public/                  static assets — the only directory the server exposes
-  index.html             shell (SEO meta/OG/Twitter/JSON-LD, one #app root, cache-busted script tags)
+  index.html             shell (SEO meta/OG/Twitter/JSON-LD, manifest link, one #app root, cache-busted script tags)
+  manifest.webmanifest   PWA manifest (name, icons, theme, shortcuts)
+  sw.js                  service worker: precache app shell, offline navigation fallback, SWR assets, /api/health fallback
+  pwa.js                 PWA client: SW registration, update bar, install pill/iOS hint, offline pill (#pwa-ui outside #app)
+  icons/                 generated PWA icons: icon-192.png · icon-512.png · icon-maskable-512.png · icon-1024.png
   favicon.svg · favicon-32.png · apple-touch-icon.png   icons
   og-image.png           1200×630 share preview (generated from assets/og-image.svg)
   robots.txt · sitemap.xml   static fallback crawler files (generated by scripts/build-seo.js)
-  styles.css             design system v4 (Fraunces @font-face, tokens, components, motion, responsive, ad-slot mock)
+  styles.css             design system v4 (Fraunces @font-face, tokens, components, motion, responsive, ad-slot mock, PWA UI)
   i18n.js                EN/ES UI copy (window.SABER_I18N) — loaded before app.js
   questions.js           GENERATED runtime content bank (EN/ES) — SABER_DATA (from content/bank)
   questions.json         GENERATED published runtime data as JSON (same content as questions.js)
   logic.js               PURE logic: seeded mixes, number parsing, unit registry/conversions, Fermi scoring, matcher v2, share text, Dive Log simulation
-  app.js                 solo game: state + morphing renderer + events (localStorage)
+  app.js                 solo game: state + morphing renderer + events (localStorage), ?start=daily|practice shortcuts
   fonts/                 self-hosted Fraunces woff2 (latin + latin-ext, regular + italic)
 src/
-  server.js              zero-dependency Node static server (serves public/ only, + /api/health, SEO head injection, robots/sitemap)
+  server.js              zero-dependency Node static server (serves public/ only, + /api/health, SEO head injection, robots/sitemap, PWA MIME/cache headers)
   config.js              loadConfig(env) — PORT, HOST, NODE_ENV, SITE_URL, SUPABASE_URL, SUPABASE_ANON_KEY
 content/                 question pipeline sources (see content/README.md)
   bank/                  mc.json · magnitude.json · rarity.json — source of truth (90 published items + metadata)
   seeds/                 bilingual fact seeds for the draft generator
   drafts/                generated unpublished drafts + REVIEW.md checklist
   rework-log.json        append-only rework/retire log
-assets/                  SEO source artwork (og-image.svg, apple-touch-icon.svg)
+assets/                  source artwork (og-image.svg, apple-touch-icon.svg, icon.svg, icon-maskable.svg)
 scripts/
   check-syntax.js        zero-dependency node --check over src/, public/, scripts/, tests/
   questions/             lib.js · validate.js · build.js · generate.js · promote.js · rework.js
   build-seo.js           generates static public/robots.txt + public/sitemap.xml from SITE_URL
   build-og.js            renders assets/og-image.svg → public/og-image.png via rsvg-convert
-tests/                   logic.test.js · units.test.js · server.test.js · seo.test.js · questions.test.js
-docs/                    QUESTIONS_PIPELINE.md · ANSWER_UNITS.md · SEO.md · PLAN.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
+  build-icons.js         renders assets/icon*.svg → public/icons/*.png via rsvg-convert + validates PNG IHDR
+tests/                   logic.test.js · units.test.js · server.test.js · seo.test.js · pwa.test.js · questions.test.js
+docs/                    QUESTIONS_PIPELINE.md · ANSWER_UNITS.md · SEO.md · PWA.md · PLAN.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
 .github/workflows/ci.yml CI — npm test on Node 22 for push/PR to main (no install step)
 .env.example             documented runtime env vars (no secrets)
 ```
@@ -131,7 +139,7 @@ URLs are unchanged: `public/index.html` is served at `/`, and `public/<file>` at
 Groups client/server/API/tests are on the `groups` branch (`~/source/saber-groups`).
 
 ## Known PoC limits (on purpose)
-- Local-only state (localStorage). No service worker/offline cache yet — the app is self-contained (no external requests) but needs a static server to load; adding `manifest.webmanifest` + a tiny cache-first service worker is the cheap PWA next step.
+- Local-only state (localStorage). ~~No service worker/offline cache yet~~ **Resolved (Goal 4 PWA):** the app shell, fonts, icons and all prompts are precached by `public/sw.js` after one online visit, so Saber installs as a standalone PWA and plays offline; only `/api/health` and future `/api/*` endpoints stay network-only (see [docs/PWA.md](docs/PWA.md)).
 - Curated name-one lists: missing valid answers still score 0 → the suggestion button + tappable “Did you mean” + “Suggest this answer” mitigate it; production needs a validation/rarity pipeline. Partial tokens like `castilla` that match two communities resolve to the first list entry — deterministic, but ambiguous.
 - Facts and funny copy are curated for the PoC; verify sources before production.
 - Two languages, 90 prompts; daily mixes draw from the whole bank (full coverage within ~4 months of daily draws, ~2 weeks for estimates/name-one).
