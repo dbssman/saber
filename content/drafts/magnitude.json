@@ -1,0 +1,68 @@
+{
+  "version": 1,
+  "kind": "magnitude",
+  "generatedBy": "scripts/questions/generate.js",
+  "seed": 2026,
+  "items": [
+    {
+      "id": "mag-draft-71e58896",
+      "category": "biology",
+      "status": "draft",
+      "source": "https://en.wikipedia.org/wiki/Human_skeleton",
+      "difficulty": 1,
+      "answer": 206,
+      "unit": {
+        "en": "bones",
+        "es": "huesos"
+      },
+      "question": {
+        "en": "How many bones are in an adult human body?",
+        "es": "¿Cuántos huesos tiene el cuerpo humano adulto?"
+      },
+      "hint": {
+        "en": "Somewhere between 100 and 300.",
+        "es": "Entre 100 y 300."
+      },
+      "explain": {
+        "en": "Adults have 206 bones; babies are born with around 270, many of which fuse.",
+        "es": "Los adultos tenemos 206 huesos; al nacer son unos 270 y muchos se fusionan."
+      },
+      "generatedFrom": {
+        "seed": 2026,
+        "file": "demo-magnitude.json",
+        "index": 0,
+        "seedHash": "71e58896"
+      }
+    },
+    {
+      "id": "mag-draft-35a7c95f",
+      "category": "geography",
+      "status": "draft",
+      "source": "https://en.wikipedia.org/wiki/Time_in_Russia",
+      "difficulty": 2,
+      "answer": 11,
+      "unit": {
+        "en": "time zones",
+        "es": "husos horarios"
+      },
+      "question": {
+        "en": "How many time zones does Russia span?",
+        "es": "¿Cuántos husos horarios abarca Rusia?"
+      },
+      "hint": {
+        "en": "Somewhere between 1 and 20.",
+        "es": "Entre 1 y 20."
+      },
+      "explain": {
+        "en": "Russia stretches across 11 time zones, from Kaliningrad to Kamchatka.",
+        "es": "Rusia abarca 11 husos horarios, desde Kaliningrado hasta Kamchatka."
+      },
+      "generatedFrom": {
+        "seed": 2026,
+        "file": "demo-magnitude.json",
+        "index": 1,
+        "seedHash": "35a7c95f"
+      }
+    }
+  ]
+}

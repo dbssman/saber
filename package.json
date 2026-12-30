@@ -11,6 +11,8 @@
     "test:server": "node tests/server.test.js",
     "questions:build": "node scripts/questions/build.js",
     "questions:validate": "node scripts/questions/validate.js",
+    "questions:generate": "node scripts/questions/generate.js --seed 2026 --out content/drafts",
+    "questions:promote": "node scripts/questions/promote.js",
     "check": "node scripts/check-syntax.js"
   },
   "engines": {
