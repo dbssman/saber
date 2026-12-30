@@ -1,6 +1,6 @@
 # Saber — production readiness plan
 
-Status: active · Updated: 2026-12-30 · Orchestrator: OpenCode (main) + one subagent per feature PR.
+Status: delivered 2026-12-30 · Orchestrator: OpenCode (main) + one subagent per feature PR · Final report: [REPORT.md](REPORT.md).
 
 Saber already ships a playable solo PoC (daily mix, practice, Blitz, archive,
 Dive Log, Mix Lab, challenges, stats) in EN/ES, zero runtime dependencies.
@@ -25,14 +25,14 @@ lines working.
 | # | Workstream | Branch / PR | Outcome | Status |
 |---|---|---|---|---|
 | 0 | Structured project layout | `chore/structured-layout` (#1) | `public/`, `src/`, `content/`, `scripts/`, `docs/`, config, CI | merged |
-| 1 | Question generation pipeline | `feat/question-pipeline` | source bank in `content/`, validator, draft generator, rework/resize tooling, compiler to `public/questions.js`, expanded EN/ES bank, pipeline docs | planned |
-| 2 | Answer input improvements | `feat/answer-units` | unit selector for convertible estimates, unit conversion, robust numeric parsing (EN/ES groups, suffixes, fractions, scientific), tests | planned |
-| 3 | SEO | `feat/seo` | meta/OG/Twitter/canonical/hreflang, JSON-LD, sitemap, robots, share image, runtime SITE_URL support, tests | planned |
-| 4 | PWA | `feat/pwa` | manifest, full icon set, installable app, service worker app-shell + offline fallback, update flow, tests | planned |
-| 5 | Supabase project | `feat/supabase-auth` | schema migrations + RLS for profiles/suggestions, provisioning script, server config endpoint, docs; project creation blocked by free-plan quota | blocked (quota) |
-| 6 | Google login (Supabase Auth) | `feat/supabase-auth` | PKCE OAuth flow with Google via Supabase Auth, session persistence, account UI, graceful unconfigured mode, mock-tested | planned (live Google creds blocked) |
-| 7 | Production hardening + Railway deploy | `feat/production` | security headers/CSP, compression, graceful shutdown, Dockerfile/railway.json, docs, Railway project + domain + env vars, live verification | planned |
-| 8 | Groups branch sync | `chore/groups-sync` | port shared commits/layout to `groups`, keep `/api/groups` + tests green | planned |
+| 1 | Question generation pipeline | `feat/question-pipeline` (#4) + content PRs #5–#8 | source bank in `content/`, validator, draft generator, rework/resize tooling, compiler to `public/questions.js`, 90-prompt EN/ES bank, pipeline docs | merged |
+| 2 | Answer input improvements | `feat/answer-units` (#10) | unit selector for convertible estimates, unit conversion, robust numeric parsing (EN/ES groups, suffixes, fractions, scientific), tests | merged |
+| 3 | SEO | `feat/seo` (#3) | meta/OG/Twitter/canonical/hreflang, JSON-LD, sitemap, robots, share image, runtime SITE_URL support, tests | merged |
+| 4 | PWA | `feat/pwa` (#9) | manifest, full icon set, installable app, service worker app-shell + offline fallback, update flow, tests | merged |
+| 5 | Supabase project | `feat/supabase-auth` (#11) | schema migrations + RLS for profiles/suggestions, provisioning script, server config endpoint, docs; project creation blocked by free-plan quota | code merged · blocked (quota) |
+| 6 | Google login (Supabase Auth) | `feat/supabase-auth` (#11) | PKCE OAuth flow with Google via Supabase Auth, session persistence, account UI, graceful unconfigured mode, mock-tested | code merged · live blocked (project + Google creds) |
+| 7 | Production hardening + Railway deploy | `feat/production` (#12) | security headers/CSP, compression, graceful shutdown, Dockerfile/railway.json, docs, Railway project + domain + env vars, live verification | merged · live at https://web-production-66af03c7.up.railway.app |
+| 8 | Groups branch sync | `groups` (`d0b6a2c`) | port shared commits/layout to `groups`, keep `/api/groups` + tests green | done (branch synced, tests green) |
 
 ## Goal 1 — question generation pipeline
 
@@ -177,8 +177,8 @@ full draft → review → publish loop.
 1. **Supabase project**: free-plan active-project limit reached (2/2) for user
    `dbssman`. Need to pause/delete one of the two active free projects
    (`app` in `horsite`, `production` in `gatelit`) or upgrade the org; then run
-   `scripts/supabase/provision.sh` (one command) or create `saber` manually in
-   an org and run `supabase db push`.
+   `npm run supabase:provision` (see `docs/SUPABASE.md`) or create `saber`
+   manually in an org and run `supabase db push`.
 2. **Google login live**: after the project exists, add Google OAuth client
    (Google Cloud Console) and set `client_id` + `client_secret` on the Supabase
    project's Auth provider, with redirect URLs for the Railway domain. App code

@@ -1,11 +1,25 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Saber">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ff8a55"/>
+    <radialGradient id="radial-gradient-1" cx="360" cy="110" r="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff8a55" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#ff8a55" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="linear-gradient-1" x1="69.112" y1="394.897" x2="448.888" y2="128.975" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff9a66"/>
       <stop offset="1" stop-color="#d4431f"/>
     </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="366" y1="146" x2="450" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb36b"/>
+      <stop offset="1" stop-color="#e8501f"/>
+    </linearGradient>
   </defs>
-  <rect width="64" height="64" rx="15" fill="#1b1510"/>
-  <circle cx="47" cy="17" r="6" fill="url(#g)"/>
-  <text x="31" y="46" font-size="37" text-anchor="middle" fill="#fbf4e6" font-family="Georgia, 'Times New Roman', serif" font-weight="700">S</text>
+  <title>Saber</title>
+  <g id="Layer_1" data-name="Layer 1">
+    <path id="Tile" d="M112 0 L400 0 C461.856 0 512 50.144 512 112 L512 400 C512 461.856 461.856 512 400 512 L112 512 C50.144 512 0 461.856 0 400 L0 112 C0 50.144 50.144 0 112 0 Z" fill="#1b1510"/>
+    <circle id="Warm_glow" data-name="Warm glow" cx="360" cy="110" r="86" fill="url(#radial-gradient-1)"/>
+    <path id="Saber_slash" data-name="Saber slash" d="M88 408 C196 452 340 402 430 102 C388 300 284 372 132 342 Z" fill="url(#linear-gradient-1)"/>
+    <path id="Saber_S" data-name="Saber S" d="M342 152 C316 120 278 108 236 108 C182 108 148 140 148 186 C148 236 190 250 246 262 C304 274 348 294 348 346 C348 396 304 424 244 424 C194 424 154 406 128 374" fill="none" stroke="#fbf4e6" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon id="Spark" points="408,62 416.485,95.515 450,104 416.485,112.485 408,146 399.515,112.485 366,104 399.515,95.515" fill="url(#linear-gradient-2)"/>
+  </g>
 </svg>

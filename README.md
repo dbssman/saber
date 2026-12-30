@@ -1,5 +1,6 @@
 # Saber — PoC (daily knowledge mix + live groups)
 
+
 A small, testable **web PoC** of the trivia concept picked from the 13-genre scan (`game-miner/studies/word-trivia/CONCEPTS.md`, concept #1) — mixing three formats in one 3-minute daily ritual, now with **live group sessions** on this branch:
 
 | Format | Count/day | Reference feel | Scoring |
@@ -8,7 +9,9 @@ A small, testable **web PoC** of the trivia concept picked from the 13-genre sca
 | **Estimate** (Fermi / magnitude) | 2 | Magnitudle-style daily estimation games | 0–5 by how close (within 1.15× = 5, 1.5× = 4, 2.5× = 3, 5× = 2, 10× = 1) |
 | **Name one** (rarity) | 2 | Krillion / Pointless-style open prompts | 2–5 pts by answer rarity tier (common → deep cut) |
 
-Max 40 points per day. Bilingual **EN / ES**, mobile-first, self-contained (self-hosted fonts, no external requests), **no build step, zero npm dependencies**.
+Max 40 points per day. Bilingual **EN / ES**, mobile-first, self-contained (self-hosted fonts, no external requests), **zero npm dependencies**, installable **PWA** with offline play.
+
+**Live:** https://web-production-66af03c7.up.railway.app · **Final production report:** [docs/REPORT.md](docs/REPORT.md) · **Plan:** [docs/PLAN.md](docs/PLAN.md)
 
 > **Branches / worktrees:** this checkout is the **`groups` branch** (`~/source/saber-groups`): `main`'s solo app **plus** live Groups & sessions, in the same `public/` + `src/` layout. The `main` branch (`~/source/saber`) is the solo app and deliberately has no groups code. See [docs/WORKTREES.md](docs/WORKTREES.md) for how to run/preview each branch and the rules for porting shared fixes.
 
@@ -22,10 +25,12 @@ PORT=4180 npm start       # node src/server.js → http://127.0.0.1:4180 — sta
 
 - `src/server.js` is a zero-dependency Node static + API server (built-ins only) serving `public/` only. It mounts the live-groups API from `src/groups.js` and keeps all production hardening: `src/config.js` runtime settings (`NODE_ENV`, `HOST`, `PORT`, `SITE_URL`, `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `LOG_LEVEL`; see `.env.example`), security headers + CSP (auto-includes the configured Supabase origin), gzip, cache policy, structured JSON request logs (pathname only — never query tokens/bodies), request timeouts and graceful shutdown. Any static host can serve `public/` too, but live groups need the Node server for `/api/groups`.
 - **Deploy (Docker + Railway):** `Dockerfile` (`node:22-alpine`, non-root, `EXPOSE 8080`, healthcheck), `.dockerignore`, `railway.json` (Dockerfile builder, `/api/health` healthcheck, `ON_FAILURE` restart policy) and `scripts/smoke.js` (`npm run smoke -- <baseUrl>`). See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for Railway setup, env matrix, custom domain/static hosts, rollback and scaling, and [docs/OPERATIONS.md](docs/OPERATIONS.md) for the runbook. Live deployment is performed by the orchestrator after merge.
+
 - **SEO:** `GET /`, `/index.html`, `/robots.txt` and `/sitemap.xml` are generated at runtime from `SITE_URL` (`src/seo.js`), including `?lang=es` Spanish metadata and JSON-LD for crawlers. The share image `public/og-image.png` is built from `assets/og-image.svg` (`npm run og:build`); static crawler fallbacks are regenerated with `npm run seo:build`. See [docs/SEO.md](docs/SEO.md).
-- **PWA:** installable app (manifest, generated 192/512/maskable/1024 icons, shortcut actions `?start=daily|practice`), offline service worker (`public/sw.js`: network-first navigation with cached app-shell fallback, stale-while-revalidate static assets, `/api/health` offline JSON) and install/update/offline UI (`public/pwa.js`, EN/ES). `npm run icons:build` regenerates the icon PNGs from `assets/icon*.svg`. See [docs/PWA.md](docs/PWA.md).
+- **Brand & PWA:** the Saber logo mark (custom vector `S`, persimmon slash and spark) is designed in VectorCraft (`assets/logo/saber-logo.vectorcraft`) and exported as SVG + full favicon/PWA icon set (`favicon.ico` 16/32/48, `favicon.svg`, 16/32 PNG, `apple-touch-icon.png` 180, `icons/icon-192/512/1024`, maskable 192/512). The app is installable (manifest, shortcut actions `?start=daily|practice`), works offline (`public/sw.js`: network-first navigation with cached app-shell fallback, stale-while-revalidate static assets, `/api/health` offline JSON) with install/update/offline UI (`public/pwa.js`, EN/ES). `npm run icons:build` regenerates the icon set from `assets/icon*.svg`. See [docs/PWA.md](docs/PWA.md).
 - **Accounts & suggestions (optional, Supabase):** when `SUPABASE_URL` + `SUPABASE_ANON_KEY` are set, the topbar shows an account pill with Google login via Supabase Auth (PKCE, no SDK), a session stored in localStorage, and the account modal explains that local progress stays on device. `GET /api/config` exposes only the public anon key; `POST /api/suggestions` validates/rate-limits and relays suggestions to Supabase REST (202 local-only when unconfigured); suggestions are also kept in localStorage. `npm run supabase:provision` creates/reuses the `saber` project and writes `~/.config/saber/supabase.env` (mode 600). Without credentials the app stays local-only: no account pill, no external requests, zero console errors. Schema/RLS, provisioning, Google OAuth setup and current quota blocker are documented in [docs/SUPABASE.md](docs/SUPABASE.md).
 - **Live groups (this branch):** `POST /api/groups` + `GET /api/groups/:code` + join/start/answer/reveal/next in `src/groups.js`; `public/groups.js` is loaded after `app.js` and served from `public/`. Groups are in-memory on the server (12 h inactivity TTL, max 40 players/room, 64 KB body cap); `main` deliberately omits this feature. The groups worktree is now on the same `public/` + `src/` layout as `main`; run it on a separate port (e.g. `PORT=4180 node src/server.js`). See [docs/WORKTREES.md](docs/WORKTREES.md).
+
 
 Dev helpers: `?date=2026-12-31` (another day's mix), `?lang=es|en` (also the Spanish alternate URL with server-rendered head metadata), `?reset=1` (wipe local state), `?group=CODE` (join a room; the app also adds it to the URL when you create/open one), `?ads=1|banner|native` (layout-only ad-slot mock on the result screen; the default app has no ads and makes no external requests).
 
@@ -46,7 +51,8 @@ node tests/production.test.js # security headers/CSP, gzip/HEAD, caching, logs, 
 npm test                      # syntax check + logic + units + server + groups + SEO + PWA + questions + auth + supabase + production suites
 ```
 
-Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:units`, `npm run test:server`, `npm run test:groups`, `npm run test:seo`, `npm run test:pwa`, `npm run test:questions`, `npm run test:auth`, `npm run test:supabase`, `npm run test:production`, `npm run smoke -- <baseUrl>` (live deployment smoke checks), `npm run supabase:provision` (`-- --dry-run` to preview Management API calls; see [docs/SUPABASE.md](docs/SUPABASE.md)), `npm run seo:build` (static `robots.txt`/`sitemap.xml` from `SITE_URL`), `npm run og:build` (share image via `rsvg-convert`), `npm run icons:build` (PWA icon PNGs via `rsvg-convert`), `npm run dev` (same as `start`). `server.test.js`, `groups.test.js`, `seo.test.js`, `pwa.test.js`, `auth.test.js`, `supabase.test.js` and `production.test.js` need Node 18+ (global `fetch`, and `crypto.subtle` for the auth tests — pure-JS SHA-256 fallback is also tested). CI runs `npm test` plus `npm run questions:validate -- --strict` and `npm run questions:rework -- --check --strict` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
+Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:units`, `npm run test:server`, `npm run test:groups`, `npm run test:seo`, `npm run test:pwa`, `npm run test:questions`, `npm run test:auth`, `npm run test:supabase`, `npm run test:production`, `npm run smoke -- <baseUrl>` (live deployment smoke checks), `npm run supabase:provision` (`-- --dry-run` to preview Management API calls; see [docs/SUPABASE.md](docs/SUPABASE.md)), `npm run seo:build` (static `robots.txt`/`sitemap.xml` from `SITE_URL`), `npm run og:build` (share image via `rsvg-convert`), `npm run icons:build` (full favicon + PWA icon set + `favicon.ico` via `rsvg-convert`), `npm run dev` (same as `start`). `server.test.js`, `groups.test.js`, `seo.test.js`, `pwa.test.js`, `auth.test.js`, `supabase.test.js` and `production.test.js` need Node 18+ (global `fetch`, and `crypto.subtle` for the auth tests — pure-JS SHA-256 fallback is also tested). CI runs `npm test` plus `npm run questions:validate -- --strict` and `npm run questions:rework -- --check --strict` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
+
 
 ### Question pipeline
 
@@ -117,8 +123,9 @@ See [docs/WEB_VS_NATIVE.md](docs/WEB_VS_NATIVE.md). Recommendation: **stay web-f
 - **Challenge a friend** — `?ch=28&chdate=…&chmix=…&chitems=…&chn=…` links; same exact mix for daily, archive, practice and Blitz (prompt ids encoded in the link, old links still fall back to the daily mix), win/lose/tie banner; copy falls back to a visible-link modal if the clipboard is blocked.
 - **Streaks / repair / stats** — streak, best, days; streak repair via simulated rewarded ad; fun votes; local experiment stats + JSON export; simulated fair-monetisation shop and rewarded-ad hint flow.
 - **Accounts & suggestions (optional)** — Google login through Supabase Auth with PKCE (`public/auth.js`, zero dependencies; works only when `SUPABASE_URL` + `SUPABASE_ANON_KEY` are configured): account pill + modal in EN/ES, session persistence/auto-refresh/sign-out, "progress stays on device" note, callback error handling. Suggestions keep the local copy and fire a best-effort `POST /api/suggestions` (validated, 8 KB limit, 30/10 min per-IP rate limit, verified bearer token → `user_id`, 202 local-only fallback). SQL migration for `profiles` + `question_suggestions` with RLS and new-user trigger, provisioning script, and full setup docs in [docs/SUPABASE.md](docs/SUPABASE.md). The live project is currently blocked by Supabase's 2/2 free-plan limit; until then the app runs unconfigured with no account pill.
-- **PWA** — installable web app: `manifest.webmanifest` (standalone, cream theme, 192/512/maskable/1024 icons, "Play today's mix"/"Free practice" shortcuts), generated icon set from `assets/icon*.svg`, offline service worker (`public/sw.js` v3 precaches the app shell incl. `groups.js`, network-first navigation with cached `index.html` fallback incl. `?lang=es`, stale-while-revalidate static assets, `/api/health` offline JSON `{ok:false, offline:true}`, network-only other APIs incl. `/api/groups`), in-app update bar (Update/Later → `SKIP_WAITING` + single reload), install pill/`beforeinstallprompt` + iOS Share hint, offline pill, EN/ES copy. See [docs/PWA.md](docs/PWA.md).
+- **PWA** — installable web app: `manifest.webmanifest` (standalone, cream theme, 192/512/maskable 192+512/1024 icons, "Play today's mix"/"Free practice" shortcuts), VectorCraft logo (`assets/logo/saber-logo.vectorcraft`) + full favicon/icon set from `assets/icon*.svg` (`favicon.ico` 16/32/48, SVG + 16/32 PNG favicons, opaque apple-touch-icon 180), offline service worker (`public/sw.js` v4 precaches the app shell incl. `groups.js`, network-first navigation with cached `index.html` fallback incl. `?lang=es`, stale-while-revalidate static assets, `/api/health` offline JSON `{ok:false, offline:true}`, network-only other APIs incl. `/api/groups`), in-app update bar (Update/Later → `SKIP_WAITING` + single reload), install pill/`beforeinstallprompt` + iOS Share hint, offline pill, EN/ES copy. See [docs/PWA.md](docs/PWA.md).
 - **Live groups (this branch)** — create/join a room by 6-character code or `?group=CODE` link, host-paced synchronized 8-prompt sessions (Classic 4·2·2 or Naming 2·2·4 from the full 90-prompt bank), answer lock-in with unit selector on convertible estimates, reveal with every player's answer + points (matcher v2, target `matched` name, entered unit/value), final leaderboard with points matrix, Play again (same mix) / New mix, share result, recent groups per device, reconnect banner + friendly server-unreachable state. API/server logic in `src/groups.js`; client in `public/groups.js`; EN/ES strings + styles included.
+
 - **Content** — 90 published bilingual prompts: 50 trivia · 24 estimate · 16 name-one (with curated answer lists, aliases/synonyms and sources), compiled from the JSON source bank in `content/bank/` via the question pipeline.
 
 ## Architecture (files)
@@ -129,8 +136,8 @@ public/                  static assets — the only directory the server exposes
   manifest.webmanifest   PWA manifest (name, icons, theme, shortcuts)
   sw.js                  service worker: precache app shell, offline navigation fallback, SWR assets, /api/health fallback
   pwa.js                 PWA client: SW registration, update bar, install pill/iOS hint, offline pill (#pwa-ui outside #app)
-  icons/                 generated PWA icons: icon-192.png · icon-512.png · icon-maskable-512.png · icon-1024.png
-  favicon.svg · favicon-32.png · apple-touch-icon.png   icons
+  icons/                 PWA icons: icon-192.png · icon-512.png · icon-1024.png · icon-maskable-192.png · icon-maskable-512.png
+  favicon.ico · favicon.svg · favicon-16.png · favicon-32.png · favicon-48.png · apple-touch-icon.png   favicons
   og-image.png           1200×630 share preview (generated from assets/og-image.svg)
   robots.txt · sitemap.xml   static fallback crawler files (generated by scripts/build-seo.js)
   styles.css             design system v4 (Fraunces @font-face, tokens, components, motion, responsive, ad-slot mock, PWA UI)
@@ -154,7 +161,7 @@ content/                 question pipeline sources (see content/README.md)
   seeds/                 bilingual fact seeds for the draft generator
   drafts/                generated unpublished drafts + REVIEW.md checklist
   rework-log.json        append-only rework/retire log
-assets/                  source artwork (og-image.svg, apple-touch-icon.svg, icon.svg, icon-maskable.svg)
+assets/                  source artwork: logo/saber-logo.vectorcraft (VectorCraft master), icon.svg, icon-maskable.svg, og-image.svg
 scripts/
   check-syntax.js        zero-dependency node --check over src/, public/, scripts/, tests/
   smoke.js               live smoke checks for a deployed URL (`npm run smoke -- <baseUrl>`)
@@ -164,7 +171,8 @@ scripts/
   build-og.js            renders assets/og-image.svg → public/og-image.png via rsvg-convert
   build-icons.js         renders assets/icon*.svg → public/icons/*.png via rsvg-convert + validates PNG IHDR
 tests/                   logic.test.js · units.test.js · server.test.js · groups.test.js · seo.test.js · pwa.test.js · questions.test.js · auth.test.js · supabase.test.js · production.test.js
-docs/                    QUESTIONS_PIPELINE.md · ANSWER_UNITS.md · SEO.md · PWA.md · SUPABASE.md · DEPLOYMENT.md · OPERATIONS.md · PLAN.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
+docs/                    REPORT.md · PLAN.md · QUESTIONS_PIPELINE.md · ANSWER_UNITS.md · SEO.md · PWA.md · SUPABASE.md · DEPLOYMENT.md · OPERATIONS.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
+
 Dockerfile               node:22-alpine production image (non-root, EXPOSE 8080, HEALTHCHECK /api/health, no install step)
 .dockerignore            excludes .git/node_modules/shots/.env*/content/docs/tests/assets/supabase/scripts from image context
 railway.json             Railway config-as-code — DOCKERFILE builder, /api/health healthcheck, ON_FAILURE restart (3 retries)
@@ -175,6 +183,7 @@ railway.json             Railway config-as-code — DOCKERFILE builder, /api/hea
 URLs are unchanged: `public/index.html` is served at `/`, and `public/<file>` at `/<file>` (for example `/app.js`, `/logic.js`, `/fonts/...`). Root files such as `package.json`, `README.md` and `src/` are not served (404).
 
 Groups live in `public/groups.js` + `src/groups.js` on this branch (`~/source/saber-groups`); `main` stays solo until this branch is merged/deployed.
+
 
 ## Known PoC limits (on purpose)
 - Local-only state (localStorage). ~~No service worker/offline cache yet~~ **Resolved (Goal 4 PWA):** the app shell, fonts, icons and all prompts (plus `groups.js`) are precached by `public/sw.js` after one online visit, so Saber installs as a standalone PWA and plays offline; only `/api/health`, `/api/groups` and other `/api/*` endpoints stay network-only (see [docs/PWA.md](docs/PWA.md)). Optional Supabase accounts (Goal 6) add Google sign-in and server-side suggestions, but game progress stays device-local; the live Supabase project + Google OAuth credentials are still pending the quota/credential unblock documented in [docs/SUPABASE.md](docs/SUPABASE.md).
@@ -187,3 +196,4 @@ Groups live in `public/groups.js` + `src/groups.js` on this branch (`~/source/sa
 ## Product direction
 
 See [docs/ROADMAP.md](docs/ROADMAP.md) for the evidence-based backlog. v4 shipped matcher v2, the copy passes and design v4; this `groups` branch carries the live groups work synced to the new `public/` + `src/` layout alongside all main features (90-prompt bank, units, SEO, PWA, auth, production hardening). Next up: persistence/accounts and real (non-simulated) crowd data, more content per language, and PWA polish.
+

@@ -1,20 +1,28 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 64 64" role="img" aria-label="Saber app icon (maskable)">
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="512" height="512" viewBox="0 0 512 512" role="img" aria-label="Saber — maskable icon">
   <defs>
-    <linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
-      <stop offset="0" stop-color="#ff8a55"/>
-      <stop offset="1" stop-color="#d4431f"/>
-    </linearGradient>
-    <radialGradient id="glow" cx="0.84" cy="0.1" r="0.78">
-      <stop offset="0" stop-color="#ff8a55" stop-opacity="0.28"/>
+    <radialGradient id="radial-gradient-1" cx="330.88" cy="150.88" r="61.92" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff8a55" stop-opacity="0.26"/>
       <stop offset="1" stop-color="#ff8a55" stop-opacity="0"/>
     </radialGradient>
+    <linearGradient id="linear-gradient-1" x1="121.441" y1="356.006" x2="394.879" y2="164.542" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff9a66"/>
+      <stop offset="1" stop-color="#d4431f"/>
+    </linearGradient>
+    <linearGradient id="linear-gradient-2" x1="335.2" y1="176.8" x2="395.68" y2="116.32" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb36b"/>
+      <stop offset="1" stop-color="#e8501f"/>
+    </linearGradient>
   </defs>
-  <!-- Full-bleed opaque background so launchers can mask any shape. The brand
-       glyph is scaled to ~0.8 and centred inside the 80% safe circle. -->
-  <rect width="64" height="64" fill="#1b1510"/>
-  <rect width="64" height="64" fill="url(#glow)"/>
-  <g transform="translate(32 32) scale(0.8) translate(-32 -32) translate(-3.25 2.75)">
-    <circle cx="47" cy="17" r="6" fill="url(#g)"/>
-    <text x="31" y="46" font-size="37" text-anchor="middle" fill="#fbf4e6" font-family="Georgia, 'Times New Roman', serif" font-weight="700">S</text>
+  <title>Saber — maskable icon</title>
+  <g id="Artboard_Fill" data-name="Artboard Fill">
+    <rect x="0" y="0" width="512" height="512" fill="#1b1510"/>
+  </g>
+  <g id="Layer_1" data-name="Layer 1">
+    <rect id="Full-bleed_tile__maskable_" data-name="Full-bleed tile (maskable)" x="0" y="0" width="512" height="512" fill="#1b1510"/>
+    <circle id="Warm_glow__maskable_" data-name="Warm glow (maskable)" cx="330.88" cy="150.88" r="61.92" fill="url(#radial-gradient-1)"/>
+    <path id="Saber_slash__maskable_" data-name="Saber slash (maskable)" d="M135.04 365.44 C212.8 397.12 316.48 361.12 381.28 145.12 C351.04 287.68 276.16 339.52 166.72 317.92 Z" fill="url(#linear-gradient-1)"/>
+    <path id="Saber_S__maskable_" data-name="Saber S (maskable)" d="M317.92 181.12 C299.2 158.08 271.84 149.44 241.6 149.44 C202.72 149.44 178.24 172.48 178.24 205.6 C178.24 241.6 208.48 251.68 248.8 260.32 C290.56 268.96 322.24 283.36 322.24 320.8 C322.24 356.8 290.56 376.96 247.36 376.96 C211.36 376.96 182.56 364 163.84 340.96" fill="none" stroke="#fbf4e6" stroke-width="40.32" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon id="Spark__maskable_" data-name="Spark (maskable)" points="365.44,116.32 371.549,140.451 395.68,146.56 371.549,152.669 365.44,176.8 359.331,152.669 335.2,146.56 359.331,140.451" fill="url(#linear-gradient-2)"/>
   </g>
 </svg>
