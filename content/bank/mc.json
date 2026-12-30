@@ -1,0 +1,496 @@
+{
+  "version": 1,
+  "kind": "mc",
+  "items": [
+    {
+      "id": "mc-01",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Tagus",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "The Tagus and the Ebro run neck and neck. Which is the longest river in Iberia?",
+        "es": "El Tajo y el Ebro van casi a la par. ¿Cuál es el río más largo de la península ibérica?"
+      },
+      "options": [
+        {
+          "en": "Tagus (Tajo)",
+          "es": "Tajo"
+        },
+        {
+          "en": "Ebro",
+          "es": "Ebro"
+        },
+        {
+          "en": "Duero",
+          "es": "Duero"
+        },
+        {
+          "en": "Guadalquivir",
+          "es": "Guadalquivir"
+        }
+      ],
+      "explain": {
+        "en": "The Tagus runs 1,007 km, edging out the Ebro at roughly 930 km.",
+        "es": "El Tajo recorre 1.007 km y supera por poco al Ebro, que ronda los 930 km."
+      }
+    },
+    {
+      "id": "mc-02",
+      "category": "science",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "One gas quietly dominates every breath you take. Which is it?",
+        "es": "Un gas domina en silencio cada respiración. ¿Cuál es?"
+      },
+      "options": [
+        {
+          "en": "Oxygen",
+          "es": "Oxígeno"
+        },
+        {
+          "en": "Nitrogen",
+          "es": "Nitrógeno"
+        },
+        {
+          "en": "Carbon dioxide",
+          "es": "Dióxido de carbono"
+        },
+        {
+          "en": "Argon",
+          "es": "Argón"
+        }
+      ],
+      "explain": {
+        "en": "Nitrogen makes up about 78% of the atmosphere; oxygen is ~21% and argon ~0.9%.",
+        "es": "El nitrógeno supone cerca del 78 % de la atmósfera; el oxígeno, ~21 %, y el argón, ~0,9 %."
+      }
+    },
+    {
+      "id": "mc-03",
+      "category": "science",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Vitamin_D",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "Which vitamin does your skin start making the moment sunlight hits it?",
+        "es": "¿Qué vitamina empieza a fabricar tu piel en cuanto le da el sol?"
+      },
+      "options": [
+        {
+          "en": "Vitamin A",
+          "es": "Vitamina A"
+        },
+        {
+          "en": "Vitamin C",
+          "es": "Vitamina C"
+        },
+        {
+          "en": "Vitamin D",
+          "es": "Vitamina D"
+        },
+        {
+          "en": "Vitamin K",
+          "es": "Vitamina K"
+        }
+      ],
+      "explain": {
+        "en": "UVB rays trigger vitamin D production in the skin.",
+        "es": "La radiación UVB activa la producción de vitamina D en la piel."
+      }
+    },
+    {
+      "id": "mc-04",
+      "category": "film",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Pulp_Fiction",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Who directed “Pulp Fiction” (1994)?",
+        "es": "¿Quién dirigió “Pulp Fiction” (1994)?"
+      },
+      "options": [
+        {
+          "en": "Martin Scorsese",
+          "es": "Martin Scorsese"
+        },
+        {
+          "en": "Quentin Tarantino",
+          "es": "Quentin Tarantino"
+        },
+        {
+          "en": "David Fincher",
+          "es": "David Fincher"
+        },
+        {
+          "en": "Wes Anderson",
+          "es": "Wes Anderson"
+        }
+      ],
+      "explain": {
+        "en": "It was Quentin Tarantino’s second feature — and it took the Palme d’Or at Cannes.",
+        "es": "Fue el segundo largometraje de Quentin Tarantino y ganó la Palma de Oro en Cannes."
+      }
+    },
+    {
+      "id": "mc-05",
+      "category": "film",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "What was the first non-English-language film to win the Oscar for Best Picture?",
+        "es": "¿Cuál fue la primera película en lengua no inglesa en ganar el Óscar a la mejor película?"
+      },
+      "options": [
+        {
+          "en": "Roma",
+          "es": "Roma"
+        },
+        {
+          "en": "Parasite",
+          "es": "Parásitos"
+        },
+        {
+          "en": "Crouching Tiger, Hidden Dragon",
+          "es": "Tigre y dragón"
+        },
+        {
+          "en": "Amélie",
+          "es": "Amélie"
+        }
+      ],
+      "explain": {
+        "en": "Bong Joon-ho’s “Parasite” took Best Picture at the 92nd Academy Awards in 2020.",
+        "es": "“Parásitos”, de Bong Joon-ho, ganó Mejor Película en la 92.ª edición de los Óscar (2020)."
+      }
+    },
+    {
+      "id": "mc-06",
+      "category": "music",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which band gave the world “The Dark Side of the Moon” (1973)?",
+        "es": "¿Qué banda regaló al mundo “The Dark Side of the Moon” (1973)?"
+      },
+      "options": [
+        {
+          "en": "Led Zeppelin",
+          "es": "Led Zeppelin"
+        },
+        {
+          "en": "Pink Floyd",
+          "es": "Pink Floyd"
+        },
+        {
+          "en": "The Who",
+          "es": "The Who"
+        },
+        {
+          "en": "Queen",
+          "es": "Queen"
+        }
+      ],
+      "explain": {
+        "en": "Pink Floyd’s eighth studio album, famous for that prism cover.",
+        "es": "El octavo álbum de estudio de Pink Floyd, famoso por su portada del prisma."
+      }
+    },
+    {
+      "id": "mc-07",
+      "category": "music",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Violin",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "How many strings does a standard violin have?",
+        "es": "¿Cuántas cuerdas tiene un violín estándar?"
+      },
+      "options": [
+        {
+          "en": "3",
+          "es": "3"
+        },
+        {
+          "en": "4",
+          "es": "4"
+        },
+        {
+          "en": "5",
+          "es": "5"
+        },
+        {
+          "en": "6",
+          "es": "6"
+        }
+      ],
+      "explain": {
+        "en": "G, D, A and E — four strings.",
+        "es": "Sol, re, la y mi: cuatro cuerdas."
+      }
+    },
+    {
+      "id": "mc-08",
+      "category": "sport",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which country has lifted the most men’s FIFA World Cups?",
+        "es": "¿Qué país ha ganado más Copas del Mundo masculinas de la FIFA?"
+      },
+      "options": [
+        {
+          "en": "Germany",
+          "es": "Alemania"
+        },
+        {
+          "en": "Brazil",
+          "es": "Brasil"
+        },
+        {
+          "en": "Italy",
+          "es": "Italia"
+        },
+        {
+          "en": "Argentina",
+          "es": "Argentina"
+        }
+      ],
+      "explain": {
+        "en": "Brazil have five titles (1958, 1962, 1970, 1994, 2002); Germany and Italy have four.",
+        "es": "Brasil suma cinco títulos (1958, 1962, 1970, 1994 y 2002); Alemania e Italia tienen cuatro."
+      }
+    },
+    {
+      "id": "mc-09",
+      "category": "sport",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "In tennis, what word is used for a score of zero?",
+        "es": "En tenis, ¿qué palabra se usa para una puntuación de cero?"
+      },
+      "options": [
+        {
+          "en": "Love",
+          "es": "Love"
+        },
+        {
+          "en": "Deuce",
+          "es": "Deuce"
+        },
+        {
+          "en": "Ace",
+          "es": "Ace"
+        },
+        {
+          "en": "Break",
+          "es": "Break"
+        }
+      ],
+      "explain": {
+        "en": "Possibly from the French “l’œuf” (egg) — a zero is shaped just like an egg.",
+        "es": "Quizá del francés “l’œuf” (huevo): un cero se parece mucho a un huevo."
+      }
+    },
+    {
+      "id": "mc-10",
+      "category": "spain",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Autonomous_communities_of_Spain",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "How many autonomous communities make up Spain?",
+        "es": "¿Cuántas comunidades autónomas forman España?"
+      },
+      "options": [
+        {
+          "en": "15",
+          "es": "15"
+        },
+        {
+          "en": "16",
+          "es": "16"
+        },
+        {
+          "en": "17",
+          "es": "17"
+        },
+        {
+          "en": "19",
+          "es": "19"
+        }
+      ],
+      "explain": {
+        "en": "17 communities, plus the two autonomous cities of Ceuta and Melilla.",
+        "es": "17 comunidades, además de las dos ciudades autónomas de Ceuta y Melilla."
+      }
+    },
+    {
+      "id": "mc-11",
+      "category": "history",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Berlin_Wall",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "In which year did the Berlin Wall open?",
+        "es": "¿En qué año se abrió el Muro de Berlín?"
+      },
+      "options": [
+        {
+          "en": "1987",
+          "es": "1987"
+        },
+        {
+          "en": "1989",
+          "es": "1989"
+        },
+        {
+          "en": "1991",
+          "es": "1991"
+        },
+        {
+          "en": "1993",
+          "es": "1993"
+        }
+      ],
+      "explain": {
+        "en": "The border opened on the night of 9 November 1989.",
+        "es": "La frontera se abrió la noche del 9 de noviembre de 1989."
+      }
+    },
+    {
+      "id": "mc-12",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "Which ocean covers more of the planet than all the land combined?",
+        "es": "¿Qué océano cubre más superficie que toda la tierra firme junta?"
+      },
+      "options": [
+        {
+          "en": "Atlantic",
+          "es": "Atlántico"
+        },
+        {
+          "en": "Indian",
+          "es": "Índico"
+        },
+        {
+          "en": "Pacific",
+          "es": "Pacífico"
+        },
+        {
+          "en": "Arctic",
+          "es": "Ártico"
+        }
+      ],
+      "explain": {
+        "en": "The Pacific covers about a third of Earth’s surface — more than every continent put together.",
+        "es": "El Pacífico cubre cerca de un tercio de la superficie terrestre: más que todos los continentes juntos."
+      }
+    },
+    {
+      "id": "mc-13",
+      "category": "spain",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which strait separates Spain from Morocco?",
+        "es": "¿Qué estrecho separa España de Marruecos?"
+      },
+      "options": [
+        {
+          "en": "Strait of Messina",
+          "es": "Estrecho de Mesina"
+        },
+        {
+          "en": "Strait of Gibraltar",
+          "es": "Estrecho de Gibraltar"
+        },
+        {
+          "en": "Bosphorus",
+          "es": "Bósforo"
+        },
+        {
+          "en": "Strait of Magellan",
+          "es": "Estrecho de Magallanes"
+        }
+      ],
+      "explain": {
+        "en": "At its narrowest, the Strait of Gibraltar is only about 14 km wide.",
+        "es": "En su punto más estrecho, el estrecho de Gibraltar apenas mide unos 14 km."
+      }
+    },
+    {
+      "id": "mc-14",
+      "category": "space",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Mars",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which planet answers to the nickname “the Red Planet”?",
+        "es": "¿Qué planeta responde al apodo de “planeta rojo”?"
+      },
+      "options": [
+        {
+          "en": "Venus",
+          "es": "Venus"
+        },
+        {
+          "en": "Mars",
+          "es": "Marte"
+        },
+        {
+          "en": "Jupiter",
+          "es": "Júpiter"
+        },
+        {
+          "en": "Mercury",
+          "es": "Mercurio"
+        }
+      ],
+      "explain": {
+        "en": "Iron-oxide dust on its surface gives Mars that rusty colour.",
+        "es": "El polvo de óxido de hierro de su superficie da a Marte ese color oxidado."
+      }
+    }
+  ]
+}

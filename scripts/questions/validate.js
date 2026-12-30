@@ -1,0 +1,438 @@
+#!/usr/bin/env node
+/* Saber — question bank validator (zero dependencies, Node 18+).
+   Library: const { validateBanks, validateBankDir, formatReport } = require('./validate')
+   CLI:     node scripts/questions/validate.js [--strict] [--bank content/bank] */
+'use strict';
+
+const path = require('path');
+const lib = require('./lib');
+
+const KINDS = lib.KINDS;
+const STATUSES = lib.STATUSES;
+
+const LIMITS = {
+  question: 160, // per language (mc/magnitude question, rarity prompt)
+  option: 60,    // mc option text, rarity answer names/aliases
+  explain: 240   // per language
+};
+
+const MAX_CORRECT_INDEX_SHARE = 0.45;
+const NEAR_DUP_THRESHOLD = 0.65;
+
+function isPlainObject(v) {
+  return v !== null && typeof v === 'object' && !Array.isArray(v);
+}
+
+function nonEmptyString(v) {
+  return typeof v === 'string' && v.trim().length > 0;
+}
+
+function isDateString(v) {
+  if (typeof v !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(v)) return false;
+  const d = new Date(v + 'T00:00:00Z');
+  return !isNaN(d.getTime()) && d.toISOString().slice(0, 10) === v;
+}
+
+function checkBilingual(obj, label, errors, warnings) {
+  if (!isPlainObject(obj)) {
+    errors.push(label + ': expected bilingual object {en, es}');
+    return false;
+  }
+  let ok = true;
+  for (const lang of ['en', 'es']) {
+    if (!nonEmptyString(obj[lang])) {
+      errors.push(label + ': missing or empty "' + lang + '"');
+      ok = false;
+    }
+  }
+  if (warnings && (nonEmptyString(obj.en) && obj.en !== obj.en.trim() || nonEmptyString(obj.es) && obj.es !== obj.es.trim())) {
+    // only used when explicitly requested; kept as a no-op hook for future lint rules
+  }
+  return ok;
+}
+
+function checkLengthWarnings(val, label, max, warnings) {
+  if (!isPlainObject(val)) return;
+  for (const lang of ['en', 'es']) {
+    const s = val[lang];
+    if (typeof s === 'string' && s.length > max) {
+      warnings.push(label + '.' + lang + ': ' + s.length + ' chars exceeds ' + max);
+    }
+  }
+}
+
+function validateItem(kind, item, errors, warnings) {
+  if (!isPlainObject(item)) {
+    errors.push(kind + ': item is not an object');
+    return;
+  }
+  const id = nonEmptyString(item.id) ? item.id : '(missing id)';
+  const tag = kind + ' ' + id;
+  if (!nonEmptyString(item.id)) errors.push(tag + ': missing id');
+
+  if (item.kind !== undefined && item.kind !== kind) {
+    errors.push(tag + ': kind "' + item.kind + '" does not match bank kind "' + kind + '"');
+  }
+
+  if (!nonEmptyString(item.category)) errors.push(tag + ': missing category');
+
+  if (!STATUSES.includes(item.status)) {
+    errors.push(tag + ': invalid status ' + JSON.stringify(item.status) + ' (expected one of ' + STATUSES.join(', ') + ')');
+  }
+
+  if (item.source !== undefined && !nonEmptyString(item.source)) {
+    errors.push(tag + ': source must be a non-empty string when present');
+  }
+  if (item.status === 'published') {
+    if (!nonEmptyString(item.source)) errors.push(tag + ': published item requires a source');
+    if (!Number.isInteger(item.difficulty) || item.difficulty < 1 || item.difficulty > 3) {
+      errors.push(tag + ': published item requires integer difficulty 1-3');
+    }
+    if (!isDateString(item.addedAt)) {
+      errors.push(tag + ': published item requires addedAt as YYYY-MM-DD');
+    }
+  } else {
+    if (item.difficulty !== undefined && (!Number.isInteger(item.difficulty) || item.difficulty < 1 || item.difficulty > 3)) {
+      errors.push(tag + ': difficulty must be an integer 1-3');
+    }
+    if (item.addedAt !== undefined && !isDateString(item.addedAt)) {
+      errors.push(tag + ': addedAt must be YYYY-MM-DD');
+    }
+  }
+  if (nonEmptyString(item.source) && !/^https?:\/\/\S+$/i.test(item.source)) {
+    warnings.push(tag + ': source is not an http(s) URL: ' + JSON.stringify(item.source));
+  }
+
+  if (kind === 'mc') {
+    checkBilingual(item.question, tag + ' question', errors);
+    checkBilingual(item.explain, tag + ' explain', errors);
+    checkLengthWarnings(item.question, tag + ' question', LIMITS.question, warnings);
+    checkLengthWarnings(item.explain, tag + ' explain', LIMITS.explain, warnings);
+
+    if (!Array.isArray(item.options)) {
+      errors.push(tag + ': options must be an array');
+    } else {
+      if (item.options.length !== 4) {
+        errors.push(tag + ': expected exactly 4 options, found ' + item.options.length);
+      }
+      const seen = new Map();
+      item.options.forEach((opt, idx) => {
+        const label = tag + ' option[' + idx + ']';
+        checkBilingual(opt, label, errors);
+        checkLengthWarnings(opt, label, LIMITS.option, warnings);
+        if (isPlainObject(opt)) {
+          const own = new Set();
+          for (const lang of ['en', 'es']) {
+            if (!nonEmptyString(opt[lang])) continue;
+            const norm = normalizeFlat(opt[lang]);
+            if (!norm) {
+              errors.push(label + ': normalized text is empty');
+              continue;
+            }
+            own.add(norm);
+          }
+          own.forEach((norm) => {
+            if (seen.has(norm) && seen.get(norm) !== idx) {
+              errors.push(tag + ': duplicate normalized option "' + norm + '" (options ' + seen.get(norm) + ' and ' + idx + ')');
+            } else if (!seen.has(norm)) {
+              seen.set(norm, idx);
+            }
+          });
+        }
+      });
+    }
+
+    if (!Number.isInteger(item.correct)) {
+      errors.push(tag + ': correct must be an integer option index');
+    } else if (item.correct < 0 || item.correct >= 4 || (Array.isArray(item.options) && item.correct >= item.options.length)) {
+      errors.push(tag + ': correct index ' + item.correct + ' out of bounds (0-3)');
+    }
+    return;
+  }
+
+  if (kind === 'magnitude') {
+    checkBilingual(item.question, tag + ' question', errors);
+    checkBilingual(item.hint, tag + ' hint', errors);
+    checkBilingual(item.explain, tag + ' explain', errors);
+    checkBilingual(item.unit, tag + ' unit', errors);
+    checkLengthWarnings(item.question, tag + ' question', LIMITS.question, warnings);
+    checkLengthWarnings(item.explain, tag + ' explain', LIMITS.explain, warnings);
+    if (typeof item.answer !== 'number' || !isFinite(item.answer) || item.answer <= 0) {
+      errors.push(tag + ': answer must be a positive finite number');
+    }
+    return;
+  }
+
+  if (kind === 'rarity') {
+    checkBilingual(item.prompt, tag + ' prompt', errors);
+    checkBilingual(item.hint, tag + ' hint', errors);
+    checkLengthWarnings(item.prompt, tag + ' prompt', LIMITS.question, warnings);
+
+    if (!Array.isArray(item.answers)) {
+      errors.push(tag + ': answers must be an array');
+      return;
+    }
+    if (item.answers.length < 5) {
+      errors.push(tag + ': rarity prompt needs at least 5 answers, found ' + item.answers.length);
+    }
+    const seenNames = new Map(); // normalized name -> answer index
+    item.answers.forEach((ans, idx) => {
+      const label = tag + ' answer[' + idx + ']';
+      if (!isPlainObject(ans)) {
+        errors.push(label + ': answer is not an object');
+        return;
+      }
+      checkBilingual(ans, label, errors);
+      if (!Number.isInteger(ans.tier) || ans.tier < 2 || ans.tier > 5) {
+        errors.push(label + ': tier must be an integer 2-5, got ' + JSON.stringify(ans.tier));
+      }
+      for (const listKey of ['aliases', 'synonyms']) {
+        if (ans[listKey] !== undefined) {
+          if (!Array.isArray(ans[listKey])) {
+            errors.push(label + ': ' + listKey + ' must be an array of strings');
+          } else {
+            ans[listKey].forEach((nm, ai) => {
+              if (!nonEmptyString(nm)) {
+                errors.push(label + ': ' + listKey + '[' + ai + '] must be a non-empty string');
+              } else if (nm.length > LIMITS.option) {
+                warnings.push(label + ': ' + listKey + '[' + ai + '] is ' + nm.length + ' chars (max ' + LIMITS.option + ')');
+              }
+            });
+          }
+        }
+      }
+      checkLengthWarnings(ans, label, LIMITS.option, warnings);
+      if (!isPlainObject(ans)) return;
+      const own = new Set();
+      const names = [ans.en, ans.es].concat(Array.isArray(ans.aliases) ? ans.aliases : []).concat(Array.isArray(ans.synonyms) ? ans.synonyms : []);
+      for (const nm of names) {
+        if (!nonEmptyString(nm)) continue;
+        const norm = normalizeFlat(nm);
+        if (!norm) {
+          errors.push(label + ': normalized answer name is empty for ' + JSON.stringify(nm));
+          continue;
+        }
+        own.add(norm);
+      }
+      own.forEach((norm) => {
+        if (seenNames.has(norm) && seenNames.get(norm) !== idx) {
+          errors.push(tag + ': duplicate normalized answer "' + norm + '" (answers ' + seenNames.get(norm) + ' and ' + idx + ')');
+        } else if (!seenNames.has(norm)) {
+          seenNames.set(norm, idx);
+        }
+      });
+    });
+  }
+}
+
+function normalizeFlat(s) {
+  return lib.normalizeText(s);
+}
+
+function bankPrompt(kind, item) {
+  return kind === 'rarity' ? item.prompt : item.question;
+}
+
+function validateBanks(banks, opts) {
+  opts = opts || {};
+  const strict = !!opts.strict;
+  const errors = [];
+  const warnings = [];
+  const report = {
+    counts: {},
+    categories: {},
+    mcCorrect: { counts: [0, 0, 0, 0], total: 0 },
+    nearDuplicates: []
+  };
+
+  if (Array.isArray(banks)) {
+    const byKind = {};
+    banks.forEach((b, i) => { byKind[KINDS[i]] = b; });
+    banks = byKind;
+  }
+  if (!isPlainObject(banks)) {
+    errors.push('Banks input must be an object keyed by kind');
+    return finish();
+  }
+
+  const idOwners = new Map();
+  const publishedByKind = { mc: [], magnitude: [], rarity: [] };
+
+  for (const kind of KINDS) {
+    const bank = banks[kind];
+    if (!isPlainObject(bank)) {
+      errors.push(kind + ': bank file missing or not an object');
+      continue;
+    }
+    if (bank.version !== 1) {
+      errors.push(kind + ': version must be 1');
+    }
+    if (bank.kind !== kind) {
+      errors.push(kind + ': bank kind field must be "' + kind + '"');
+    }
+    if (!Array.isArray(bank.items)) {
+      errors.push(kind + ': items must be an array');
+      continue;
+    }
+    const counts = { total: bank.items.length, published: 0, retired: 0, draft: 0, other: 0 };
+    const cats = {};
+    bank.items.forEach((item, idx) => {
+      if (isPlainObject(item) && nonEmptyString(item.id)) {
+        if (idOwners.has(item.id)) {
+          errors.push('duplicate id "' + item.id + '" (' + idOwners.get(item.id) + ' and ' + kind + ')');
+        } else {
+          idOwners.set(item.id, kind);
+        }
+      } else if (isPlainObject(item)) {
+        errors.push(kind + ' item[' + idx + ']: missing id');
+      }
+      validateItem(kind, item, errors, warnings);
+      if (!isPlainObject(item)) return;
+      if (item.status === 'published') {
+        counts.published += 1;
+        if (nonEmptyString(item.category)) cats[item.category] = (cats[item.category] || 0) + 1;
+        publishedByKind[kind].push(item);
+        if (kind === 'mc' && Number.isInteger(item.correct) && item.correct >= 0 && item.correct < 4) {
+          report.mcCorrect.counts[item.correct] += 1;
+          report.mcCorrect.total += 1;
+        }
+      } else if (item.status === 'retired') counts.retired += 1;
+      else if (item.status === 'draft') counts.draft += 1;
+      else counts.other += 1;
+    });
+    report.counts[kind] = counts;
+    report.categories[kind] = cats;
+
+    // Near-duplicate published questions within the same kind.
+    const items = publishedByKind[kind];
+    const tokenPairs = items.map((it) => {
+      const p = bankPrompt(kind, it);
+      return isPlainObject(p) ? [lib.contentTokens(p.en), lib.contentTokens(p.es)] : [[], []];
+    });
+    for (let i = 0; i < items.length; i++) {
+      for (let j = i + 1; j < items.length; j++) {
+        const en = lib.jaccard(tokenPairs[i][0], tokenPairs[j][0]);
+        const es = lib.jaccard(tokenPairs[i][1], tokenPairs[j][1]);
+        if (en >= NEAR_DUP_THRESHOLD || es >= NEAR_DUP_THRESHOLD) {
+          const pair = { kind, a: items[i].id, b: items[j].id, en: Number(en.toFixed(2)), es: Number(es.toFixed(2)) };
+          report.nearDuplicates.push(pair);
+          warnings.push('near-duplicate ' + kind + ' questions: ' + pair.a + ' ~ ' + pair.b + ' (en ' + pair.en + ', es ' + pair.es + ')');
+        }
+      }
+    }
+  }
+
+  const totalMc = report.mcCorrect.total;
+  if (totalMc > 0) {
+    for (let idx = 0; idx < 4; idx++) {
+      const share = report.mcCorrect.counts[idx] / totalMc;
+      if (share > MAX_CORRECT_INDEX_SHARE) {
+        warnings.push('correct-answer index ' + idx + ' is used by ' +
+          report.mcCorrect.counts[idx] + '/' + totalMc + ' mc items (' +
+          Math.round(share * 100) + '%, limit ' + Math.round(MAX_CORRECT_INDEX_SHARE * 100) + '%)');
+      }
+    }
+  }
+
+  return finish();
+
+  function finish() {
+    let finalErrors = errors.slice();
+    let finalWarnings = warnings.slice();
+    if (strict) {
+      finalErrors = finalErrors.concat(finalWarnings.map((w) => 'strict: ' + w));
+      finalWarnings = [];
+    }
+    return {
+      ok: finalErrors.length === 0,
+      strict,
+      errors: finalErrors,
+      warnings: finalWarnings,
+      report
+    };
+  }
+}
+
+function validateBankDir(bankDir, opts) {
+  const dir = bankDir || lib.DEFAULT_PATHS.bank;
+  const { banks, errors } = lib.readBanks(dir);
+  if (errors.length) {
+    const strict = !!(opts && opts.strict);
+    return {
+      ok: false,
+      strict,
+      errors,
+      warnings: [],
+      report: { counts: {}, categories: {}, mcCorrect: { counts: [0, 0, 0, 0], total: 0 }, nearDuplicates: [] }
+    };
+  }
+  return validateBanks(banks, opts);
+}
+
+function pct(n, total) {
+  if (!total) return '0%';
+  return Math.round((100 * n) / total) + '%';
+}
+
+function formatReport(result) {
+  const lines = [];
+  lines.push('Question bank validation' + (result.strict ? ' (strict)' : ''));
+  const r = result.report || {};
+  for (const kind of KINDS) {
+    const c = (r.counts && r.counts[kind]) || { total: 0, published: 0, retired: 0, draft: 0, other: 0 };
+    lines.push('  ' + kind + ': ' + c.total + ' total · ' + c.published + ' published · ' +
+      c.retired + ' retired' + (c.draft ? ' · ' + c.draft + ' draft' : '') +
+      (c.other ? ' · ' + c.other + ' invalid-status' : ''));
+    const cats = (r.categories && r.categories[kind]) || {};
+    const names = Object.keys(cats).sort((a, b) => cats[b] - cats[a] || a.localeCompare(b));
+    if (names.length) {
+      lines.push('    categories: ' + names.map((n) => n + ' ' + cats[n] + ' (' + pct(cats[n], c.published) + ')').join(', '));
+    }
+  }
+  const mc = (r.mcCorrect && r.mcCorrect.total) ? r.mcCorrect : { counts: [0, 0, 0, 0], total: 0 };
+  lines.push('  correct-index distribution (published mc): ' + mc.counts.map((n, i) => i + ':' + n + ' (' + pct(n, mc.total) + ')').join(' · '));
+  if (r.nearDuplicates && r.nearDuplicates.length) {
+    lines.push('  near-duplicates: ' + r.nearDuplicates.length);
+  }
+  if (result.errors && result.errors.length) {
+    lines.push('Errors (' + result.errors.length + '):');
+    result.errors.forEach((e) => lines.push('  ✗ ' + e));
+  } else {
+    lines.push('Errors: none');
+  }
+  if (result.warnings && result.warnings.length) {
+    lines.push('Warnings (' + result.warnings.length + '):');
+    result.warnings.forEach((w) => lines.push('  ! ' + w));
+  } else {
+    lines.push('Warnings: none');
+  }
+  lines.push(result.ok ? 'OK' : 'FAILED');
+  return lines.join('\n');
+}
+
+function main(argv) {
+  const args = lib.parseArgs(argv || process.argv.slice(2));
+  if (args.has('help')) {
+    process.stdout.write('Usage: node scripts/questions/validate.js [--strict] [--bank <dir>]\n');
+    return 0;
+  }
+  const bankDir = path.resolve(args.get('bank', lib.DEFAULT_PATHS.bank));
+  const result = validateBankDir(bankDir, { strict: args.has('strict') });
+  process.stdout.write(formatReport(result) + '\n');
+  return result.ok ? 0 : 1;
+}
+
+if (require.main === module) {
+  process.exitCode = main(process.argv.slice(2));
+}
+
+module.exports = {
+  LIMITS,
+  MAX_CORRECT_INDEX_SHARE,
+  NEAR_DUP_THRESHOLD,
+  validateBanks,
+  validateBankDir,
+  validateItem,
+  formatReport,
+  main
+};

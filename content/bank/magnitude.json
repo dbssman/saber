@@ -1,0 +1,306 @@
+{
+  "version": 1,
+  "kind": "magnitude",
+  "items": [
+    {
+      "id": "mag-01",
+      "category": "space",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Moon",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "answer": 384400,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "question": {
+        "en": "On average, how many kilometres separate Earth from the Moon?",
+        "es": "De media, ¿a cuántos kilómetros está la Luna de la Tierra?"
+      },
+      "hint": {
+        "en": "Somewhere between 100,000 and 1,000,000 km.",
+        "es": "Entre 100.000 y 1.000.000 km."
+      },
+      "explain": {
+        "en": "384,400 km on average — and reflected sunlight takes about 1.3 seconds to travel back to your eyes.",
+        "es": "384.400 km de media; la luz reflejada tarda unos 1,3 segundos en llegar a tus ojos."
+      }
+    },
+    {
+      "id": "mag-02",
+      "category": "biology",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Heart_rate",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "answer": 100000,
+      "unit": {
+        "en": "beats",
+        "es": "latidos"
+      },
+      "question": {
+        "en": "Roughly how many times does an adult heart beat in a single day?",
+        "es": "¿Cuántas veces late aproximadamente el corazón de un adulto en un día?"
+      },
+      "hint": {
+        "en": "Somewhere between 50,000 and 200,000.",
+        "es": "Entre 50.000 y 200.000."
+      },
+      "explain": {
+        "en": "At around 70 beats per minute, that adds up to roughly 100,000 beats a day.",
+        "es": "A unas 70 pulsaciones por minuto, la cifra ronda los 100.000 latidos diarios."
+      }
+    },
+    {
+      "id": "mag-03",
+      "category": "biology",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Blood_volume",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "answer": 5,
+      "unit": {
+        "en": "litres",
+        "es": "litros"
+      },
+      "question": {
+        "en": "How many litres of blood does an average adult carry?",
+        "es": "¿Cuántos litros de sangre tiene de media un adulto?"
+      },
+      "hint": {
+        "en": "Somewhere between 2 and 10 litres.",
+        "es": "Entre 2 y 10 litros."
+      },
+      "explain": {
+        "en": "About 4.5–5.5 litres — roughly 7–8% of body weight.",
+        "es": "Entre 4,5 y 5,5 litros, en torno al 7–8 % del peso corporal."
+      }
+    },
+    {
+      "id": "mag-04",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Mount_Everest",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "answer": 8849,
+      "unit": {
+        "en": "m",
+        "es": "m"
+      },
+      "question": {
+        "en": "How many metres above sea level does Everest’s summit stand?",
+        "es": "¿Cuántos metros sobre el nivel del mar mide la cima del Everest?"
+      },
+      "hint": {
+        "en": "Somewhere between 5,000 and 12,000 m.",
+        "es": "Entre 5.000 y 12.000 m."
+      },
+      "explain": {
+        "en": "8,849 m, according to the joint China–Nepal survey in 2020.",
+        "es": "8.849 m, según la medición conjunta de China y Nepal de 2020."
+      }
+    },
+    {
+      "id": "mag-05",
+      "category": "spain",
+      "status": "published",
+      "source": "https://www.ine.es/",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "answer": 49000000,
+      "unit": {
+        "en": "people",
+        "es": "habitantes"
+      },
+      "question": {
+        "en": "How many people called Spain home around 2025?",
+        "es": "¿Cuántas personas vivían en España alrededor de 2025?"
+      },
+      "hint": {
+        "en": "Somewhere between 20 and 100 million.",
+        "es": "Entre 20 y 100 millones."
+      },
+      "explain": {
+        "en": "Around 49 million residents (INE estimate for 2025).",
+        "es": "Unos 49 millones de habitantes (estimación del INE para 2025)."
+      }
+    },
+    {
+      "id": "mag-06",
+      "category": "spain",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Barcelona",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "answer": 505,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "question": {
+        "en": "What’s the straight-line distance from Madrid to Barcelona, in kilometres?",
+        "es": "¿Cuál es la distancia en línea recta entre Madrid y Barcelona, en kilómetros?"
+      },
+      "hint": {
+        "en": "Somewhere between 200 and 1,000 km.",
+        "es": "Entre 200 y 1.000 km."
+      },
+      "explain": {
+        "en": "About 505 km as the crow flies; closer to 620 km by road.",
+        "es": "Unos 505 km en línea recta; por carretera son cerca de 620 km."
+      }
+    },
+    {
+      "id": "mag-07",
+      "category": "time",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Year",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "answer": 31536000,
+      "unit": {
+        "en": "s",
+        "es": "s"
+      },
+      "question": {
+        "en": "How many seconds are packed into a non-leap year?",
+        "es": "¿Cuántos segundos caben en un año no bisiesto?"
+      },
+      "hint": {
+        "en": "Somewhere between 10 million and 100 million.",
+        "es": "Entre 10 y 100 millones."
+      },
+      "explain": {
+        "en": "365 × 24 × 60 × 60 = 31,536,000 seconds.",
+        "es": "365 × 24 × 60 × 60 = 31.536.000 segundos."
+      }
+    },
+    {
+      "id": "mag-08",
+      "category": "biology",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/List_of_animals_by_number_of_neurons",
+      "difficulty": 3,
+      "addedAt": "2026-12-30",
+      "answer": 86000000000,
+      "unit": {
+        "en": "neurons",
+        "es": "neuronas"
+      },
+      "question": {
+        "en": "Roughly how many neurons are wired into a human brain?",
+        "es": "Aproximadamente, ¿cuántas neuronas hay en un cerebro humano?"
+      },
+      "hint": {
+        "en": "Somewhere between 10 billion and 100 billion.",
+        "es": "Entre 10.000 y 100.000 millones."
+      },
+      "explain": {
+        "en": "About 86 billion neurons, per the Azevedo et al. (2009) estimate.",
+        "es": "Unos 86.000 millones de neuronas, según Azevedo et al. (2009)."
+      }
+    },
+    {
+      "id": "mag-09",
+      "category": "space",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/International_Space_Station",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "answer": 28000,
+      "unit": {
+        "en": "km/h",
+        "es": "km/h"
+      },
+      "question": {
+        "en": "How fast does the International Space Station orbit Earth, in km/h?",
+        "es": "¿A qué velocidad orbita la Tierra la Estación Espacial Internacional, en km/h?"
+      },
+      "hint": {
+        "en": "Somewhere between 10,000 and 100,000 km/h.",
+        "es": "Entre 10.000 y 100.000 km/h."
+      },
+      "explain": {
+        "en": "Roughly 28,000 km/h (≈7.7 km/s) — one full orbit about every 90 minutes.",
+        "es": "Unos 28.000 km/h (≈7,7 km/s): una órbita completa cada ~90 minutos."
+      }
+    },
+    {
+      "id": "mag-10",
+      "category": "everyday",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "answer": 2500000,
+      "unit": {
+        "en": "litres",
+        "es": "litros"
+      },
+      "question": {
+        "en": "How many litres of water fill an Olympic-size swimming pool?",
+        "es": "¿Cuántos litros de agua caben en una piscina olímpica?"
+      },
+      "hint": {
+        "en": "Somewhere between 500,000 and 10,000,000.",
+        "es": "Entre 500.000 y 10.000.000."
+      },
+      "explain": {
+        "en": "50 m × 25 m × 2 m = 2,500 m³ = 2,500,000 litres.",
+        "es": "50 m × 25 m × 2 m = 2.500 m³ = 2.500.000 litros."
+      }
+    },
+    {
+      "id": "mag-11",
+      "category": "space",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Sun",
+      "difficulty": 3,
+      "addedAt": "2026-12-30",
+      "answer": 333000,
+      "unit": {
+        "en": "Earths",
+        "es": "Tierras"
+      },
+      "question": {
+        "en": "The Sun holds 99.86% of the Solar System’s mass. How many Earths would it take to match it?",
+        "es": "El Sol concentra el 99,86 % de la masa del sistema solar. ¿Cuántas Tierras harían falta para igualar esa masa?"
+      },
+      "hint": {
+        "en": "Somewhere between 10,000 and 1,000,000.",
+        "es": "Entre 10.000 y 1.000.000."
+      },
+      "explain": {
+        "en": "About 333,000 Earth masses — the Sun is the heavyweight of the family.",
+        "es": "Unas 333.000 masas terrestres: el Sol es el peso pesado de la familia."
+      }
+    },
+    {
+      "id": "mag-12",
+      "category": "landmark",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "answer": 330,
+      "unit": {
+        "en": "m",
+        "es": "m"
+      },
+      "question": {
+        "en": "How tall is the Eiffel Tower including its antennas, in metres?",
+        "es": "¿Cuántos metros mide la Torre Eiffel con sus antenas incluidas?"
+      },
+      "hint": {
+        "en": "Somewhere between 100 and 1,000 m.",
+        "es": "Entre 100 y 1.000 m."
+      },
+      "explain": {
+        "en": "330 m with the antennas; when it opened in 1889 it measured 312 m.",
+        "es": "330 m con antenas; cuando se inauguró en 1889 medía 312 m."
+      }
+    }
+  ]
+}
