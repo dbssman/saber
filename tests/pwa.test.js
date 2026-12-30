@@ -117,7 +117,7 @@ function checkManifestAndIcons() {
 
   assert.ok(Array.isArray(manifest.icons), 'icons array');
   const validPurpose = /^(any|maskable|monochrome)$/;
-  const seen = { 192: false, 512: false, maskable512: false };
+  const seen = { 192: false, 512: false, maskable192: false, maskable512: false };
   for (const icon of manifest.icons) {
     assert.ok(icon.src && icon.type === 'image/png', 'manifest icon has src + png type');
     assert.match(icon.sizes, /^\d+x\d+$/, 'icon sizes format: ' + icon.sizes);
@@ -131,10 +131,12 @@ function checkManifestAndIcons() {
     assert.strictEqual(info.height, h, icon.src + ' PNG height matches manifest');
     if (icon.sizes === '192x192' && (icon.purpose || 'any') === 'any') seen[192] = true;
     if (icon.sizes === '512x512' && (icon.purpose || 'any') === 'any') seen[512] = true;
+    if (icon.sizes === '192x192' && icon.purpose === 'maskable') seen.maskable192 = true;
     if (icon.sizes === '512x512' && icon.purpose === 'maskable') seen.maskable512 = true;
   }
   assert.ok(seen[192], '192x192 any icon listed');
   assert.ok(seen[512], '512x512 any icon listed');
+  assert.ok(seen.maskable192, '192x192 maskable icon listed');
   assert.ok(seen.maskable512, '512x512 maskable icon listed');
 
   // The 1024 icon exists too (listed in the manifest) and the maskable file is
@@ -152,16 +154,65 @@ function checkManifestAndIcons() {
   assert.ok(manifest.shortcuts.some((s) => s.url === '/?start=daily'), 'daily shortcut');
   assert.ok(manifest.shortcuts.some((s) => s.url === '/?start=practice'), 'practice shortcut');
 
-  // Icon sources + build script.
+  // Icon sources + build script. The mark is vector-drawn (no <text>) and comes
+  // from the VectorCraft master in assets/logo/saber-logo.vectorcraft.
   const iconSvg = fs.readFileSync(path.join(ROOT, 'assets', 'icon.svg'), 'utf8');
-  assert.ok(iconSvg.includes('<svg') && iconSvg.includes('#1b1510') && iconSvg.includes('#ff8a55') && iconSvg.includes('#d4431f'),
+  assert.ok(iconSvg.includes('<svg') && iconSvg.includes('#1b1510') && iconSvg.includes('#ff8a55') && iconSvg.includes('#d4431f') && iconSvg.includes('#fbf4e6'),
     'assets/icon.svg carries the Saber brand colours');
-  assert.ok(fs.existsSync(path.join(ROOT, 'assets', 'icon-maskable.svg')), 'maskable source SVG exists');
+  assert.ok(iconSvg.includes('id="Saber_S"') && iconSvg.includes('id="Saber_slash"') && iconSvg.includes('id="Spark"'),
+    'assets/icon.svg carries the VectorCraft S/slash/spark mark');
+  assert.ok(!iconSvg.includes('<text'), 'logo is pure vector paths (no font-dependent text)');
+  const maskableSvg = fs.readFileSync(path.join(ROOT, 'assets', 'icon-maskable.svg'), 'utf8');
+  assert.ok(maskableSvg.includes('Full-bleed_tile__maskable_') && !maskableSvg.includes('rx='), 'maskable SVG is full-bleed (no rounded corners)');
+  const nativeLogo = path.join(ROOT, 'assets', 'logo', 'saber-logo.vectorcraft');
+  assert.ok(fs.existsSync(nativeLogo) && fs.statSync(nativeLogo).size > 5000, 'VectorCraft master source committed');
   const buildScript = fs.readFileSync(path.join(ROOT, 'scripts', 'build-icons.js'), 'utf8');
   assert.ok(buildScript.includes('rsvg-convert') && buildScript.includes('icon-maskable-512.png') && buildScript.includes('IHDR'),
     'scripts/build-icons.js renders + validates all PWA icons');
+  assert.ok(buildScript.includes('favicon-16.png') && buildScript.includes('favicon-16.png') && buildScript.includes('favicon.ico') &&
+    buildScript.includes('apple-touch-icon.png') && buildScript.includes('icon-maskable-192.png'),
+    'build-icons covers the full favicon + icon set');
 
-  console.log('ok PWA manifest: fields, icons (192/512/maskable/1024), shortcuts, SVG sources');
+  console.log('ok PWA manifest: fields, icons (192/512/maskable 192+512/1024), shortcuts, VectorCraft SVG sources');
+}
+
+/* ---------------- favicon set + ICO container ---------------- */
+function readIcoEntries(buf) {
+  assert.strictEqual(buf.readUInt16LE(0), 0, 'ICO reserved');
+  assert.strictEqual(buf.readUInt16LE(2), 1, 'ICO type is icon');
+  const count = buf.readUInt16LE(4);
+  const entries = [];
+  for (let i = 0; i < count; i++) {
+    const o = 6 + i * 16;
+    const size = buf.readUInt8(o) || 256;
+    const sizeH = buf.readUInt8(o + 1) || 256;
+    const bytes = buf.readUInt32LE(o + 8);
+    const offset = buf.readUInt32LE(o + 12);
+    entries.push({ size, sizeH, bytes, offset, sig: buf.slice(offset, offset + 8).toString('hex') });
+  }
+  return entries;
+}
+
+function checkFaviconSet() {
+  const sizes = { 'favicon-16.png': 16, 'favicon-32.png': 32, 'favicon-48.png': 48, 'apple-touch-icon.png': 180 };
+  for (const [name, size] of Object.entries(sizes)) {
+    const info = readPngInfo(path.join(PUBLIC, name));
+    assert.strictEqual(info.width, size, name + ' width');
+    assert.strictEqual(info.height, size, name + ' height');
+  }
+  const ico = fs.readFileSync(path.join(PUBLIC, 'favicon.ico'));
+  const entries = readIcoEntries(ico);
+  assert.strictEqual(entries.length, 3, 'ICO contains 3 entries');
+  assert.deepStrictEqual(entries.map((e) => e.size), [16, 32, 48], 'ICO entries are 16, 32, 48');
+  for (const e of entries) {
+    assert.strictEqual(e.size, e.sizeH, 'ICO entry square');
+    assert.strictEqual(e.sig, PNG_SIGNATURE, 'ICO entry embeds a PNG');
+    assert.ok(e.offset + e.bytes <= ico.length, 'ICO entry within file bounds');
+  }
+  const favSvg = fs.readFileSync(path.join(PUBLIC, 'favicon.svg'), 'utf8');
+  assert.ok(favSvg.includes('<title>Saber</title>') && favSvg.includes('role="img"') && favSvg.includes('viewBox="0 0 512 512"'), 'favicon.svg has accessible title/role/viewBox');
+  assert.strictEqual(favSvg, fs.readFileSync(path.join(ROOT, 'assets', 'icon.svg'), 'utf8'), 'public/favicon.svg mirrors assets/icon.svg');
+  console.log('ok favicon set: 16/32/48 ICO, SVG favicon, apple-touch-icon 180, maskable icons');
 }
 
 /* ---------------- index.html + i18n + module wiring ---------------- */
@@ -177,6 +228,8 @@ function checkHtmlAndClient() {
   assert.ok(linkTags(html, 'apple-touch-icon').some((i) => i.sizes === '180x180' && i.href === 'apple-touch-icon.png'), 'apple touch icon');
   assert.ok(linkTags(html, 'icon').some((i) => i.type === 'image/svg+xml' && i.href === 'favicon.svg'), 'svg favicon kept');
   assert.ok(linkTags(html, 'icon').some((i) => i.type === 'image/png' && i.sizes === '32x32' && i.href === 'favicon-32.png'), 'png favicon kept');
+  assert.ok(linkTags(html, 'icon').some((i) => i.type === 'image/png' && i.sizes === '16x16' && i.href === 'favicon-16.png'), '16px png favicon linked');
+  assert.ok(linkTags(html, 'icon').some((i) => i.href === 'favicon.ico' && i.sizes === 'any'), 'multi-size favicon.ico linked');
 
   const scripts = scriptSrcs(html);
   const names = scripts.map((s) => s.split('?')[0]);
@@ -252,7 +305,8 @@ function checkServiceWorkerStatic() {
     '/auth.js', '/pwa.js', '/manifest.webmanifest',
     '/fonts/fraunces-normal-latin.woff2', '/fonts/fraunces-normal-latin-ext.woff2',
     '/fonts/fraunces-italic-latin.woff2', '/fonts/fraunces-italic-latin-ext.woff2',
-    '/icons/icon-192.png', '/icons/icon-512.png', '/icons/icon-maskable-512.png'
+    '/icons/icon-192.png', '/icons/icon-512.png', '/icons/icon-maskable-192.png', '/icons/icon-maskable-512.png',
+    '/favicon.ico', '/favicon.svg', '/favicon-16.png', '/favicon-32.png', '/apple-touch-icon.png'
   ];
   for (const url of required) assert.ok(precache.includes(url), 'precache includes ' + url);
   for (const url of precache) {
@@ -539,8 +593,13 @@ async function checkServer() {
     for (const [asset, w, h] of [
       ['/icons/icon-192.png', 192, 192],
       ['/icons/icon-512.png', 512, 512],
+      ['/icons/icon-maskable-192.png', 192, 192],
       ['/icons/icon-maskable-512.png', 512, 512],
-      ['/icons/icon-1024.png', 1024, 1024]
+      ['/icons/icon-1024.png', 1024, 1024],
+      ['/favicon-16.png', 16, 16],
+      ['/favicon-32.png', 32, 32],
+      ['/favicon-48.png', 48, 48],
+      ['/apple-touch-icon.png', 180, 180]
     ]) {
       r = await fetch(base + asset);
       assert.strictEqual(r.status, 200, asset + ' served');
@@ -576,6 +635,7 @@ async function checkServer() {
 
 async function main() {
   checkManifestAndIcons();
+  checkFaviconSet();
   checkHtmlAndClient();
   checkServiceWorkerStatic();
   await checkServiceWorkerBehaviour();

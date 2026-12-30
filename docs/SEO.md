@@ -10,9 +10,9 @@ dependencies: everything is plain HTML plus Node 18+ built-ins (`http`, `fs`,
 |---|---|---|
 | Title, description, robots, author, theme-color, canonical, hreflang | `public/index.html` | English defaults for static hosting; server swaps the head for `?lang=es` |
 | Open Graph + Twitter card | `public/index.html` | `og:type=website`, `og:site_name=Saber`, image 1200×630 with width/height/alt, `og:locale` + alternate, `twitter:card=summary_large_image` |
-| Icons / Apple web-app basics | `public/favicon.svg`, `public/favicon-32.png`, `public/apple-touch-icon.png` | SVG favicon reused from the old inline data URI; PNG fallbacks rendered with `rsvg-convert`; `apple-mobile-web-app-*` meta tags |
+| Icons / Apple web-app basics | `public/favicon.ico`, `public/favicon.svg`, `public/favicon-16.png`, `public/favicon-32.png`, `public/apple-touch-icon.png` | VectorCraft-designed Saber logo mark (see `docs/PWA.md`); ICO (16/32/48) + SVG + 16/32 PNG favicons + opaque 180×180 apple-touch-icon; `apple-mobile-web-app-*` meta tags |
 | JSON-LD graph | `public/index.html` + `src/seo.js` | `WebSite` + `WebApplication` + `Organization` + `FAQPage` (3 Q&A pairs from real app facts); rebuilt in Spanish for `?lang=es`; `</script>` cannot appear in serialized output |
-| Share image | `assets/og-image.svg` → `public/og-image.png` | 1200×630 warm editorial card, rendered by `scripts/build-og.js` (~108 KB) |
+| Share image | `assets/og-image.svg` → `public/og-image.png` | 1200×630 warm editorial card including the VectorCraft logo mark, rendered by `scripts/build-og.js` (~108 KB) |
 | Runtime `SITE_URL` injection | `src/server.js` + `src/seo.js` | `GET /` and `GET /index.html` replace the placeholder origin, set canonical/`og:url`, and localize `?lang=es`; template and rendered pages cached in memory |
 | `robots.txt` | `GET /robots.txt` (dynamic), `public/robots.txt` (static fallback) | `Allow: /` for all agents + absolute `Sitemap:` URL |
 | `sitemap.xml` | `GET /sitemap.xml` (dynamic), `public/sitemap.xml` (static fallback) | `/` (en, priority 1.0) and `/?lang=es` (es, priority 0.9), both with `xhtml:link` hreflang alternates, fixed `lastmod`, `changefreq=daily` |
@@ -86,15 +86,16 @@ SITE_URL=https://your.domain npm run seo:build  # public/robots.txt + public/sit
 `scripts/build-og.js` needs `rsvg-convert` (librsvg). It checks `RSVG_CONVERT`,
 `PATH` and `/opt/homebrew/bin/rsvg-convert`. The committed PNG is under 400 KB.
 
-Icons were rendered once from the SVGs with `rsvg-convert`:
+The whole favicon + PWA icon set is regenerated from the VectorCraft logo SVGs
+(`assets/icon.svg`, `assets/icon-maskable.svg`) with:
 
 ```bash
-rsvg-convert -w 32 -h 32 -o public/favicon-32.png public/favicon.svg
-rsvg-convert -w 180 -h 180 -o public/apple-touch-icon.png assets/apple-touch-icon.svg
+npm run icons:build   # favicon-16/32/48, favicon.ico, favicon.svg, apple-touch-icon, PWA icons
 ```
 
-(`apple-touch-icon.svg` uses a full-bleed background so iOS does not fill the
-rounded corners with black. The PWA workstream owns the full manifest/icon set.)
+`apple-touch-icon.png` uses the full-bleed maskable artboard so iOS does not
+fill rounded corners with black. See `docs/PWA.md` for the full output table and
+VectorCraft provenance.
 
 ## How to verify
 

@@ -18,6 +18,19 @@
       <stop offset="0" stop-color="#2b2016"/>
       <stop offset="1" stop-color="#1f1710"/>
     </linearGradient>
+    <!-- Saber logo mark gradients (same artwork as assets/icon.svg, designed in VectorCraft) -->
+    <radialGradient id="logo-glow" cx="360" cy="110" r="86" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff8a55" stop-opacity="0.26"/>
+      <stop offset="1" stop-color="#ff8a55" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="logo-slash" x1="69.112" y1="394.897" x2="448.888" y2="128.975" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ff9a66"/>
+      <stop offset="1" stop-color="#d4431f"/>
+    </linearGradient>
+    <linearGradient id="logo-spark" x1="366" y1="146" x2="450" y2="62" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#ffb36b"/>
+      <stop offset="1" stop-color="#e8501f"/>
+    </linearGradient>
     <pattern id="grain" width="28" height="28" patternUnits="userSpaceOnUse">
       <circle cx="2" cy="2" r="1.1" fill="#fbf4e6" fill-opacity="0.055"/>
     </pattern>
@@ -38,11 +51,15 @@
   <!-- inner frame -->
   <rect x="28" y="28" width="1144" height="574" rx="26" fill="none" stroke="#fbf4e6" stroke-opacity="0.13" stroke-width="1.5"/>
 
-  <!-- brand mark (matches public/favicon.svg) -->
+  <!-- brand mark: Saber logo (VectorCraft mark, matches assets/icon.svg; 64×64 tile at 96,62) -->
+  <g transform="translate(96 62) scale(0.125)">
+    <path d="M112 0 L400 0 C461.856 0 512 50.144 512 112 L512 400 C512 461.856 461.856 512 400 512 L112 512 C50.144 512 0 461.856 0 400 L0 112 C0 50.144 50.144 0 112 0 Z" fill="#1b1510"/>
+    <circle cx="360" cy="110" r="86" fill="url(#logo-glow)"/>
+    <path d="M88 408 C196 452 340 402 430 102 C388 300 284 372 132 342 Z" fill="url(#logo-slash)"/>
+    <path d="M342 152 C316 120 278 108 236 108 C182 108 148 140 148 186 C148 236 190 250 246 262 C304 274 348 294 348 346 C348 396 304 424 244 424 C194 424 154 406 128 374" fill="none" stroke="#fbf4e6" stroke-width="56" stroke-linecap="round" stroke-linejoin="round"/>
+    <polygon points="408,62 416.485,95.515 450,104 416.485,112.485 408,146 399.515,112.485 366,104 399.515,95.515" fill="url(#logo-spark)"/>
+  </g>
   <g>
-    <rect x="96" y="62" width="64" height="64" rx="15" fill="url(#tile)" stroke="#ff8a55" stroke-opacity="0.35" stroke-width="1.5"/>
-    <circle cx="143" cy="79" r="6.5" fill="url(#sun)"/>
-    <text x="127" y="113" font-family="Georgia, 'Times New Roman', serif" font-size="37" font-weight="700" text-anchor="middle" fill="#fbf4e6">S</text>
     <text x="182" y="89" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="18" font-weight="700" letter-spacing="5" fill="#ff8a55">DAILY KNOWLEDGE MIX</text>
     <text x="182" y="118" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="16" font-weight="500" letter-spacing="2.2" fill="#b9a78f">8 ROUNDS · 3 MINUTES · FREE</text>
   </g>
