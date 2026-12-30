@@ -33,6 +33,7 @@ lines working.
 | 6 | Google login (Supabase Auth) | `feat/supabase-auth` (#11) | PKCE OAuth flow with Google via Supabase Auth, session persistence, account UI, graceful unconfigured mode, mock-tested | code merged · live blocked (project + Google creds) |
 | 7 | Production hardening + Railway deploy | `feat/production` (#12) | security headers/CSP, compression, graceful shutdown, Dockerfile/railway.json, docs, Railway project + domain + env vars, live verification | merged · live at https://web-production-66af03c7.up.railway.app |
 | 8 | Groups branch sync | `groups` (`d0b6a2c`) | port shared commits/layout to `groups`, keep `/api/groups` + tests green | done (branch synced, tests green) |
+| 9 | Brand identity + icon set (queued) | `feat/branding` (#14) | VectorCraft logo mark (native master + SVG export), full favicon set (ICO/SVG/16/32/48 + apple-touch-icon), PWA icons (192/512/1024 + maskable 192/512), head/manifest/SW/OG wiring, build script + tests | merged · live |
 
 ## Goal 1 — question generation pipeline
 
