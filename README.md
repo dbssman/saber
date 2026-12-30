@@ -69,3 +69,7 @@ For the mobile engine (Godot / Unity / Phaser — my suggestion: **Godot 4**, sm
 - Facts are curated for the PoC and should get a second editorial pass + sources before production (Spanish INE population 2025, etc.).
 - Only two languages, ~33 prompts total; the daily mix repeats after ~8 days (trivia bank cycles).
 - No sound/haptics yet; accessibility basics only (big targets, contrast, aria-live on root).
+
+## Product direction
+
+See [ROADMAP.md](ROADMAP.md) for the evidence-based backlog (dive log, friend challenge, more name-one, archive/blitz, answer quality, Fair Play bundle) derived from `../game-miner/studies/daily-trends/TRENDS_BRIEF.md`.
