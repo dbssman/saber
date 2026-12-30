@@ -70,7 +70,14 @@
   /* ---------------- numbers ---------------- */
   function parseNumber(raw) {
     if (raw == null) return NaN;
-    var s = String(raw).trim().replace(/\s/g, '').replace(/[^\d.,\-]/g, '');
+    var trimmed = String(raw).trim().replace(/\s/g, '');
+    if (!trimmed) return NaN;
+    // Plain scientific notation (1e6, 1.5e6, 1,5e6) — before the letter strip below eats the "e".
+    if (/^[+-]?\d+(?:[.,]\d+)?e[+-]?\d+$/i.test(trimmed)) {
+      var sci = Number(trimmed.replace(',', '.'));
+      return isFinite(sci) ? sci : NaN;
+    }
+    var s = trimmed.replace(/[^\d.,\-]/g, '');
     if (!s) return NaN;
     var neg = s.charAt(0) === '-';
     s = s.replace(/-/g, '');
@@ -82,7 +89,9 @@
     } else if (s.indexOf(',') !== -1 || s.indexOf('.') !== -1) {
       var sep = s.indexOf(',') !== -1 ? ',' : '.';
       var parts = s.split(sep);
-      if (parts.length > 2 || (parts.length === 2 && parts[1].length === 3 && parts[0].length <= 3)) {
+      // "1.000" / "12,500" are thousands; but "0.500" / "0,25" are decimals.
+      var leadingZero = /^0+$/.test(parts[0]);
+      if (parts.length > 2 || (parts.length === 2 && parts[1].length === 3 && parts[0].length <= 3 && !leadingZero)) {
         s = parts.join('');
       } else {
         s = parts[0] + '.' + (parts[1] || '0');
@@ -185,11 +194,13 @@
     return { norm: norm, compact: compact, toks: toks };
   }
 
-  /* Can one token stand in for another via a small typo? */
+  /* Can one token stand in for another via a small typo?
+     Short words (≤4 chars) must match exactly: otherwise "cube" → Cuba, "cube" → cute etc.
+     Single-token typos of 5+ chars are handled by the whole-string edit layer. */
   function tokenFuzzyOK(a, b) {
     if (a === b) return true;
+    if (a.length < 5 || b.length < 5) return false;
     var len = Math.max(a.length, b.length);
-    if (len < 4) return false;
     var d = levenshtein(a, b);
     if (d === 1 && Math.abs(a.length - b.length) <= 1) return true;
     if (d <= 2 && len >= 8 && d / len <= 0.25 && Math.abs(a.length - b.length) <= 2) return true;
@@ -237,6 +248,12 @@
     var best = null;
     function consider(score, kind, dist) { if (!best || score > best.score) best = { score: score, kind: kind, dist: dist || 0 }; }
 
+    // A number the player typed must exist in the candidate (jaws 2 ≠ Jaws; Indiana Jones 3 alias is fine).
+    var qNums = qt.filter(function (t) { return /[0-9]/.test(t); });
+    var cNums = ct.filter(function (t) { return /[0-9]/.test(t); });
+    var numsMismatch = qNums.some(function (t) { return cNums.indexOf(t) === -1; });
+    if (numsMismatch) return best;
+
     if (qt.length && ct.length) {
       // Every query token found in the candidate (partial title / extra candidate words).
       var al = alignTokens(qt, ct);
@@ -247,10 +264,11 @@
         if (enough) consider(88 - al.fuzzy * 6 - (cCover < 0.5 ? 6 : 0), al.fuzzy ? 'fuzzy-tokens' : 'tokens', al.dist);
       }
       // Every candidate token found in the query (player added context words).
+      // Must be exact: "munich film" is fine, "french guiana" must not become Guyana.
       var al2 = alignTokens(ct, qt);
-      if (al2.matched === ct.length) {
+      if (al2.matched === ct.length && al2.fuzzy === 0) {
         var specific = ct.length >= 2 || (ct[0] && ct[0].length >= 5);
-        if (specific) consider(82 - al2.fuzzy * 6, al2.fuzzy ? 'context-fuzzy' : 'context', al2.dist);
+        if (specific) consider(82, 'context', al2.dist);
       }
     }
 

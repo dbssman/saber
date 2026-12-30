@@ -113,6 +113,13 @@ assert.strictEqual(L.parseNumber('86.000.000.000'), 86e9);
 assert.strictEqual(L.parseNumber('1,000,000'), 1e6);
 assert.strictEqual(L.parseNumber(' 12 345 '), 12345);
 assert.strictEqual(L.parseNumber('2.500.000'), 2500000);
+assert.strictEqual(L.parseNumber('0.500'), 0.5, 'leading-zero decimal is not thousands');
+assert.strictEqual(L.parseNumber('0,500'), 0.5, 'leading-zero ES decimal is not thousands');
+assert.strictEqual(L.parseNumber('0.505'), 0.505);
+assert.strictEqual(L.parseNumber('1e6'), 1e6, 'scientific notation');
+assert.strictEqual(L.parseNumber('1.5e6'), 1.5e6);
+assert.strictEqual(L.parseNumber('1,5e6'), 1.5e6);
+assert.strictEqual(L.parseNumber('2E3'), 2000);
 assert.ok(isNaN(L.parseNumber('abc')));
 assert.ok(isNaN(L.parseNumber('')));
 console.log('ok parseNumber');
@@ -331,6 +338,11 @@ expectMatch('rar-01', 'british guiana', 'Guyana');
 expectMatch('rar-07', 'terra', 'Earth');
 expectMatch('rar-07', 'red planet', 'Mars');
 
+// extra context words still work when the candidate tokens are exact
+expectMatch('rar-04', 'munich film', 'Munich');
+expectMatch('rar-04', 'artificial intelligence movie', 'A.I. Artificial Intelligence');
+expectMatch('rar-04', 'indiana jones 3', 'Last Crusade');
+
 // nonsense / wrong-domain answers must be rejected for scoring
 [
   ['rar-01', 'narnia'], ['rar-01', 'xyz'], ['rar-01', 'qqqqqq'], ['rar-01', 'asdfgh'],
@@ -341,6 +353,15 @@ expectMatch('rar-07', 'red planet', 'Mars');
   ['rar-02', 'spain'], ['rar-02', 'france'],
   ['rar-04', 'star wars'], ['rar-04', 'nolan'],
   ['rar-03', 'oxygen'], ['rar-03', 'hydrogen']
+].forEach(([pid, q]) => expectReject(pid, q));
+
+// short-word typo net must not accept unrelated words (cube ≠ Cuba), and short partials/extra digits/context-fuzzy
+// must not score: jawz ≠ Jaws, jaws 2 ≠ Jaws, french guiana ≠ Guyana, indiana jones 4 ≠ Raiders.
+[
+  ['rar-06', 'cube'], ['rar-06', 'cubs'], ['rar-06', 'cute'],
+  ['rar-04', 'jawz'], ['rar-04', 'jaws 2'], ['rar-04', 'jaws2'],
+  ['rar-04', 'jurassic park 2'], ['rar-04', 'munich 2005'], ['rar-04', 'indiana jones 4'],
+  ['rar-01', 'french guiana'], ['rar-01', 'chil'], ['rar-01', 'pero']
 ].forEach(([pid, q]) => expectReject(pid, q));
 
 // did-you-mean suggestions
@@ -361,5 +382,26 @@ assert.ok(typoM.score >= L.ACCEPT_MIN);
 assert.strictEqual(L.matchRarity(R('rar-01'), 'narnia'), null);
 assert.strictEqual(L.findRarityAnswer(R('rar-01'), 'surinam').tier, 5);
 console.log('ok matcher v2: accents, order, articles, abbrev, stems, typos, aliases, suggestions, rejection');
+
+/* ---------- i18n parity ---------- */
+const I18N = require(path.join(__dirname, '..', 'i18n.js'));
+const enKeys = Object.keys(I18N.en).sort();
+const esKeys = Object.keys(I18N.es).sort();
+assert.deepStrictEqual(esKeys, enKeys, 'EN and ES must expose the same keys');
+function placeholders(s) {
+  return (String(s).match(/\{\w+\}/g) || []).sort().join(',');
+}
+enKeys.forEach((k) => {
+  const en = I18N.en[k], es = I18N.es[k];
+  assert.ok(typeof en === 'string' && en.trim().length > 0, 'EN empty key ' + k);
+  assert.ok(typeof es === 'string' && es.trim().length > 0, 'ES empty key ' + k);
+  assert.strictEqual(placeholders(es), placeholders(en), 'placeholder mismatch in ' + k);
+});
+const categories = new Set();
+[D.mc, D.magnitude, D.rarity].forEach((bank) => bank.forEach((q) => categories.add(q.category)));
+categories.forEach((c) => {
+  assert.ok(I18N.en['cat_' + c] && I18N.es['cat_' + c], 'missing category copy for ' + c);
+});
+console.log('ok i18n parity:', enKeys.length, 'keys,', categories.size, 'categories');
 
 console.log('LOGIC-TESTS-OK');

@@ -5,6 +5,7 @@
   var I18N = {
     en: {
       brandTag: 'your daily mental warm-up',
+      langAria: 'Language', quitAria: 'Quit run', liveTag: 'Live', friendFallback: 'A friend',
       heroEyebrow: 'Today’s mix · No. {day} · {date}',
       heroTitle: 'Know it. Estimate it. Name it.',
       heroA: 'Know it.', heroB: 'Estimate it.', heroC: 'Name it.',
@@ -31,6 +32,9 @@
       fairNote: 'Prototype demo — the shop and ads are pretend. No real charges, no real ads.',
       storeBtn: 'Monetisation demo', statsLink: 'Stats & data',
       kind_mc: 'Trivia', kind_mag: 'Estimate', kind_rarity: 'Name one',
+      cat_geography: 'Geography', cat_science: 'Science', cat_space: 'Space', cat_biology: 'Biology',
+      cat_film: 'Film & TV', cat_music: 'Music', cat_sport: 'Sport', cat_spain: 'Spain',
+      cat_history: 'History', cat_time: 'Time', cat_landmark: 'Landmarks', cat_everyday: 'Everyday', cat_world: 'World',
       scoreLabel: '{s} pts',
       hintBtn: 'Hint · short demo ad',
       hintMc: 'Two wrong options removed — better odds.',
@@ -166,11 +170,13 @@
       gInviteNote: 'You’ve been invited to a group — add your name to jump in.',
       gWaitingNext: 'Waiting for the host to continue…',
       gErrGeneric: 'Something went wrong on the group server. Give it another go.',
-      gErrFull: 'This group is full (40 players max).'
+      gErrFull: 'This group is full (40 players max).',
+      gErrActive: 'A live session is already running in this group.'
     },
 
     es: {
       brandTag: 'tu gimnasio mental diario',
+      langAria: 'Idioma', quitAria: 'Salir de la partida', liveTag: 'En vivo', friendFallback: 'Un amigo',
       heroEyebrow: 'Mezcla de hoy · N.º {day} · {date}',
       heroTitle: 'Sábelo. Estímalo. Nómbralo.',
       heroA: 'Sábelo.', heroB: 'Estímalo.', heroC: 'Nómbralo.',
@@ -197,6 +203,9 @@
       fairNote: 'Demo de prototipo: la tienda y los anuncios son simulados. Sin pagos ni anuncios reales.',
       storeBtn: 'Demo de monetización', statsLink: 'Datos y estadísticas',
       kind_mc: 'Trivia', kind_mag: 'Estimación', kind_rarity: 'Nombra uno',
+      cat_geography: 'Geografía', cat_science: 'Ciencia', cat_space: 'Espacio', cat_biology: 'Biología',
+      cat_film: 'Cine y TV', cat_music: 'Música', cat_sport: 'Deporte', cat_spain: 'España',
+      cat_history: 'Historia', cat_time: 'Tiempo', cat_landmark: 'Monumentos', cat_everyday: 'Cotidiano', cat_world: 'Mundo',
       scoreLabel: '{s} pts',
       hintBtn: 'Pista · anuncio corto demo',
       hintMc: 'Dos opciones incorrectas eliminadas: ahora es más fácil.',
@@ -207,7 +216,7 @@
       phMag: '?', phRar: 'Escribe tu respuesta…',
       fbNailed: '¡Clavado!', fbClose: 'Casi — buena', fbMissed: 'No esta vez', fbTimeUp: 'Tiempo agotado',
       fbYourGuess: 'Tu apuesta', fbActual: 'Valor real', fbCorrect: 'Respuesta correcta', fbYourAnswer: 'Tu respuesta',
-      fbOffBy: '{f}× de diferencia', fbSkipped: 'Pasado', fbNotListed: 'No está en la lista', fbNoAnswer: 'Sin respuesta',
+      fbOffBy: '{f}× de diferencia', fbSkipped: 'Omitida', fbNotListed: 'No está en la lista', fbNoAnswer: 'Sin respuesta',
       fbValidCount: '{n} respuestas en la lista', fbMore: '+{n} más', fbTier: 'Nivel: {tier}',
       tier2: 'Común', tier3: 'Poco común', tier4: 'Rara', tier5: 'Joya oculta',
       fbCrowdShare: '≈{p} de los jugadores eligió esta (simulado)',
@@ -332,7 +341,8 @@
       gInviteNote: 'Te han invitado a un grupo: escribe tu nombre y entra.',
       gWaitingNext: 'Esperando a que el anfitrión continúe…',
       gErrGeneric: 'Algo ha fallado en el servidor del grupo. Inténtalo otra vez.',
-      gErrFull: 'El grupo está lleno (máximo 40 jugadores).'
+      gErrFull: 'El grupo está lleno (máximo 40 jugadores).',
+      gErrActive: 'Ya hay una sesión en vivo en curso en este grupo.'
     }
   };
 

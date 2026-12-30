@@ -12,15 +12,6 @@
   var MEM_KEY = 'saber.groups.v1';
   var POLL_MS = 1500;
   var TIER = { 2: 'tier2', 3: 'tier3', 4: 'tier4', 5: 'tier5' };
-  var CAT = {
-    geography: { en: 'Geography', es: 'Geografía' }, science: { en: 'Science', es: 'Ciencia' },
-    space: { en: 'Space', es: 'Espacio' }, biology: { en: 'Biology', es: 'Biología' },
-    film: { en: 'Film & TV', es: 'Cine y TV' }, music: { en: 'Music', es: 'Música' },
-    sport: { en: 'Sport', es: 'Deporte' }, spain: { en: 'Spain', es: 'España' },
-    history: { en: 'History', es: 'Historia' }, time: { en: 'Time', es: 'Tiempo' },
-    landmark: { en: 'Landmarks', es: 'Monumentos' }, everyday: { en: 'Everyday', es: 'Cotidiano' },
-    world: { en: 'World', es: 'Mundo' }
-  };
 
   function t(k) { return UI.t(k); }
   function tpl(k, v) { return UI.tpl(k, v); }
@@ -31,7 +22,7 @@
 
   var G = {
     code: null, pid: null, name: '',
-    data: null, _sig: '',
+    data: null, _sig: '', forceMenu: false, _paintKey: '',
     busy: false, error: '', reconnecting: false,
     pollTimer: null, pollInFlight: false,
     tab: 'create', pendingCode: '',
@@ -73,7 +64,18 @@
   function api(method, path, body) {
     var opts = { method: method, headers: {} };
     if (body !== undefined) { opts.headers['Content-Type'] = 'application/json'; opts.body = JSON.stringify(body); }
+    var timer = null;
+    if (typeof AbortController !== 'undefined') {
+      var ctrl = new AbortController();
+      opts.signal = ctrl.signal;
+      timer = setTimeout(function () { ctrl.abort(); }, 10000);
+    }
+    function done(err) {
+      if (timer) { clearTimeout(timer); timer = null; }
+      if (err) throw err;
+    }
     return fetch(path, opts).then(function (res) {
+      done();
       return res.json().catch(function () { return {}; }).then(function (json) {
         if (!res.ok) {
           var err = new Error(json.error || ('http_' + res.status));
@@ -82,15 +84,18 @@
         }
         return json;
       });
-    });
+    }, function (err) { done(err); });
   }
   function errorMsg(err, joining) {
     var c = err && err.code;
+    if (!c) return t('gUnavailable'); // fetch/network failure — no server response at all
     if (c === 'not_found') return joining ? t('gCodeNotFound') : t('gGroupGone');
     if (c === 'name_required') return t('gErrName');
     if (c === 'group_name_required') return t('gErrGroupName');
     if (c === 'group_full') return t('gErrFull');
+    if (c === 'session_active') return t('gErrActive');
     if (c === 'invalid_code') return t('gErrCode');
+    if (err instanceof TypeError) return t('gUnavailable');
     return t('gErrGeneric');
   }
 
@@ -146,7 +151,7 @@
       var mem = loadMem();
       if (mem[G.code]) {
         mem[G.code].groupName = group.name;
-        var me = group.players.filter(function (p) { return p.id === G.pid; })[0];
+        var me = group.players.filter(function (p) { return p.id === group.selfId; })[0];
         if (me) mem[G.code].name = me.name;
         saveMem(mem);
       }
@@ -159,21 +164,25 @@
     paint();
   }
   function pollNow() {
-    if (!G.code || !G.pid || G.pollInFlight) return;
+    if (!G.code || !G.pid || G.pollInFlight || G.forceMenu) return;
     var codeAtStart = G.code;
     G.pollInFlight = true;
     api('GET', '/api/groups/' + codeAtStart + '?pid=' + encodeURIComponent(G.pid))
       .then(function (res) {
         G.pollInFlight = false;
-        if (G.code !== codeAtStart) return;
+        if (G.code !== codeAtStart || G.forceMenu) return;
         if (G.data && res.group.updatedAt < G.data.updatedAt) return;
+        var wasReconnecting = G.reconnecting;
         G.reconnecting = false;
+        var unavail = t('gUnavailable');
+        if (G.formError === unavail) G.formError = '';
+        if (G.error === unavail) G.error = '';
         var sig = JSON.stringify(res.group);
-        if (sig !== G._sig || !G.data) { adoptGroup(res.group); G._sig = sig; paint(); }
+        if (sig !== G._sig || !G.data || wasReconnecting) { adoptGroup(res.group); G._sig = sig; paint(); }
       })
       .catch(function (err) {
         G.pollInFlight = false;
-        if (G.code !== codeAtStart) return;
+        if (G.code !== codeAtStart || G.forceMenu) return;
         if (err && err.code === 'not_found') {
           var mem = loadMem();
           delete mem[G.code]; saveMem(mem);
@@ -188,7 +197,7 @@
       });
   }
   function syncPolling() {
-    var should = !!(G.code && G.pid);
+    var should = !!(G.code && G.pid && !G.forceMenu);
     if (should && !G.pollTimer) {
       G.pollTimer = setInterval(pollNow, POLL_MS);
       pollNow();
@@ -206,12 +215,22 @@
     var selStart = null, selEnd = null;
     if (focusId) { try { selStart = active.selectionStart; selEnd = active.selectionEnd; } catch (e) {} }
 
-    var html;
-    if (G.code && G.pid) {
-      if (!G.data) html = roomLoadingHtml();
-      else html = roomHtml();
+    var html, paintKey;
+    if (G.code && G.pid && !G.forceMenu) {
+      if (!G.data) { html = roomLoadingHtml(); paintKey = 'loading:' + G.code; }
+      else {
+        html = roomHtml();
+        var ss = G.data.session;
+        paintKey = 'room:' + G.data.code + ':' + (ss ? (ss.id + ':' + ss.phase + ':' + ss.qIndex) : 'lobby');
+      }
     } else {
       html = menuHtml();
+      paintKey = 'menu';
+    }
+    // Reset scroll on screen/question transitions (not on same-view poll repaints).
+    if (paintKey !== G._paintKey) {
+      G._paintKey = paintKey;
+      try { window.scrollTo(0, 0); } catch (e) {}
     }
     app.innerHTML = html;
 
@@ -310,6 +329,7 @@
     var s = g.session;
     var html = UI.topbar('<button class="pill-btn round" data-action="home" aria-label="' + esc(t('home')) + '">' + icon('x') + '</button>');
     if (G.reconnecting) html += '<div class="g-reconnect">' + icon('refresh') + '<span>' + esc(t('gReconnect')) + '</span></div>';
+    if (G.formError || G.error) html += errorBox(G.formError || G.error);
     if (s && (s.phase === 'answer' || s.phase === 'reveal')) {
       return html + sessionHtml(g, s);
     }
@@ -344,7 +364,7 @@
   function playersCard(g) {
     var html = '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('gPlayers')) + ' · ' + g.players.length + '</div><div class="g-players">';
     g.players.forEach(function (p) {
-      var you = p.id === G.pid;
+      var you = p.id === g.selfId;
       html += '<div class="g-player' + (you ? ' you' : '') + '">' + avatar(p.name) +
         '<span class="g-pname">' + esc(p.name) + (you ? ' <small>(' + esc(t('gYou')) + ')</small>' : '') + '</span>' +
         (p.isHost ? '<span class="g-crown" title="' + esc(t('gHost')) + '">' + icon('star') + '</span>' : '') +
@@ -387,11 +407,12 @@
     if (!item) return '<section class="card"><p>' + esc(t('gErrGeneric')) + '</p></section>';
     var kind = ref.kind;
     var reveal = s.phase === 'reveal';
+    var myId = g.selfId;
     var scope = (reveal && s.results && s.results[qi]) ? s.results[qi] : {};
     var answeredIds = s.answeredIds || [];
-    var myDone = answeredIds.indexOf(G.pid) !== -1 ||
+    var myDone = (myId && answeredIds.indexOf(myId) !== -1) ||
       !!(G.submitted && G.submitted.sessionId === s.id && G.submitted.qi === qi);
-    var myRes = reveal ? (scope[G.pid] || null) : null;
+    var myRes = reveal ? (scope[myId] || null) : null;
     var answeredCount = reveal ? Object.keys(scope).length : answeredIds.length;
 
     var steps = '';
@@ -407,7 +428,7 @@
 
     html += '<section class="card q-card q-' + kindCls + '">' +
       '<div class="q-tags"><span class="chip ' + kindCls + '">' + UI.kindIcon(kind) + ' ' + esc(kindLabel(kind)) + '</span>' +
-      '<span class="chip plain">' + esc(pick(CAT[item.category] || { en: item.category, es: item.category })) + '</span>' +
+      '<span class="chip plain">' + esc(UI.categoryLabel(item.category)) + '</span>' +
       '<span class="chip plain g-group-chip">' + esc(g.name) + '</span></div>' +
       '<h2 class="q-text">' + esc(kind === 'rarity' ? pick(item.prompt) : pick(item.question)) + '</h2>';
 
@@ -439,8 +460,8 @@
       }
       html += '<div class="g-answered-strip">';
       g.players.forEach(function (p) {
-        var done = (myDone && p.id === G.pid) || answeredIds.indexOf(p.id) !== -1;
-        html += '<span class="g-pchip' + (done ? ' done' : '') + (p.id === G.pid ? ' you' : '') + '">' +
+        var done = (myDone && p.id === myId) || answeredIds.indexOf(p.id) !== -1;
+        html += '<span class="g-pchip' + (done ? ' done' : '') + (p.id === myId ? ' you' : '') + '">' +
           (done ? icon('check') : '<i></i>') + esc(p.name) + '</span>';
       });
       html += '</div><div class="g-count-note">' + esc(tpl('gAnswered', { n: answeredCount, total: g.players.length })) + '</div>';
@@ -497,8 +518,8 @@
       ordered.forEach(function (p) {
         var r = scope[p.id];
         var rowPts = r ? r.pts : 0;
-        html += '<div class="g-result-row' + (p.id === G.pid ? ' you' : '') + '">' + avatar(p.name) +
-          '<div class="g-result-main"><b>' + esc(p.name) + (p.id === G.pid ? ' <small>(' + esc(t('gYou')) + ')</small>' : '') + '</b>' +
+        html += '<div class="g-result-row' + (p.id === myId ? ' you' : '') + '">' + avatar(p.name) +
+          '<div class="g-result-main"><b>' + esc(p.name) + (p.id === myId ? ' <small>(' + esc(t('gYou')) + ')</small>' : '') + '</b>' +
           '<span>' + esc(playerAnswerText(kind, item, r)) + '</span></div>' +
           '<div class="g-result-pts">+' + rowPts + '</div></div>';
       });
@@ -518,6 +539,7 @@
   /* ---------------- final leaderboard ---------------- */
   function doneHtml(g, s) {
     var totals = s.totals || {};
+    var myId = g.selfId;
     var maxTotal = s.total * 5;
     var winners = s.winnerIds || [];
     var winnerNames = g.players.filter(function (p) { return winners.indexOf(p.id) !== -1; }).map(function (p) { return p.name; });
@@ -537,9 +559,9 @@
       var pts = totals[p.id] || 0;
       var isWin = winners.indexOf(p.id) !== -1;
       var pct = maxTotal ? Math.round(100 * pts / maxTotal) : 0;
-      html += '<div class="g-board-row' + (isWin ? ' win' : '') + (p.id === G.pid ? ' you' : '') + '">' +
+      html += '<div class="g-board-row' + (isWin ? ' win' : '') + (p.id === myId ? ' you' : '') + '">' +
         '<div class="g-rank">' + (isWin ? icon('trophy') : '#' + (idx + 1)) + '</div>' + avatar(p.name) +
-        '<div class="g-board-main"><b>' + esc(p.name) + (p.id === G.pid ? ' <small>(' + esc(t('gYou')) + ')</small>' : '') +
+        '<div class="g-board-main"><b>' + esc(p.name) + (p.id === myId ? ' <small>(' + esc(t('gYou')) + ')</small>' : '') +
         (p.isHost ? ' <span class="g-mini-host">' + esc(t('gHostTag')) + '</span>' : '') + '</b>' +
         '<div class="g-board-bar"><i style="width:' + Math.max(3, pct) + '%"></i></div></div>' +
         '<div class="g-board-pts">' + pts + '<small>/' + maxTotal + '</small></div></div>';
@@ -552,7 +574,7 @@
     for (var q = 0; q < s.total; q++) html += '<span class="gm-cell">' + (q + 1) + '</span>';
     html += '</div>';
     ordered.forEach(function (p) {
-      html += '<div class="gm-row' + (p.id === G.pid ? ' you' : '') + '"><span class="gm-name">' + esc(p.name) + '</span>';
+      html += '<div class="gm-row' + (p.id === myId ? ' you' : '') + '"><span class="gm-name">' + esc(p.name) + '</span>';
       for (var q2 = 0; q2 < s.total; q2++) {
         var rr = s.results && s.results[q2] ? s.results[q2][p.id] : null;
         var pp = rr ? rr.pts : 0;
@@ -588,7 +610,7 @@
         var mem = loadMem();
         mem[res.code] = { pid: res.playerId, name: hostName, groupName: res.group.name, at: Date.now() };
         saveMem(mem);
-        G.code = res.code; G.pid = res.playerId; G.name = hostName;
+        G.code = res.code; G.pid = res.playerId; G.name = hostName; G.forceMenu = false;
         G.pendingCode = ''; G.data = res.group; G._sig = JSON.stringify(res.group);
         G.error = ''; G.formError = ''; G.reconnecting = false;
         pushGroupParam(res.code);
@@ -610,7 +632,7 @@
         var mem = loadMem();
         mem[res.code] = { pid: res.playerId, name: name, groupName: res.group.name, at: Date.now() };
         saveMem(mem);
-        G.code = res.code; G.pid = res.playerId; G.name = name;
+        G.code = res.code; G.pid = res.playerId; G.name = name; G.forceMenu = false;
         G.pendingCode = ''; G.draft.code = ''; G.draft.joinName = '';
         G.data = res.group; G._sig = JSON.stringify(res.group);
         G.error = ''; G.formError = ''; G.reconnecting = false;
@@ -622,7 +644,7 @@
 
   function openCode(rawCode) {
     var code = normalizeCode(rawCode);
-    if (code.length !== 6) { G.error = t('gErrCode'); G.code = null; paint(); return; }
+    if (code.length !== 6) { G.error = t('gErrCode'); G.code = null; G.pid = null; paint(); return; }
     var mem = loadMem();
     var m = mem[code];
     if (!m) {
@@ -631,6 +653,7 @@
       return;
     }
     stopPolling();
+    G.forceMenu = false;
     G.code = code; G.pid = m.pid; G.name = m.name || ''; G.pendingCode = null;
     G.data = null; G._sig = ''; G.error = ''; G.reconnecting = false;
     G.submitted = null; G.draft.mag = ''; G.draft.rar = ''; G.formError = '';
@@ -641,7 +664,7 @@
   function hostStart(rematch) {
     if (G.busy || !G.code || !G.pid) return;
     var preset = G.draft.preset || (G.data && G.data.preset) || 'classic';
-    G.busy = true; G.formError = '';
+    G.busy = true; G.formError = ''; G.error = '';
     paint();
     api('POST', '/api/groups/' + G.code + '/start', { playerId: G.pid, preset: preset, rematch: !!rematch })
       .then(function (res) { adoptFull(res.group); })
@@ -649,14 +672,14 @@
   }
   function hostReveal() {
     if (G.busy || !G.code) return;
-    G.busy = true; paint();
+    G.busy = true; G.formError = ''; paint();
     api('POST', '/api/groups/' + G.code + '/reveal', { playerId: G.pid })
       .then(function (res) { adoptFull(res.group); })
       .catch(function (err) { G.busy = false; G.formError = errorMsg(err); paint(); pollNow(); });
   }
   function hostNext() {
     if (G.busy || !G.code) return;
-    G.busy = true; paint();
+    G.busy = true; G.formError = ''; paint();
     api('POST', '/api/groups/' + G.code + '/next', { playerId: G.pid })
       .then(function (res) { adoptFull(res.group); })
       .catch(function (err) { G.busy = false; G.formError = errorMsg(err); paint(); pollNow(); });
@@ -679,7 +702,7 @@
       if (raw === null) payload = '';
       else if (String(raw).trim() === '') { G.formError = t('formErrRar'); paint(); return; }
     }
-    G.busy = true; G.formError = ''; paint();
+    G.busy = true; G.formError = ''; G.error = ''; paint();
     api('POST', '/api/groups/' + G.code + '/answer', {
       playerId: G.pid, sessionId: s.id, qIndex: s.qIndex, raw: payload
     }).then(function () {
@@ -703,7 +726,7 @@
     var g = G.data;
     if (!g || !g.session) return;
     var totals = g.session.totals || {};
-    var mine = totals[G.pid] || 0;
+    var mine = totals[g.selfId] || 0;
     var text = tpl('gShareLine', { score: mine, max: g.session.total * 5, group: g.name, code: g.code }) + '\n' + inviteUrl();
     UI.copyText(text, t('copied'), function () { try { window.prompt(t('gShareResult'), text); } catch (e) {} });
   }
@@ -714,6 +737,7 @@
       delete mem[G.code]; saveMem(mem);
     }
     stopPolling();
+    G.forceMenu = false;
     G.code = null; G.pid = null; G.name = ''; G.data = null; G._sig = '';
     G.submitted = null; G.error = ''; G.reconnecting = false; G.pendingCode = '';
     G.formError = ''; G.draft.mag = ''; G.draft.rar = '';
@@ -784,6 +808,19 @@
 
   /* ---------------- public module ---------------- */
   function render(route) {
+    if (route && route.menu) {
+      // Explicit "Create group"/"Join with code" CTA from home: always show the menu,
+      // even if this device already has a remembered room (it stays in Recents).
+      G.forceMenu = true;
+      stopPolling();
+      clearGroupParam();
+      if (route.mode === 'create') G.tab = 'create';
+      else if (route.mode === 'join') G.tab = 'join';
+      G.error = ''; G.formError = ''; G.reconnecting = false;
+      paint();
+      return;
+    }
+    if (route) G.forceMenu = false;
     if (route && route.mode === 'create') G.tab = 'create';
     else if (route && route.mode === 'join') G.tab = 'join';
     paint();

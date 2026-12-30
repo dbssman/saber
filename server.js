@@ -68,8 +68,11 @@ function normalizeCode(raw) {
 }
 
 /* ---------- scoring (authoritative, reuses pure logic) ---------- */
+function isPlainScalar(raw) { return typeof raw === 'number' || typeof raw === 'string'; }
 function scoreAnswer(kind, item, raw) {
   if (kind === 'mc') {
+    // Reject null / '' / booleans / objects: Number(null) and Number('') are 0 (option A).
+    if (!isPlainScalar(raw) || (typeof raw === 'string' && raw.trim() === '')) return { error: 'bad_answer' };
     const chosen = Number(raw);
     if (!Number.isInteger(chosen) || chosen < 0 || chosen >= item.options.length) {
       return { error: 'bad_answer' };
@@ -77,11 +80,13 @@ function scoreAnswer(kind, item, raw) {
     return { pts: chosen === item.correct ? 5 : 0, chosen };
   }
   if (kind === 'mag') {
-    if (raw == null || String(raw).trim() === '') return { pts: 0, guess: null, skipped: true };
+    if (raw == null || (typeof raw === 'string' && raw.trim() === '')) return { pts: 0, guess: null, skipped: true };
+    if (!isPlainScalar(raw)) return { error: 'bad_answer' };
     const guess = L.parseNumber(raw);
     if (!isFinite(guess) || guess <= 0) return { error: 'bad_answer' };
     return { pts: L.magPoints(guess, item.answer), guess };
   }
+  if (raw != null && !isPlainScalar(raw)) return { error: 'bad_answer' };
   const txt = String(raw == null ? '' : raw).trim().replace(/\s+/g, ' ').slice(0, 80);
   if (!txt) return { pts: 0, text: '', matched: null, skipped: true };
   const m = L.matchRarity(item, txt);
@@ -94,18 +99,28 @@ function scoreAnswer(kind, item, raw) {
   };
 }
 
-/* ---------- public state (never leaks unrevealed answers) ---------- */
+/* ---------- public state (never leaks unrevealed answers or bearer tokens) ----------
+   Players authenticate with secret `id` (playerId); all public payloads only
+   expose a separate per-player `pubId`, so guests can never impersonate the host. */
+function pubMap(group) {
+  const map = {};
+  group.players.forEach((p) => { map[p.id] = p.pubId; });
+  return map;
+}
+
 function currentAnsweredIds(group) {
   const s = group.session;
   if (!s || s.phase !== 'answer') return [];
   const by = s.answers[s.qIndex] || {};
-  return Object.keys(by);
+  const map = pubMap(group);
+  return Object.keys(by).map((pid) => map[pid]).filter(Boolean);
 }
 
 function computeTotals(group) {
   const s = group.session;
   const out = {};
-  group.players.forEach((p) => { out[p.id] = 0; });
+  const map = pubMap(group);
+  group.players.forEach((p) => { out[p.pubId] = 0; });
   if (!s) return out;
   Object.keys(s.answers).forEach((key) => {
     const qi = Number(key);
@@ -113,7 +128,8 @@ function computeTotals(group) {
     if (!visible) return;
     const byPlayer = s.answers[key];
     Object.keys(byPlayer).forEach((pid) => {
-      if (out[pid] != null) out[pid] += byPlayer[pid].pts || 0;
+      const pub = map[pid];
+      if (pub && out[pub] != null) out[pub] += byPlayer[pid].pts || 0;
     });
   });
   return out;
@@ -124,18 +140,26 @@ function publicSession(group) {
   if (!s) return null;
   const done = s.phase === 'done';
   const items = done ? s.mix : s.mix.slice(0, s.qIndex + 1);
+  const map = pubMap(group);
   const results = {};
   Object.keys(s.answers).forEach((key) => {
     const qi = Number(key);
     const visible = qi < s.qIndex || s.phase !== 'answer';
-    if (visible) results[key] = s.answers[key];
+    if (!visible) return;
+    const byPub = {};
+    const bySecret = s.answers[key];
+    Object.keys(bySecret).forEach((pid) => {
+      const pub = map[pid];
+      if (pub) byPub[pub] = bySecret[pid];
+    });
+    results[key] = byPub;
   });
   const totals = computeTotals(group);
   let winnerIds = null;
   if (done) {
     let max = -1;
-    group.players.forEach((p) => { if ((totals[p.id] || 0) > max) max = totals[p.id] || 0; });
-    winnerIds = group.players.filter((p) => (totals[p.id] || 0) === max).map((p) => p.id);
+    group.players.forEach((p) => { if ((totals[p.pubId] || 0) > max) max = totals[p.pubId] || 0; });
+    winnerIds = group.players.filter((p) => (totals[p.pubId] || 0) === max).map((p) => p.pubId);
   }
   return {
     id: s.id,
@@ -154,13 +178,16 @@ function publicSession(group) {
 }
 
 function publicGroup(group, viewerId) {
+  const host = group.players.find((p) => p.id === group.hostId);
+  const viewer = viewerId ? group.players.find((p) => p.id === viewerId) : null;
   return {
     code: group.code,
     name: group.name,
-    hostId: group.hostId,
+    hostId: host ? host.pubId : null,
     preset: group.preset,
-    isHost: !!viewerId && viewerId === group.hostId,
-    players: group.players.map((p) => ({ id: p.id, name: p.name, isHost: p.id === group.hostId })),
+    isHost: !!viewer && viewer.id === group.hostId,
+    selfId: viewer ? viewer.pubId : null,
+    players: group.players.map((p) => ({ id: p.pubId, name: p.name, isHost: p.id === group.hostId })),
     session: publicSession(group),
     createdAt: group.createdAt,
     updatedAt: group.updatedAt
@@ -181,13 +208,21 @@ function sendJson(res, status, obj) {
 function readJson(req) {
   return new Promise((resolve, reject) => {
     let size = 0;
+    let tooLarge = false;
     const chunks = [];
     req.on('data', (c) => {
+      if (tooLarge) return; // keep draining instead of destroying the socket before the 413 response
       size += c.length;
-      if (size > MAX_BODY) { reject(Object.assign(new Error('too large'), { status: 413 })); req.destroy(); return; }
+      if (size > MAX_BODY) {
+        tooLarge = true;
+        chunks.length = 0;
+        reject(Object.assign(new Error('too large'), { status: 413 }));
+        return;
+      }
       chunks.push(c);
     });
     req.on('end', () => {
+      if (tooLarge) return;
       if (!chunks.length) return resolve({});
       try {
         const parsed = JSON.parse(Buffer.concat(chunks).toString('utf8'));
@@ -196,11 +231,12 @@ function readJson(req) {
         reject(Object.assign(new Error('bad json'), { status: 400 }));
       }
     });
-    req.on('error', reject);
+    req.on('error', (err) => { if (!tooLarge) reject(err); });
   });
 }
 
 function touch(group) { group.updatedAt = Date.now(); }
+function markSeen(group) { group.seenAt = Date.now(); }
 
 /* ---------- API ---------- */
 async function handleApi(req, res, store, url) {
@@ -216,7 +252,7 @@ async function handleApi(req, res, store, url) {
   // POST /api/groups — create
   if (parts.length === 2 && method === 'POST') {
     let body;
-    try { body = await readJson(req); } catch (e) { return sendJson(res, e.status || 400, { error: 'bad_request' }); }
+    try { body = await readJson(req); } catch (e) { return sendJson(res, e.status || 400, { error: e.status === 413 ? 'too_large' : 'bad_request' }); }
     const name = cleanName(body.name, 48);
     const hostName = cleanName(body.hostName, 24);
     if (!name) return sendJson(res, 400, { error: 'group_name_required' });
@@ -226,8 +262,8 @@ async function handleApi(req, res, store, url) {
     const now = Date.now();
     const group = {
       code, name, hostId, preset: L.presetOf(body.preset || 'classic'),
-      players: [{ id: hostId, name: hostName, joinedAt: now }],
-      session: null, createdAt: now, updatedAt: now
+      players: [{ id: hostId, pubId: newId(), name: hostName, joinedAt: now }],
+      session: null, createdAt: now, updatedAt: now, seenAt: now
     };
     store.groups.set(code, group);
     return sendJson(res, 201, { code, playerId: hostId, group: publicGroup(group, hostId) });
@@ -241,6 +277,7 @@ async function handleApi(req, res, store, url) {
   // GET /api/groups/:code?pid=...
   if (parts.length === 3 && method === 'GET') {
     const pid = url.searchParams.get('pid') || '';
+    markSeen(group); // polling counts as activity for the 12 h TTL without changing updatedAt
     return sendJson(res, 200, { group: publicGroup(group, pid) });
   }
 
@@ -249,7 +286,7 @@ async function handleApi(req, res, store, url) {
   if (method !== 'POST') return sendJson(res, 405, { error: 'method_not_allowed' });
 
   let body;
-  try { body = await readJson(req); } catch (e) { return sendJson(res, e.status || 400, { error: 'bad_request' }); }
+  try { body = await readJson(req); } catch (e) { return sendJson(res, e.status || 400, { error: e.status === 413 ? 'too_large' : 'bad_request' }); }
   const pid = String(body.playerId || '');
   const player = group.players.find((p) => p.id === pid);
 
@@ -267,7 +304,7 @@ async function handleApi(req, res, store, url) {
     const name = cleanName(body.name, 24);
     if (!name) return sendJson(res, 400, { error: 'name_required' });
     if (group.players.length >= MAX_PLAYERS) return sendJson(res, 409, { error: 'group_full' });
-    const np = { id: newId(), name, joinedAt: Date.now() };
+    const np = { id: newId(), pubId: newId(), name, joinedAt: Date.now() };
     group.players.push(np);
     touch(group);
     return sendJson(res, 201, { code: group.code, playerId: np.id, group: publicGroup(group, np.id) });
@@ -278,6 +315,7 @@ async function handleApi(req, res, store, url) {
   if (action === 'start') {
     if (player.id !== group.hostId) return sendJson(res, 403, { error: 'not_host' });
     const prev = group.session;
+    if (prev && prev.phase !== 'done') return sendJson(res, 409, { error: 'session_active' });
     const rematch = !!body.rematch && !!(prev && Array.isArray(prev.mix));
     const preset = L.presetOf(rematch ? prev.preset : (body.preset || group.preset || 'classic'));
     const seed = L.hashString(group.code + ':' + Date.now() + ':' + crypto.randomBytes(6).toString('hex'));
@@ -385,7 +423,7 @@ function createSaberServer() {
   const store = makeStore();
   const janitor = setInterval(() => {
     const cutoff = Date.now() - GROUP_TTL_MS;
-    for (const [code, g] of store.groups) if (g.updatedAt < cutoff) store.groups.delete(code);
+    for (const [code, g] of store.groups) if (Math.max(g.updatedAt || 0, g.seenAt || 0) < cutoff) store.groups.delete(code);
   }, 30 * 60 * 1000);
   if (janitor.unref) janitor.unref();
 
@@ -397,7 +435,7 @@ function createSaberServer() {
     if (url.pathname.startsWith('/api/')) {
       handleApi(req, res, store, url).catch((err) => {
         const status = err && err.status ? err.status : 500;
-        if (!res.headersSent) sendJson(res, status, { error: status === 500 ? 'server_error' : 'bad_request' });
+        if (!res.headersSent) sendJson(res, status, { error: status === 413 ? 'too_large' : (status === 500 ? 'server_error' : 'bad_request') });
         else try { res.end(); } catch (e) {}
       });
       return;

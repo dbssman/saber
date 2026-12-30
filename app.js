@@ -27,21 +27,12 @@
   function pick(obj) { return obj ? (obj[S.lang] != null ? obj[S.lang] : obj.en) : ''; }
   function mixName(preset) { return t('mixName_' + L.presetOf(preset)); }
 
-  var CAT = {
-    geography: { en: 'Geography', es: 'Geografía' }, science: { en: 'Science', es: 'Ciencia' },
-    space: { en: 'Space', es: 'Espacio' }, biology: { en: 'Biology', es: 'Biología' },
-    film: { en: 'Film & TV', es: 'Cine y TV' }, music: { en: 'Music', es: 'Música' },
-    sport: { en: 'Sport', es: 'Deporte' }, spain: { en: 'Spain', es: 'España' },
-    history: { en: 'History', es: 'Historia' }, time: { en: 'Time', es: 'Tiempo' },
-    landmark: { en: 'Landmarks', es: 'Monumentos' }, everyday: { en: 'Everyday', es: 'Cotidiano' },
-    world: { en: 'World', es: 'Mundo' }
-  };
   var TIER = { 2: 'tier2', 3: 'tier3', 4: 'tier4', 5: 'tier5' };
 
   /* ---------------- state ---------------- */
   function defaultMetrics() {
     return { runs: 0, dailies: 0, shares: 0, challengesCreated: 0, challengesWon: 0, challengesLost: 0,
-      hints: 0, suggestions: 0, diveLogs: 0, blitzRuns: 0, archiveRuns: 0, challengeRuns: 0, funUp: 0, funDown: 0 };
+      hints: 0, repairs: 0, suggestions: 0, diveLogs: 0, blitzRuns: 0, archiveRuns: 0, challengeRuns: 0, funUp: 0, funDown: 0 };
   }
   function defaultState() {
     var lang = 'en';
@@ -87,13 +78,38 @@
 
   var CH = parseChallengeParams();
 
+  function challengeMixFromIds(raw) {
+    if (!raw) return null;
+    var ids = String(raw).split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+    if (ids.length !== 8) return null;
+    var seen = {}, out = [];
+    var kinds = ['mc', 'mag', 'rarity'];
+    for (var i = 0; i < ids.length; i++) {
+      var id = ids[i];
+      if (seen[id]) return null;
+      seen[id] = 1;
+      var found = null;
+      for (var k = 0; k < kinds.length; k++) {
+        var item = findItem(kinds[k], id);
+        if (item) { found = { kind: kinds[k], item: item }; break; }
+      }
+      if (!found) return null;
+      out.push(found);
+    }
+    return out;
+  }
   function parseChallengeParams() {
     var sc = parseInt(PARAMS.get('ch'), 10);
     var d = PARAMS.get('chdate') || '';
     var mx = PARAMS.get('chmix') || '';
     if (!isFinite(sc) || sc < 0 || sc > 40 || !/^\d{4}-\d{2}-\d{2}$/.test(d) || !L.PRESETS[mx]) return null;
-    var name = (PARAMS.get('chn') || '').replace(/[<>]/g, '').trim().slice(0, 24) || 'A friend';
-    return { score: sc, date: d, mix: mx, name: name };
+    var name = (PARAMS.get('chn') || '').replace(/[<>]/g, '').trim().slice(0, 24);
+    var mixItems = null;
+    if (PARAMS.has('chitems')) {
+      mixItems = challengeMixFromIds(PARAMS.get('chitems'));
+      if (!mixItems) return null; // corrupted/unknown custom mix: don't compare against a different mix
+    }
+    return { score: sc, date: d, mix: mx, name: name, mixItems: mixItems };
   }
 
   function todayKey() { return DATE_OVERRIDE || L.dateKey(new Date()); }
@@ -168,6 +184,7 @@
     return s.length > 56 ? s.slice(0, 55) + '…' : s;
   }
   function kindLabel(kind) { return t(kind === 'mc' ? 'kind_mc' : (kind === 'mag' ? 'kind_mag' : 'kind_rarity')); }
+  function categoryLabel(cat) { return t('cat_' + cat); }
   function rankFor(score) {
     if (score >= 34) return t('resRank4');
     if (score >= 26) return t('resRank3');
@@ -181,7 +198,7 @@
     clearTimeout(el._t); el._t = setTimeout(function () { el.classList.remove('show'); }, 2100);
   }
   function copyText(text, okMsg, onFail) {
-    function fail() { if (onFail) onFail(); else toast(t('copied')); }
+    function fail() { if (onFail) onFail(); }
     try {
       if (navigator.clipboard && navigator.clipboard.writeText) {
         navigator.clipboard.writeText(text).then(function () { toast(okMsg || t('copied')); }, fail);
@@ -195,7 +212,7 @@
       '<div class="brand"><div class="brand-mark">' + icon('spark') + '</div><div><div class="brand-name">Saber</div>' +
       '<div class="brand-tag">' + esc(t('brandTag')) + '</div></div></div>' +
       '<div class="top-actions">' + (extra || '') +
-      '<button class="pill-btn" data-action="lang" aria-label="Language">' + (S.lang === 'en' ? 'ES' : 'EN') + '</button>' +
+      '<button class="pill-btn" data-action="lang" aria-label="' + esc(t('langAria')) + '">' + (S.lang === 'en' ? 'ES' : 'EN') + '</button>' +
       '</div></div>';
   }
 
@@ -210,7 +227,7 @@
 
     if (CH && !dismissedChallenge) {
       html += '<div class="banner"><div class="banner-main">' + icon('users') + '<span>' + esc(tpl('challengeBanner', {
-        name: CH.name, score: CH.score, mix: mixName(CH.mix), date: formatDateLabel(CH.date)
+        name: CH.name || t('friendFallback'), score: CH.score, mix: mixName(CH.mix), date: formatDateLabel(CH.date)
       })) + '</span></div><div class="btn-row"><button class="btn small" data-action="accept-challenge">' + esc(t('acceptChallenge')) +
         '</button><button class="btn small secondary" data-action="dismiss-challenge">' + esc(t('dismiss')) + '</button></div></div>';
     }
@@ -232,7 +249,7 @@
       '<div class="gc-head"><span class="gc-icon">' + icon('users') + '</span>' +
       '<div class="gc-titles"><div class="gc-eyebrow">' + esc(t('gEyebrow')) + '</div>' +
       '<div class="gc-title">' + esc(t('gTitle')) + '</div></div>' +
-      '<span class="gc-pulse" title="Live"></span></div>' +
+      '<span class="gc-pulse" title="' + esc(t('liveTag')) + '"></span></div>' +
       '<p class="gc-sub">' + esc(t('gSub')) + '</p>' +
       '<div class="gc-actions">' +
       '<button class="btn gc-primary" data-action="go-groups" data-mode="create">' + icon('users') + esc(t('gCreateBtn')) + '</button>' +
@@ -294,7 +311,7 @@
     clearTimer();
     var preset = L.presetOf(opts.preset || S.mix);
     var date = opts.date || todayKey();
-    var mix = opts.randomMix ? L.practiceMix(D, null, preset) : L.dailyMix(D, date, preset);
+    var mix = opts.customMix ? opts.customMix : (opts.randomMix ? L.practiceMix(D, null, preset) : L.dailyMix(D, date, preset));
     run = {
       isDaily: !!opts.isDaily, date: date, preset: preset, mode: opts.mode || 'practice',
       blitz: !!opts.blitz, archive: opts.archive || null, challenge: opts.challenge || null,
@@ -524,20 +541,20 @@
     var modeTag = '';
     if (run.blitz) modeTag = '<span class="chip gold">' + icon('bolt') + esc(t('mode_blitz')) + '</span>';
     else if (run.mode === 'archive') modeTag = '<span class="chip plain">' + icon('calendar') + esc(t('mode_archive')) + ' · #' + L.dayIndex(run.date) + '</span>';
-    else if (run.mode === 'challenge' && run.challenge) modeTag = '<span class="chip rar">' + icon('users') + esc(tpl('challengeVs', { name: run.challenge.name })) + '</span>';
+    else if (run.mode === 'challenge' && run.challenge) modeTag = '<span class="chip rar">' + icon('users') + esc(tpl('challengeVs', { name: run.challenge.name || t('friendFallback') })) + '</span>';
     var steps = '';
     for (var di = 0; di < run.mix.length; di++) {
       var dcls = 'pdot' + (run.answers[di] ? ' done' : '') + (di === run.idx ? (ans ? ' current done' : ' current') : '');
       steps += '<i class="' + dcls + '"></i>';
     }
-    var html = topbar('<button class="pill-btn round" data-action="quit" aria-label="Quit run">' + icon('x') + '</button>');
+    var html = topbar('<button class="pill-btn round" data-action="quit" aria-label="' + esc(t('quitAria')) + '">' + icon('x') + '</button>');
     html += '<div class="play-top"><span class="progress-meta">' + (run.idx + 1) + ' / ' + run.mix.length + '</span>' +
       '<span class="score-pill">' + esc(tpl('scoreLabel', { s: score })) + '</span></div>' +
       '<div class="steps steps-' + (kind === 'rarity' ? 'rar' : kind) + '">' + steps + '</div>';
     var kindCls = kind === 'mc' ? 'mc' : (kind === 'mag' ? 'mag' : 'rar');
     html += '<section class="card q-card q-' + kindCls + '">' +
       '<div class="q-tags"><span class="chip ' + kindCls + '">' + kindIcon(kind) + ' ' + esc(kindLabel(kind)) + '</span>' +
-      '<span class="chip plain">' + esc(pick(CAT[item.category] || { en: item.category, es: item.category })) + '</span>' + modeTag + '</div>' +
+      '<span class="chip plain">' + esc(categoryLabel(item.category)) + '</span>' + modeTag + '</div>' +
       '<h2 class="q-text">' + esc(kind === 'rarity' ? pick(item.prompt) : pick(item.question)) + '</h2>';
     if (!ans) {
       if (run.blitz) {
@@ -606,7 +623,7 @@
     if (r.mode === 'daily') return tpl('heroEyebrow', { day: L.dayIndex(r.date), date: formatDateLabel(r.date) });
     if (r.mode === 'archive') return esc(formatDateLabel(r.date));
     if (r.mode === 'blitz') return t('dateLabelBlitz');
-    if (r.mode === 'challenge' && r.challenge) return tpl('challengeVs', { name: r.challenge.name });
+    if (r.mode === 'challenge' && r.challenge) return esc(tpl('challengeVs', { name: r.challenge.name || t('friendFallback') }));
     return t('dateLabelPractice');
   }
 
@@ -627,9 +644,10 @@
 
     if (r.challenge) {
       var c = r.challenge;
+      var cname = c.name || t('friendFallback');
       var verdict = c.result === 'win' ? tpl('winBy', { d: c.diff }) : (c.result === 'lose' ? tpl('loseBy', { d: c.diff }) : t('tie'));
-      html += '<div class="banner"><div class="banner-main">' + icon('users') + '<div><b>' + esc(tpl('challengeVs', { name: c.name })) + '</b><br>' +
-        esc(tpl('challengeLine', { name: c.name, score: c.score, you: c.you })) + ' — ' + esc(verdict) + '</div></div></div>';
+      html += '<div class="banner"><div class="banner-main">' + icon('users') + '<div><b>' + esc(tpl('challengeVs', { name: cname })) + '</b><br>' +
+        esc(tpl('challengeLine', { name: cname, score: c.score, you: c.you })) + ' — ' + esc(verdict) + '</div></div></div>';
     }
 
     if (r.mode === 'daily' && S.today && S.today.date === tk && S.today.repair) {
@@ -849,13 +867,15 @@
   function challengeLink(name) {
     var r = chModal;
     var url = baseUrl() + '?ch=' + r.score + '&chdate=' + r.date + '&chmix=' + r.preset;
+    var ids = (r.items || []).map(function (it) { return it.id; }).filter(Boolean);
+    if (ids.length === 8) url += '&chitems=' + encodeURIComponent(ids.join(','));
     if (name) url += '&chn=' + encodeURIComponent(name);
     return url;
   }
   function openChallengeModal() {
     var r = resultView;
     if (!r) return;
-    chModal = { score: r.score, date: r.date, preset: r.preset, name: '' };
+    chModal = { score: r.score, date: r.date, preset: r.preset, name: '', items: r.items || [] };
     openModal('<h2>' + esc(t('challengeTitle')) + '</h2><p>' + esc(t('challengeBody')) + '</p>' +
       '<input id="ch-name" class="modal-input" type="text" maxlength="24" autocomplete="off" placeholder="' + esc(t('challengeNamePh')) + '" value="">' +
       '<div class="fb-explain" id="ch-link" style="word-break:break-all;font-size:12.5px">' + esc(challengeLink('')) + '</div>' +
@@ -947,7 +967,7 @@
     showAdModal(function () {
       S.streak = S.today.repair.oldStreak + 1;
       S.today.repair = null;
-      S.adsToday.n += 1; S.metrics.hints += 1;
+      S.adsToday.n += 1; S.metrics.repairs = (S.metrics.repairs || 0) + 1;
       saveState();
       toast(t('repaired'));
       render();
@@ -957,7 +977,7 @@
     if (!CH) return;
     var ch = CH; CH = null;
     try { history.replaceState(null, '', location.pathname); } catch (e) {}
-    startRun({ isDaily: false, preset: ch.mix, date: ch.date, mode: 'challenge', challenge: ch });
+    startRun({ isDaily: false, preset: ch.mix, date: ch.date, mode: 'challenge', challenge: ch, customMix: ch.mixItems || null });
   }
   function onSuggest(promptId) {
     if (!run) return;
@@ -978,8 +998,8 @@
   }
 
   /* ---------------- render + events ---------------- */
-  function openGroups(mode) {
-    groupRoute = { mode: mode || 'menu' };
+  function openGroups(mode, menu) {
+    groupRoute = { mode: mode || 'menu', menu: !!menu };
     view = 'groups';
     render();
   }
@@ -1045,7 +1065,10 @@
       var nm = document.getElementById('ch-name');
       var url = challengeLink(nm ? nm.value.trim() : '');
       S.metrics.challengesCreated += 1; saveState();
-      copyText(url, t('linkCopied'), function () { toast(t('linkCopied')); });
+      copyText(url, t('linkCopied'), function () {
+        openModal('<h2>' + esc(t('challengeTitle')) + '</h2><div class="fb-explain" style="word-break:break-all;font-size:12.5px">' + esc(url) +
+          '</div><button class="btn" data-action="modal-close">' + esc(t('close')) + '</button>');
+      });
       return;
     }
     if (a === 'fun') { onFun(el.getAttribute('data-v') === '1'); return; }
@@ -1055,7 +1078,7 @@
     if (a === 'export') { onExport(); return; }
     if (a === 'suggest') { onSuggest(el.getAttribute('data-id')); return; }
     if (a === 'accept-suggest') { acceptSuggestion(el.getAttribute('data-ai')); return; }
-    if (a === 'go-groups') { openGroups(el.getAttribute('data-mode')); return; }
+    if (a === 'go-groups') { openGroups(el.getAttribute('data-mode'), true); return; }
     if (a === 'home') { run = null; view = 'home'; render(); return; }
     if (a === 'quit') { openQuit(); return; }
     if (a === 'quit-confirm') { closeModal(); run = null; view = 'home'; render(); return; }
@@ -1084,7 +1107,7 @@
 
   /* Shared bridge for the groups module (groups.js loads right after app.js). */
   window.SaberUI = {
-    t: t, tpl: tpl, pick: pick, esc: esc, icon: icon, kindIcon: kindIcon,
+    t: t, tpl: tpl, pick: pick, esc: esc, icon: icon, kindIcon: kindIcon, categoryLabel: categoryLabel,
     topbar: topbar, toast: toast, copyText: copyText, baseUrl: baseUrl,
     L: L, D: D,
     lang: function () { return S.lang; },
