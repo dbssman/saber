@@ -1,6 +1,6 @@
 # Saber — Deployment (Railway + Docker)
 
-Status: deployed 2026-12-30 (PR #12; includes PRs #16–#17 and the merged Groups feature). **Live:** https://web-production-66af03c7.up.railway.app
+Status: deployed 2026-12-30 (PR #12; includes PRs #16–#17 and PR #19 Groups feature; latest deployment `8a291fc2-76f5-4273-bbdd-caf36bc634d9` from `af33e57`). **Live:** https://web-production-66af03c7.up.railway.app
 — Railway project `saber` / service `web`, source GitHub `dbssman/saber` `main`
 (Docker builder via `railway.json`), env `NODE_ENV=production`,
 `SITE_URL=https://web-production-66af03c7.up.railway.app`, `LOG_LEVEL=info`;

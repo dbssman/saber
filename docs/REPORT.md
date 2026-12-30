@@ -15,7 +15,7 @@ then synced to the `groups` branch.
 | Deploy source | GitHub `dbssman/saber` `main` (releases triggered via Railway MCP `redeploy(latestCommit)`; Docker builder via `railway.json`) |
 | Runtime env | `NODE_ENV=production`, `SITE_URL=https://web-production-66af03c7.up.railway.app`, `LOG_LEVEL=info`; Supabase vars unset (blocked) |
 | GitHub repo | https://github.com/dbssman/saber (made **public** so Railway's GitHub integration could access it — it started with no remote and was created private) |
-| Groups branch | `groups` synced with main incl. branding (`7f3a383`), tests green in `~/source/saber-groups`; **kept separate/untouched for the user-feedback pass (PRs #16–#17)**, not merged into `main` and not deployed |
+| Groups feature | **Shipped in `main`** via [PR #19](https://github.com/dbssman/saber/pull/19) (`af33e57`, 2026-12-30); deployment `8a291fc2-76f5-4273-bbdd-caf36bc634d9` (`SUCCESS`) on Railway `saber` / `web` |
 
 Smoke: `npm run smoke -- https://web-production-66af03c7.up.railway.app` → **SMOKE-OK (10 checks)**.
 Live browser smoke (Chromium, 390×844): home renders, full 8-question daily mix
@@ -163,4 +163,50 @@ Verified with `npm run smoke -- https://web-production-66af03c7.up.railway.app`
 
 **Local checks:** `npm test` all suites green; `npm run questions:validate --
 --strict` 0 errors/0 warnings; `npm run questions:rework -- --check --strict`
-no breaches. `groups` branch left separate (not merged into `main`, not deployed).
+no breaches. At that time the `groups` branch was left separate (not merged into `main`, not deployed); it shipped later in PR #19 (below).
+
+
+## Groups shipped (2026-12-30, PR #19, deployed)
+
+Live: **https://web-production-66af03c7.up.railway.app** — Railway project
+`saber` / service `web`, deployment `8a291fc2-76f5-4273-bbdd-caf36bc634d9`
+(`SUCCESS`) built from `main` commit `af33e57` (merge of
+[PR #19](https://github.com/dbssman/saber/pull/19) from `groups`).
+
+- **Shipped:** live Groups & sessions in `main` — `src/groups.js` API
+  (`POST /api/groups`, `GET /api/groups/:code`, join/start/answer/reveal/next;
+  in-memory rooms with 12 h TTL, 40-player cap, 64 KB body cap, bearer-token
+  vs public-id isolation, authoritative matcher-v2 + estimate-unit scoring),
+  `public/groups.js` client (home CTA, create/join menu, lobby, host-paced live
+  session with estimate unit selector, reveal with every player's answer,
+  final leaderboard + points matrix, play again/new mix, share result, recent
+  groups, reconnect/unavailable states), EN/ES strings/styles, `/api/health`
+  `groups` count + `features.groups: true`, service worker `v6` precaching
+  `groups.js`, assets at `?v=14`.
+- **Merged with main's recent work:** VectorCraft branding/icon set,
+  always-visible **Sign in / Entrar** pill, segmented **EN | ES** switch and
+  Spain Spanish copy (groups ES aligned to `Tipo de ronda` / `Nueva ronda`).
+  Conflicts resolved in `public/index.html` (kept `groups.js` script order),
+  `public/sw.js` (`SW_VERSION = 'v6'`, kept main bilingual offline fallback +
+  `/groups.js` precache) and `README.md` (combined main docs with live groups).
+- **Local verification (groups worktree `~/source/saber-groups`, then `main`):**
+  `npm test` all suites green (including `tests/groups.test.js` and updated
+  server/PWA/production tests); `npm run questions:validate -- --strict` 0
+  errors / 0 warnings; `npm run questions:rework -- --check --strict` no
+  breaches.
+- **Deployed:** Railway `redeploy(latestCommit)` built `af33e57` → deployment
+  `8a291fc2-76f5-4273-bbdd-caf36bc634d9` `SUCCESS`; `/api/health` now returns
+  `groups` count and `features.groups: true`. `npm run smoke -- https://web-production-66af03c7.up.railway.app`
+  → **SMOKE-OK (10 checks)**.
+- **Live groups API smoke:** created a room, joined a second player, verified
+  public payload exposes no bearer ids, started a session, answered + revealed
+  through the live `/api/groups` endpoints, health reported live room count.
+- **Live mobile check (Chromium, 390×844):** home shows both **Sign in** and
+  **EN | ES** plus the Groups CTA (`Groups & live sessions` / `Grupos y
+  sesiones en vivo` after tapping ES); created a room from the UI, saw the
+  6-character code / copy buttons / host controls, ran the full 8-question live
+  session (answered MCQ, estimate with 5-unit selector, and name-one prompts;
+  reveal + leaderboard), verified the final board / points matrix and Spanish
+  buttons (`Jugar otra vez`, `Nueva ronda`, `Compartir resultado del grupo`),
+  zero horizontal overflow (`scrollWidth == clientWidth == 390`) and zero
+  console errors. Screenshots: `shots/live-groups-mobile-*.png`.
