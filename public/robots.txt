@@ -1,0 +1,5 @@
+# Saber — allow crawlers everywhere; see docs/SEO.md
+User-agent: *
+Allow: /
+
+Sitemap: https://saber.up.railway.app/sitemap.xml

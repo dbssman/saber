@@ -1,13 +1,151 @@
 <!doctype html>
-<html lang="en">
+<!-- Static-host fallback: URL meta tags (canonical, hreflang, Open Graph, Twitter,
+     JSON-LD) use the placeholder origin declared in data-site-url so this file stays
+     valid when served raw. src/server.js replaces that origin with SITE_URL at runtime
+     and localizes the head for ?lang=es (crawlers do not run JS). See docs/SEO.md.
+     Keep the English metadata in sync with src/seo.js. -->
+<html lang="en" data-site-url="https://saber.up.railway.app">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+
+  <!-- Primary meta -->
+  <title>Saber — Daily Trivia, Estimates and Name One</title>
+  <meta name="description" content="Play Saber's free daily knowledge mix: quick trivia, Fermi-style estimates and name-one prompts. Three minutes a day, in English and Spanish, no sign-up.">
+  <meta name="robots" content="index,follow">
+  <meta name="author" content="Saber">
   <meta name="theme-color" content="#f5efe3">
-  <meta name="description" content="Saber — a daily mix of trivia, Fermi estimates and name-one prompts. Know it. Estimate it. Name it.">
-  <title>Saber — daily knowledge mix</title>
+  <link rel="canonical" href="https://saber.up.railway.app/">
+  <link rel="alternate" hreflang="en" href="https://saber.up.railway.app/">
+  <link rel="alternate" hreflang="es" href="https://saber.up.railway.app/?lang=es">
+  <link rel="alternate" hreflang="x-default" href="https://saber.up.railway.app/">
+
+  <!-- Icons (the PWA workstream adds the web app manifest link here) -->
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
+  <link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+  <meta name="apple-mobile-web-app-title" content="Saber">
+  <meta name="mobile-web-app-capable" content="yes">
+
+  <!-- Open Graph -->
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="Saber">
+  <meta property="og:title" content="Saber — Daily Trivia, Estimates and Name One">
+  <meta property="og:description" content="Play Saber's free daily knowledge mix: quick trivia, Fermi-style estimates and name-one prompts. Three minutes a day, in English and Spanish, no sign-up.">
+  <meta property="og:url" content="https://saber.up.railway.app/">
+  <meta property="og:image" content="https://saber.up.railway.app/og-image.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Saber — Know it. Estimate it. Name it. Daily trivia, estimates and name-one prompts in English and Spanish.">
+  <meta property="og:locale" content="en_US">
+  <meta property="og:locale:alternate" content="es_ES">
+
+  <!-- Twitter / X card (tags use name= per platform convention) -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Saber — Daily Trivia, Estimates and Name One">
+  <meta name="twitter:description" content="Play Saber's free daily knowledge mix: quick trivia, Fermi-style estimates and name-one prompts. Three minutes a day, in English and Spanish, no sign-up.">
+  <meta name="twitter:image" content="https://saber.up.railway.app/og-image.png">
+  <meta name="twitter:image:alt" content="Saber — Know it. Estimate it. Name it. Daily trivia, estimates and name-one prompts in English and Spanish.">
+
   <link rel="stylesheet" href="styles.css?v=11">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%23ff8a55'/%3E%3Cstop offset='1' stop-color='%23d4431f'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='15' fill='%231b1510'/%3E%3Ccircle cx='47' cy='17' r='6' fill='url(%23g)'/%3E%3Ctext x='31' y='46' font-size='37' text-anchor='middle' fill='%23fbf4e6' font-family='Georgia,serif' font-weight='700'%3ES%3C/text%3E%3C/svg%3E">
+
+  <!-- Structured data: WebSite + WebApplication + Organization + FAQPage (generated from src/seo.js) -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://saber.up.railway.app/#website",
+      "name": "Saber",
+      "url": "https://saber.up.railway.app/",
+      "description": "Play Saber's free daily knowledge mix: quick trivia, Fermi-style estimates and name-one prompts. Three minutes a day, in English and Spanish, no sign-up.",
+      "inLanguage": [
+        "en",
+        "es"
+      ],
+      "publisher": {
+        "@id": "https://saber.up.railway.app/#organization"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "@id": "https://saber.up.railway.app/#webapp",
+      "name": "Saber",
+      "url": "https://saber.up.railway.app/",
+      "description": "Play Saber's free daily knowledge mix: quick trivia, Fermi-style estimates and name-one prompts. Three minutes a day, in English and Spanish, no sign-up.",
+      "applicationCategory": "GameApplication",
+      "operatingSystem": "Any",
+      "browserRequirements": "Requires JavaScript. Requires HTML5.",
+      "inLanguage": [
+        "en",
+        "es"
+      ],
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": 0,
+        "priceCurrency": "USD"
+      },
+      "featureList": [
+        "Daily mix of 8 trivia, estimation and name-one prompts",
+        "Free practice, 25-second Blitz mode and a 7-day archive",
+        "Bilingual English and Spanish game",
+        "Streaks, stats, Dive Log and shareable friend challenges",
+        "No sign-up, no downloads and no ads in the core game"
+      ],
+      "publisher": {
+        "@id": "https://saber.up.railway.app/#organization"
+      }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://saber.up.railway.app/#organization",
+      "name": "Saber",
+      "url": "https://saber.up.railway.app/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://saber.up.railway.app/apple-touch-icon.png",
+        "width": 180,
+        "height": 180
+      }
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://saber.up.railway.app/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is Saber?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Saber is a free daily knowledge mix in the browser that combines trivia, Fermi-style estimates and name-one prompts in one three-minute ritual."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How is Saber scored?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Each daily mix has eight prompts worth up to 40 points: 4 trivia questions (+5 each), 2 estimates scored 0–5 by closeness (within 1.5× earns 4 or 5 points, and even 10× off earns 1) and 2 name-one prompts scored 2–5 by how rare the answer is."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Is Saber free and available in Spanish?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Yes. Saber is free to play in the browser with no sign-up, and every mix and prompt is available in English and Spanish. You can also play free practice, a 25-second Blitz mode, replay the last 7 daily mixes and challenge friends with a link."
+          }
+        }
+      ]
+    }
+  ]
+}
+  </script>
 </head>
 <body>
   <div id="app" class="app" aria-live="polite"></div>
