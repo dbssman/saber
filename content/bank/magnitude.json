@@ -301,6 +301,317 @@
         "en": "330 m with the antennas; when it opened in 1889 it measured 312 m.",
         "es": "330 m con antenas; cuando se inauguró en 1889 medía 312 m."
       }
+    },
+    {
+      "id": "mag-13",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Earth",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "answer": 40075,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "How many kilometres is Earth’s circumference around the equator?",
+        "es": "¿Cuántos kilómetros mide la circunferencia de la Tierra en el ecuador?"
+      },
+      "hint": {
+        "en": "Between 20,000 and 80,000 km.",
+        "es": "Entre 20.000 y 80.000 km."
+      },
+      "explain": {
+        "en": "40,075 km around the equator (40,008 km pole to pole) — the metre was roughly one ten-millionth of the pole-to-equator distance.",
+        "es": "40.075 km en el ecuador (40.008 km de polo a polo); el metro se definió como una diezmillonésima de esa distancia."
+      }
+    },
+    {
+      "id": "mag-14",
+      "category": "science",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Speed_of_light",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "answer": 299792458,
+      "unit": {
+        "en": "m/s",
+        "es": "m/s"
+      },
+      "dimension": "speed",
+      "question": {
+        "en": "What is the speed of light in a vacuum, in metres per second?",
+        "es": "¿Cuál es la velocidad de la luz en el vacío, en metros por segundo?"
+      },
+      "hint": {
+        "en": "Between 100 million and 1 billion m/s.",
+        "es": "Entre 100 y 1.000 millones de m/s."
+      },
+      "explain": {
+        "en": "Exactly 299,792,458 m/s by definition — about 1.08 billion km/h, or 7.5 laps around Earth every second.",
+        "es": "Exactamente 299.792.458 m/s por definición: unos 1.080 millones de km/h, o 7,5 vueltas a la Tierra por segundo."
+      }
+    },
+    {
+      "id": "mag-15",
+      "category": "biology",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Blue_whale",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "answer": 180,
+      "unit": {
+        "en": "kg",
+        "es": "kg"
+      },
+      "dimension": "mass",
+      "question": {
+        "en": "Roughly how much does an adult blue whale’s heart weigh, in kilograms?",
+        "es": "¿Cuánto pesa aproximadamente el corazón de una ballena azul adulta, en kilogramos?"
+      },
+      "hint": {
+        "en": "Between 50 and 500 kg.",
+        "es": "Entre 50 y 500 kg."
+      },
+      "explain": {
+        "en": "About 180 kg — roughly the weight of two adults, and the largest known heart of any animal.",
+        "es": "Unos 180 kg: más o menos el peso de dos personas adultas y el mayor corazón conocido de cualquier animal."
+      }
+    },
+    {
+      "id": "mag-16",
+      "category": "spain",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Spain",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "answer": 506030,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "What is the total area of Spain, including its islands, in square kilometres?",
+        "es": "¿Cuál es la superficie total de España, incluidas sus islas, en kilómetros cuadrados?"
+      },
+      "hint": {
+        "en": "Between 200,000 and 1,000,000 km².",
+        "es": "Entre 200.000 y 1.000.000 km²."
+      },
+      "explain": {
+        "en": "506,030 km², including the Balearic and Canary Islands and the autonomous cities of Ceuta and Melilla.",
+        "es": "506.030 km², incluidas las islas Baleares y Canarias y las ciudades autónomas de Ceuta y Melilla."
+      }
+    },
+    {
+      "id": "mag-17",
+      "category": "space",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Sunlight",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "answer": 500,
+      "unit": {
+        "en": "s",
+        "es": "s"
+      },
+      "dimension": "time",
+      "question": {
+        "en": "On average, how many seconds does sunlight take to travel from the Sun to Earth?",
+        "es": "De media, ¿cuántos segundos tarda la luz del Sol en llegar a la Tierra?"
+      },
+      "hint": {
+        "en": "Between 100 and 1,000 s.",
+        "es": "Entre 100 y 1.000 s."
+      },
+      "explain": {
+        "en": "About 500 s — 8 minutes 20 seconds for light to cover the 150 million km between Sun and Earth.",
+        "es": "Unos 500 s: 8 minutos y 20 segundos para recorrer los 150 millones de km que separan el Sol de la Tierra."
+      }
+    },
+    {
+      "id": "mag-18",
+      "category": "landmark",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "answer": 21196,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "How long is the Great Wall of China in total, including its branches and trenches, in kilometres?",
+        "es": "¿Cuántos kilómetros mide en total la Gran Muralla China, incluidos sus ramales y trincheras?"
+      },
+      "hint": {
+        "en": "Between 5,000 and 50,000 km.",
+        "es": "Entre 5.000 y 50.000 km."
+      },
+      "explain": {
+        "en": "21,196 km in China’s 2012 heritage survey — slightly more than half of Earth’s equatorial circumference.",
+        "es": "21.196 km según el inventario patrimonial chino de 2012, algo más de la mitad de la circunferencia terrestre."
+      }
+    },
+    {
+      "id": "mag-19",
+      "category": "world",
+      "status": "published",
+      "source": "https://www.un.org/en/about-us/member-states",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "answer": 193,
+      "unit": {
+        "en": "member states",
+        "es": "Estados miembros"
+      },
+      "question": {
+        "en": "How many member states does the United Nations have?",
+        "es": "¿Cuántos Estados miembros tiene la ONU?"
+      },
+      "hint": {
+        "en": "Between 100 and 300.",
+        "es": "Entre 100 y 300."
+      },
+      "explain": {
+        "en": "193 member states since South Sudan joined in 2011; the Holy See and Palestine are non-member observers.",
+        "es": "193 Estados miembros desde que Sudán del Sur se incorporó en 2011; la Santa Sede y Palestina son observadores no miembros."
+      }
+    },
+    {
+      "id": "mag-20",
+      "category": "history",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Berlin_Wall",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "answer": 155,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "How long was the Berlin Wall’s border around West Berlin, in kilometres?",
+        "es": "¿Cuántos kilómetros medía el Muro de Berlín alrededor de Berlín Occidental?"
+      },
+      "hint": {
+        "en": "Between 50 and 500 km.",
+        "es": "Entre 50 y 500 km."
+      },
+      "explain": {
+        "en": "About 155 km around West Berlin: 43 km cut through the city centre and the rest separated it from East Germany.",
+        "es": "Unos 155 km alrededor de Berlín Occidental: 43 km atravesaban el centro y el resto lo separaban de la RDA."
+      }
+    },
+    {
+      "id": "mag-21",
+      "category": "sport",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Marathon",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "answer": 42.195,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "What is the official distance of a marathon, in kilometres?",
+        "es": "¿Cuál es la distancia oficial de un maratón, en kilómetros?"
+      },
+      "hint": {
+        "en": "Between 10 and 100 km.",
+        "es": "Entre 10 y 100 km."
+      },
+      "explain": {
+        "en": "42.195 km — standardized in 1921 after the 1908 London Olympics course from Windsor to White City.",
+        "es": "42,195 km, fijados en 1921 a partir del recorrido de los Juegos de Londres de 1908, de Windsor al estadio de White City."
+      }
+    },
+    {
+      "id": "mag-22",
+      "category": "film",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/The_Godfather",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "answer": 175,
+      "unit": {
+        "en": "min",
+        "es": "min"
+      },
+      "dimension": "time",
+      "question": {
+        "en": "How long is the original 1972 film The Godfather, in minutes?",
+        "es": "¿Cuánto dura la película original de 1972 El padrino, en minutos?"
+      },
+      "hint": {
+        "en": "Between 90 and 300 min.",
+        "es": "Entre 90 y 300 min."
+      },
+      "explain": {
+        "en": "175 minutes — just under three hours, and the theatrical runtime listed by the British Board of Film Classification.",
+        "es": "175 minutos, casi tres horas: la duración oficial en cines según la BBFC británica."
+      }
+    },
+    {
+      "id": "mag-23",
+      "category": "everyday",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Litre",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "answer": 1000,
+      "unit": {
+        "en": "g",
+        "es": "g"
+      },
+      "dimension": "mass",
+      "question": {
+        "en": "How many grams does 1 litre of pure water weigh at its maximum density, around 4 °C?",
+        "es": "¿Cuántos gramos pesa 1 litro de agua pura a su máxima densidad, unos 4 °C?"
+      },
+      "hint": {
+        "en": "Between 100 and 10,000 g.",
+        "es": "Entre 100 y 10.000 g."
+      },
+      "explain": {
+        "en": "Almost exactly 1,000 g: the kilogram was originally defined as the mass of one cubic decimetre (1 litre) of water.",
+        "es": "Casi exactamente 1.000 g: el kilogramo se definió originalmente como la masa de un decímetro cúbico (1 litro) de agua."
+      }
+    },
+    {
+      "id": "mag-24",
+      "category": "science",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Molar_volume",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "answer": 22.4,
+      "unit": {
+        "en": "L",
+        "es": "L"
+      },
+      "dimension": "volume",
+      "question": {
+        "en": "At 0 °C and 1 atm, how many litres does one mole of an ideal gas occupy?",
+        "es": "A 0 °C y 1 atm, ¿cuántos litros ocupa un mol de gas ideal?"
+      },
+      "hint": {
+        "en": "Between 1 and 100 L.",
+        "es": "Entre 1 y 100 L."
+      },
+      "explain": {
+        "en": "22.4 L (22.414 more precisely) at 0 °C and 1 atm; at 25 °C the same mole fills about 24.5 L.",
+        "es": "22,4 L (22,414 con más precisión) a 0 °C y 1 atm; a 25 °C ese mismo mol ocupa unos 24,5 L."
+      }
     }
   ]
 }
