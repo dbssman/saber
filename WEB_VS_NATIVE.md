@@ -4,7 +4,7 @@
 
 ## Why this app does not need a different engine
 
-- **Tiny, text-and-UI product:** the solo app is ~250 KB of dependency-free HTML/CSS/vanilla JS plus ~280 KB of self-hosted fonts; no build step, no npm dependencies, no canvas/WebGL/audio/physics, no device sensors. The heavy lifting is content, the matcher in `logic.js`, and DOM/CSS animation — all ideal for the browser.
+- **Tiny, text-and-UI product:** the solo app is ~180 KB of dependency-free HTML/CSS/vanilla JS (~52 KB gzipped) plus ~280 KB of self-hosted fonts; no build step, no npm dependencies, no canvas/WebGL/audio/physics, no device sensors. The heavy lifting is content, the matcher in `logic.js`, and DOM/CSS animation — all ideal for the browser.
 - **One codebase, instant iteration:** the same files serve desktop and mobile, EN/ES, share links and challenge links. A fix ships on refresh; testing on the phone is just opening the Tailscale URL or a local port. A Unity/Godot/native rebuild would mean rewriting the game, content bank, matcher, stats and groups client, then maintaining 2–3 codebases for a 3-minute daily quiz.
 - **Server side already fits:** groups live on a zero-dependency Node server (`/api/groups`, in-memory PoC, polling every 1.5 s). That is a normal web API the PWA and a Capacitor WebView both use unchanged; it does not need a native backend.
 - **Sharing and challenges are URL-native:** `?ch=…` challenge links and group invite links (`?group=CODE`) are core growth loops. On the web they open in any browser without an install; inside a packaged app you would still need a universal/app link or a web fallback.
