@@ -84,7 +84,7 @@ See [docs/WEB_VS_NATIVE.md](docs/WEB_VS_NATIVE.md). Recommendation: **stay web-f
 - **Mix Lab** — Classic 4·2·2 vs Naming 2·2·4; streak counts once per day either way; stats per mix.
 - **Challenge a friend** — `?ch=28&chdate=…&chmix=…&chitems=…&chn=…` links; same exact mix for daily, archive, practice and Blitz (prompt ids encoded in the link, old links still fall back to the daily mix), win/lose/tie banner; copy falls back to a visible-link modal if the clipboard is blocked.
 - **Streaks / repair / stats** — streak, best, days; streak repair via simulated rewarded ad; fun votes; local experiment stats + JSON export; simulated fair-monetisation shop and rewarded-ad hint flow.
-- **Content** — 14 trivia · 12 estimate · 7 name-one prompts · 128 curated name-one answers (plus aliases/synonyms), all bilingual. Facts remain PoC-curated (second editorial pass + sources before production).
+- **Content** — 90 published bilingual prompts: 50 trivia · 24 estimate · 16 name-one (with curated answer lists, aliases/synonyms and sources), compiled from the JSON source bank in `content/bank/` via the question pipeline.
 
 ## Architecture (files)
 
@@ -105,7 +105,7 @@ src/
   server.js              zero-dependency Node static server (serves public/ only, + /api/health, SEO head injection, robots/sitemap)
   config.js              loadConfig(env) — PORT, HOST, NODE_ENV, SITE_URL, SUPABASE_URL, SUPABASE_ANON_KEY
 content/                 question pipeline sources (see content/README.md)
-  bank/                  mc.json · magnitude.json · rarity.json — source of truth (33 published items + metadata)
+  bank/                  mc.json · magnitude.json · rarity.json — source of truth (90 published items + metadata)
   seeds/                 bilingual fact seeds for the draft generator
   drafts/                generated unpublished drafts + REVIEW.md checklist
   rework-log.json        append-only rework/retire log
@@ -129,7 +129,7 @@ Groups client/server/API/tests are on the `groups` branch (`~/source/saber-group
 - Local-only state (localStorage). No service worker/offline cache yet — the app is self-contained (no external requests) but needs a static server to load; adding `manifest.webmanifest` + a tiny cache-first service worker is the cheap PWA next step.
 - Curated name-one lists: missing valid answers still score 0 → the suggestion button + tappable “Did you mean” + “Suggest this answer” mitigate it; production needs a validation/rarity pipeline. Partial tokens like `castilla` that match two communities resolve to the first list entry — deterministic, but ambiguous.
 - Facts and funny copy are curated for the PoC; verify sources before production.
-- Two languages, 33 prompts; daily mix repeats after roughly a week.
+- Two languages, 90 prompts; daily mixes draw from the whole bank (full coverage within ~4 months of daily draws, ~2 weeks for estimates/name-one).
 - No sound/haptics; accessibility basics only (big targets, `focus-visible`, reduced-motion, aria-live root, localized labels). The bright persimmon primary buttons are still below 4.5:1 white-text contrast on their top gradient stop.
 
 ## Product direction

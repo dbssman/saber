@@ -439,6 +439,1122 @@
         "en": "Iron-oxide dust on its surface gives Mars that rusty colour.",
         "es": "El polvo de óxido de hierro de su superficie da a Marte ese color oxidado."
       }
+    },
+    {
+      "id": "mc-15",
+      "category": "geography",
+      "correct": 0,
+      "question": {
+        "en": "Which desert is the largest on Earth?",
+        "es": "¿Cuál es el desierto más grande de la Tierra?"
+      },
+      "options": [
+        {
+          "en": "Antarctic Desert",
+          "es": "Desierto antártico"
+        },
+        {
+          "en": "Sahara",
+          "es": "Sáhara"
+        },
+        {
+          "en": "Gobi",
+          "es": "Gobi"
+        },
+        {
+          "en": "Arabian Desert",
+          "es": "Desierto arábigo"
+        }
+      ],
+      "explain": {
+        "en": "At roughly 14 million km², the Antarctic Polar Desert beats the Sahara — it is mostly ice, not sand.",
+        "es": "Con unos 14 millones de km², el desierto polar antártico supera al Sáhara: es sobre todo hielo, no arena."
+      }
+    },
+    {
+      "id": "mc-16",
+      "category": "geography",
+      "correct": 2,
+      "question": {
+        "en": "Mount Kilimanjaro, Africa’s highest peak, rises in which country?",
+        "es": "¿En qué país se alza el Kilimanjaro, el pico más alto de África?"
+      },
+      "options": [
+        {
+          "en": "Kenya",
+          "es": "Kenia"
+        },
+        {
+          "en": "Ethiopia",
+          "es": "Etiopía"
+        },
+        {
+          "en": "Tanzania",
+          "es": "Tanzania"
+        },
+        {
+          "en": "Uganda",
+          "es": "Uganda"
+        }
+      ],
+      "explain": {
+        "en": "Kilimanjaro’s snowy Uhuru Peak sits in northern Tanzania, close to the Kenyan border.",
+        "es": "El nevado pico Uhuru del Kilimanjaro se alza en el norte de Tanzania, cerca de la frontera con Kenia."
+      }
+    },
+    {
+      "id": "mc-17",
+      "category": "geography",
+      "correct": 1,
+      "question": {
+        "en": "Which is the largest island in the Mediterranean Sea?",
+        "es": "¿Cuál es la isla más grande del mar Mediterráneo?"
+      },
+      "options": [
+        {
+          "en": "Sardinia",
+          "es": "Cerdeña"
+        },
+        {
+          "en": "Sicily",
+          "es": "Sicilia"
+        },
+        {
+          "en": "Cyprus",
+          "es": "Chipre"
+        },
+        {
+          "en": "Corsica",
+          "es": "Córcega"
+        }
+      ],
+      "explain": {
+        "en": "Sicily covers about 25,700 km², edging out Sardinia and Cyprus.",
+        "es": "Sicilia ocupa unos 25.700 km² y supera a Cerdeña y Chipre."
+      }
+    },
+    {
+      "id": "mc-18",
+      "category": "science",
+      "correct": 3,
+      "question": {
+        "en": "Which letter is the chemical symbol for potassium?",
+        "es": "¿Qué letra es el símbolo químico del potasio?"
+      },
+      "options": [
+        {
+          "en": "P",
+          "es": "P"
+        },
+        {
+          "en": "Po",
+          "es": "Po"
+        },
+        {
+          "en": "Pt",
+          "es": "Pt"
+        },
+        {
+          "en": "K",
+          "es": "K"
+        }
+      ],
+      "explain": {
+        "en": "The symbol comes from “kalium”, the Latin name for potassium.",
+        "es": "El símbolo viene de “kalium”, el nombre latino del potasio."
+      }
+    },
+    {
+      "id": "mc-19",
+      "category": "science",
+      "correct": 1,
+      "question": {
+        "en": "Which gas do plants take from the air to make food during photosynthesis?",
+        "es": "¿Qué gas toman las plantas del aire para fabricar alimento durante la fotosíntesis?"
+      },
+      "options": [
+        {
+          "en": "Oxygen",
+          "es": "Oxígeno"
+        },
+        {
+          "en": "Carbon dioxide",
+          "es": "Dióxido de carbono"
+        },
+        {
+          "en": "Nitrogen",
+          "es": "Nitrógeno"
+        },
+        {
+          "en": "Hydrogen",
+          "es": "Hidrógeno"
+        }
+      ],
+      "explain": {
+        "en": "Plants absorb carbon dioxide and release oxygen, with sunlight powering the reaction.",
+        "es": "Las plantas absorben dióxido de carbono y liberan oxígeno; la luz del sol impulsa la reacción."
+      }
+    },
+    {
+      "id": "mc-20",
+      "category": "science",
+      "correct": 0,
+      "question": {
+        "en": "Who published the heliocentric model placing the Sun at the centre in 1543?",
+        "es": "¿Quién publicó en 1543 el modelo heliocéntrico con el Sol en el centro?"
+      },
+      "options": [
+        {
+          "en": "Nicolaus Copernicus",
+          "es": "Nicolás Copérnico"
+        },
+        {
+          "en": "Galileo Galilei",
+          "es": "Galileo Galilei"
+        },
+        {
+          "en": "Johannes Kepler",
+          "es": "Johannes Kepler"
+        },
+        {
+          "en": "Isaac Newton",
+          "es": "Isaac Newton"
+        }
+      ],
+      "explain": {
+        "en": "Copernicus’s “De revolutionibus” argued that Earth and the planets orbit the Sun.",
+        "es": "El “De revolutionibus” de Copérnico sostenía que la Tierra y los planetas giran alrededor del Sol."
+      }
+    },
+    {
+      "id": "mc-21",
+      "category": "science",
+      "correct": 2,
+      "question": {
+        "en": "What is the most abundant metal in Earth’s crust?",
+        "es": "¿Cuál es el metal más abundante en la corteza terrestre?"
+      },
+      "options": [
+        {
+          "en": "Iron",
+          "es": "Hierro"
+        },
+        {
+          "en": "Copper",
+          "es": "Cobre"
+        },
+        {
+          "en": "Aluminium",
+          "es": "Aluminio"
+        },
+        {
+          "en": "Silver",
+          "es": "Plata"
+        }
+      ],
+      "explain": {
+        "en": "Aluminium makes up about 8% of the crust by weight, ahead of iron at roughly 5%.",
+        "es": "El aluminio supone cerca del 8 % de la corteza en peso, por delante del hierro, con un 5 %."
+      }
+    },
+    {
+      "id": "mc-22",
+      "category": "space",
+      "correct": 3,
+      "question": {
+        "en": "Which planet has the hottest surface in the Solar System?",
+        "es": "¿Qué planeta tiene la superficie más caliente del sistema solar?"
+      },
+      "options": [
+        {
+          "en": "Mercury",
+          "es": "Mercurio"
+        },
+        {
+          "en": "Mars",
+          "es": "Marte"
+        },
+        {
+          "en": "Jupiter",
+          "es": "Júpiter"
+        },
+        {
+          "en": "Venus",
+          "es": "Venus"
+        }
+      ],
+      "explain": {
+        "en": "A runaway greenhouse effect keeps Venus around 465 °C — hotter than Mercury despite being farther from the Sun.",
+        "es": "Un efecto invernadero desbocado mantiene Venus a unos 465 °C, más caliente que Mercurio pese a estar más lejos del Sol."
+      }
+    },
+    {
+      "id": "mc-23",
+      "category": "space",
+      "correct": 1,
+      "question": {
+        "en": "Which star is closest to Earth apart from the Sun?",
+        "es": "¿Cuál es la estrella más cercana a la Tierra sin contar el Sol?"
+      },
+      "options": [
+        {
+          "en": "Sirius",
+          "es": "Sirio"
+        },
+        {
+          "en": "Proxima Centauri",
+          "es": "Próxima Centauri"
+        },
+        {
+          "en": "Vega",
+          "es": "Vega"
+        },
+        {
+          "en": "Betelgeuse",
+          "es": "Betelgeuse"
+        }
+      ],
+      "explain": {
+        "en": "Proxima Centauri lies about 4.24 light-years away, in the Alpha Centauri system.",
+        "es": "Próxima Centauri está a unos 4,24 años luz, dentro del sistema Alfa Centauri."
+      }
+    },
+    {
+      "id": "mc-24",
+      "category": "space",
+      "correct": 0,
+      "question": {
+        "en": "Which satellite became the first human-made object to orbit Earth in 1957?",
+        "es": "¿Qué satélite fue, en 1957, el primer objeto construido por el ser humano en orbitar la Tierra?"
+      },
+      "options": [
+        {
+          "en": "Sputnik 1",
+          "es": "Sputnik 1"
+        },
+        {
+          "en": "Explorer 1",
+          "es": "Explorer 1"
+        },
+        {
+          "en": "Vanguard 1",
+          "es": "Vanguard 1"
+        },
+        {
+          "en": "Telstar 1",
+          "es": "Telstar 1"
+        }
+      ],
+      "explain": {
+        "en": "The Soviet Union launched Sputnik 1 on 4 October 1957, igniting the Space Race.",
+        "es": "La Unión Soviética lanzó el Sputnik 1 el 4 de octubre de 1957 y encendió la carrera espacial."
+      }
+    },
+    {
+      "id": "mc-25",
+      "category": "biology",
+      "correct": 2,
+      "question": {
+        "en": "Which blood type is known as the universal red blood cell donor?",
+        "es": "¿Qué grupo sanguíneo es conocido como donante universal de glóbulos rojos?"
+      },
+      "options": [
+        {
+          "en": "AB positive",
+          "es": "AB positivo"
+        },
+        {
+          "en": "A positive",
+          "es": "A positivo"
+        },
+        {
+          "en": "O negative",
+          "es": "O negativo"
+        },
+        {
+          "en": "B negative",
+          "es": "B negativo"
+        }
+      ],
+      "explain": {
+        "en": "O negative red cells carry no A, B or RhD antigens, so most recipients can accept them in an emergency.",
+        "es": "Los glóbulos rojos O negativo no llevan antígenos A, B ni RhD, así que casi cualquier receptor puede recibirlos en una urgencia."
+      }
+    },
+    {
+      "id": "mc-26",
+      "category": "biology",
+      "correct": 1,
+      "question": {
+        "en": "Which is the largest animal known ever to have lived on Earth?",
+        "es": "¿Cuál es el animal más grande que ha existido jamás en la Tierra?"
+      },
+      "options": [
+        {
+          "en": "African elephant",
+          "es": "Elefante africano"
+        },
+        {
+          "en": "Blue whale",
+          "es": "Ballena azul"
+        },
+        {
+          "en": "Whale shark",
+          "es": "Tiburón ballena"
+        },
+        {
+          "en": "Sperm whale",
+          "es": "Cachalote"
+        }
+      ],
+      "explain": {
+        "en": "Blue whales can reach around 30 metres and 150 tonnes, outweighing any dinosaur we know of.",
+        "es": "La ballena azul puede medir unos 30 metros y pesar 150 toneladas, más que cualquier dinosaurio conocido."
+      }
+    },
+    {
+      "id": "mc-27",
+      "category": "biology",
+      "correct": 3,
+      "question": {
+        "en": "Which is the only mammal capable of true sustained flight?",
+        "es": "¿Cuál es el único mamífero capaz de volar de forma sostenida?"
+      },
+      "options": [
+        {
+          "en": "Flying squirrel",
+          "es": "Ardilla voladora"
+        },
+        {
+          "en": "Sugar glider",
+          "es": "Petauro del azúcar"
+        },
+        {
+          "en": "Colugo",
+          "es": "Colugo"
+        },
+        {
+          "en": "Bat",
+          "es": "Murciélago"
+        }
+      ],
+      "explain": {
+        "en": "Bats power their own flight with flapping wings; flying squirrels and colugos only glide.",
+        "es": "Los murciélagos vuelan batiendo sus propias alas; las ardillas voladoras y los colugos solo planean."
+      }
+    },
+    {
+      "id": "mc-28",
+      "category": "film",
+      "correct": 0,
+      "question": {
+        "en": "Who directed the 1975 blockbuster “Jaws”?",
+        "es": "¿Quién dirigió el taquillazo de 1975 “Tiburón”?"
+      },
+      "options": [
+        {
+          "en": "Steven Spielberg",
+          "es": "Steven Spielberg"
+        },
+        {
+          "en": "George Lucas",
+          "es": "George Lucas"
+        },
+        {
+          "en": "Francis Ford Coppola",
+          "es": "Francis Ford Coppola"
+        },
+        {
+          "en": "Brian De Palma",
+          "es": "Brian De Palma"
+        }
+      ],
+      "explain": {
+        "en": "“Jaws” was Steven Spielberg’s breakthrough and is often called the first summer blockbuster.",
+        "es": "“Tiburón” consagró a Steven Spielberg y suele considerarse el primer gran taquillazo del verano."
+      }
+    },
+    {
+      "id": "mc-29",
+      "category": "film",
+      "correct": 2,
+      "question": {
+        "en": "Who stars opposite Ingrid Bergman in the 1942 classic “Casablanca”?",
+        "es": "¿Quién protagoniza junto a Ingrid Bergman el clásico “Casablanca” (1942)?"
+      },
+      "options": [
+        {
+          "en": "Cary Grant",
+          "es": "Cary Grant"
+        },
+        {
+          "en": "James Stewart",
+          "es": "James Stewart"
+        },
+        {
+          "en": "Humphrey Bogart",
+          "es": "Humphrey Bogart"
+        },
+        {
+          "en": "Clark Gable",
+          "es": "Clark Gable"
+        }
+      ],
+      "explain": {
+        "en": "Humphrey Bogart played Rick Blaine, owner of Rick’s Café Américain.",
+        "es": "Humphrey Bogart interpretó a Rick Blaine, dueño del Rick’s Café Américain."
+      }
+    },
+    {
+      "id": "mc-30",
+      "category": "film",
+      "correct": 1,
+      "question": {
+        "en": "Which film won the Oscar for Best Animated Feature at the 2003 Academy Awards?",
+        "es": "¿Qué película ganó el Óscar a la mejor película de animación en 2003?"
+      },
+      "options": [
+        {
+          "en": "Finding Nemo",
+          "es": "Buscando a Nemo"
+        },
+        {
+          "en": "Spirited Away",
+          "es": "El viaje de Chihiro"
+        },
+        {
+          "en": "Shrek",
+          "es": "Shrek"
+        },
+        {
+          "en": "Monsters, Inc.",
+          "es": "Monstruos, S.A."
+        }
+      ],
+      "explain": {
+        "en": "Hayao Miyazaki’s “Spirited Away” took the prize, giving Studio Ghibli its first Oscar.",
+        "es": "“El viaje de Chihiro”, de Hayao Miyazaki, se llevó el premio y dio a Studio Ghibli su primer Óscar."
+      }
+    },
+    {
+      "id": "mc-31",
+      "category": "music",
+      "correct": 2,
+      "question": {
+        "en": "Which composer wrote the Ninth Symphony, whose finale features “Ode to Joy”?",
+        "es": "¿Qué compositor escribió la Novena Sinfonía, cuya parte final incluye la “Oda a la alegría”?"
+      },
+      "options": [
+        {
+          "en": "Wolfgang Amadeus Mozart",
+          "es": "Wolfgang Amadeus Mozart"
+        },
+        {
+          "en": "Johann Sebastian Bach",
+          "es": "Johann Sebastian Bach"
+        },
+        {
+          "en": "Ludwig van Beethoven",
+          "es": "Ludwig van Beethoven"
+        },
+        {
+          "en": "Johannes Brahms",
+          "es": "Johannes Brahms"
+        }
+      ],
+      "explain": {
+        "en": "Beethoven completed the Ninth in 1824, already almost completely deaf.",
+        "es": "Beethoven terminó la Novena en 1824, ya casi completamente sordo."
+      }
+    },
+    {
+      "id": "mc-32",
+      "category": "music",
+      "correct": 3,
+      "question": {
+        "en": "In sheet music, what does the Italian marking “forte” tell you to do?",
+        "es": "En una partitura, ¿qué indica la marca italiana “forte”?"
+      },
+      "options": [
+        {
+          "en": "Play softly",
+          "es": "Tocar suave"
+        },
+        {
+          "en": "Speed up",
+          "es": "Acelerar"
+        },
+        {
+          "en": "Slow down",
+          "es": "Frenar"
+        },
+        {
+          "en": "Play loudly",
+          "es": "Tocar fuerte"
+        }
+      ],
+      "explain": {
+        "en": "“Forte” means loud, often shortened to “f”; its opposite is “piano” (soft).",
+        "es": "“Forte” significa fuerte y se abrevia “f”; su contrario es “piano” (suave)."
+      }
+    },
+    {
+      "id": "mc-33",
+      "category": "music",
+      "correct": 1,
+      "question": {
+        "en": "Which instrument is the celebrated musician Yo-Yo Ma best known for playing?",
+        "es": "¿Qué instrumento toca principalmente el célebre músico Yo-Yo Ma?"
+      },
+      "options": [
+        {
+          "en": "Violin",
+          "es": "Violín"
+        },
+        {
+          "en": "Cello",
+          "es": "Violonchelo"
+        },
+        {
+          "en": "Piano",
+          "es": "Piano"
+        },
+        {
+          "en": "Viola",
+          "es": "Viola"
+        }
+      ],
+      "explain": {
+        "en": "Yo-Yo Ma has played the cello since childhood and won numerous Grammy Awards.",
+        "es": "Yo-Yo Ma toca el violonchelo desde niño y ha ganado numerosos premios Grammy."
+      }
+    },
+    {
+      "id": "mc-34",
+      "category": "sport",
+      "correct": 2,
+      "question": {
+        "en": "In which sport do players score with a slam dunk?",
+        "es": "¿En qué deporte se anota con un mate?"
+      },
+      "options": [
+        {
+          "en": "Volleyball",
+          "es": "Voleibol"
+        },
+        {
+          "en": "Handball",
+          "es": "Balonmano"
+        },
+        {
+          "en": "Basketball",
+          "es": "Baloncesto"
+        },
+        {
+          "en": "Badminton",
+          "es": "Bádminton"
+        }
+      ],
+      "explain": {
+        "en": "A slam dunk is a forceful jump and throw that sends the ball straight through the hoop.",
+        "es": "Un mate consiste en saltar y hundir el balón con fuerza directamente en la canasta."
+      }
+    },
+    {
+      "id": "mc-35",
+      "category": "sport",
+      "correct": 0,
+      "question": {
+        "en": "How long is a standard marathon?",
+        "es": "¿Cuánto mide un maratón estándar?"
+      },
+      "options": [
+        {
+          "en": "42.195 km",
+          "es": "42,195 km"
+        },
+        {
+          "en": "40 km",
+          "es": "40 km"
+        },
+        {
+          "en": "45 km",
+          "es": "45 km"
+        },
+        {
+          "en": "21.0975 km",
+          "es": "21,0975 km"
+        }
+      ],
+      "explain": {
+        "en": "The odd distance was fixed for the 1908 London Olympics and later standardised at 42.195 km.",
+        "es": "La curiosa distancia se fijó en los Juegos de Londres de 1908 y luego se estandarizó en 42,195 km."
+      }
+    },
+    {
+      "id": "mc-36",
+      "category": "sport",
+      "correct": 1,
+      "question": {
+        "en": "Which tennis Grand Slam tournament is played on grass?",
+        "es": "¿Qué torneo de Grand Slam de tenis se juega sobre hierba?"
+      },
+      "options": [
+        {
+          "en": "Australian Open",
+          "es": "Abierto de Australia"
+        },
+        {
+          "en": "Wimbledon",
+          "es": "Wimbledon"
+        },
+        {
+          "en": "French Open",
+          "es": "Roland Garros"
+        },
+        {
+          "en": "US Open",
+          "es": "Abierto de Estados Unidos"
+        }
+      ],
+      "explain": {
+        "en": "Wimbledon is the oldest Grand Slam and the only one still played on grass.",
+        "es": "Wimbledon es el Grand Slam más antiguo y el único que aún se disputa sobre hierba."
+      }
+    },
+    {
+      "id": "mc-37",
+      "category": "spain",
+      "correct": 3,
+      "question": {
+        "en": "What is the traditional Spanish name for the bull runs held in Pamplona each July?",
+        "es": "¿Cómo se llama tradicionalmente la carrera de toros que se celebra en Pamplona cada julio?"
+      },
+      "options": [
+        {
+          "en": "La Tomatina",
+          "es": "La Tomatina"
+        },
+        {
+          "en": "Las Fallas",
+          "es": "Las Fallas"
+        },
+        {
+          "en": "La Feria de Abril",
+          "es": "La Feria de Abril"
+        },
+        {
+          "en": "El encierro",
+          "es": "El encierro"
+        }
+      ],
+      "explain": {
+        "en": "The encierro kicks off at 8 a.m. during the San Fermín festival and runs roughly 875 metres.",
+        "es": "El encierro arranca a las 8 de la mañana en las fiestas de San Fermín y recorre unos 875 metros."
+      }
+    },
+    {
+      "id": "mc-38",
+      "category": "spain",
+      "correct": 3,
+      "question": {
+        "en": "Which Spanish region is widely regarded as the cradle of flamenco?",
+        "es": "¿Qué comunidad española está considerada la cuna del flamenco?"
+      },
+      "options": [
+        {
+          "en": "Galicia",
+          "es": "Galicia"
+        },
+        {
+          "en": "Catalonia",
+          "es": "Cataluña"
+        },
+        {
+          "en": "Basque Country",
+          "es": "País Vasco"
+        },
+        {
+          "en": "Andalusia",
+          "es": "Andalucía"
+        }
+      ],
+      "explain": {
+        "en": "Flamenco grew out of Andalusian traditions and became UNESCO intangible heritage in 2010.",
+        "es": "El flamenco nació de las tradiciones andaluzas y es patrimonio inmaterial de la UNESCO desde 2010."
+      }
+    },
+    {
+      "id": "mc-39",
+      "category": "spain",
+      "correct": 0,
+      "question": {
+        "en": "Who painted “Las Meninas”, now hanging in Madrid’s Prado Museum?",
+        "es": "¿Quién pintó “Las meninas”, que hoy cuelga en el Museo del Prado?"
+      },
+      "options": [
+        {
+          "en": "Diego Velázquez",
+          "es": "Diego Velázquez"
+        },
+        {
+          "en": "Francisco Goya",
+          "es": "Francisco de Goya"
+        },
+        {
+          "en": "El Greco",
+          "es": "El Greco"
+        },
+        {
+          "en": "Bartolomé Esteban Murillo",
+          "es": "Bartolomé Esteban Murillo"
+        }
+      ],
+      "explain": {
+        "en": "Velázquez painted this royal-family scene in 1656, and it now anchors the Prado’s collection.",
+        "es": "Velázquez pintó esta escena de la familia real en 1656 y hoy es una obra estrella del Prado."
+      }
+    },
+    {
+      "id": "mc-40",
+      "category": "history",
+      "correct": 2,
+      "question": {
+        "en": "In which year did the French Revolution begin?",
+        "es": "¿En qué año comenzó la Revolución francesa?"
+      },
+      "options": [
+        {
+          "en": "1776",
+          "es": "1776"
+        },
+        {
+          "en": "1804",
+          "es": "1804"
+        },
+        {
+          "en": "1789",
+          "es": "1789"
+        },
+        {
+          "en": "1750",
+          "es": "1750"
+        }
+      ],
+      "explain": {
+        "en": "It began in 1789 with the storming of the Bastille on 14 July.",
+        "es": "Comenzó en 1789 con la toma de la Bastilla el 14 de julio."
+      }
+    },
+    {
+      "id": "mc-41",
+      "category": "history",
+      "correct": 1,
+      "question": {
+        "en": "Who became the first Emperor of Rome?",
+        "es": "¿Quién fue el primer emperador de Roma?"
+      },
+      "options": [
+        {
+          "en": "Julius Caesar",
+          "es": "Julio César"
+        },
+        {
+          "en": "Augustus",
+          "es": "Augusto"
+        },
+        {
+          "en": "Nero",
+          "es": "Nerón"
+        },
+        {
+          "en": "Constantine",
+          "es": "Constantino"
+        }
+      ],
+      "explain": {
+        "en": "Octavian took the name Augustus in 27 BC; Julius Caesar had been a dictator, not emperor.",
+        "es": "Octaviano adoptó el nombre de Augusto en el 27 a. C.; Julio César fue dictador, no emperador."
+      }
+    },
+    {
+      "id": "mc-42",
+      "category": "history",
+      "correct": 3,
+      "question": {
+        "en": "Which ship carried the Pilgrims across the Atlantic to North America in 1620?",
+        "es": "¿Qué barco llevó a los peregrinos a través del Atlántico hasta Norteamérica en 1620?"
+      },
+      "options": [
+        {
+          "en": "Beagle",
+          "es": "Beagle"
+        },
+        {
+          "en": "Endeavour",
+          "es": "Endeavour"
+        },
+        {
+          "en": "Santa María",
+          "es": "Santa María"
+        },
+        {
+          "en": "Mayflower",
+          "es": "Mayflower"
+        }
+      ],
+      "explain": {
+        "en": "The Mayflower’s 1620 voyage brought the Pilgrims to what became Plymouth, Massachusetts.",
+        "es": "El viaje del Mayflower en 1620 llevó a los peregrinos a la futura Plymouth, en Massachusetts."
+      }
+    },
+    {
+      "id": "mc-43",
+      "category": "time",
+      "correct": 2,
+      "question": {
+        "en": "How many days does a leap year have?",
+        "es": "¿Cuántos días tiene un año bisiesto?"
+      },
+      "options": [
+        {
+          "en": "365",
+          "es": "365"
+        },
+        {
+          "en": "364",
+          "es": "364"
+        },
+        {
+          "en": "366",
+          "es": "366"
+        },
+        {
+          "en": "367",
+          "es": "367"
+        }
+      ],
+      "explain": {
+        "en": "A leap year adds 29 February, giving 366 days — usually every four years.",
+        "es": "El año bisiesto suma el 29 de febrero y tiene 366 días, normalmente cada cuatro años."
+      }
+    },
+    {
+      "id": "mc-44",
+      "category": "time",
+      "correct": 0,
+      "question": {
+        "en": "Which Latin phrase is shortened to “a.m.” on the 12-hour clock?",
+        "es": "¿De qué expresión latina viene la abreviatura “a. m.”?"
+      },
+      "options": [
+        {
+          "en": "Ante meridiem",
+          "es": "Ante meridiem"
+        },
+        {
+          "en": "Ante medianoche",
+          "es": "Ante medianoche"
+        },
+        {
+          "en": "Ad meridiem",
+          "es": "Ad meridiem"
+        },
+        {
+          "en": "Anno mundi",
+          "es": "Anno mundi"
+        }
+      ],
+      "explain": {
+        "en": "“Ante meridiem” is Latin for “before midday”; “p.m.” stands for post meridiem.",
+        "es": "“Ante meridiem” significa en latín “antes del mediodía”; “p. m.” viene de post meridiem."
+      }
+    },
+    {
+      "id": "mc-45",
+      "category": "landmark",
+      "correct": 0,
+      "question": {
+        "en": "In which Indian city does the Taj Mahal stand?",
+        "es": "¿En qué ciudad de la India se alza el Taj Mahal?"
+      },
+      "options": [
+        {
+          "en": "Agra",
+          "es": "Agra"
+        },
+        {
+          "en": "Jaipur",
+          "es": "Jaipur"
+        },
+        {
+          "en": "Delhi",
+          "es": "Nueva Delhi"
+        },
+        {
+          "en": "Mumbai",
+          "es": "Mumbai"
+        }
+      ],
+      "explain": {
+        "en": "The Taj Mahal rises on the banks of the Yamuna in Agra, built by Shah Jahan for his wife.",
+        "es": "El Taj Mahal se alza a orillas del Yamuna, en Agra, mandado construir por Shah Jahan para su esposa."
+      }
+    },
+    {
+      "id": "mc-46",
+      "category": "landmark",
+      "correct": 2,
+      "question": {
+        "en": "The Inca citadel of Machu Picchu lies in which country?",
+        "es": "¿En qué país se encuentran las ruinas incas de Machu Picchu?"
+      },
+      "options": [
+        {
+          "en": "Mexico",
+          "es": "México"
+        },
+        {
+          "en": "Bolivia",
+          "es": "Bolivia"
+        },
+        {
+          "en": "Peru",
+          "es": "Perú"
+        },
+        {
+          "en": "Chile",
+          "es": "Chile"
+        }
+      ],
+      "explain": {
+        "en": "Machu Picchu sits high in the Peruvian Andes, northwest of Cusco.",
+        "es": "Machu Picchu se alza en plenos Andes peruanos, al noroeste del Cusco."
+      }
+    },
+    {
+      "id": "mc-47",
+      "category": "everyday",
+      "correct": 0,
+      "question": {
+        "en": "How many sides does a standard stop sign have?",
+        "es": "¿Cuántos lados tiene una señal de stop estándar?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "es": "8"
+        },
+        {
+          "en": "6",
+          "es": "6"
+        },
+        {
+          "en": "4",
+          "es": "4"
+        },
+        {
+          "en": "10",
+          "es": "10"
+        }
+      ],
+      "explain": {
+        "en": "Stop signs are octagons — one of the few eight-sided shapes on the road.",
+        "es": "Las señales de stop son octógonos, una de las pocas formas de ocho lados en la carretera."
+      }
+    },
+    {
+      "id": "mc-48",
+      "category": "everyday",
+      "correct": 3,
+      "question": {
+        "en": "Which ingredient gives guacamole its creamy base?",
+        "es": "¿Qué ingrediente forma la base cremosa del guacamole?"
+      },
+      "options": [
+        {
+          "en": "Tomato",
+          "es": "Tomate"
+        },
+        {
+          "en": "Cucumber",
+          "es": "Pepino"
+        },
+        {
+          "en": "Green pepper",
+          "es": "Pimiento verde"
+        },
+        {
+          "en": "Avocado",
+          "es": "Aguacate"
+        }
+      ],
+      "explain": {
+        "en": "Guacamole takes its name from the Nahuatl “ahuacamolli” — avocado sauce.",
+        "es": "El guacamole debe su nombre al náhuatl “ahuacamolli”: salsa de aguacate."
+      }
+    },
+    {
+      "id": "mc-49",
+      "category": "world",
+      "correct": 3,
+      "question": {
+        "en": "Which international organisation was founded in 1945 to maintain world peace?",
+        "es": "¿Qué organización internacional se fundó en 1945 para mantener la paz mundial?"
+      },
+      "options": [
+        {
+          "en": "NATO",
+          "es": "OTAN"
+        },
+        {
+          "en": "European Union",
+          "es": "Unión Europea"
+        },
+        {
+          "en": "International Red Cross",
+          "es": "Cruz Roja Internacional"
+        },
+        {
+          "en": "United Nations",
+          "es": "Naciones Unidas"
+        }
+      ],
+      "explain": {
+        "en": "The United Nations was founded on 24 October 1945, shortly after the Second World War.",
+        "es": "Las Naciones Unidas se fundaron el 24 de octubre de 1945, poco después de la Segunda Guerra Mundial."
+      }
+    },
+    {
+      "id": "mc-50",
+      "category": "world",
+      "correct": 1,
+      "question": {
+        "en": "Which language has the most native speakers in the world?",
+        "es": "¿Qué idioma tiene más hablantes nativos en el mundo?"
+      },
+      "options": [
+        {
+          "en": "Spanish",
+          "es": "Español"
+        },
+        {
+          "en": "Mandarin Chinese",
+          "es": "Chino mandarín"
+        },
+        {
+          "en": "English",
+          "es": "Inglés"
+        },
+        {
+          "en": "Hindi",
+          "es": "Hindi"
+        }
+      ],
+      "explain": {
+        "en": "Mandarin has roughly 940 million native speakers, well ahead of Spanish and English.",
+        "es": "El mandarín ronda los 940 millones de hablantes nativos, muy por delante del español y el inglés."
+      }
     }
   ],
   "magnitude": [
@@ -692,6 +1808,258 @@
       "explain": {
         "en": "330 m with the antennas; when it opened in 1889 it measured 312 m.",
         "es": "330 m con antenas; cuando se inauguró en 1889 medía 312 m."
+      }
+    },
+    {
+      "id": "mag-13",
+      "category": "geography",
+      "answer": 40075,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "question": {
+        "en": "How many kilometres is Earth’s circumference around the equator?",
+        "es": "¿Cuántos kilómetros mide la circunferencia de la Tierra en el ecuador?"
+      },
+      "hint": {
+        "en": "Between 20,000 and 80,000 km.",
+        "es": "Entre 20.000 y 80.000 km."
+      },
+      "explain": {
+        "en": "40,075 km around the equator (40,008 km pole to pole) — the metre was roughly one ten-millionth of the pole-to-equator distance.",
+        "es": "40.075 km en el ecuador (40.008 km de polo a polo); el metro se definió como una diezmillonésima de esa distancia."
+      }
+    },
+    {
+      "id": "mag-14",
+      "category": "science",
+      "answer": 299792458,
+      "unit": {
+        "en": "m/s",
+        "es": "m/s"
+      },
+      "question": {
+        "en": "What is the speed of light in a vacuum, in metres per second?",
+        "es": "¿Cuál es la velocidad de la luz en el vacío, en metros por segundo?"
+      },
+      "hint": {
+        "en": "Between 100 million and 1 billion m/s.",
+        "es": "Entre 100 y 1.000 millones de m/s."
+      },
+      "explain": {
+        "en": "Exactly 299,792,458 m/s by definition — about 1.08 billion km/h, or 7.5 laps around Earth every second.",
+        "es": "Exactamente 299.792.458 m/s por definición: unos 1.080 millones de km/h, o 7,5 vueltas a la Tierra por segundo."
+      }
+    },
+    {
+      "id": "mag-15",
+      "category": "biology",
+      "answer": 180,
+      "unit": {
+        "en": "kg",
+        "es": "kg"
+      },
+      "question": {
+        "en": "Roughly how much does an adult blue whale’s heart weigh, in kilograms?",
+        "es": "¿Cuánto pesa aproximadamente el corazón de una ballena azul adulta, en kilogramos?"
+      },
+      "hint": {
+        "en": "Between 50 and 500 kg.",
+        "es": "Entre 50 y 500 kg."
+      },
+      "explain": {
+        "en": "About 180 kg — roughly the weight of two adults, and the largest known heart of any animal.",
+        "es": "Unos 180 kg: más o menos el peso de dos personas adultas y el mayor corazón conocido de cualquier animal."
+      }
+    },
+    {
+      "id": "mag-16",
+      "category": "spain",
+      "answer": 506030,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "question": {
+        "en": "What is the total area of Spain, including its islands, in square kilometres?",
+        "es": "¿Cuál es la superficie total de España, incluidas sus islas, en kilómetros cuadrados?"
+      },
+      "hint": {
+        "en": "Between 200,000 and 1,000,000 km².",
+        "es": "Entre 200.000 y 1.000.000 km²."
+      },
+      "explain": {
+        "en": "506,030 km², including the Balearic and Canary Islands and the autonomous cities of Ceuta and Melilla.",
+        "es": "506.030 km², incluidas las islas Baleares y Canarias y las ciudades autónomas de Ceuta y Melilla."
+      }
+    },
+    {
+      "id": "mag-17",
+      "category": "space",
+      "answer": 500,
+      "unit": {
+        "en": "s",
+        "es": "s"
+      },
+      "question": {
+        "en": "On average, how many seconds does sunlight take to travel from the Sun to Earth?",
+        "es": "De media, ¿cuántos segundos tarda la luz del Sol en llegar a la Tierra?"
+      },
+      "hint": {
+        "en": "Between 100 and 1,000 s.",
+        "es": "Entre 100 y 1.000 s."
+      },
+      "explain": {
+        "en": "About 500 s — 8 minutes 20 seconds for light to cover the 150 million km between Sun and Earth.",
+        "es": "Unos 500 s: 8 minutos y 20 segundos para recorrer los 150 millones de km que separan el Sol de la Tierra."
+      }
+    },
+    {
+      "id": "mag-18",
+      "category": "landmark",
+      "answer": 21196,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "question": {
+        "en": "How long is the Great Wall of China in total, including its branches and trenches, in kilometres?",
+        "es": "¿Cuántos kilómetros mide en total la Gran Muralla China, incluidos sus ramales y trincheras?"
+      },
+      "hint": {
+        "en": "Between 5,000 and 50,000 km.",
+        "es": "Entre 5.000 y 50.000 km."
+      },
+      "explain": {
+        "en": "21,196 km in China’s 2012 heritage survey — slightly more than half of Earth’s equatorial circumference.",
+        "es": "21.196 km según el inventario patrimonial chino de 2012, algo más de la mitad de la circunferencia terrestre."
+      }
+    },
+    {
+      "id": "mag-19",
+      "category": "world",
+      "answer": 193,
+      "unit": {
+        "en": "member states",
+        "es": "Estados miembros"
+      },
+      "question": {
+        "en": "How many member states does the United Nations have?",
+        "es": "¿Cuántos Estados miembros tiene la ONU?"
+      },
+      "hint": {
+        "en": "Between 100 and 300.",
+        "es": "Entre 100 y 300."
+      },
+      "explain": {
+        "en": "193 member states since South Sudan joined in 2011; the Holy See and Palestine are non-member observers.",
+        "es": "193 Estados miembros desde que Sudán del Sur se incorporó en 2011; la Santa Sede y Palestina son observadores no miembros."
+      }
+    },
+    {
+      "id": "mag-20",
+      "category": "history",
+      "answer": 155,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "question": {
+        "en": "How long was the Berlin Wall’s border around West Berlin, in kilometres?",
+        "es": "¿Cuántos kilómetros medía el Muro de Berlín alrededor de Berlín Occidental?"
+      },
+      "hint": {
+        "en": "Between 50 and 500 km.",
+        "es": "Entre 50 y 500 km."
+      },
+      "explain": {
+        "en": "About 155 km around West Berlin: 43 km cut through the city centre and the rest separated it from East Germany.",
+        "es": "Unos 155 km alrededor de Berlín Occidental: 43 km atravesaban el centro y el resto lo separaban de la RDA."
+      }
+    },
+    {
+      "id": "mag-21",
+      "category": "sport",
+      "answer": 42.195,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "question": {
+        "en": "What is the official distance of a marathon, in kilometres?",
+        "es": "¿Cuál es la distancia oficial de un maratón, en kilómetros?"
+      },
+      "hint": {
+        "en": "Between 10 and 100 km.",
+        "es": "Entre 10 y 100 km."
+      },
+      "explain": {
+        "en": "42.195 km — standardized in 1921 after the 1908 London Olympics course from Windsor to White City.",
+        "es": "42,195 km, fijados en 1921 a partir del recorrido de los Juegos de Londres de 1908, de Windsor al estadio de White City."
+      }
+    },
+    {
+      "id": "mag-22",
+      "category": "film",
+      "answer": 175,
+      "unit": {
+        "en": "min",
+        "es": "min"
+      },
+      "question": {
+        "en": "How long is the original 1972 film The Godfather, in minutes?",
+        "es": "¿Cuánto dura la película original de 1972 El padrino, en minutos?"
+      },
+      "hint": {
+        "en": "Between 90 and 300 min.",
+        "es": "Entre 90 y 300 min."
+      },
+      "explain": {
+        "en": "175 minutes — just under three hours, and the theatrical runtime listed by the British Board of Film Classification.",
+        "es": "175 minutos, casi tres horas: la duración oficial en cines según la BBFC británica."
+      }
+    },
+    {
+      "id": "mag-23",
+      "category": "everyday",
+      "answer": 1000,
+      "unit": {
+        "en": "g",
+        "es": "g"
+      },
+      "question": {
+        "en": "How many grams does 1 litre of pure water weigh at its maximum density, around 4 °C?",
+        "es": "¿Cuántos gramos pesa 1 litro de agua pura a su máxima densidad, unos 4 °C?"
+      },
+      "hint": {
+        "en": "Between 100 and 10,000 g.",
+        "es": "Entre 100 y 10.000 g."
+      },
+      "explain": {
+        "en": "Almost exactly 1,000 g: the kilogram was originally defined as the mass of one cubic decimetre (1 litre) of water.",
+        "es": "Casi exactamente 1.000 g: el kilogramo se definió originalmente como la masa de un decímetro cúbico (1 litro) de agua."
+      }
+    },
+    {
+      "id": "mag-24",
+      "category": "science",
+      "answer": 22.4,
+      "unit": {
+        "en": "L",
+        "es": "L"
+      },
+      "question": {
+        "en": "At 0 °C and 1 atm, how many litres does one mole of an ideal gas occupy?",
+        "es": "A 0 °C y 1 atm, ¿cuántos litros ocupa un mol de gas ideal?"
+      },
+      "hint": {
+        "en": "Between 1 and 100 L.",
+        "es": "Entre 1 y 100 L."
+      },
+      "explain": {
+        "en": "22.4 L (22.414 more precisely) at 0 °C and 1 atm; at 25 °C the same mole fills about 24.5 L.",
+        "es": "22,4 L (22,414 con más precisión) a 0 °C y 1 atm; a 25 °C ese mismo mol ocupa unos 24,5 L."
       }
     }
   ],
@@ -1587,6 +2955,619 @@
           "en": "Makemake",
           "es": "Makemake",
           "tier": 5
+        }
+      ]
+    },
+    {
+      "id": "rar-08",
+      "category": "science",
+      "prompt": {
+        "en": "Name a chemical element whose symbol is a single letter.",
+        "es": "Di un elemento químico cuyo símbolo sea una sola letra."
+      },
+      "hint": {
+        "en": "There are 14 in all — tungsten (W) and yttrium (Y) are the classic stumps.",
+        "es": "Hay 14 en total: el wolframio (W) y el itrio (Y) son los que más cuestan."
+      },
+      "answers": [
+        {
+          "en": "Hydrogen",
+          "es": "Hidrógeno",
+          "tier": 2,
+          "aliases": [
+            "H"
+          ]
+        },
+        {
+          "en": "Carbon",
+          "es": "Carbono",
+          "tier": 2,
+          "aliases": [
+            "C"
+          ]
+        },
+        {
+          "en": "Nitrogen",
+          "es": "Nitrógeno",
+          "tier": 2,
+          "aliases": [
+            "N"
+          ]
+        },
+        {
+          "en": "Oxygen",
+          "es": "Oxígeno",
+          "tier": 2,
+          "aliases": [
+            "O"
+          ]
+        },
+        {
+          "en": "Sulfur",
+          "es": "Azufre",
+          "tier": 3,
+          "aliases": [
+            "S",
+            "Sulphur"
+          ]
+        },
+        {
+          "en": "Phosphorus",
+          "es": "Fósforo",
+          "tier": 3,
+          "aliases": [
+            "P"
+          ]
+        },
+        {
+          "en": "Potassium",
+          "es": "Potasio",
+          "tier": 3,
+          "aliases": [
+            "K"
+          ]
+        },
+        {
+          "en": "Fluorine",
+          "es": "Flúor",
+          "tier": 3,
+          "aliases": [
+            "F"
+          ]
+        },
+        {
+          "en": "Iodine",
+          "es": "Yodo",
+          "tier": 3,
+          "aliases": [
+            "I"
+          ]
+        },
+        {
+          "en": "Uranium",
+          "es": "Uranio",
+          "tier": 4,
+          "aliases": [
+            "U"
+          ]
+        },
+        {
+          "en": "Tungsten",
+          "es": "Wolframio",
+          "tier": 4,
+          "aliases": [
+            "W",
+            "Wolfram",
+            "Tungsteno"
+          ]
+        },
+        {
+          "en": "Boron",
+          "es": "Boro",
+          "tier": 4,
+          "aliases": [
+            "B"
+          ]
+        },
+        {
+          "en": "Vanadium",
+          "es": "Vanadio",
+          "tier": 5,
+          "aliases": [
+            "V"
+          ]
+        },
+        {
+          "en": "Yttrium",
+          "es": "Itrio",
+          "tier": 5,
+          "aliases": [
+            "Y"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rar-09",
+      "category": "geography",
+      "prompt": {
+        "en": "Name a country that shares a land border with Austria.",
+        "es": "Di un país que comparta frontera terrestre con Austria."
+      },
+      "hint": {
+        "en": "Eight countries qualify — Liechtenstein is the tiny deep cut.",
+        "es": "Valen ocho países: Liechtenstein es la pequeña joya oculta."
+      },
+      "answers": [
+        {
+          "en": "Germany",
+          "es": "Alemania",
+          "tier": 2
+        },
+        {
+          "en": "Italy",
+          "es": "Italia",
+          "tier": 2
+        },
+        {
+          "en": "Switzerland",
+          "es": "Suiza",
+          "tier": 3
+        },
+        {
+          "en": "Czech Republic",
+          "es": "República Checa",
+          "tier": 3,
+          "aliases": [
+            "Czechia",
+            "Chequia"
+          ]
+        },
+        {
+          "en": "Hungary",
+          "es": "Hungría",
+          "tier": 3
+        },
+        {
+          "en": "Slovakia",
+          "es": "Eslovaquia",
+          "tier": 4
+        },
+        {
+          "en": "Slovenia",
+          "es": "Eslovenia",
+          "tier": 4
+        },
+        {
+          "en": "Liechtenstein",
+          "es": "Liechtenstein",
+          "tier": 5
+        }
+      ]
+    },
+    {
+      "id": "rar-10",
+      "category": "world",
+      "prompt": {
+        "en": "Name a permanent member of the UN Security Council.",
+        "es": "Di un miembro permanente del Consejo de Seguridad de la ONU."
+      },
+      "hint": {
+        "en": "Five seats hold a veto — France and the UK are the ones people forget.",
+        "es": "Cinco escaños tienen veto: Francia y Reino Unido son los que más se olvidan."
+      },
+      "answers": [
+        {
+          "en": "United States",
+          "es": "Estados Unidos",
+          "tier": 2,
+          "aliases": [
+            "US",
+            "USA",
+            "United States of America",
+            "EE.UU.",
+            "EEUU",
+            "Estados Unidos de América"
+          ]
+        },
+        {
+          "en": "China",
+          "es": "China",
+          "tier": 2,
+          "aliases": [
+            "People's Republic of China",
+            "PRC",
+            "República Popular China"
+          ]
+        },
+        {
+          "en": "Russia",
+          "es": "Rusia",
+          "tier": 2,
+          "aliases": [
+            "Russian Federation",
+            "Federación Rusa"
+          ]
+        },
+        {
+          "en": "France",
+          "es": "Francia",
+          "tier": 3
+        },
+        {
+          "en": "United Kingdom",
+          "es": "Reino Unido",
+          "tier": 3,
+          "aliases": [
+            "UK",
+            "Great Britain",
+            "Britain",
+            "Gran Bretaña",
+            "Reino Unido de Gran Bretaña e Irlanda del Norte"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rar-11",
+      "category": "sport",
+      "prompt": {
+        "en": "Name a country that has won the men's FIFA World Cup.",
+        "es": "Di un país que haya ganado la Copa Mundial de Fútbol masculino de la FIFA."
+      },
+      "hint": {
+        "en": "Eight nations have lifted the trophy — Uruguay won the very first edition in 1930.",
+        "es": "Ocho selecciones han levantado el trofeo: Uruguay ganó la primera edición en 1930."
+      },
+      "answers": [
+        {
+          "en": "Brazil",
+          "es": "Brasil",
+          "tier": 2
+        },
+        {
+          "en": "Germany",
+          "es": "Alemania",
+          "tier": 2,
+          "aliases": [
+            "West Germany",
+            "Alemania Occidental",
+            "Alemania Federal",
+            "RFA",
+            "FRG"
+          ]
+        },
+        {
+          "en": "Argentina",
+          "es": "Argentina",
+          "tier": 2
+        },
+        {
+          "en": "France",
+          "es": "Francia",
+          "tier": 2
+        },
+        {
+          "en": "Italy",
+          "es": "Italia",
+          "tier": 3
+        },
+        {
+          "en": "Spain",
+          "es": "España",
+          "tier": 3
+        },
+        {
+          "en": "England",
+          "es": "Inglaterra",
+          "tier": 3
+        },
+        {
+          "en": "Uruguay",
+          "es": "Uruguay",
+          "tier": 4
+        }
+      ]
+    },
+    {
+      "id": "rar-12",
+      "category": "spain",
+      "prompt": {
+        "en": "Name one of the seven main Canary Islands.",
+        "es": "Di una de las siete islas principales de Canarias."
+      },
+      "hint": {
+        "en": "Seven islands qualify — El Hierro is the smallest and the deep cut.",
+        "es": "Valen siete islas: El Hierro es la más pequeña y la joya oculta."
+      },
+      "answers": [
+        {
+          "en": "Tenerife",
+          "es": "Tenerife",
+          "tier": 2,
+          "aliases": [
+            "Teneriffe"
+          ]
+        },
+        {
+          "en": "Gran Canaria",
+          "es": "Gran Canaria",
+          "tier": 2,
+          "aliases": [
+            "Grand Canary"
+          ]
+        },
+        {
+          "en": "Lanzarote",
+          "es": "Lanzarote",
+          "tier": 3
+        },
+        {
+          "en": "Fuerteventura",
+          "es": "Fuerteventura",
+          "tier": 3
+        },
+        {
+          "en": "La Palma",
+          "es": "La Palma",
+          "tier": 4
+        },
+        {
+          "en": "La Gomera",
+          "es": "La Gomera",
+          "tier": 4
+        },
+        {
+          "en": "El Hierro",
+          "es": "El Hierro",
+          "tier": 5,
+          "aliases": [
+            "Ferro"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rar-13",
+      "category": "history",
+      "prompt": {
+        "en": "Name one of the Seven Wonders of the Ancient World.",
+        "es": "Di una de las Siete Maravillas del Mundo Antiguo."
+      },
+      "hint": {
+        "en": "Seven wonders qualify — the Mausoleum at Halicarnassus is the deepest cut.",
+        "es": "Valen siete maravillas: el Mausoleo de Halicarnaso es la respuesta más difícil."
+      },
+      "answers": [
+        {
+          "en": "Great Pyramid of Giza",
+          "es": "Gran Pirámide de Guiza",
+          "tier": 2,
+          "aliases": [
+            "Great Pyramid",
+            "Pyramid of Giza",
+            "Pyramid of Cheops",
+            "Pyramid of Khufu",
+            "Gran Pirámide de Giza",
+            "Pirámide de Guiza",
+            "Pirámide de Keops"
+          ]
+        },
+        {
+          "en": "Hanging Gardens of Babylon",
+          "es": "Jardines Colgantes de Babilonia",
+          "tier": 3,
+          "aliases": [
+            "Hanging Gardens",
+            "Jardines Colgantes",
+            "Jardines de Babilonia"
+          ]
+        },
+        {
+          "en": "Colossus of Rhodes",
+          "es": "Coloso de Rodas",
+          "tier": 3,
+          "aliases": [
+            "Colossus",
+            "Coloso"
+          ]
+        },
+        {
+          "en": "Lighthouse of Alexandria",
+          "es": "Faro de Alejandría",
+          "tier": 3,
+          "aliases": [
+            "Pharos of Alexandria",
+            "Pharos",
+            "Lighthouse of Pharos"
+          ]
+        },
+        {
+          "en": "Statue of Zeus at Olympia",
+          "es": "Estatua de Zeus en Olimpia",
+          "tier": 4,
+          "aliases": [
+            "Statue of Zeus",
+            "Zeus at Olympia",
+            "Estatua de Zeus",
+            "Estatua de Zeus de Olimpia"
+          ]
+        },
+        {
+          "en": "Temple of Artemis at Ephesus",
+          "es": "Templo de Artemisa en Éfeso",
+          "tier": 4,
+          "aliases": [
+            "Temple of Artemis",
+            "Temple of Diana at Ephesus",
+            "Templo de Artemisa",
+            "Templo de Artemisa de Éfeso",
+            "Templo de Diana en Éfeso"
+          ]
+        },
+        {
+          "en": "Mausoleum at Halicarnassus",
+          "es": "Mausoleo de Halicarnaso",
+          "tier": 5,
+          "aliases": [
+            "Mausoleum of Halicarnassus",
+            "Mausoleum of Mausolus",
+            "Tomb of Mausolus"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "rar-14",
+      "category": "world",
+      "prompt": {
+        "en": "Name an official language of the United Nations.",
+        "es": "Di una lengua oficial de las Naciones Unidas."
+      },
+      "hint": {
+        "en": "Six languages qualify — Arabic and Russian are the ones people forget.",
+        "es": "Valen seis lenguas: el árabe y el ruso son las que más se olvidan."
+      },
+      "answers": [
+        {
+          "en": "English",
+          "es": "Inglés",
+          "tier": 2
+        },
+        {
+          "en": "Spanish",
+          "es": "Español",
+          "tier": 2,
+          "aliases": [
+            "Castilian",
+            "Castellano"
+          ]
+        },
+        {
+          "en": "French",
+          "es": "Francés",
+          "tier": 2
+        },
+        {
+          "en": "Chinese",
+          "es": "Chino",
+          "tier": 3,
+          "aliases": [
+            "Mandarin"
+          ]
+        },
+        {
+          "en": "Russian",
+          "es": "Ruso",
+          "tier": 3
+        },
+        {
+          "en": "Arabic",
+          "es": "Árabe",
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "rar-15",
+      "category": "time",
+      "prompt": {
+        "en": "Name a month of the year that has 31 days.",
+        "es": "Di un mes del año que tenga 31 días."
+      },
+      "hint": {
+        "en": "Seven months qualify — October is the one that makes people pause.",
+        "es": "Valen siete meses: octubre es el que más cuesta recordar."
+      },
+      "answers": [
+        {
+          "en": "January",
+          "es": "Enero",
+          "tier": 2
+        },
+        {
+          "en": "July",
+          "es": "Julio",
+          "tier": 2
+        },
+        {
+          "en": "August",
+          "es": "Agosto",
+          "tier": 2
+        },
+        {
+          "en": "March",
+          "es": "Marzo",
+          "tier": 3
+        },
+        {
+          "en": "May",
+          "es": "Mayo",
+          "tier": 3
+        },
+        {
+          "en": "October",
+          "es": "Octubre",
+          "tier": 3
+        },
+        {
+          "en": "December",
+          "es": "Diciembre",
+          "tier": 3
+        }
+      ]
+    },
+    {
+      "id": "rar-16",
+      "category": "everyday",
+      "prompt": {
+        "en": "Name a chess piece.",
+        "es": "Di una pieza de ajedrez."
+      },
+      "hint": {
+        "en": "Six pieces make the set — the bishop is the one people blank on.",
+        "es": "Hay seis piezas: el alfil es la que más se atasca."
+      },
+      "answers": [
+        {
+          "en": "King",
+          "es": "Rey",
+          "tier": 2
+        },
+        {
+          "en": "Queen",
+          "es": "Dama",
+          "tier": 2,
+          "aliases": [
+            "Reina"
+          ]
+        },
+        {
+          "en": "Pawn",
+          "es": "Peón",
+          "tier": 2
+        },
+        {
+          "en": "Rook",
+          "es": "Torre",
+          "tier": 3,
+          "aliases": [
+            "Castle",
+            "Castillo"
+          ]
+        },
+        {
+          "en": "Knight",
+          "es": "Caballo",
+          "tier": 3,
+          "aliases": [
+            "Horse"
+          ]
+        },
+        {
+          "en": "Bishop",
+          "es": "Alfil",
+          "tier": 3
         }
       ]
     }

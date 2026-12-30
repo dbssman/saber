@@ -61,10 +61,10 @@ function counts(mix) {
 }
 assert.deepStrictEqual(counts(m1), { mc: 4, mag: 2, rarity: 2 }, '4/2/2 format');
 assert.strictEqual(new Set(m1.map((x) => x.item.id)).size, 8, 'no duplicate ids in a mix');
-// 30 days: all valid, no repeated mix, every bank item eventually appears
+// 120 days: all valid, no repeated mix, every bank item eventually appears (90-prompt bank)
 const sigs = new Set();
 const used = new Set();
-for (let i = 0; i < 30; i++) {
+for (let i = 0; i < 120; i++) {
   const d = new Date(Date.UTC(2026, 11, 1 + i));
   const key = d.toISOString().slice(0, 10);
   const mix = L.dailyMix(D, key);
@@ -74,9 +74,9 @@ for (let i = 0; i < 30; i++) {
   sigs.add(mix.map((x) => x.item.id).join('|'));
   mix.forEach((x) => used.add(x.item.id));
 }
-assert.ok(sigs.size >= 25, 'daily mixes should vary across days');
-assert.strictEqual(used.size, D.mc.length + D.magnitude.length + D.rarity.length, 'every bank item appears within 30 days');
-console.log('ok daily mix: deterministic, 4/2/2, varied, full coverage over 30 days');
+assert.ok(sigs.size >= 110, 'daily mixes should vary across days');
+assert.strictEqual(used.size, D.mc.length + D.magnitude.length + D.rarity.length, 'every bank item appears within 120 days');
+console.log('ok daily mix: deterministic, 4/2/2, varied, full coverage over 120 days');
 
 const pm = L.practiceMix(D, L.mulberry32(7));
 assert.deepStrictEqual(counts(pm), { mc: 4, mag: 2, rarity: 2 });
@@ -89,9 +89,9 @@ assert.deepStrictEqual(counts(n1), { mc: 2, mag: 2, rarity: 4 }, 'naming preset 
 assert.strictEqual(new Set(n1.map((x) => x.item.id)).size, 8);
 assert.notDeepStrictEqual(n1.map((x) => x.item.id), m1.map((x) => x.item.id), 'presets produce different mixes');
 assert.deepStrictEqual(counts(L.practiceMix(D, L.mulberry32(3), 'naming')), { mc: 2, mag: 2, rarity: 4 });
-// 30 days of naming: every rarity prompt + estimate appears (4 rarity/day of 7, 2 mag/day of 12)
+// 120 days of naming: every bank item appears (expanded 90-prompt bank)
 const usedN = new Set(); const usedRar = new Set(); const usedMag = new Set();
-for (let i = 0; i < 30; i++) {
+for (let i = 0; i < 120; i++) {
   const key = new Date(Date.UTC(2026, 11, 1 + i)).toISOString().slice(0, 10);
   L.dailyMix(D, key, 'naming').forEach((x) => {
     usedN.add(x.item.id);
@@ -99,9 +99,9 @@ for (let i = 0; i < 30; i++) {
     if (x.kind === 'mag') usedMag.add(x.item.id);
   });
 }
-assert.strictEqual(usedRar.size, D.rarity.length, 'naming covers every rarity prompt in 30 days');
-assert.strictEqual(usedMag.size, D.magnitude.length, 'naming covers every estimate in 30 days');
-assert.ok(usedN.size >= 28, 'naming cycles through most of the bank in 30 days');
+assert.strictEqual(usedRar.size, D.rarity.length, 'naming covers every rarity prompt in 120 days');
+assert.strictEqual(usedMag.size, D.magnitude.length, 'naming covers every estimate in 120 days');
+assert.strictEqual(usedN.size, D.mc.length + D.magnitude.length + D.rarity.length, 'naming covers the whole bank in 120 days');
 console.log('ok mix presets: classic 4/2/2 · naming 2/2/4, deterministic, coverage');
 
 /* ---------- number parsing (EN + ES formats) ---------- */
@@ -191,8 +191,10 @@ for (const pid of Object.keys(D.rarity.reduce((a, x) => { a[x.id] = x; return a;
   const sum = shares.reduce((s, x) => s + x.share, 0);
   assert.ok(Math.abs(sum - 100) < 1e-6, pid + ' shares sum to 100');
   for (let i = 1; i < shares.length; i++) assert.ok(shares[i - 1].share >= shares[i].share, 'shares sorted desc');
-  const t2 = shares.find((x) => x.answer.tier === 2), t5 = shares.find((x) => x.answer.tier === 5);
-  assert.ok(t2.share > t5.share, 'common answers are more frequent than deep cuts');
+  const minTier = Math.min.apply(null, prompt.answers.map((a) => a.tier));
+  const maxTier = Math.max.apply(null, prompt.answers.map((a) => a.tier));
+  const tLow = shares.find((x) => x.answer.tier === minTier), tHigh = shares.find((x) => x.answer.tier === maxTier);
+  if (minTier < maxTier) assert.ok(tLow.share > tHigh.share, pid + ': common answers > deep cuts');
 }
 const simMix = L.dailyMix(D, '2026-12-30', 'classic');
 const sA = L.simulateDive(simMix, '2026-12-30:classic', 2000);
