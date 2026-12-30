@@ -1184,4 +1184,18 @@
   });
 
   render();
+
+  /* PWA manifest shortcuts (?start=daily | ?start=practice): start once, then
+     strip the parameter so a reload/back returns to the normal flow. */
+  (function handleStartShortcut() {
+    var start = PARAMS.get('start');
+    if (CH || (start !== 'daily' && start !== 'practice')) return;
+    try {
+      var u = new URL(location.href);
+      u.searchParams.delete('start');
+      history.replaceState(null, '', u.pathname + u.search + u.hash);
+    } catch (e) {}
+    if (start === 'daily') startRun({ isDaily: true, preset: S.mix, date: todayKey(), mode: 'daily' });
+    else startRun({ randomMix: true, preset: S.mix, mode: 'practice' });
+  })();
 })();
