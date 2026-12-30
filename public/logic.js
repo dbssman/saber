@@ -67,39 +67,170 @@
     return buildMix(data, rng || Math.random, preset);
   }
 
-  /* ---------------- numbers ---------------- */
-  function parseNumber(raw) {
-    if (raw == null) return NaN;
-    var trimmed = String(raw).trim().replace(/\s/g, '');
-    if (!trimmed) return NaN;
-    // Plain scientific notation (1e6, 1.5e6, 1,5e6) — before the letter strip below eats the "e".
-    if (/^[+-]?\d+(?:[.,]\d+)?e[+-]?\d+$/i.test(trimmed)) {
-      var sci = Number(trimmed.replace(',', '.'));
-      return isFinite(sci) ? sci : NaN;
+  /* ---------------- numbers ----------------
+     Grammar accepted by parseNumber(raw, lang):
+       - optional leading sign "+" or "-" (negatives parse; estimates reject <= 0 later)
+       - plain EN/ES numbers: 384,400 · 384.400 · 2,5 · 2.5 · 1,000,000 · 0.500
+       - space thousands grouping (space, NBSP, narrow/thin space):
+           1 000 · 12 345 · 1 000 000 · 1 234,5 · 1 234,56
+       - leading/trailing decimal comma or dot: .5 · ,5 · 2. · 2,
+       - scientific notation: 1e6 · 1.5e6 · 1,5e6 · 2E3 · 1e-6
+         and multiplication forms: 1.5 × 10^6 · 1.5 x 10^6 · 1.5*10^6
+       - fractions: 1/2 · 3/4 · mixed 1 1/2 · vulgar ½ ¼ ¾ ⅓ ⅔ (also 1½ / 1 ½)
+       - suffix multipliers, case-insensitive, attached or spaced:
+           k / thousand / mil              × 1e3
+           m / million / millón / millones × 1e6
+           bn / billion / b / mil millones × 1e9
+           billón / billones / trillion    × 1e12
+         ("billion" = 10^9 and "billón" = 10^12 — ES/EN false friends kept apart;
+          "mil millones" = 10^9 as in Spanish.)
+         Examples: 1.5k · 2,5 M · 3 millones · 2b · 1,5 mil millones · 2 billones.
+     Anything else (garbage, unknown suffix, 1/0, malformed digit groups) returns NaN. */
+  var VULGAR_FRACTIONS = {
+    '½': [1, 2], '⅓': [1, 3], '⅔': [2, 3], '¼': [1, 4], '¾': [3, 4],
+    '⅕': [1, 5], '⅖': [2, 5], '⅗': [3, 5], '⅘': [4, 5],
+    '⅙': [1, 6], '⅚': [5, 6], '⅛': [1, 8], '⅜': [3, 8], '⅝': [5, 8], '⅞': [7, 8]
+  };
+
+  var NUMBER_SUFFIXES = {
+    k: 1e3, thousand: 1e3, mil: 1e3,
+    m: 1e6, million: 1e6, millon: 1e6, millones: 1e6,
+    bn: 1e9, b: 1e9, billion: 1e9, millardo: 1e9, millardos: 1e9,
+    billon: 1e12, billones: 1e12, trillion: 1e12
+  };
+
+  function normalizeNumberInput(raw) {
+    if (raw == null) return '';
+    return String(raw)
+      .replace(/\u2212/g, '-')
+      .replace(/[\u00A0\u2000-\u200B\u202F\u205F\u3000]/g, ' ')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  function isGroupedInt(s, sep) {
+    var groups = s.split(sep);
+    if (groups.length < 2) return false;
+    if (!/^\d{1,3}$/.test(groups[0])) return false;
+    for (var i = 1; i < groups.length; i++) {
+      if (!/^\d{3}$/.test(groups[i])) return false;
     }
-    var s = trimmed.replace(/[^\d.,\-]/g, '');
+    return true;
+  }
+
+  /* Signless plain number with EN/ES separators and space grouping. */
+  function parsePlainNumber(s) {
     if (!s) return NaN;
-    var neg = s.charAt(0) === '-';
-    s = s.replace(/-/g, '');
-    if (!s) return NaN;
-    if (s.indexOf(',') !== -1 && s.indexOf('.') !== -1) {
+    s = s.trim();
+    if (!s || !/^[0-9., ]+$/.test(s)) return NaN;
+    // Space hundreds/thousands grouping: "1 000", "12 345", "1 234 567,89".
+    if (s.indexOf(' ') !== -1) {
+      if (!/^\d{1,3}(?: \d{3})+(?:[.,]\d*)?$/.test(s)) return NaN;
+      s = s.replace(/ /g, '');
+    }
+    var hasDot = s.indexOf('.') !== -1, hasComma = s.indexOf(',') !== -1;
+    var n;
+    if (hasDot && hasComma) {
       var dec = s.lastIndexOf(',') > s.lastIndexOf('.') ? ',' : '.';
       var thou = dec === ',' ? '.' : ',';
-      s = s.split(thou).join('').replace(dec, '.');
-    } else if (s.indexOf(',') !== -1 || s.indexOf('.') !== -1) {
-      var sep = s.indexOf(',') !== -1 ? ',' : '.';
+      var pos = s.lastIndexOf(dec);
+      var intPart = s.slice(0, pos), fracPart = s.slice(pos + 1);
+      if (fracPart && !/^\d+$/.test(fracPart)) return NaN;
+      if (intPart.indexOf(dec) !== -1) return NaN;
+      if (!isGroupedInt(intPart, thou)) return NaN;
+      n = Number(intPart.split(thou).join('') + (fracPart ? '.' + fracPart : ''));
+    } else if (hasDot || hasComma) {
+      var sep = hasComma ? ',' : '.';
       var parts = s.split(sep);
-      // "1.000" / "12,500" are thousands; but "0.500" / "0,25" are decimals.
-      var leadingZero = /^0+$/.test(parts[0]);
-      if (parts.length > 2 || (parts.length === 2 && parts[1].length === 3 && parts[0].length <= 3 && !leadingZero)) {
-        s = parts.join('');
+      if (parts.length > 2) {
+        if (!isGroupedInt(s, sep)) return NaN;
+        n = Number(parts.join(''));
       } else {
-        s = parts[0] + '.' + (parts[1] || '0');
+        var a = parts[0], b = parts[1];
+        if (!a && !b) return NaN;
+        if (!a) {
+          if (!/^\d+$/.test(b)) return NaN;
+          n = Number('0.' + b);
+        } else if (!b) {
+          if (!/^\d+$/.test(a)) return NaN;
+          n = Number(a);
+        } else if (!/^\d+$/.test(a) || !/^\d+$/.test(b)) {
+          return NaN;
+        } else if (/^0+$/.test(a) || b.length !== 3 || a.length > 3) {
+          // "0.500" / "0,500" / "2,5" are decimals; "384,400" is thousands.
+          n = Number(a + '.' + b);
+        } else {
+          n = Number(a + b);
+        }
       }
+    } else {
+      if (!/^\d+$/.test(s)) return NaN;
+      n = Number(s);
     }
-    var n = Number(s);
+    return isFinite(n) ? n : NaN;
+  }
+
+  function parseUnsuffixedNumber(s) {
+    if (!s) return NaN;
+    if (VULGAR_FRACTIONS[s]) return VULGAR_FRACTIONS[s][0] / VULGAR_FRACTIONS[s][1];
+    var mv = s.match(/^(\d+)\s*([\u00BC-\u00BE\u2150-\u215E])$/);
+    if (mv && VULGAR_FRACTIONS[mv[2]]) return Number(mv[1]) + VULGAR_FRACTIONS[mv[2]][0] / VULGAR_FRACTIONS[mv[2]][1];
+    var fr = s.match(/^(\d+)\s*\/\s*(\d+)$/);
+    if (fr) {
+      var den = Number(fr[2]);
+      return den ? Number(fr[1]) / den : NaN;
+    }
+    var mix = s.match(/^(\d+)\s+(\d+)\s*\/\s*(\d+)$/);
+    if (mix) {
+      var mden = Number(mix[3]);
+      return mden ? Number(mix[1]) + Number(mix[2]) / mden : NaN;
+    }
+    // Scientific notation: 1e6, 1.5e6, 1,5e6, 2E3, 1e-6.
+    var sci = s.match(/^(.+?)\s*[eE]\s*([+-]?\d+)$/);
+    if (sci && !/[eE]/.test(sci[1])) {
+      var mant = parsePlainNumber(sci[1].trim());
+      if (!isNaN(mant)) return mant * Math.pow(10, Number(sci[2]));
+    }
+    // Multiplication scientific notation: 1.5 × 10^6, 1.5 x 10^6, 1.5*10^6.
+    var mul = s.match(/^(.+?)\s*(?:×|·|\*|[xX])\s*10\s*\^\s*([+-]?\d+)$/);
+    if (mul) {
+      var mm = parsePlainNumber(mul[1].trim());
+      if (!isNaN(mm)) return mm * Math.pow(10, Number(mul[2]));
+    }
+    return parsePlainNumber(s);
+  }
+
+  function parseWithSuffix(s) {
+    // Spanish multi-word scale: "mil millones" = 10^9.
+    var multi = s.match(/^(.+?)\s*mil\s+millones$/i);
+    if (multi) {
+      var baseMulti = parseUnsuffixedNumber(multi[1].trim());
+      if (!isNaN(baseMulti)) return baseMulti * 1e9;
+    }
+    var m = s.match(/^(.*?)\s*([A-Za-z\u00C0-\u024F]+)$/);
+    if (!m) return NaN;
+    var prefix = m[1].trim();
+    if (!prefix) return NaN;
+    var suffix = m[2].toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
+    if (!Object.prototype.hasOwnProperty.call(NUMBER_SUFFIXES, suffix)) return NaN;
+    var base = parseUnsuffixedNumber(prefix);
+    if (isNaN(base)) return NaN;
+    return base * NUMBER_SUFFIXES[suffix];
+  }
+
+  function parseNumber(raw, lang) {
+    var s = normalizeNumberInput(raw);
+    if (!s) return NaN;
+    var sign = 1;
+    if (s.charAt(0) === '+' || s.charAt(0) === '-') {
+      if (s.charAt(0) === '-') sign = -1;
+      s = s.slice(1).trim();
+      if (!s) return NaN;
+    }
+    var n = parseUnsuffixedNumber(s);
+    if (isNaN(n)) n = parseWithSuffix(s);
     if (!isFinite(n)) return NaN;
-    return neg ? -n : n;
+    return sign * n;
   }
 
   function magFactor(guess, answer) { return Math.max(guess / answer, answer / guess); }
@@ -114,6 +245,216 @@
     if (f <= 5) return 2;
     if (f <= 10) return 1;
     return 0;
+  }
+
+  /* ---------------- units ----------------
+     Unit registry per dimension. Every unit stores an exact factor to the
+     dimension's SI-style base unit; conversion = value * from.factor / to.factor.
+     `label`/`symbol` are the short bilingual display strings used in the UI,
+     `name` is the long human name. Count-like questions have no dimension and
+     therefore no selectable units (behaviour unchanged). */
+  function U(id, dimension, factor, labelEn, labelEs, nameEn, nameEs) {
+    return {
+      id: id, dimension: dimension, factor: factor,
+      label: { en: labelEn, es: labelEs },
+      symbol: { en: labelEn, es: labelEs },
+      name: { en: nameEn, es: nameEs }
+    };
+  }
+
+  var UNITS = {
+    // length — base metre (m)
+    mm: U('mm', 'length', 0.001, 'mm', 'mm', 'millimetre', 'milímetro'),
+    cm: U('cm', 'length', 0.01, 'cm', 'cm', 'centimetre', 'centímetro'),
+    m: U('m', 'length', 1, 'm', 'm', 'metre', 'metro'),
+    km: U('km', 'length', 1000, 'km', 'km', 'kilometre', 'kilómetro'),
+    mi: U('mi', 'length', 1609.344, 'mi', 'mi', 'mile', 'milla'),
+    ft: U('ft', 'length', 0.3048, 'ft', 'ft', 'foot', 'pie'),
+    // mass — base gram (g)
+    g: U('g', 'mass', 1, 'g', 'g', 'gram', 'gramo'),
+    kg: U('kg', 'mass', 1000, 'kg', 'kg', 'kilogram', 'kilogramo'),
+    t: U('t', 'mass', 1e6, 't', 't', 'tonne', 'tonelada'),
+    lb: U('lb', 'mass', 453.59237, 'lb', 'lb', 'pound', 'libra'),
+    oz: U('oz', 'mass', 28.349523125, 'oz', 'oz', 'ounce', 'onza'),
+    // time — base second (s); year = 365.25 days
+    s: U('s', 'time', 1, 's', 's', 'second', 'segundo'),
+    min: U('min', 'time', 60, 'min', 'min', 'minute', 'minuto'),
+    h: U('h', 'time', 3600, 'h', 'h', 'hour', 'hora'),
+    day: U('day', 'time', 86400, 'day', 'día', 'day', 'día'),
+    year: U('year', 'time', 31557600, 'year', 'año', 'year', 'año'),
+    // volume — base litre (L); gal = US liquid gallon
+    mL: U('mL', 'volume', 0.001, 'mL', 'mL', 'millilitre', 'mililitro'),
+    L: U('L', 'volume', 1, 'L', 'L', 'litre', 'litro'),
+    m3: U('m3', 'volume', 1000, 'm³', 'm³', 'cubic metre', 'metro cúbico'),
+    gal: U('gal', 'volume', 3.785411784, 'gal (US)', 'gal (EE. UU.)', 'US gallon', 'galón (EE. UU.)'),
+    // area — base square metre (m²)
+    m2: U('m2', 'area', 1, 'm²', 'm²', 'square metre', 'metro cuadrado'),
+    km2: U('km2', 'area', 1e6, 'km²', 'km²', 'square kilometre', 'kilómetro cuadrado'),
+    ha: U('ha', 'area', 1e4, 'ha', 'ha', 'hectare', 'hectárea'),
+    mi2: U('mi2', 'area', 2589988.110336, 'mi²', 'mi²', 'square mile', 'milla cuadrada'),
+    acre: U('acre', 'area', 4046.8564224, 'acre', 'acre', 'acre', 'acre'),
+    // speed — base metre per second (m/s)
+    ms: U('ms', 'speed', 1, 'm/s', 'm/s', 'metre per second', 'metro por segundo'),
+    kmh: U('kmh', 'speed', 1000 / 3600, 'km/h', 'km/h', 'kilometre per hour', 'kilómetro por hora'),
+    mph: U('mph', 'speed', 1609.344 / 3600, 'mph', 'mph', 'mile per hour', 'milla por hora'),
+    kn: U('kn', 'speed', 1852 / 3600, 'kn', 'kn', 'knot', 'nudo')
+  };
+
+  var DIMENSIONS = {
+    length: { id: 'length', baseUnit: 'm', base: 'm', units: ['mm', 'cm', 'm', 'km', 'mi', 'ft'], label: { en: 'length', es: 'longitud' } },
+    mass: { id: 'mass', baseUnit: 'g', base: 'g', units: ['g', 'kg', 't', 'lb', 'oz'], label: { en: 'mass', es: 'masa' } },
+    time: { id: 'time', baseUnit: 's', base: 's', units: ['s', 'min', 'h', 'day', 'year'], label: { en: 'time', es: 'tiempo' } },
+    volume: { id: 'volume', baseUnit: 'L', base: 'L', units: ['mL', 'L', 'm3', 'gal'], label: { en: 'volume', es: 'volumen' } },
+    area: { id: 'area', baseUnit: 'm2', base: 'm2', units: ['m2', 'km2', 'ha', 'mi2', 'acre'], label: { en: 'area', es: 'área' } },
+    speed: { id: 'speed', baseUnit: 'ms', base: 'ms', units: ['ms', 'kmh', 'mph', 'kn'], label: { en: 'speed', es: 'velocidad' } }
+  };
+
+  /* Textual unit labels found in question bank `unit.en` / `unit.es` → unit id.
+     Count-like words (beats, people, neurons, Earths, member states, …) are
+     intentionally absent so they resolve to null and keep the static pill. */
+  var UNIT_TEXT_MAP = {
+    mm: 'mm', millimetre: 'mm', millimetres: 'mm', millimeter: 'mm', millimeters: 'mm', 'milímetro': 'mm', 'milímetros': 'mm', milimetro: 'mm', milimetros: 'mm',
+    cm: 'cm', centimetre: 'cm', centimetres: 'cm', centimeter: 'cm', centimeters: 'cm', 'centímetro': 'cm', 'centímetros': 'cm', centimetro: 'cm', centimetros: 'cm',
+    m: 'm', metre: 'm', metres: 'm', meter: 'm', meters: 'm', metro: 'm', metros: 'm',
+    km: 'km', kilometre: 'km', kilometres: 'km', kilometer: 'km', kilometers: 'km', 'kilómetro': 'km', 'kilómetros': 'km', kilometro: 'km', kilometros: 'km',
+    mi: 'mi', mile: 'mi', miles: 'mi', milla: 'mi', millas: 'mi',
+    ft: 'ft', foot: 'ft', feet: 'ft', pie: 'ft', pies: 'ft',
+    g: 'g', gram: 'g', grams: 'g', gramo: 'g', gramos: 'g',
+    kg: 'kg', kilogram: 'kg', kilograms: 'kg', kilogramme: 'kg', kilogrammes: 'kg', kilogramo: 'kg', kilogramos: 'kg',
+    t: 't', tonne: 't', tonnes: 't', ton: 't', tons: 't', tonelada: 't', toneladas: 't',
+    lb: 'lb', lbs: 'lb', pound: 'lb', pounds: 'lb', libra: 'lb', libras: 'lb',
+    oz: 'oz', ounce: 'oz', ounces: 'oz', onza: 'oz', onzas: 'oz',
+    s: 's', sec: 's', second: 's', seconds: 's', segundo: 's', segundos: 's',
+    min: 'min', mins: 'min', minute: 'min', minutes: 'min', minuto: 'min', minutos: 'min',
+    h: 'h', hr: 'h', hour: 'h', hours: 'h', hora: 'h', horas: 'h',
+    day: 'day', days: 'day', 'día': 'day', 'días': 'day', dia: 'day', dias: 'day',
+    year: 'year', years: 'year', 'año': 'year', 'años': 'year', ano: 'year', anos: 'year',
+    ml: 'mL', millilitre: 'mL', millilitres: 'mL', milliliter: 'mL', milliliters: 'mL', 'mililitro': 'mL', 'mililitros': 'mL',
+    l: 'L', litre: 'L', litres: 'L', liter: 'L', liters: 'L', litro: 'L', litros: 'L',
+    m3: 'm3', 'm³': 'm3', 'cubic metre': 'm3', 'cubic meter': 'm3', 'metro cúbico': 'm3',
+    gal: 'gal', gallon: 'gal', gallons: 'gal', 'galón': 'gal', 'galones': 'gal',
+    m2: 'm2', 'm²': 'm2', 'square metre': 'm2', 'square meter': 'm2', 'metro cuadrado': 'm2',
+    km2: 'km2', 'km²': 'km2', 'square kilometre': 'km2', 'square kilometer': 'km2', 'kilómetro cuadrado': 'km2',
+    ha: 'ha', hectare: 'ha', hectares: 'ha', 'hectárea': 'ha', 'hectáreas': 'ha', hectarea: 'ha', hectareas: 'ha',
+    mi2: 'mi2', 'mi²': 'mi2', 'square mile': 'mi2', 'milla cuadrada': 'mi2',
+    acre: 'acre', acres: 'acre',
+    'm/s': 'ms', 'metre per second': 'ms', 'meter per second': 'ms', 'metro por segundo': 'ms',
+    'km/h': 'kmh', kmh: 'kmh', kph: 'kmh', 'kilometre per hour': 'kmh', 'kilometer per hour': 'kmh', 'kilómetro por hora': 'kmh',
+    mph: 'mph', 'mile per hour': 'mph', 'milla por hora': 'mph',
+    kn: 'kn', knot: 'kn', knots: 'kn', nudo: 'kn', nudos: 'kn'
+  };
+
+  function unitInfo(id) {
+    return (typeof id === 'string' && Object.prototype.hasOwnProperty.call(UNITS, id)) ? UNITS[id] : null;
+  }
+
+  function unitLabel(id, lang) {
+    var info = unitInfo(id);
+    if (!info) return '';
+    var l = lang === 'es' ? 'es' : 'en';
+    return (info.label && (info.label[l] || info.label.en)) || (info.symbol && (info.symbol[l] || info.symbol.en)) || id;
+  }
+
+  function itemUnitTexts(item) {
+    var u = item && item.unit;
+    if (!u) return [];
+    if (typeof u === 'string') return [u];
+    var out = [];
+    if (u.en != null) out.push(u.en);
+    if (u.es != null) out.push(u.es);
+    return out;
+  }
+
+  function unitIdFromText(text) {
+    if (text == null) return null;
+    var key = String(text).trim().toLowerCase().replace(/\s+/g, ' ');
+    return Object.prototype.hasOwnProperty.call(UNIT_TEXT_MAP, key) ? UNIT_TEXT_MAP[key] : null;
+  }
+
+  /** Dimension id for an estimate item (declared `dimension` or inferred from unit text), or null. */
+  function itemDimension(item) {
+    if (!item) return null;
+    if (item.dimension && Object.prototype.hasOwnProperty.call(DIMENSIONS, item.dimension)) return item.dimension;
+    var texts = itemUnitTexts(item);
+    for (var i = 0; i < texts.length; i++) {
+      var uid = unitIdFromText(texts[i]);
+      if (uid && UNITS[uid]) return UNITS[uid].dimension;
+    }
+    return null;
+  }
+
+  /** Canonical unit id the item's answer is expressed in (e.g. 'km'), or null for counts. */
+  function itemBaseUnit(item) {
+    if (!item) return null;
+    var dim = itemDimension(item);
+    var texts = itemUnitTexts(item);
+    for (var i = 0; i < texts.length; i++) {
+      var uid = unitIdFromText(texts[i]);
+      if (uid && UNITS[uid] && (!dim || UNITS[uid].dimension === dim)) return uid;
+    }
+    return null;
+  }
+
+  /** Selectable unit ids for an item (registry order; optional item.allowedUnits narrows it). */
+  function unitsForItem(item) {
+    var dim = itemDimension(item);
+    if (!dim) return [];
+    var all = DIMENSIONS[dim].units;
+    if (item && Array.isArray(item.allowedUnits) && item.allowedUnits.length) {
+      var allowed = [];
+      for (var i = 0; i < all.length; i++) {
+        if (item.allowedUnits.indexOf(all[i]) !== -1) allowed.push(all[i]);
+      }
+      if (allowed.length) return allowed;
+    }
+    return all.slice();
+  }
+
+  function convertUnit(value, fromId, toId) {
+    var from = unitInfo(fromId), to = unitInfo(toId);
+    if (!from || !to || from.dimension !== to.dimension) return NaN;
+    if (value == null || value === '') return NaN;
+    var n = Number(value);
+    if (!isFinite(n)) return NaN;
+    if (fromId === toId) return n;
+    return n * from.factor / to.factor;
+  }
+
+  function convertToItemUnit(value, fromUnitId, item) {
+    if (value == null || value === '') return NaN;
+    var n = Number(value);
+    if (!isFinite(n)) return NaN;
+    var base = itemBaseUnit(item);
+    if (!base) return (fromUnitId == null || fromUnitId === '') ? n : NaN;
+    if (fromUnitId == null || fromUnitId === '') fromUnitId = base;
+    return convertUnit(n, fromUnitId, base);
+  }
+
+  /**
+   * Parse an estimate answer in the selected unit and convert it to the item's
+   * canonical unit. Estimates must be finite and > 0.
+   * Returns { ok, value, entered, unitId, raw, error? }.
+   */
+  function resolveMagnitudeGuess(raw, unitId, item, lang) {
+    var rawStr = raw == null ? '' : String(raw);
+    var base = itemBaseUnit(item);
+    var allowed = unitsForItem(item);
+    var chosen = null;
+    if (base) {
+      chosen = (unitId && allowed.indexOf(unitId) !== -1) ? unitId : base;
+    }
+    var parsed = parseNumber(rawStr, lang);
+    if (!isFinite(parsed)) {
+      return { ok: false, value: NaN, entered: NaN, unitId: chosen, raw: rawStr, error: 'formErrMag' };
+    }
+    if (parsed <= 0) {
+      return { ok: false, value: NaN, entered: parsed, unitId: chosen, raw: rawStr, error: 'formErrMagRange' };
+    }
+    var value = base ? convertUnit(parsed, chosen, base) : parsed;
+    if (!isFinite(value) || value <= 0) {
+      return { ok: false, value: NaN, entered: parsed, unitId: chosen, raw: rawStr, error: 'formErrMagRange' };
+    }
+    return { ok: true, value: value, entered: parsed, unitId: chosen, raw: rawStr };
   }
 
   /* Matching pipeline (EN + ES):
@@ -399,7 +740,10 @@
 
   function formatNumber(n, lang) {
     try {
-      return new Intl.NumberFormat(lang === 'es' ? 'es-ES' : 'en-US', { maximumFractionDigits: 2 }).format(n);
+      var opts = (n && Math.abs(n) < 0.01)
+        ? { maximumSignificantDigits: 3 }
+        : { maximumFractionDigits: 2 };
+      return new Intl.NumberFormat(lang === 'es' ? 'es-ES' : 'en-US', opts).format(n);
     } catch (e) { return String(n); }
   }
 
@@ -567,6 +911,10 @@
     PRESETS: PRESETS, presetOf: presetOf, buildMix: buildMix,
     dailyMix: dailyMix, practiceMix: practiceMix,
     parseNumber: parseNumber, magFactor: magFactor, magPoints: magPoints,
+    UNITS: UNITS, DIMENSIONS: DIMENSIONS, unitInfo: unitInfo, unitLabel: unitLabel,
+    unitsForItem: unitsForItem, itemDimension: itemDimension, itemBaseUnit: itemBaseUnit,
+    convertUnit: convertUnit, convertToItemUnit: convertToItemUnit,
+    resolveMagnitudeGuess: resolveMagnitudeGuess,
     normalizeText: normalizeText, compactText: compactText, tokenize: tokenize,
     stemToken: stemToken, prepareQuery: prepareQuery, scoreCandidate: scoreCandidate,
     matchRarity: matchRarity, levenshtein: levenshtein,
