@@ -20,7 +20,7 @@ A **daily knowledge ritual** where you *know it, estimate it, name it* — respe
 ### 1. "Dive log" result screen (percentile + answer distribution) **[needs tiny backend]**
 For every *Name one*: show the tier, **% of players who gave your answer**, and the full list of valid answers with frequencies; overall **"you outscored X% of players today"** + score curve.
 - Why: Krillion's dive log (% outscored, answer frequency, all answers) is the object players screenshot and stream; "rarity flex" is the shareable emotion. `[SOURCE: Wikipedia Krillion; FACT: Farout rarity/points mentions 12.1%]`
-- PoC shortcut: curated weights (already in `questions.js` tiers) → simulate distributions locally; then real counts (e.g. Supabase/Cloudflare KV counter per day+prompt+answer).
+- PoC shortcut: curated weights (already in `public/questions.js` tiers) → simulate distributions locally; then real counts (e.g. Supabase/Cloudflare KV counter per day+prompt+answer).
 - Success: share rate ↑, D1/D7 of daily players ↑.
 
 ### 2. Challenge / compare with a friend

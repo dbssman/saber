@@ -1,8 +1,8 @@
 /* Node test for Saber PoC pure logic + content integrity.  Run: node tests/logic.test.js */
 const assert = require('assert');
 const path = require('path');
-const L = require(path.join(__dirname, '..', 'logic.js'));
-const D = require(path.join(__dirname, '..', 'questions.js'));
+const L = require(path.join(__dirname, '..', 'public', 'logic.js'));
+const D = require(path.join(__dirname, '..', 'public', 'questions.js'));
 
 /* ---------- content integrity ---------- */
 assert.ok(D.mc.length >= 10, 'need >= 10 trivia questions');
@@ -384,7 +384,7 @@ assert.strictEqual(L.findRarityAnswer(R('rar-01'), 'surinam').tier, 5);
 console.log('ok matcher v2: accents, order, articles, abbrev, stems, typos, aliases, suggestions, rejection');
 
 /* ---------- i18n parity ---------- */
-const I18N = require(path.join(__dirname, '..', 'i18n.js'));
+const I18N = require(path.join(__dirname, '..', 'public', 'i18n.js'));
 const enKeys = Object.keys(I18N.en).sort();
 const esKeys = Object.keys(I18N.es).sort();
 assert.deepStrictEqual(esKeys, enKeys, 'EN and ES must expose the same keys');
