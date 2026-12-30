@@ -294,10 +294,10 @@
     var name = meta.full_name || meta.name || user.name || user.email || '';
     return String(name).trim();
   }
-  /* Topbar account pill: only rendered when Supabase auth is configured so the
-     production/local-only app stays clean without credentials. */
+  /* Topbar account entry point: always visible so sign-in is reachable on
+     mobile and desktop. When Supabase is configured the modal runs the Google
+     PKCE flow; when it is not, the modal explains the local-only mode. */
   function authAccountPill() {
-    if (!authReady || !AUTH || !AUTH.isConfigured()) return '';
     if (isSignedInClient()) {
       var user = null;
       try { user = AUTH.getUser(); } catch (e) {}
@@ -307,15 +307,24 @@
         esc(tpl('accountAriaSignedIn', { name: name })) + '" title="' + esc(name) + '">' +
         '<span class="acct-initial" aria-hidden="true">' + esc(initial) + '</span></button>';
     }
-    return '<button class="pill-btn round acct-pill" data-action="account" aria-label="' + esc(t('accountAria')) +
-      '" title="' + esc(t('accountAria')) + '">' + icon('user') + '</button>';
+    return '<button class="pill-btn acct-pill sign-in" data-action="account" aria-label="' + esc(t('signInAria')) +
+      '" title="' + esc(t('signInAria')) + '">' + icon('user') +
+      '<span class="acct-label">' + esc(t('signInCta')) + '</span></button>';
+  }
+  function langSwitch() {
+    function opt(code, labelKey, text, title) {
+      var active = S.lang === code;
+      return '<button type="button" class="lang-opt' + (active ? ' active' : '') + '" data-action="lang" data-lang="' + code +
+        '" aria-pressed="' + (active ? 'true' : 'false') + '" aria-label="' + esc(t(labelKey)) + '" title="' + esc(title) + '">' + text + '</button>';
+    }
+    return '<div class="lang-switch" role="group" aria-label="' + esc(t('langAria')) + '">' +
+      opt('en', 'langEn', 'EN', 'English') + opt('es', 'langEs', 'ES', 'Español') + '</div>';
   }
   function topbar(extra) {
     return '<div class="topbar">' +
-      '<div class="brand"><div class="brand-mark">' + icon('spark') + '</div><div><div class="brand-name">Saber</div>' +
+      '<div class="brand"><div class="brand-mark">' + icon('spark') + '</div><div class="brand-text"><div class="brand-name">Saber</div>' +
       '<div class="brand-tag">' + esc(t('brandTag')) + '</div></div></div>' +
-      '<div class="top-actions">' + authAccountPill() + (extra || '') +
-      '<button class="pill-btn" data-action="lang" aria-label="' + esc(t('langAria')) + '">' + (S.lang === 'en' ? 'ES' : 'EN') + '</button>' +
+      '<div class="top-actions">' + authAccountPill() + (extra || '') + langSwitch() +
       '</div></div>';
   }
 
@@ -1053,7 +1062,17 @@
     return t('authErrGeneric');
   }
   function openAccountModal() {
-    if (!AUTH || !authReady || !AUTH.isConfigured()) return;
+    var configured = !!(AUTH && authReady && AUTH.isConfigured());
+    if (!configured) {
+      openModal('<h2>' + esc(t('signInTitle')) + '</h2>' +
+        '<p>' + esc(t('authUnavailableBody')) + '</p>' +
+        '<div class="auth-local-note">' + icon('check') + '<span>' + esc(t('accountLocalNote')) + '</span></div>' +
+        '<button class="btn accent auth-google" type="button" disabled aria-disabled="true"><span class="google-g" aria-hidden="true">G</span><span>' +
+        esc(t('continueGoogle')) + '</span></button>' +
+        '<div class="auth-unavailable-note" role="status">' + esc(t('authUnavailableBadge')) + '</div>' +
+        '<button class="btn secondary" data-action="modal-close">' + esc(t('close')) + '</button>');
+      return;
+    }
     var signed = isSignedInClient();
     if (signed) {
       var user = null;
@@ -1072,7 +1091,7 @@
         '<button class="btn secondary" data-action="modal-close">' + esc(t('close')) + '</button>');
       return;
     }
-    openModal('<h2>' + esc(t('accountTitle')) + '</h2>' +
+    openModal('<h2>' + esc(t('signInTitle')) + '</h2>' +
       '<p>' + esc(t('accountSignedOutBody')) + '</p>' +
       '<div class="auth-local-note">' + icon('check') + '<span>' + esc(t('accountLocalNote')) + '</span></div>' +
       (authErrorRaw ? '<div class="auth-error" role="alert">' + esc(authErrorText()) + '</div>' : '') +
@@ -1270,6 +1289,8 @@
     Promise.resolve().then(function () { return AUTH.loadConfig(); }).then(function (cfg) {
       if (!cfg || !cfg.authEnabled || !AUTH.isConfigured()) return null;
       authReady = true;
+      var openModalEl = document.querySelector('#modal-root .modal');
+      if (openModalEl && openModalEl.querySelector('.auth-unavailable-note')) openAccountModal();
       var href = '';
       try { href = location.href || ''; } catch (e) {}
       var hasCallback = /[?&](auth=callback|code=|error=)/.test(href) || /(?:^|[#&])(access_token|error)=/.test(location.hash || '');
@@ -1327,7 +1348,12 @@
       if (el.classList.contains('modal-backdrop') && ev.target !== el) return;
       closeModal(); return;
     }
-    if (a === 'lang') { S.lang = S.lang === 'en' ? 'es' : 'en'; saveState(); render(); return; }
+    if (a === 'lang') {
+      var wanted = el.getAttribute('data-lang');
+      var next = (wanted === 'en' || wanted === 'es') ? wanted : (S.lang === 'en' ? 'es' : 'en');
+      if (next !== S.lang) { S.lang = next; saveState(); render(); }
+      return;
+    }
     if (a === 'account') { openAccountModal(); return; }
     if (a === 'login-google') {
       if (!AUTH || !authReady || !AUTH.isConfigured() || authBusy) return;
