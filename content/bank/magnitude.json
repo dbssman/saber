@@ -14,6 +14,7 @@
         "en": "km",
         "es": "km"
       },
+      "dimension": "length",
       "question": {
         "en": "On average, how many kilometres separate Earth from the Moon?",
         "es": "De media, ¿a cuántos kilómetros está la Luna de la Tierra?"
@@ -64,6 +65,7 @@
         "en": "litres",
         "es": "litros"
       },
+      "dimension": "volume",
       "question": {
         "en": "How many litres of blood does an average adult carry?",
         "es": "¿Cuántos litros de sangre tiene de media un adulto?"
@@ -89,6 +91,7 @@
         "en": "m",
         "es": "m"
       },
+      "dimension": "length",
       "question": {
         "en": "How many metres above sea level does Everest’s summit stand?",
         "es": "¿Cuántos metros sobre el nivel del mar mide la cima del Everest?"
@@ -139,6 +142,7 @@
         "en": "km",
         "es": "km"
       },
+      "dimension": "length",
       "question": {
         "en": "What’s the straight-line distance from Madrid to Barcelona, in kilometres?",
         "es": "¿Cuál es la distancia en línea recta entre Madrid y Barcelona, en kilómetros?"
@@ -164,6 +168,7 @@
         "en": "s",
         "es": "s"
       },
+      "dimension": "time",
       "question": {
         "en": "How many seconds are packed into a non-leap year?",
         "es": "¿Cuántos segundos caben en un año no bisiesto?"
@@ -214,6 +219,7 @@
         "en": "km/h",
         "es": "km/h"
       },
+      "dimension": "speed",
       "question": {
         "en": "How fast does the International Space Station orbit Earth, in km/h?",
         "es": "¿A qué velocidad orbita la Tierra la Estación Espacial Internacional, en km/h?"
@@ -239,6 +245,7 @@
         "en": "litres",
         "es": "litros"
       },
+      "dimension": "volume",
       "question": {
         "en": "How many litres of water fill an Olympic-size swimming pool?",
         "es": "¿Cuántos litros de agua caben en una piscina olímpica?"
@@ -289,6 +296,7 @@
         "en": "m",
         "es": "m"
       },
+      "dimension": "length",
       "question": {
         "en": "How tall is the Eiffel Tower including its antennas, in metres?",
         "es": "¿Cuántos metros mide la Torre Eiffel con sus antenas incluidas?"
