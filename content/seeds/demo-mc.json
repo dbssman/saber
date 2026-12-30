@@ -1,0 +1,86 @@
+{
+  "version": 1,
+  "seeds": [
+    {
+      "kind": "mc",
+      "category": "science",
+      "difficulty": 1,
+      "source": "https://en.wikipedia.org/wiki/Gold",
+      "question": {
+        "en": "What is the chemical symbol for gold?",
+        "es": "¿Cuál es el símbolo químico del oro?"
+      },
+      "correct": { "en": "Au", "es": "Au" },
+      "distractors": [
+        { "en": "Ag", "es": "Ag" },
+        { "en": "Fe", "es": "Fe" },
+        { "en": "Cu", "es": "Cu" },
+        { "en": "Pb", "es": "Pb" }
+      ],
+      "explain": {
+        "en": "Au comes from the Latin word aurum, meaning gold.",
+        "es": "Au proviene del latín aurum, que significa oro."
+      }
+    },
+    {
+      "kind": "mc",
+      "category": "geography",
+      "difficulty": 1,
+      "source": "https://en.wikipedia.org/wiki/Vatican_City",
+      "question": {
+        "en": "Which country is the smallest in the world by area?",
+        "es": "¿Cuál es el país más pequeño del mundo por superficie?"
+      },
+      "correct": { "en": "Vatican City", "es": "Ciudad del Vaticano" },
+      "distractors": [
+        { "en": "Monaco", "es": "Mónaco" },
+        { "en": "San Marino", "es": "San Marino" },
+        { "en": "Liechtenstein", "es": "Liechtenstein" }
+      ],
+      "explain": {
+        "en": "Vatican City covers only about 0.49 km², making it the smallest sovereign state.",
+        "es": "La Ciudad del Vaticano ocupa solo unos 0,49 km² y es el Estado soberano más pequeño."
+      }
+    },
+    {
+      "kind": "mc",
+      "category": "space",
+      "difficulty": 1,
+      "source": "https://en.wikipedia.org/wiki/Jupiter",
+      "question": {
+        "en": "Which planet is the largest in our Solar System?",
+        "es": "¿Cuál es el planeta más grande del sistema solar?"
+      },
+      "correct": { "en": "Jupiter", "es": "Júpiter" },
+      "distractors": [
+        { "en": "Saturn", "es": "Saturno" },
+        { "en": "Neptune", "es": "Neptuno" },
+        { "en": "Earth", "es": "Tierra" }
+      ],
+      "explain": {
+        "en": "Jupiter's mass is about 2.5 times that of all the other planets combined.",
+        "es": "La masa de Júpiter es unas 2,5 veces la de todos los demás planetas juntos."
+      }
+    },
+    {
+      "kind": "mc",
+      "category": "music",
+      "difficulty": 2,
+      "source": "https://en.wikipedia.org/wiki/The_Four_Seasons_(Vivaldi)",
+      "question": {
+        "en": "Who composed the violin concertos known as “The Four Seasons”?",
+        "es": "¿Quién compuso los conciertos para violín conocidos como «Las cuatro estaciones»?"
+      },
+      "correct": { "en": "Antonio Vivaldi", "es": "Antonio Vivaldi" },
+      "distractors": [
+        { "en": "Johann Sebastian Bach", "es": "Johann Sebastian Bach" },
+        { "en": "Wolfgang Amadeus Mozart", "es": "Wolfgang Amadeus Mozart" },
+        { "en": "Ludwig van Beethoven", "es": "Ludwig van Beethoven" }
+      ],
+      "explain": {
+        "en": "Vivaldi published the four violin concertos in 1725.",
+        "es": "Vivaldi publicó los cuatro conciertos para violín en 1725."
+      }
+    }
+  ]
+}

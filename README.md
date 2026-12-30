@@ -1,6 +1,6 @@
-# Saber — PoC (daily knowledge mix + live trivia groups)
+# Saber — PoC (daily knowledge mix)
 
-A small, testable **web PoC** of the trivia concept picked from the 13-genre scan (`game-miner/studies/word-trivia/CONCEPTS.md`, concept #1) — mixing three formats in one 3-minute daily ritual, now with **live group sessions**:
+A small, testable **web PoC** of the trivia concept picked from the 13-genre scan (`game-miner/studies/word-trivia/CONCEPTS.md`, concept #1) — mixing three formats in one 3-minute daily ritual:
 
 | Format | Count/day | Reference feel | Scoring |
 |---|---|---|---|
@@ -10,109 +10,85 @@ A small, testable **web PoC** of the trivia concept picked from the 13-genre sca
 
 Max 40 points per day. Bilingual **EN / ES**, mobile-first, self-contained (self-hosted fonts, no external requests), **no build step, zero npm dependencies**.
 
-## Branch & worktree (groups work lives here)
-
-**This checkout is the `groups` branch**, checked out in its own worktree at `~/source/saber-groups`. The `main` branch at `~/source/saber` is the playable solo app and no longer carries groups code, so restyling/copy work on main and groups work here cannot collide. See [WORKTREES.md](WORKTREES.md) for the full rules.
-
-```bash
-cd ~/source/saber-groups
-PORT=4180 node server.js    # http://127.0.0.1:4180 — static app + Groups API
-npm test                    # logic + static/Groups API integration tests
-```
-
-Use a different port from main's server (main usually runs on `4173`). Share links use whatever origin you open the app on, so create/join from the URL your testers will use (`?group=CODE` joins a room).
+> **Branches / worktrees:** this checkout (`main`, `~/source/saber`) is the playable solo app. The live **Groups** work lives on the `groups` branch in its own worktree at `~/source/saber-groups` so copy/UI work here and groups work cannot collide. See [docs/WORKTREES.md](docs/WORKTREES.md) for how to run/preview each branch and the rules for porting shared fixes.
 
 ## Run it
 
 ```bash
-cd ~/source/saber-groups
-node server.js            # http://localhost:4173 (or PORT=4180) — static app + Groups API
-# or: npm start
+cd ~/source/saber
+npm start                 # node src/server.js → http://localhost:4173 — static app (+ /api/health)
+# or: node src/server.js
 ```
 
-- `server.js` is a zero-dependency Node server (built-ins only) that serves the folder **and** the `/api/groups` endpoints. It is required for **Groups & live sessions**.
-- Static-only still works for the solo game (`python3 -m http.server 4173` or `file://`): the Groups screen then shows a friendly “server unreachable” message and everything else keeps working.
-- The existing Tailscale proxy (`https://…:4174 → http://127.0.0.1:4173`) serves both static files and `/api` unchanged. Share links use whatever origin you opened the app on, so create/join from the Tailscale URL when playing across devices.
+- `src/server.js` is a zero-dependency Node static server (built-ins only) serving `public/` only. `src/config.js` reads runtime settings (`NODE_ENV`, `HOST`, `PORT`, `SITE_URL`, `SUPABASE_URL`, `SUPABASE_ANON_KEY`, `LOG_LEVEL`; see `.env.example`). Production hardening: security headers + CSP (auto-includes the configured Supabase origin), gzip, cache policy, structured JSON request logs, request timeouts and graceful shutdown. Any static host can serve `public/` too.
+- **Deploy (Docker + Railway):** `Dockerfile` (`node:22-alpine`, non-root, `EXPOSE 8080`, healthcheck), `.dockerignore`, `railway.json` (Dockerfile builder, `/api/health` healthcheck, `ON_FAILURE` restart policy) and `scripts/smoke.js` (`npm run smoke -- <baseUrl>`). See [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md) for Railway setup, env matrix, custom domain/static hosts, rollback and scaling, and [docs/OPERATIONS.md](docs/OPERATIONS.md) for the runbook. Live deployment is performed by the orchestrator after merge.
+- **SEO:** `GET /`, `/index.html`, `/robots.txt` and `/sitemap.xml` are generated at runtime from `SITE_URL` (`src/seo.js`), including `?lang=es` Spanish metadata and JSON-LD for crawlers. The share image `public/og-image.png` is built from `assets/og-image.svg` (`npm run og:build`); static crawler fallbacks are regenerated with `npm run seo:build`. See [docs/SEO.md](docs/SEO.md).
+- **PWA:** installable app (manifest, generated 192/512/maskable/1024 icons, shortcut actions `?start=daily|practice`), offline service worker (`public/sw.js`: network-first navigation with cached app-shell fallback, stale-while-revalidate static assets, `/api/health` offline JSON) and install/update/offline UI (`public/pwa.js`, EN/ES). `npm run icons:build` regenerates the icon PNGs from `assets/icon*.svg`. See [docs/PWA.md](docs/PWA.md).
+- **Accounts & suggestions (optional, Supabase):** when `SUPABASE_URL` + `SUPABASE_ANON_KEY` are set, the topbar shows an account pill with Google login via Supabase Auth (PKCE, no SDK), a session stored in localStorage, and the account modal explains that local progress stays on device. `GET /api/config` exposes only the public anon key; `POST /api/suggestions` validates/rate-limits and relays suggestions to Supabase REST (202 local-only when unconfigured); suggestions are also kept in localStorage. `npm run supabase:provision` creates/reuses the `saber` project and writes `~/.config/saber/supabase.env` (mode 600). Without credentials the app stays local-only: no account pill, no external requests, zero console errors. Schema/RLS, provisioning, Google OAuth setup and current quota blocker are documented in [docs/SUPABASE.md](docs/SUPABASE.md).
+- Groups & live sessions are not part of `main` — run the `groups` branch worktree for `/api/groups` and `groups.js` (`cd ~/source/saber-groups && PORT=4180 node server.js`; see [docs/WORKTREES.md](docs/WORKTREES.md)). The groups worktree still uses the old root-level layout until its restructure is ported separately.
 
-Dev helpers: `?date=2026-12-31` (another day's mix), `?lang=es|en`, `?reset=1` (wipe solo local state), `?group=CODE` (join a group; the app also adds it to the URL when you create/open one), `?ads=1|banner|native` (layout-only ad-slot mock on the result screen; default stays ad-free).
+Dev helpers: `?date=2026-12-31` (another day's mix), `?lang=es|en` (also the Spanish alternate URL with server-rendered head metadata), `?reset=1` (wipe local state), `?ads=1|banner|native` (layout-only ad-slot mock on the result screen; the default app has no ads and makes no external requests).
 
 ### Tests
 
 ```bash
-node tests/logic.test.js    # pure logic + content integrity + matcher v2
-node tests/server.test.js   # static server + Groups API end-to-end (ephemeral port, global fetch)
-npm test                    # both
+node scripts/check-syntax.js  # node --check over src/, public/, scripts/, tests/
+node tests/logic.test.js      # pure logic + content integrity + matcher v2 + i18n parity
+node tests/units.test.js      # number formats, unit conversions, estimate answer validation
+node tests/server.test.js     # static server + /api/health (solo main)
+node tests/seo.test.js        # SEO meta/JSON-LD, SITE_URL injection, robots/sitemap, og-image
+node tests/pwa.test.js        # manifest/icons, SW precache + offline strategies, PWA headers/UI wiring
+node tests/questions.test.js  # question bank validator/compiler/generator/rework tests
+node tests/auth.test.js       # client auth module: PKCE vector, callback, refresh, sign-out, mocks
+node tests/supabase.test.js   # migration/config checks, provisioning script mocks, /api/config + /api/suggestions
+node tests/production.test.js # security headers/CSP, gzip/HEAD, caching, logs, shutdown, deploy config + smoke script
+npm test                      # syntax check + logic + units + server + SEO + PWA + questions + auth + supabase + production suites
 ```
 
-`server.test.js` needs Node 18+ (global `fetch`); the app server itself has no version-specific dependency.
+Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:units`, `npm run test:server`, `npm run test:seo`, `npm run test:pwa`, `npm run test:questions`, `npm run test:auth`, `npm run test:supabase`, `npm run test:production`, `npm run smoke -- <baseUrl>` (live deployment smoke checks), `npm run supabase:provision` (`-- --dry-run` to preview Management API calls; see [docs/SUPABASE.md](docs/SUPABASE.md)), `npm run seo:build` (static `robots.txt`/`sitemap.xml` from `SITE_URL`), `npm run og:build` (share image via `rsvg-convert`), `npm run icons:build` (PWA icon PNGs via `rsvg-convert`), `npm run dev` (same as `start`). `server.test.js`, `seo.test.js`, `pwa.test.js`, `auth.test.js`, `supabase.test.js` and `production.test.js` need Node 18+ (global `fetch`, and `crypto.subtle` for the auth tests — pure-JS SHA-256 fallback is also tested). CI runs `npm test` plus `npm run questions:validate -- --strict` and `npm run questions:rework -- --check --strict` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
+
+### Question pipeline
+
+The runtime bank `public/questions.js` (plus `public/questions.json`) is compiled from the JSON source bank in `content/bank/`. Curated seeds generate reviewable drafts in `content/drafts/` that only ship after human review and promotion.
+
+```bash
+npm run questions:validate      # schema, bilingual content, ids, balance + reports
+npm run questions:build         # compile content/bank → public/questions.{js,json}
+npm run questions:generate      # deterministic seed → draft generator + REVIEW.md
+npm run questions:promote -- --id <draft-id> --reviewer "Name"
+npm run questions:rework -- --check          # audit counts, spread, option balance, long items
+npm run questions:rework -- --apply          # balance mc option positions / retire items + log
+```
+
+See [docs/QUESTIONS_PIPELINE.md](docs/QUESTIONS_PIPELINE.md) for schemas, the review/fact-check policy and the full workflow.
+
+### Estimate units & number formats
+
+Convertible estimate questions (length, mass, time, volume, area, speed) show a unit selector beside the answer input, default to the question's canonical unit, and display a live `= …` conversion hint when another unit is picked. The input accepts EN/ES separators and space grouping, suffixes (`1.5k`, `2,5 M`, `3 millones`, `2 billones`, `1,5 mil millones`), fractions/mixed numbers (`1 1/2`, `1½`) and scientific notation (`1.5 × 10^6`); answers are stored with entered value + unit + canonical value, and feedback/Dive Log show both. Count-like estimates keep the static unit pill. See [docs/ANSWER_UNITS.md](docs/ANSWER_UNITS.md) for the unit table, grammar, UI behaviour and how to add dimensions to new questions.
 
 ## Follow-up pass (Dec 30, 2026)
 
-- **Smooth rendering (no flicker):** `#app` is now updated by morphing the existing DOM in place (`paintApp` in `app.js`, used by `groups.js` via `window.SaberUI.morph`) instead of replacing `innerHTML` on every state change. Entrance animations are gated behind `#app.enter` (real screen/question transitions) and `#app.answered` (answer → feedback), so hint reveal, validation errors, fun votes, language switches and 1.5 s group poll updates no longer replay the card/option/topbar animations or reset focus/scroll. The simulated rewarded-ad countdown updates its number/button in place instead of rebuilding the modal each second (the modal used to re-slide every tick). Group errors are stored as i18n keys and re-translated on language switch.
-- **Copy pass 2:** EN/ES strings polished again (natural Spain Spanish, “6-character code” instead of “6-letter” since codes can contain digits, “question” instead of “prompt”, `Mi amigo el gigante` for the Spain title of *The BFG*, tense/grammar fixes, clearer “Pulp Fiction” question, share copy). See commit `copy: natural EN/ES pass…`.
-- **Ads & platform assessments:** [ADS_ASSESSMENT.md](ADS_ASSESSMENT.md) and [WEB_VS_NATIVE.md](WEB_VS_NATIVE.md). Layout-only ad placeholder mock is available on the result screen with `?ads=1` (or `?ads=banner` / `?ads=native`); default experience is ad-free and no network is contacted.
+### 1. Smooth rendering — odd re-renders/flicker fixed
+- **Cause found live (Playwright, 390×844) + in code:** `render()` replaced the whole `#app` with `innerHTML` on every state change, and every entrance animation was unconditional (`#app > *`, `.opt`, `.fb`, `.score-ring`, …). So hint reveal, a validation error while typing, a fun vote, or a language switch replayed the card/option/topbar animations and rebuilt the DOM. The simulated rewarded-ad modal was also rebuilt from scratch every second of its countdown, replaying its fade/slide each tick. (On the `groups` branch, the 1.5 s poll repainted the entire room on any state change, so another player joining/answering replayed every animation too.)
+- **Fix:** `app.js` now morphs the existing DOM in place (`paintApp` + `morphChildren`) and only touches changed nodes — inputs keep focus/value/selection, scroll stays put, and running animations don't restart. CSS entrance animations are scoped to `#app.enter` (real screen/question transitions) and `#app.answered` (the answer→feedback step); the topbar no longer re-enters on every question. The ad countdown updates only its number/button text. `formError` stores an i18n key so language switches re-translate it.
+- **Verified at 390×844:** hint flow → only 15 changed nodes, 0 app animations (was 52 nodes / 8 animations); invalid estimate → 0 animations, value + focus preserved (was 8 animations / 94 nodes); answer → only feedback badge/box animate; next question → only question area animates; language switch + fun vote → 0 animations / 0 DOM replacements; modal countdown → one fade/slide total. Zero console errors.
 
-## What's new in v4
+### 2. Copy & spelling pass 2 (EN + ES)
+Reviewed every UI string (`i18n.js`), the content bank (`questions.js`), share copy (`logic.js`) and `index.html`; fixed grammar, literal translations, facts and consistency:
+- ES: natural Spain phrasing (“De media…”, “lo bordas”, “Ni idea — pasar”, “Tu estimación”, “Esta vez no”, “¿Mantienes tu racha… con un anuncio demo?”, “la comunidad” instead of literal “la multitud”, “Respuestas más repetidas”, “comodines para no perder la racha”, “Ya hay una sesión en vivo activa…”), unified “pregunta” (not “reto/prompt”), mode name “Nombra uno”.
+- EN/ES facts & clarity: “6-character code” (codes can contain digits, not just letters), trivia categories no longer claim “six” (13 categories exist), “Who directed Pulp Fiction?” instead of the ambiguous “behind the camera”, clearer egg etymology, “how many Earths would it take to match it?”, Spain title *Mi amigo el gigante* for *The BFG* (old title kept as alias), “Only for the demo” etc.
+- Share text ES mid-tier quip rewritten; “Monetisation demo” → “Shop & ads demo” / “Demo de tienda y anuncios”; tie → “¡Empate!”; fun yes → “👍 Guay”.
+- Existing content-integrity, matcher and i18n parity tests still pass (216 solo keys EN/ES).
 
-### 1. Look & feel — stronger, warmer editorial identity
-- **Self-hosted Fraunces** variable serif (regular + italic, latin + latin-ext, ~280 KB in `fonts/`, two `@font-face` subsets). No external requests or CDN dependency. Body stays on the system UI stack.
-- **Espresso “cover” cards:** the home hero, result, Dive Log and group-final screens are deep espresso gradients with warm glows, cream text and an orange italic accent line (“Know it. *Estimate it.* Name it.” / “Sábelo. *Estímalo.* Nómbralo.”); the **Groups CTA** on home is a forest-green cover with a live pulse.
-- **Persimmon primary CTAs**, richer layered cards, unified stats strip, kind-coloured question cards (blue trivia / amber estimate / emerald name-one) with a top accent bar, tactile option rows, animated feedback badges, conic score rings, inline SVG icon set.
-- **Motion:** staggered title lines, card entrances, option stagger, button sheen, badge pop, trophy pop, floaty hero glows, pulsing live dot, waiting dots — all disabled under `prefers-reduced-motion`.
-- **Desktop:** ambient mesh backdrop + wider 520 px stage + pointer-hover states (lift, borders, shadows). **Mobile:** safe-area padding, tuned layouts down to 320–380 px, matrix/table overflow contained.
-- Verified with scripted screenshots at **390×844** and **1440×900** (plus 320 px small-phone checks) on every surface (home EN/ES, play, feedback, suggestion, result EN/ES, Dive Log, stats, Blitz, modals, groups menu/lobby/live/reveal/final/rematch/error, including long group/player names) — zero console errors, zero page overflow. Local QA screenshots live in `shots/` (`50-v4…` to `94-v4…`), which is **git-ignored** (not part of a clean checkout).
+### 3. Ads assessment + flag-gated layout mock
+See [docs/ADS_ASSESSMENT.md](docs/ADS_ASSESSMENT.md) for the full assessment (formats, placements, page-weight/privacy impact, web/PWA vs packaged app, rollout + kill criteria). Short version: keep the default ad-free; best first formats are opt-in rewarded video (hint/streak repair) and a height-reserved banner at the bottom of the result screen; direct-sold “sponsored question” cards are the best brand fit; avoid interstitials and never interrupt a question/Blitz; real ad SDKs add 150–500 KB+ JS + consent/tracking obligations.
 
-### 2. Copy — rewritten in both languages (one warm, sharp, playful voice)
-- All in-app UI copy now lives in **`i18n.js`** (`window.SABER_I18N`, EN + ES), including category names and aria/title labels (the static `<title>`/meta description in `index.html` stay English). Every string was rewritten: onboarding, hero, buttons, hints, feedback, results, share, Dive Log, stats, shop/ad demo, challenges, empty states, errors + the new groups strings. Spanish is idiomatic peninsular Spanish, not a translation (e.g. rank “Sabelotodo / Espabilado / Curioso / Novato”, tier 5 “Joya oculta”, “Tengo un código”).
-- Every question, explanation, estimate hint, name-one prompt/hint and option in **`questions.js`** was rewritten with voice while keeping facts, IDs, answers, tiers and correct indices intact.
-- **Share text** (`logic.shareText` + `app.js`): emoji grid + score + streak + a score-aware quip + call to action + app URL (EN/ES).
-- Content integrity checks still pass (bilingual fields, unique IDs/answers, `>= 5` answers per prompt, tier bounds, exact counts).
+Layout-only mock (no network, no SDK) is available for judging on the result screen:
+- `?ads=1` — both slots · `?ads=banner` — banner between rounds · `?ads=native` — sponsored question card. Omit the flag for the normal ad-free experience.
+- Strings are in `i18n.js` (`adSlot*`), styles in `styles.css` (`.ad-slot*`), markup in `renderResult()` (`app.js`).
 
-### 3. “Name one” matcher v2 (`logic.js`)
-A layered matcher with an explicit confidence threshold (accept ≥ 68, suggest ≥ 48), returning the best answer across EN, ES, `aliases` (and optional `synonyms`):
-
-| Layer | Handles | Score |
-|---|---|---|
-| exact normalised | case, accents/diacritics, punctuation, special Latin (`ø ł đ æ œ ß þ …`) | 100 |
-| compact exact | punctuation/spacing (`E.T.` = `ET`, `u.s.a.` = `usa`) | 99 |
-| token set | **word order**, **articles/filler** (`the`, `a`, `el`, `la`, `de`, `of`, `and`…), **plurals/stems** (`guitars→guitar`, `boxes→box`) | 96 |
-| token alignment | partial titles (`artificial intelligence` → *A.I. Artificial Intelligence*), exact extra context words (`munich film`), per-token typos on 5+ char tokens (1 edit; 2 on ≥8-char tokens) | 70–88 |
-| whole-string edit | typos on compact forms (1 edit for ≥5 chars; 2 edits for ≥8 chars at ≤25%); digits must match, so `jaws 2` ≠ *Jaws* | 86 / 72 |
-| distinctive prefix | `argentin` → Argentina (≥6 chars, ≥70% of the word) | 70 |
-
-- **Abbreviations:** per-answer aliases (chemical symbols `He … Og`, `sax`, `uke`, `didge`, `RD`/`DR`, `BFG`, `AI`, `ET`, `Tintin`, `Raiders`, `Private Ryan`…) plus a small generic expansion map (`st→saint`, `mt→mount`, `usa→united states…`, `eeuu→estados unidos`, `ave`, `blvd`, `rd`, `dr`…).
-- **Aliases/synonyms added** (~38): `Valencia`, `Rioja`, `Catalunya`, `Euskadi`, `Columbia`, `British Guiana`, `Fiddle`, `Mouth organ`, `Terra`, `Red Planet`, `Schindler`, `Artificial Intelligence`, `Violoncello`, chemical symbols, etc. Optional `synonyms` arrays are supported and included in integrity checks.
-- **Suggestions:** `closestRarityName()` reuses the scorer plus a loose typo net (distance-2/3 guesses must share the first letter, so `banana` doesn't suggest Panama). The feedback card is now a **tappable “Did you mean X?” button** that accepts that answer.
-- **Nonsense / wrong-domain rejected:** `Narnia`, `xyz`, `qqqqqq`, `asdfgh`, `banana`, `pokemon`, `pizza`, `qwerty`, `moon`/`sun`/`star` (not planets), `united states`/`puerto rico` (not on the official-Spanish list), `spain`/`france` (not communities), `star wars`/`nolan`, `oxygen`/`hydrogen` (not noble gases), plus short-word false friends (`cube` ≠ Cuba), sequels/years (`jaws 2`, `munich 2005`), and fuzzy context guesses (`french guiana` ≠ Guyana).
-- **Tests added** to `tests/logic.test.js`: 323 canonical names round-trip (every EN/ES/alias/synonym maps back to its own answer) + assertions covering accents, word order, articles, abbreviations (domain + synthetic), plurals/stems, typos, aliases/synonyms, suggestions, rejection, match metadata, and EN/ES i18n key/placeholder parity.
-
-### 4. Groups & live sessions (new feature)
-Create a named room, share a **6-character code** or **invite link** (`?group=CODE`), and play a **host-paced live session** where everyone answers the **same 8 prompts** at the same time.
-
-- **Create / join:** name + your name → room lobby. Copy code / copy invite link. Recent groups are remembered per device and reconnect automatically. Joining mid-session drops you into the current question; you can still answer it.
-- **Lobby:** player list with host star, host picks the mix (**Classic 4·2·2** or **Naming 2·2·4**) and starts; non-hosts see a waiting state.
-- **Live question:** identical mix and order for everyone (server-generated once). Trivia options, estimate input with unit, or name-one input with skip — same scoring as solo. After answering you see “Locked in” + who has answered; the host can reveal at any time. **Answers and points stay hidden until reveal.**
-- **Reveal:** correct answer, your points and result row, every player's answer + points for that question, plus valid-name-one chips. Host advances to the next question (or sees the leaderboard on the last).
-- **Final leaderboard:** winner headline (ties → “It’s a tie!”), ranked rows with score bars, a **question-by-question points matrix**, host actions **Play again** (same mix, new session) and **New mix**, and **Share group result** (your score + group + code + invite link).
-- **Errors & resilience:** invalid/expired codes, name validation, group full (40), server unreachable (retry card), reconnect banner, a stale poll can’t overwrite newer state, optimistic locked state after answering.
-- **Bilingual & styled** matching the rest of the app; verified with two isolated browser contexts (host + guest): create → join via link → start → both answer → reveal → finish 8 questions → leaderboard → share → rematch, plus the bad-code path.
-
-#### Groups API (JSON, same origin)
-| Method & path | Who | Purpose |
-|---|---|---|
-| `POST /api/groups` `{name, hostName, preset?}` | anyone | create room → `{code, playerId, group}` |
-| `POST /api/groups/:code/join` `{name, playerId?}` | anyone | join or reconnect → `{code, playerId, group}` |
-| `GET /api/groups/:code?pid=` | anyone | poll public state (no unrevealed answers/points) |
-| `POST /api/groups/:code/start` `{playerId, preset?, rematch?}` | host | new session (fresh mix or same mix for rematch) |
-| `POST /api/groups/:code/answer` `{playerId, sessionId, qIndex, raw}` | player | submit one answer (server scores it) |
-| `POST /api/groups/:code/reveal` `{playerId}` | host | reveal current question for everyone |
-| `POST /api/groups/:code/next` `{playerId}` | host | next question, or finish → final leaderboard |
-| `GET /api/health` | anyone | `{ok, app:'saber', groups, now}` |
-
-#### Architecture (and honest tradeoffs)
-- **`server.js`** (zero deps): static files + JSON API, **in-memory** `Map` of groups, 12 h inactivity TTL (polling refreshes it), max 40 players/group, 64 KB body cap with a proper 413 JSON response, hostile/malformed inputs rejected with 400/409. Host actions are checked against the creator's secret player ID, which is a 96-bit random bearer token stored only in `localStorage`; public room payloads expose a separate random **public player id** (`selfId` + `players[].id`) and never include bearer tokens, so reading the room state cannot be used to impersonate the host. A host cannot start a new session while one is still live (`session_active`). Scoring is **authoritative on the server** using the same `logic.js` / `questions.js` (including the new matcher and `parseNumber`).
-- **`groups.js`** (client module): polls every 1.5 s (no WebSocket dependency, works through the Tailscale proxy), morphs state updates into `#app` in place via `window.SaberUI.morph` (same-view poll updates touch only changed chips/counts — no re-animation, focus/scroll preserved), toggles `#app.enter` only on screen/question/phase transitions, resets scroll only on those transitions, delegates its own events (`data-g`), and talks to `app.js` through a tiny `window.SaberUI` bridge so the solo game’s code paths are untouched. Network failures show the friendly “server unreachable” message for create/join/host actions; the reconnect banner clears as soon as polling recovers. `i18n.js` holds all strings.
-- **Tradeoffs / limits:** rooms live in memory (they disappear if the server restarts), no accounts/auth beyond the host bearer token, no server-side leave/kick or host reassignment (leaving locally forgets the room and its recents entry; the player row stays until TTL/restart), no chat, no per-question timer (the host paces), and polling gives ~1.5 s worst-case latency instead of push. A production version would swap the store for SQLite/Postgres/Redis, add accounts + push, and add reconnect/presence cleanly — the API surface is small enough to keep.
+### 4. Web/PWA vs packaged app vs rebuild
+See [docs/WEB_VS_NATIVE.md](docs/WEB_VS_NATIVE.md). Recommendation: **stay web-first (PWA)** and, when store distribution/rewarded ads/IAP justify it, wrap the same code with **Capacitor** (AdMob + Play Billing); do **not** rebuild in a game engine/native stack. The app is ~180 KB of dependency-free code + ~280 KB self-hosted fonts, DOM/CSS is ideal, share/challenge links are URL-native, and groups already use a plain same-origin JSON API.
 
 ## Existing features (kept working)
 - **Daily mix** — 8 deterministic prompts from the local date; same for everyone; **Practice** random mix; **Blitz** 25 s/prompt timed practice; **Archive** replays the last 7 classic dailies without touching the streak.
@@ -120,33 +96,70 @@ Create a named room, share a **6-character code** or **invite link** (`?group=CO
 - **Mix Lab** — Classic 4·2·2 vs Naming 2·2·4; streak counts once per day either way; stats per mix.
 - **Challenge a friend** — `?ch=28&chdate=…&chmix=…&chitems=…&chn=…` links; same exact mix for daily, archive, practice and Blitz (prompt ids encoded in the link, old links still fall back to the daily mix), win/lose/tie banner; copy falls back to a visible-link modal if the clipboard is blocked.
 - **Streaks / repair / stats** — streak, best, days; streak repair via simulated rewarded ad; fun votes; local experiment stats + JSON export; simulated fair-monetisation shop and rewarded-ad hint flow.
-- **Content** — 14 trivia · 12 estimate · 7 name-one prompts · **128 curated name-one answers** (plus ~38 added aliases/synonyms, 67 alias/synonym entries total), all bilingual. Facts remain PoC-curated (second editorial pass + sources before production).
+- **Accounts & suggestions (optional)** — Google login through Supabase Auth with PKCE (`public/auth.js`, zero dependencies; works only when `SUPABASE_URL` + `SUPABASE_ANON_KEY` are configured): account pill + modal in EN/ES, session persistence/auto-refresh/sign-out, "progress stays on device" note, callback error handling. Suggestions keep the local copy and fire a best-effort `POST /api/suggestions` (validated, 8 KB limit, 30/10 min per-IP rate limit, verified bearer token → `user_id`, 202 local-only fallback). SQL migration for `profiles` + `question_suggestions` with RLS and new-user trigger, provisioning script, and full setup docs in [docs/SUPABASE.md](docs/SUPABASE.md). The live project is currently blocked by Supabase's 2/2 free-plan limit; until then the app runs unconfigured with no account pill.
+- **PWA** — installable web app: `manifest.webmanifest` (standalone, cream theme, 192/512/maskable/1024 icons, "Play today's mix"/"Free practice" shortcuts), generated icon set from `assets/icon*.svg`, offline service worker (versioned app-shell precache, network-first navigation with cached `index.html` fallback incl. `?lang=es`, stale-while-revalidate static assets, `/api/health` offline JSON `{ok:false, offline:true}`, network-only other APIs), in-app update bar (Update/Later → `SKIP_WAITING` + single reload), install pill/`beforeinstallprompt` + iOS Share hint, offline pill, EN/ES copy. See [docs/PWA.md](docs/PWA.md).
+- **Content** — 90 published bilingual prompts: 50 trivia · 24 estimate · 16 name-one (with curated answer lists, aliases/synonyms and sources), compiled from the JSON source bank in `content/bank/` via the question pipeline.
 
 ## Architecture (files)
 
 ```
-index.html   shell (one #app root, cache-busted script tags, inline SVG favicon)
-styles.css   design system v4 (Fraunces @font-face, tokens, components, groups, motion, responsive)
-i18n.js      EN/ES UI copy (window.SABER_I18N) — loaded before app.js
-questions.js content bank (EN/ES) — SABER_DATA
-logic.js     PURE logic: seeded mixes, number parsing, Fermi scoring, matcher v2, share text, Dive Log simulation
-app.js       solo game: state + rendering + events (localStorage) + window.SaberUI bridge
-groups.js    Groups & live sessions client (rooms, lobby, live session, leaderboard, polling)
-server.js    zero-dependency Node static + Groups API server (npm start)
-fonts/       self-hosted Fraunces woff2 (latin + latin-ext, regular + italic)
-tests/       logic.test.js (logic + content + matcher + i18n parity) · server.test.js (static + API + public-id security integration)
-shots/       iteration screenshots (v4 = 50-v4…94-v4)
+public/                  static assets — the only directory the server exposes
+  index.html             shell (SEO meta/OG/Twitter/JSON-LD, manifest link, one #app root, cache-busted script tags)
+  manifest.webmanifest   PWA manifest (name, icons, theme, shortcuts)
+  sw.js                  service worker: precache app shell, offline navigation fallback, SWR assets, /api/health fallback
+  pwa.js                 PWA client: SW registration, update bar, install pill/iOS hint, offline pill (#pwa-ui outside #app)
+  icons/                 generated PWA icons: icon-192.png · icon-512.png · icon-maskable-512.png · icon-1024.png
+  favicon.svg · favicon-32.png · apple-touch-icon.png   icons
+  og-image.png           1200×630 share preview (generated from assets/og-image.svg)
+  robots.txt · sitemap.xml   static fallback crawler files (generated by scripts/build-seo.js)
+  styles.css             design system v4 (Fraunces @font-face, tokens, components, motion, responsive, ad-slot mock, PWA UI)
+  i18n.js                EN/ES UI copy (window.SABER_I18N) — loaded before auth.js/app.js
+  auth.js                Supabase Auth client (PKCE Google login, session/refresh/sign-out, window.SaberAuth + CommonJS factory)
+  questions.js           GENERATED runtime content bank (EN/ES) — SABER_DATA (from content/bank)
+  questions.json         GENERATED published runtime data as JSON (same content as questions.js)
+  logic.js               PURE logic: seeded mixes, number parsing, unit registry/conversions, Fermi scoring, matcher v2, share text, Dive Log simulation
+  app.js                 solo game: state + morphing renderer + events (localStorage), account pill/modal, suggestions API fire-and-forget, ?start=daily|practice shortcuts
+  fonts/                 self-hosted Fraunces woff2 (latin + latin-ext, regular + italic)
+supabase/
+  config.toml            Supabase CLI config (project_id "saber", API/DB/Auth + local Google provider section)
+  migrations/            SQL migrations (20261230000001_saber_init.sql: profiles, question_suggestions, RLS, triggers, indexes)
+src/
+  server.js              zero-dependency Node static server (serves public/ only, + /api/health, /api/config, /api/suggestions, SEO head injection, robots/sitemap, PWA MIME/cache headers, security headers/CSP, gzip, structured logs, graceful shutdown, startServer helper)
+  config.js              loadConfig(env) — NODE_ENV, HOST (0.0.0.0 in production), PORT (defensive parse), SITE_URL, SUPABASE_URL, SUPABASE_ANON_KEY, LOG_LEVEL + getSupabaseConfig public-only helper
+content/                 question pipeline sources (see content/README.md)
+  bank/                  mc.json · magnitude.json · rarity.json — source of truth (90 published items + metadata)
+  seeds/                 bilingual fact seeds for the draft generator
+  drafts/                generated unpublished drafts + REVIEW.md checklist
+  rework-log.json        append-only rework/retire log
+assets/                  source artwork (og-image.svg, apple-touch-icon.svg, icon.svg, icon-maskable.svg)
+scripts/
+  check-syntax.js        zero-dependency node --check over src/, public/, scripts/, tests/
+  smoke.js               live smoke checks for a deployed URL (`npm run smoke -- <baseUrl>`)
+  supabase/provision.js  Management API provisioning (create/reuse "saber", poll ACTIVE_HEALTHY, write ~/.config/saber/supabase.env 0600; --dry-run)
+  questions/             lib.js · validate.js · build.js · generate.js · promote.js · rework.js
+  build-seo.js           generates static public/robots.txt + public/sitemap.xml from SITE_URL
+  build-og.js            renders assets/og-image.svg → public/og-image.png via rsvg-convert
+  build-icons.js         renders assets/icon*.svg → public/icons/*.png via rsvg-convert + validates PNG IHDR
+tests/                   logic.test.js · units.test.js · server.test.js · seo.test.js · pwa.test.js · questions.test.js · auth.test.js · supabase.test.js · production.test.js
+docs/                    QUESTIONS_PIPELINE.md · ANSWER_UNITS.md · SEO.md · PWA.md · SUPABASE.md · DEPLOYMENT.md · OPERATIONS.md · PLAN.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
+Dockerfile               node:22-alpine production image (non-root, EXPOSE 8080, HEALTHCHECK /api/health, no install step)
+.dockerignore            excludes .git/node_modules/shots/.env*/content/docs/tests/assets/supabase/scripts from image context
+railway.json             Railway config-as-code — DOCKERFILE builder, /api/health healthcheck, ON_FAILURE restart (3 retries)
+.github/workflows/ci.yml CI — npm test + strict question validation/rework on Node 22 for push/PR to main (no install step)
+.env.example             documented runtime env vars (NODE_ENV, HOST, PORT, SITE_URL, LOG_LEVEL, SUPABASE_URL/ANON_KEY; no secrets)
 ```
 
+URLs are unchanged: `public/index.html` is served at `/`, and `public/<file>` at `/<file>` (for example `/app.js`, `/logic.js`, `/fonts/...`). Root files such as `package.json`, `README.md` and `src/` are not served (404).
+
+Groups client/server/API/tests are on the `groups` branch (`~/source/saber-groups`).
+
 ## Known PoC limits (on purpose)
-- Local-only solo state (localStorage); **groups are in-memory** on the server and reset on restart. No service worker/offline cache — the app is self-contained (no external requests) but still needs the server (or any static file host for solo) to load.
-- Groups have no server-side leave/kick/host-transfer: leaving forgets the room locally but the player row remains in the room until the 12 h TTL/restart.
-- Curated name-one lists: missing valid answers still score 0 → the suggestion button + tappable “Did you mean” + “Suggest this answer” mitigate it; production needs a validation/rarity pipeline. Partial tokens like `castilla` that match two communities (Castile and León / Castilla-La Mancha) resolve to the first list entry — deterministic, but ambiguous.
+- Local-only state (localStorage). ~~No service worker/offline cache yet~~ **Resolved (Goal 4 PWA):** the app shell, fonts, icons and all prompts are precached by `public/sw.js` after one online visit, so Saber installs as a standalone PWA and plays offline; only `/api/health` and future `/api/*` endpoints stay network-only (see [docs/PWA.md](docs/PWA.md)). Optional Supabase accounts (Goal 6) add Google sign-in and server-side suggestions, but game progress stays device-local; the live Supabase project + Google OAuth credentials are still pending the quota/credential unblock documented in [docs/SUPABASE.md](docs/SUPABASE.md).
+- Curated name-one lists: missing valid answers still score 0 → the suggestion button + tappable “Did you mean” + “Suggest this answer” mitigate it; production needs a validation/rarity pipeline. Partial tokens like `castilla` that match two communities resolve to the first list entry — deterministic, but ambiguous.
 - Facts and funny copy are curated for the PoC; verify sources before production.
-- Two languages, 33 prompts; daily mix repeats after roughly a week and groups always use 8 prompts from the same bank.
+- Two languages, 90 prompts; daily mixes draw from the whole bank (full coverage within ~4 months of daily draws, ~2 weeks for estimates/name-one).
 - No sound/haptics; accessibility basics only (big targets, `focus-visible`, reduced-motion, aria-live root, localized labels). The bright persimmon primary buttons are still below 4.5:1 white-text contrast on their top gradient stop.
-- `shots/` QA screenshots are git-ignored, so a fresh clone has code/tests only.
 
 ## Product direction
 
-See [ROADMAP.md](ROADMAP.md) for the evidence-based backlog. v4 ships **live groups**, matcher v2, the copy pass and design v4; next up are persistence/accounts for groups, more content per language, and real (non-simulated) crowd data.
+See [docs/ROADMAP.md](docs/ROADMAP.md) for the evidence-based backlog. v4 shipped matcher v2, the copy passes and design v4; live groups are developed on the `groups` branch. Next up: persistence/accounts and real (non-simulated) crowd data for the solo app, more content per language, and PWA polish.

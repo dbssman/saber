@@ -1,0 +1,1756 @@
+{
+  "version": 1,
+  "kind": "mc",
+  "items": [
+    {
+      "id": "mc-01",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Tagus",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "The Tagus and the Ebro run neck and neck. Which is the longest river in Iberia?",
+        "es": "El Tajo y el Ebro van casi a la par. ¿Cuál es el río más largo de la península ibérica?"
+      },
+      "options": [
+        {
+          "en": "Duero",
+          "es": "Duero"
+        },
+        {
+          "en": "Guadalquivir",
+          "es": "Guadalquivir"
+        },
+        {
+          "en": "Tagus (Tajo)",
+          "es": "Tajo"
+        },
+        {
+          "en": "Ebro",
+          "es": "Ebro"
+        }
+      ],
+      "explain": {
+        "en": "The Tagus runs 1,007 km, edging out the Ebro at roughly 930 km.",
+        "es": "El Tajo recorre 1.007 km y supera por poco al Ebro, que ronda los 930 km."
+      }
+    },
+    {
+      "id": "mc-02",
+      "category": "science",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 3,
+      "question": {
+        "en": "One gas quietly dominates every breath you take. Which is it?",
+        "es": "Un gas domina en silencio cada respiración. ¿Cuál es?"
+      },
+      "options": [
+        {
+          "en": "Carbon dioxide",
+          "es": "Dióxido de carbono"
+        },
+        {
+          "en": "Argon",
+          "es": "Argón"
+        },
+        {
+          "en": "Oxygen",
+          "es": "Oxígeno"
+        },
+        {
+          "en": "Nitrogen",
+          "es": "Nitrógeno"
+        }
+      ],
+      "explain": {
+        "en": "Nitrogen makes up about 78% of the atmosphere; oxygen is ~21% and argon ~0.9%.",
+        "es": "El nitrógeno supone cerca del 78 % de la atmósfera; el oxígeno, ~21 %, y el argón, ~0,9 %."
+      }
+    },
+    {
+      "id": "mc-03",
+      "category": "science",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Vitamin_D",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 3,
+      "question": {
+        "en": "Which vitamin does your skin start making the moment sunlight hits it?",
+        "es": "¿Qué vitamina empieza a fabricar tu piel en cuanto le da el sol?"
+      },
+      "options": [
+        {
+          "en": "Vitamin K",
+          "es": "Vitamina K"
+        },
+        {
+          "en": "Vitamin A",
+          "es": "Vitamina A"
+        },
+        {
+          "en": "Vitamin C",
+          "es": "Vitamina C"
+        },
+        {
+          "en": "Vitamin D",
+          "es": "Vitamina D"
+        }
+      ],
+      "explain": {
+        "en": "UVB rays trigger vitamin D production in the skin.",
+        "es": "La radiación UVB activa la producción de vitamina D en la piel."
+      }
+    },
+    {
+      "id": "mc-04",
+      "category": "film",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Pulp_Fiction",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "Who directed “Pulp Fiction” (1994)?",
+        "es": "¿Quién dirigió “Pulp Fiction” (1994)?"
+      },
+      "options": [
+        {
+          "en": "Wes Anderson",
+          "es": "Wes Anderson"
+        },
+        {
+          "en": "Martin Scorsese",
+          "es": "Martin Scorsese"
+        },
+        {
+          "en": "Quentin Tarantino",
+          "es": "Quentin Tarantino"
+        },
+        {
+          "en": "David Fincher",
+          "es": "David Fincher"
+        }
+      ],
+      "explain": {
+        "en": "It was Quentin Tarantino’s second feature — and it took the Palme d’Or at Cannes.",
+        "es": "Fue el segundo largometraje de Quentin Tarantino y ganó la Palma de Oro en Cannes."
+      }
+    },
+    {
+      "id": "mc-05",
+      "category": "film",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "What was the first non-English-language film to win the Oscar for Best Picture?",
+        "es": "¿Cuál fue la primera película en lengua no inglesa en ganar el Óscar a la mejor película?"
+      },
+      "options": [
+        {
+          "en": "Parasite",
+          "es": "Parásitos"
+        },
+        {
+          "en": "Crouching Tiger, Hidden Dragon",
+          "es": "Tigre y dragón"
+        },
+        {
+          "en": "Amélie",
+          "es": "Amélie"
+        },
+        {
+          "en": "Roma",
+          "es": "Roma"
+        }
+      ],
+      "explain": {
+        "en": "Bong Joon-ho’s “Parasite” took Best Picture at the 92nd Academy Awards in 2020.",
+        "es": "“Parásitos”, de Bong Joon-ho, ganó Mejor Película en la 92.ª edición de los Óscar (2020)."
+      }
+    },
+    {
+      "id": "mc-06",
+      "category": "music",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "Which band gave the world “The Dark Side of the Moon” (1973)?",
+        "es": "¿Qué banda regaló al mundo “The Dark Side of the Moon” (1973)?"
+      },
+      "options": [
+        {
+          "en": "Pink Floyd",
+          "es": "Pink Floyd"
+        },
+        {
+          "en": "The Who",
+          "es": "The Who"
+        },
+        {
+          "en": "Queen",
+          "es": "Queen"
+        },
+        {
+          "en": "Led Zeppelin",
+          "es": "Led Zeppelin"
+        }
+      ],
+      "explain": {
+        "en": "Pink Floyd’s eighth studio album, famous for that prism cover.",
+        "es": "El octavo álbum de estudio de Pink Floyd, famoso por su portada del prisma."
+      }
+    },
+    {
+      "id": "mc-07",
+      "category": "music",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Violin",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "How many strings does a standard violin have?",
+        "es": "¿Cuántas cuerdas tiene un violín estándar?"
+      },
+      "options": [
+        {
+          "en": "4",
+          "es": "4"
+        },
+        {
+          "en": "5",
+          "es": "5"
+        },
+        {
+          "en": "6",
+          "es": "6"
+        },
+        {
+          "en": "3",
+          "es": "3"
+        }
+      ],
+      "explain": {
+        "en": "G, D, A and E — four strings.",
+        "es": "Sol, re, la y mi: cuatro cuerdas."
+      }
+    },
+    {
+      "id": "mc-08",
+      "category": "sport",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which country has lifted the most men’s FIFA World Cups?",
+        "es": "¿Qué país ha ganado más Copas del Mundo masculinas de la FIFA?"
+      },
+      "options": [
+        {
+          "en": "Germany",
+          "es": "Alemania"
+        },
+        {
+          "en": "Brazil",
+          "es": "Brasil"
+        },
+        {
+          "en": "Italy",
+          "es": "Italia"
+        },
+        {
+          "en": "Argentina",
+          "es": "Argentina"
+        }
+      ],
+      "explain": {
+        "en": "Brazil have five titles (1958, 1962, 1970, 1994, 2002); Germany and Italy have four.",
+        "es": "Brasil suma cinco títulos (1958, 1962, 1970, 1994 y 2002); Alemania e Italia tienen cuatro."
+      }
+    },
+    {
+      "id": "mc-09",
+      "category": "sport",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Tennis_scoring_system",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 3,
+      "question": {
+        "en": "In tennis, what word is used for a score of zero?",
+        "es": "En tenis, ¿qué palabra se usa para una puntuación de cero?"
+      },
+      "options": [
+        {
+          "en": "Deuce",
+          "es": "Deuce"
+        },
+        {
+          "en": "Ace",
+          "es": "Ace"
+        },
+        {
+          "en": "Break",
+          "es": "Break"
+        },
+        {
+          "en": "Love",
+          "es": "Love"
+        }
+      ],
+      "explain": {
+        "en": "Possibly from the French “l’œuf” (egg) — a zero is shaped just like an egg.",
+        "es": "Quizá del francés “l’œuf” (huevo): un cero se parece mucho a un huevo."
+      }
+    },
+    {
+      "id": "mc-10",
+      "category": "spain",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Autonomous_communities_of_Spain",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "How many autonomous communities make up Spain?",
+        "es": "¿Cuántas comunidades autónomas forman España?"
+      },
+      "options": [
+        {
+          "en": "17",
+          "es": "17"
+        },
+        {
+          "en": "19",
+          "es": "19"
+        },
+        {
+          "en": "15",
+          "es": "15"
+        },
+        {
+          "en": "16",
+          "es": "16"
+        }
+      ],
+      "explain": {
+        "en": "17 communities, plus the two autonomous cities of Ceuta and Melilla.",
+        "es": "17 comunidades, además de las dos ciudades autónomas de Ceuta y Melilla."
+      }
+    },
+    {
+      "id": "mc-11",
+      "category": "history",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Berlin_Wall",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "In which year did the Berlin Wall open?",
+        "es": "¿En qué año se abrió el Muro de Berlín?"
+      },
+      "options": [
+        {
+          "en": "1993",
+          "es": "1993"
+        },
+        {
+          "en": "1987",
+          "es": "1987"
+        },
+        {
+          "en": "1989",
+          "es": "1989"
+        },
+        {
+          "en": "1991",
+          "es": "1991"
+        }
+      ],
+      "explain": {
+        "en": "The border opened on the night of 9 November 1989.",
+        "es": "La frontera se abrió la noche del 9 de noviembre de 1989."
+      }
+    },
+    {
+      "id": "mc-12",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Pacific_Ocean",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which ocean covers more of the planet than all the land combined?",
+        "es": "¿Qué océano cubre más superficie que toda la tierra firme junta?"
+      },
+      "options": [
+        {
+          "en": "Indian",
+          "es": "Índico"
+        },
+        {
+          "en": "Pacific",
+          "es": "Pacífico"
+        },
+        {
+          "en": "Arctic",
+          "es": "Ártico"
+        },
+        {
+          "en": "Atlantic",
+          "es": "Atlántico"
+        }
+      ],
+      "explain": {
+        "en": "The Pacific covers about a third of Earth’s surface — more than every continent put together.",
+        "es": "El Pacífico cubre cerca de un tercio de la superficie terrestre: más que todos los continentes juntos."
+      }
+    },
+    {
+      "id": "mc-13",
+      "category": "spain",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which strait separates Spain from Morocco?",
+        "es": "¿Qué estrecho separa España de Marruecos?"
+      },
+      "options": [
+        {
+          "en": "Strait of Messina",
+          "es": "Estrecho de Mesina"
+        },
+        {
+          "en": "Strait of Gibraltar",
+          "es": "Estrecho de Gibraltar"
+        },
+        {
+          "en": "Bosphorus",
+          "es": "Bósforo"
+        },
+        {
+          "en": "Strait of Magellan",
+          "es": "Estrecho de Magallanes"
+        }
+      ],
+      "explain": {
+        "en": "At its narrowest, the Strait of Gibraltar is only about 14 km wide.",
+        "es": "En su punto más estrecho, el estrecho de Gibraltar apenas mide unos 14 km."
+      }
+    },
+    {
+      "id": "mc-14",
+      "category": "space",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Mars",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which planet answers to the nickname “the Red Planet”?",
+        "es": "¿Qué planeta responde al apodo de “planeta rojo”?"
+      },
+      "options": [
+        {
+          "en": "Venus",
+          "es": "Venus"
+        },
+        {
+          "en": "Mars",
+          "es": "Marte"
+        },
+        {
+          "en": "Jupiter",
+          "es": "Júpiter"
+        },
+        {
+          "en": "Mercury",
+          "es": "Mercurio"
+        }
+      ],
+      "explain": {
+        "en": "Iron-oxide dust on its surface gives Mars that rusty colour.",
+        "es": "El polvo de óxido de hierro de su superficie da a Marte ese color oxidado."
+      }
+    },
+    {
+      "id": "mc-15",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Antarctic_desert",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "Which desert is the largest on Earth?",
+        "es": "¿Cuál es el desierto más grande de la Tierra?"
+      },
+      "options": [
+        {
+          "en": "Antarctic Desert",
+          "es": "Desierto antártico"
+        },
+        {
+          "en": "Sahara",
+          "es": "Sáhara"
+        },
+        {
+          "en": "Gobi",
+          "es": "Gobi"
+        },
+        {
+          "en": "Arabian Desert",
+          "es": "Desierto arábigo"
+        }
+      ],
+      "explain": {
+        "en": "At roughly 14 million km², the Antarctic Polar Desert beats the Sahara — it is mostly ice, not sand.",
+        "es": "Con unos 14 millones de km², el desierto polar antártico supera al Sáhara: es sobre todo hielo, no arena."
+      }
+    },
+    {
+      "id": "mc-16",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "Mount Kilimanjaro, Africa’s highest peak, rises in which country?",
+        "es": "¿En qué país se alza el Kilimanjaro, el pico más alto de África?"
+      },
+      "options": [
+        {
+          "en": "Kenya",
+          "es": "Kenia"
+        },
+        {
+          "en": "Ethiopia",
+          "es": "Etiopía"
+        },
+        {
+          "en": "Tanzania",
+          "es": "Tanzania"
+        },
+        {
+          "en": "Uganda",
+          "es": "Uganda"
+        }
+      ],
+      "explain": {
+        "en": "Kilimanjaro’s snowy Uhuru Peak sits in northern Tanzania, close to the Kenyan border.",
+        "es": "El nevado pico Uhuru del Kilimanjaro se alza en el norte de Tanzania, cerca de la frontera con Kenia."
+      }
+    },
+    {
+      "id": "mc-17",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Sicily",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which is the largest island in the Mediterranean Sea?",
+        "es": "¿Cuál es la isla más grande del mar Mediterráneo?"
+      },
+      "options": [
+        {
+          "en": "Sardinia",
+          "es": "Cerdeña"
+        },
+        {
+          "en": "Sicily",
+          "es": "Sicilia"
+        },
+        {
+          "en": "Cyprus",
+          "es": "Chipre"
+        },
+        {
+          "en": "Corsica",
+          "es": "Córcega"
+        }
+      ],
+      "explain": {
+        "en": "Sicily covers about 25,700 km², edging out Sardinia and Cyprus.",
+        "es": "Sicilia ocupa unos 25.700 km² y supera a Cerdeña y Chipre."
+      }
+    },
+    {
+      "id": "mc-18",
+      "category": "science",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Potassium",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 3,
+      "question": {
+        "en": "Which letter is the chemical symbol for potassium?",
+        "es": "¿Qué letra es el símbolo químico del potasio?"
+      },
+      "options": [
+        {
+          "en": "P",
+          "es": "P"
+        },
+        {
+          "en": "Po",
+          "es": "Po"
+        },
+        {
+          "en": "Pt",
+          "es": "Pt"
+        },
+        {
+          "en": "K",
+          "es": "K"
+        }
+      ],
+      "explain": {
+        "en": "The symbol comes from “kalium”, the Latin name for potassium.",
+        "es": "El símbolo viene de “kalium”, el nombre latino del potasio."
+      }
+    },
+    {
+      "id": "mc-19",
+      "category": "science",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Photosynthesis",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which gas do plants take from the air to make food during photosynthesis?",
+        "es": "¿Qué gas toman las plantas del aire para fabricar alimento durante la fotosíntesis?"
+      },
+      "options": [
+        {
+          "en": "Oxygen",
+          "es": "Oxígeno"
+        },
+        {
+          "en": "Carbon dioxide",
+          "es": "Dióxido de carbono"
+        },
+        {
+          "en": "Nitrogen",
+          "es": "Nitrógeno"
+        },
+        {
+          "en": "Hydrogen",
+          "es": "Hidrógeno"
+        }
+      ],
+      "explain": {
+        "en": "Plants absorb carbon dioxide and release oxygen, with sunlight powering the reaction.",
+        "es": "Las plantas absorben dióxido de carbono y liberan oxígeno; la luz del sol impulsa la reacción."
+      }
+    },
+    {
+      "id": "mc-20",
+      "category": "science",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "Who published the heliocentric model placing the Sun at the centre in 1543?",
+        "es": "¿Quién publicó en 1543 el modelo heliocéntrico con el Sol en el centro?"
+      },
+      "options": [
+        {
+          "en": "Nicolaus Copernicus",
+          "es": "Nicolás Copérnico"
+        },
+        {
+          "en": "Galileo Galilei",
+          "es": "Galileo Galilei"
+        },
+        {
+          "en": "Johannes Kepler",
+          "es": "Johannes Kepler"
+        },
+        {
+          "en": "Isaac Newton",
+          "es": "Isaac Newton"
+        }
+      ],
+      "explain": {
+        "en": "Copernicus’s “De revolutionibus” argued that Earth and the planets orbit the Sun.",
+        "es": "El “De revolutionibus” de Copérnico sostenía que la Tierra y los planetas giran alrededor del Sol."
+      }
+    },
+    {
+      "id": "mc-21",
+      "category": "science",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Aluminium",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "What is the most abundant metal in Earth’s crust?",
+        "es": "¿Cuál es el metal más abundante en la corteza terrestre?"
+      },
+      "options": [
+        {
+          "en": "Iron",
+          "es": "Hierro"
+        },
+        {
+          "en": "Copper",
+          "es": "Cobre"
+        },
+        {
+          "en": "Aluminium",
+          "es": "Aluminio"
+        },
+        {
+          "en": "Silver",
+          "es": "Plata"
+        }
+      ],
+      "explain": {
+        "en": "Aluminium makes up about 8% of the crust by weight, ahead of iron at roughly 5%.",
+        "es": "El aluminio supone cerca del 8 % de la corteza en peso, por delante del hierro, con un 5 %."
+      }
+    },
+    {
+      "id": "mc-22",
+      "category": "space",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Venus",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 3,
+      "question": {
+        "en": "Which planet has the hottest surface in the Solar System?",
+        "es": "¿Qué planeta tiene la superficie más caliente del sistema solar?"
+      },
+      "options": [
+        {
+          "en": "Mercury",
+          "es": "Mercurio"
+        },
+        {
+          "en": "Mars",
+          "es": "Marte"
+        },
+        {
+          "en": "Jupiter",
+          "es": "Júpiter"
+        },
+        {
+          "en": "Venus",
+          "es": "Venus"
+        }
+      ],
+      "explain": {
+        "en": "A runaway greenhouse effect keeps Venus around 465 °C — hotter than Mercury despite being farther from the Sun.",
+        "es": "Un efecto invernadero desbocado mantiene Venus a unos 465 °C, más caliente que Mercurio pese a estar más lejos del Sol."
+      }
+    },
+    {
+      "id": "mc-23",
+      "category": "space",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Proxima_Centauri",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which star is closest to Earth apart from the Sun?",
+        "es": "¿Cuál es la estrella más cercana a la Tierra sin contar el Sol?"
+      },
+      "options": [
+        {
+          "en": "Sirius",
+          "es": "Sirio"
+        },
+        {
+          "en": "Proxima Centauri",
+          "es": "Próxima Centauri"
+        },
+        {
+          "en": "Vega",
+          "es": "Vega"
+        },
+        {
+          "en": "Betelgeuse",
+          "es": "Betelgeuse"
+        }
+      ],
+      "explain": {
+        "en": "Proxima Centauri lies about 4.24 light-years away, in the Alpha Centauri system.",
+        "es": "Próxima Centauri está a unos 4,24 años luz, dentro del sistema Alfa Centauri."
+      }
+    },
+    {
+      "id": "mc-24",
+      "category": "space",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Sputnik_1",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "Which satellite became the first human-made object to orbit Earth in 1957?",
+        "es": "¿Qué satélite fue, en 1957, el primer objeto construido por el ser humano en orbitar la Tierra?"
+      },
+      "options": [
+        {
+          "en": "Sputnik 1",
+          "es": "Sputnik 1"
+        },
+        {
+          "en": "Explorer 1",
+          "es": "Explorer 1"
+        },
+        {
+          "en": "Vanguard 1",
+          "es": "Vanguard 1"
+        },
+        {
+          "en": "Telstar 1",
+          "es": "Telstar 1"
+        }
+      ],
+      "explain": {
+        "en": "The Soviet Union launched Sputnik 1 on 4 October 1957, igniting the Space Race.",
+        "es": "La Unión Soviética lanzó el Sputnik 1 el 4 de octubre de 1957 y encendió la carrera espacial."
+      }
+    },
+    {
+      "id": "mc-25",
+      "category": "biology",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Blood_type",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "Which blood type is known as the universal red blood cell donor?",
+        "es": "¿Qué grupo sanguíneo es conocido como donante universal de glóbulos rojos?"
+      },
+      "options": [
+        {
+          "en": "AB positive",
+          "es": "AB positivo"
+        },
+        {
+          "en": "A positive",
+          "es": "A positivo"
+        },
+        {
+          "en": "O negative",
+          "es": "O negativo"
+        },
+        {
+          "en": "B negative",
+          "es": "B negativo"
+        }
+      ],
+      "explain": {
+        "en": "O negative red cells carry no A, B or RhD antigens, so most recipients can accept them in an emergency.",
+        "es": "Los glóbulos rojos O negativo no llevan antígenos A, B ni RhD, así que casi cualquier receptor puede recibirlos en una urgencia."
+      }
+    },
+    {
+      "id": "mc-26",
+      "category": "biology",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Blue_whale",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which is the largest animal known ever to have lived on Earth?",
+        "es": "¿Cuál es el animal más grande que ha existido jamás en la Tierra?"
+      },
+      "options": [
+        {
+          "en": "African elephant",
+          "es": "Elefante africano"
+        },
+        {
+          "en": "Blue whale",
+          "es": "Ballena azul"
+        },
+        {
+          "en": "Whale shark",
+          "es": "Tiburón ballena"
+        },
+        {
+          "en": "Sperm whale",
+          "es": "Cachalote"
+        }
+      ],
+      "explain": {
+        "en": "Blue whales can reach around 30 metres and 150 tonnes, outweighing any dinosaur we know of.",
+        "es": "La ballena azul puede medir unos 30 metros y pesar 150 toneladas, más que cualquier dinosaurio conocido."
+      }
+    },
+    {
+      "id": "mc-27",
+      "category": "biology",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Bat",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 3,
+      "question": {
+        "en": "Which is the only mammal capable of true sustained flight?",
+        "es": "¿Cuál es el único mamífero capaz de volar de forma sostenida?"
+      },
+      "options": [
+        {
+          "en": "Flying squirrel",
+          "es": "Ardilla voladora"
+        },
+        {
+          "en": "Sugar glider",
+          "es": "Petauro del azúcar"
+        },
+        {
+          "en": "Colugo",
+          "es": "Colugo"
+        },
+        {
+          "en": "Bat",
+          "es": "Murciélago"
+        }
+      ],
+      "explain": {
+        "en": "Bats power their own flight with flapping wings; flying squirrels and colugos only glide.",
+        "es": "Los murciélagos vuelan batiendo sus propias alas; las ardillas voladoras y los colugos solo planean."
+      }
+    },
+    {
+      "id": "mc-28",
+      "category": "film",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Jaws_(film)",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "Who directed the 1975 blockbuster “Jaws”?",
+        "es": "¿Quién dirigió el taquillazo de 1975 “Tiburón”?"
+      },
+      "options": [
+        {
+          "en": "Steven Spielberg",
+          "es": "Steven Spielberg"
+        },
+        {
+          "en": "George Lucas",
+          "es": "George Lucas"
+        },
+        {
+          "en": "Francis Ford Coppola",
+          "es": "Francis Ford Coppola"
+        },
+        {
+          "en": "Brian De Palma",
+          "es": "Brian De Palma"
+        }
+      ],
+      "explain": {
+        "en": "“Jaws” was Steven Spielberg’s breakthrough and is often called the first summer blockbuster.",
+        "es": "“Tiburón” consagró a Steven Spielberg y suele considerarse el primer gran taquillazo del verano."
+      }
+    },
+    {
+      "id": "mc-29",
+      "category": "film",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Casablanca_(film)",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "Who stars opposite Ingrid Bergman in the 1942 classic “Casablanca”?",
+        "es": "¿Quién protagoniza junto a Ingrid Bergman el clásico “Casablanca” (1942)?"
+      },
+      "options": [
+        {
+          "en": "Cary Grant",
+          "es": "Cary Grant"
+        },
+        {
+          "en": "James Stewart",
+          "es": "James Stewart"
+        },
+        {
+          "en": "Humphrey Bogart",
+          "es": "Humphrey Bogart"
+        },
+        {
+          "en": "Clark Gable",
+          "es": "Clark Gable"
+        }
+      ],
+      "explain": {
+        "en": "Humphrey Bogart played Rick Blaine, owner of Rick’s Café Américain.",
+        "es": "Humphrey Bogart interpretó a Rick Blaine, dueño del Rick’s Café Américain."
+      }
+    },
+    {
+      "id": "mc-30",
+      "category": "film",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Spirited_Away",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which film won the Oscar for Best Animated Feature at the 2003 Academy Awards?",
+        "es": "¿Qué película ganó el Óscar a la mejor película de animación en 2003?"
+      },
+      "options": [
+        {
+          "en": "Finding Nemo",
+          "es": "Buscando a Nemo"
+        },
+        {
+          "en": "Spirited Away",
+          "es": "El viaje de Chihiro"
+        },
+        {
+          "en": "Shrek",
+          "es": "Shrek"
+        },
+        {
+          "en": "Monsters, Inc.",
+          "es": "Monstruos, S.A."
+        }
+      ],
+      "explain": {
+        "en": "Hayao Miyazaki’s “Spirited Away” took the prize, giving Studio Ghibli its first Oscar.",
+        "es": "“El viaje de Chihiro”, de Hayao Miyazaki, se llevó el premio y dio a Studio Ghibli su primer Óscar."
+      }
+    },
+    {
+      "id": "mc-31",
+      "category": "music",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "Which composer wrote the Ninth Symphony, whose finale features “Ode to Joy”?",
+        "es": "¿Qué compositor escribió la Novena Sinfonía, cuya parte final incluye la “Oda a la alegría”?"
+      },
+      "options": [
+        {
+          "en": "Wolfgang Amadeus Mozart",
+          "es": "Wolfgang Amadeus Mozart"
+        },
+        {
+          "en": "Johann Sebastian Bach",
+          "es": "Johann Sebastian Bach"
+        },
+        {
+          "en": "Ludwig van Beethoven",
+          "es": "Ludwig van Beethoven"
+        },
+        {
+          "en": "Johannes Brahms",
+          "es": "Johannes Brahms"
+        }
+      ],
+      "explain": {
+        "en": "Beethoven completed the Ninth in 1824, already almost completely deaf.",
+        "es": "Beethoven terminó la Novena en 1824, ya casi completamente sordo."
+      }
+    },
+    {
+      "id": "mc-32",
+      "category": "music",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Dynamics_(music)",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 3,
+      "question": {
+        "en": "In sheet music, what does the Italian marking “forte” tell you to do?",
+        "es": "En una partitura, ¿qué indica la marca italiana “forte”?"
+      },
+      "options": [
+        {
+          "en": "Play softly",
+          "es": "Tocar suave"
+        },
+        {
+          "en": "Speed up",
+          "es": "Acelerar"
+        },
+        {
+          "en": "Slow down",
+          "es": "Frenar"
+        },
+        {
+          "en": "Play loudly",
+          "es": "Tocar fuerte"
+        }
+      ],
+      "explain": {
+        "en": "“Forte” means loud, often shortened to “f”; its opposite is “piano” (soft).",
+        "es": "“Forte” significa fuerte y se abrevia “f”; su contrario es “piano” (suave)."
+      }
+    },
+    {
+      "id": "mc-33",
+      "category": "music",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Yo-Yo_Ma",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which instrument is the celebrated musician Yo-Yo Ma best known for playing?",
+        "es": "¿Qué instrumento toca principalmente el célebre músico Yo-Yo Ma?"
+      },
+      "options": [
+        {
+          "en": "Violin",
+          "es": "Violín"
+        },
+        {
+          "en": "Cello",
+          "es": "Violonchelo"
+        },
+        {
+          "en": "Piano",
+          "es": "Piano"
+        },
+        {
+          "en": "Viola",
+          "es": "Viola"
+        }
+      ],
+      "explain": {
+        "en": "Yo-Yo Ma has played the cello since childhood and won numerous Grammy Awards.",
+        "es": "Yo-Yo Ma toca el violonchelo desde niño y ha ganado numerosos premios Grammy."
+      }
+    },
+    {
+      "id": "mc-34",
+      "category": "sport",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Slam_dunk",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "In which sport do players score with a slam dunk?",
+        "es": "¿En qué deporte se anota con un mate?"
+      },
+      "options": [
+        {
+          "en": "Volleyball",
+          "es": "Voleibol"
+        },
+        {
+          "en": "Handball",
+          "es": "Balonmano"
+        },
+        {
+          "en": "Basketball",
+          "es": "Baloncesto"
+        },
+        {
+          "en": "Badminton",
+          "es": "Bádminton"
+        }
+      ],
+      "explain": {
+        "en": "A slam dunk is a forceful jump and throw that sends the ball straight through the hoop.",
+        "es": "Un mate consiste en saltar y hundir el balón con fuerza directamente en la canasta."
+      }
+    },
+    {
+      "id": "mc-35",
+      "category": "sport",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Marathon",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "How long is a standard marathon?",
+        "es": "¿Cuánto mide un maratón estándar?"
+      },
+      "options": [
+        {
+          "en": "42.195 km",
+          "es": "42,195 km"
+        },
+        {
+          "en": "40 km",
+          "es": "40 km"
+        },
+        {
+          "en": "45 km",
+          "es": "45 km"
+        },
+        {
+          "en": "21.0975 km",
+          "es": "21,0975 km"
+        }
+      ],
+      "explain": {
+        "en": "The odd distance was fixed for the 1908 London Olympics and later standardised at 42.195 km.",
+        "es": "La curiosa distancia se fijó en los Juegos de Londres de 1908 y luego se estandarizó en 42,195 km."
+      }
+    },
+    {
+      "id": "mc-36",
+      "category": "sport",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Wimbledon_Championships",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which tennis Grand Slam tournament is played on grass?",
+        "es": "¿Qué torneo de Grand Slam de tenis se juega sobre hierba?"
+      },
+      "options": [
+        {
+          "en": "Australian Open",
+          "es": "Abierto de Australia"
+        },
+        {
+          "en": "Wimbledon",
+          "es": "Wimbledon"
+        },
+        {
+          "en": "French Open",
+          "es": "Roland Garros"
+        },
+        {
+          "en": "US Open",
+          "es": "Abierto de Estados Unidos"
+        }
+      ],
+      "explain": {
+        "en": "Wimbledon is the oldest Grand Slam and the only one still played on grass.",
+        "es": "Wimbledon es el Grand Slam más antiguo y el único que aún se disputa sobre hierba."
+      }
+    },
+    {
+      "id": "mc-37",
+      "category": "spain",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Running_of_the_bulls",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 3,
+      "question": {
+        "en": "What is the traditional Spanish name for the bull runs held in Pamplona each July?",
+        "es": "¿Cómo se llama tradicionalmente la carrera de toros que se celebra en Pamplona cada julio?"
+      },
+      "options": [
+        {
+          "en": "La Tomatina",
+          "es": "La Tomatina"
+        },
+        {
+          "en": "Las Fallas",
+          "es": "Las Fallas"
+        },
+        {
+          "en": "La Feria de Abril",
+          "es": "La Feria de Abril"
+        },
+        {
+          "en": "El encierro",
+          "es": "El encierro"
+        }
+      ],
+      "explain": {
+        "en": "The encierro kicks off at 8 a.m. during the San Fermín festival and runs roughly 875 metres.",
+        "es": "El encierro arranca a las 8 de la mañana en las fiestas de San Fermín y recorre unos 875 metros."
+      }
+    },
+    {
+      "id": "mc-38",
+      "category": "spain",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Flamenco",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 3,
+      "question": {
+        "en": "Which Spanish region is widely regarded as the cradle of flamenco?",
+        "es": "¿Qué comunidad española está considerada la cuna del flamenco?"
+      },
+      "options": [
+        {
+          "en": "Galicia",
+          "es": "Galicia"
+        },
+        {
+          "en": "Catalonia",
+          "es": "Cataluña"
+        },
+        {
+          "en": "Basque Country",
+          "es": "País Vasco"
+        },
+        {
+          "en": "Andalusia",
+          "es": "Andalucía"
+        }
+      ],
+      "explain": {
+        "en": "Flamenco grew out of Andalusian traditions and became UNESCO intangible heritage in 2010.",
+        "es": "El flamenco nació de las tradiciones andaluzas y es patrimonio inmaterial de la UNESCO desde 2010."
+      }
+    },
+    {
+      "id": "mc-39",
+      "category": "spain",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Las_Meninas",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "Who painted “Las Meninas”, now hanging in Madrid’s Prado Museum?",
+        "es": "¿Quién pintó “Las meninas”, que hoy cuelga en el Museo del Prado?"
+      },
+      "options": [
+        {
+          "en": "Diego Velázquez",
+          "es": "Diego Velázquez"
+        },
+        {
+          "en": "Francisco Goya",
+          "es": "Francisco de Goya"
+        },
+        {
+          "en": "El Greco",
+          "es": "El Greco"
+        },
+        {
+          "en": "Bartolomé Esteban Murillo",
+          "es": "Bartolomé Esteban Murillo"
+        }
+      ],
+      "explain": {
+        "en": "Velázquez painted this royal-family scene in 1656, and it now anchors the Prado’s collection.",
+        "es": "Velázquez pintó esta escena de la familia real en 1656 y hoy es una obra estrella del Prado."
+      }
+    },
+    {
+      "id": "mc-40",
+      "category": "history",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/French_Revolution",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "In which year did the French Revolution begin?",
+        "es": "¿En qué año comenzó la Revolución francesa?"
+      },
+      "options": [
+        {
+          "en": "1776",
+          "es": "1776"
+        },
+        {
+          "en": "1804",
+          "es": "1804"
+        },
+        {
+          "en": "1789",
+          "es": "1789"
+        },
+        {
+          "en": "1750",
+          "es": "1750"
+        }
+      ],
+      "explain": {
+        "en": "It began in 1789 with the storming of the Bastille on 14 July.",
+        "es": "Comenzó en 1789 con la toma de la Bastilla el 14 de julio."
+      }
+    },
+    {
+      "id": "mc-41",
+      "category": "history",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Augustus",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Who became the first Emperor of Rome?",
+        "es": "¿Quién fue el primer emperador de Roma?"
+      },
+      "options": [
+        {
+          "en": "Julius Caesar",
+          "es": "Julio César"
+        },
+        {
+          "en": "Augustus",
+          "es": "Augusto"
+        },
+        {
+          "en": "Nero",
+          "es": "Nerón"
+        },
+        {
+          "en": "Constantine",
+          "es": "Constantino"
+        }
+      ],
+      "explain": {
+        "en": "Octavian took the name Augustus in 27 BC; Julius Caesar had been a dictator, not emperor.",
+        "es": "Octaviano adoptó el nombre de Augusto en el 27 a. C.; Julio César fue dictador, no emperador."
+      }
+    },
+    {
+      "id": "mc-42",
+      "category": "history",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Mayflower",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 3,
+      "question": {
+        "en": "Which ship carried the Pilgrims across the Atlantic to North America in 1620?",
+        "es": "¿Qué barco llevó a los peregrinos a través del Atlántico hasta Norteamérica en 1620?"
+      },
+      "options": [
+        {
+          "en": "Beagle",
+          "es": "Beagle"
+        },
+        {
+          "en": "Endeavour",
+          "es": "Endeavour"
+        },
+        {
+          "en": "Santa María",
+          "es": "Santa María"
+        },
+        {
+          "en": "Mayflower",
+          "es": "Mayflower"
+        }
+      ],
+      "explain": {
+        "en": "The Mayflower’s 1620 voyage brought the Pilgrims to what became Plymouth, Massachusetts.",
+        "es": "El viaje del Mayflower en 1620 llevó a los peregrinos a la futura Plymouth, en Massachusetts."
+      }
+    },
+    {
+      "id": "mc-43",
+      "category": "time",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Leap_year",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "How many days does a leap year have?",
+        "es": "¿Cuántos días tiene un año bisiesto?"
+      },
+      "options": [
+        {
+          "en": "365",
+          "es": "365"
+        },
+        {
+          "en": "364",
+          "es": "364"
+        },
+        {
+          "en": "366",
+          "es": "366"
+        },
+        {
+          "en": "367",
+          "es": "367"
+        }
+      ],
+      "explain": {
+        "en": "A leap year adds 29 February, giving 366 days — usually every four years.",
+        "es": "El año bisiesto suma el 29 de febrero y tiene 366 días, normalmente cada cuatro años."
+      }
+    },
+    {
+      "id": "mc-44",
+      "category": "time",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/12-hour_clock",
+      "difficulty": 2,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "Which Latin phrase is shortened to “a.m.” on the 12-hour clock?",
+        "es": "¿De qué expresión latina viene la abreviatura “a. m.”?"
+      },
+      "options": [
+        {
+          "en": "Ante meridiem",
+          "es": "Ante meridiem"
+        },
+        {
+          "en": "Ante medianoche",
+          "es": "Ante medianoche"
+        },
+        {
+          "en": "Ad meridiem",
+          "es": "Ad meridiem"
+        },
+        {
+          "en": "Anno mundi",
+          "es": "Anno mundi"
+        }
+      ],
+      "explain": {
+        "en": "“Ante meridiem” is Latin for “before midday”; “p.m.” stands for post meridiem.",
+        "es": "“Ante meridiem” significa en latín “antes del mediodía”; “p. m.” viene de post meridiem."
+      }
+    },
+    {
+      "id": "mc-45",
+      "category": "landmark",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Taj_Mahal",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "In which Indian city does the Taj Mahal stand?",
+        "es": "¿En qué ciudad de la India se alza el Taj Mahal?"
+      },
+      "options": [
+        {
+          "en": "Agra",
+          "es": "Agra"
+        },
+        {
+          "en": "Jaipur",
+          "es": "Jaipur"
+        },
+        {
+          "en": "Delhi",
+          "es": "Nueva Delhi"
+        },
+        {
+          "en": "Mumbai",
+          "es": "Mumbai"
+        }
+      ],
+      "explain": {
+        "en": "The Taj Mahal rises on the banks of the Yamuna in Agra, built by Shah Jahan for his wife.",
+        "es": "El Taj Mahal se alza a orillas del Yamuna, en Agra, mandado construir por Shah Jahan para su esposa."
+      }
+    },
+    {
+      "id": "mc-46",
+      "category": "landmark",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Machu_Picchu",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 2,
+      "question": {
+        "en": "The Inca citadel of Machu Picchu lies in which country?",
+        "es": "¿En qué país se encuentran las ruinas incas de Machu Picchu?"
+      },
+      "options": [
+        {
+          "en": "Mexico",
+          "es": "México"
+        },
+        {
+          "en": "Bolivia",
+          "es": "Bolivia"
+        },
+        {
+          "en": "Peru",
+          "es": "Perú"
+        },
+        {
+          "en": "Chile",
+          "es": "Chile"
+        }
+      ],
+      "explain": {
+        "en": "Machu Picchu sits high in the Peruvian Andes, northwest of Cusco.",
+        "es": "Machu Picchu se alza en plenos Andes peruanos, al noroeste del Cusco."
+      }
+    },
+    {
+      "id": "mc-47",
+      "category": "everyday",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Stop_sign",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 0,
+      "question": {
+        "en": "How many sides does a standard stop sign have?",
+        "es": "¿Cuántos lados tiene una señal de stop estándar?"
+      },
+      "options": [
+        {
+          "en": "8",
+          "es": "8"
+        },
+        {
+          "en": "6",
+          "es": "6"
+        },
+        {
+          "en": "4",
+          "es": "4"
+        },
+        {
+          "en": "10",
+          "es": "10"
+        }
+      ],
+      "explain": {
+        "en": "Stop signs are octagons — one of the few eight-sided shapes on the road.",
+        "es": "Las señales de stop son octógonos, una de las pocas formas de ocho lados en la carretera."
+      }
+    },
+    {
+      "id": "mc-48",
+      "category": "everyday",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Guacamole",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 3,
+      "question": {
+        "en": "Which ingredient gives guacamole its creamy base?",
+        "es": "¿Qué ingrediente forma la base cremosa del guacamole?"
+      },
+      "options": [
+        {
+          "en": "Tomato",
+          "es": "Tomate"
+        },
+        {
+          "en": "Cucumber",
+          "es": "Pepino"
+        },
+        {
+          "en": "Green pepper",
+          "es": "Pimiento verde"
+        },
+        {
+          "en": "Avocado",
+          "es": "Aguacate"
+        }
+      ],
+      "explain": {
+        "en": "Guacamole takes its name from the Nahuatl “ahuacamolli” — avocado sauce.",
+        "es": "El guacamole debe su nombre al náhuatl “ahuacamolli”: salsa de aguacate."
+      }
+    },
+    {
+      "id": "mc-49",
+      "category": "world",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/United_Nations",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 3,
+      "question": {
+        "en": "Which international organisation was founded in 1945 to maintain world peace?",
+        "es": "¿Qué organización internacional se fundó en 1945 para mantener la paz mundial?"
+      },
+      "options": [
+        {
+          "en": "NATO",
+          "es": "OTAN"
+        },
+        {
+          "en": "European Union",
+          "es": "Unión Europea"
+        },
+        {
+          "en": "International Red Cross",
+          "es": "Cruz Roja Internacional"
+        },
+        {
+          "en": "United Nations",
+          "es": "Naciones Unidas"
+        }
+      ],
+      "explain": {
+        "en": "The United Nations was founded on 24 October 1945, shortly after the Second World War.",
+        "es": "Las Naciones Unidas se fundaron el 24 de octubre de 1945, poco después de la Segunda Guerra Mundial."
+      }
+    },
+    {
+      "id": "mc-50",
+      "category": "world",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers",
+      "difficulty": 1,
+      "addedAt": "2026-12-30",
+      "correct": 1,
+      "question": {
+        "en": "Which language has the most native speakers in the world?",
+        "es": "¿Qué idioma tiene más hablantes nativos en el mundo?"
+      },
+      "options": [
+        {
+          "en": "Spanish",
+          "es": "Español"
+        },
+        {
+          "en": "Mandarin Chinese",
+          "es": "Chino mandarín"
+        },
+        {
+          "en": "English",
+          "es": "Inglés"
+        },
+        {
+          "en": "Hindi",
+          "es": "Hindi"
+        }
+      ],
+      "explain": {
+        "en": "Mandarin has roughly 940 million native speakers, well ahead of Spanish and English.",
+        "es": "El mandarín ronda los 940 millones de hablantes nativos, muy por delante del español y el inglés."
+      }
+    }
+  ]
+}
