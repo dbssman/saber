@@ -412,7 +412,7 @@
     },
     es: {
       high: 'Casi perfecto. Los dioses del trivia aprueban.',
-      mid: 'Una mezcla de ingenio de las que enganchan.',
+      mid: 'Un buen cóctel de ingenio, de los que enganchan.',
       low: 'Solo era el calentamiento. La de mañana es mía.',
       cta: '¿Te atreves a superar mi mezcla? Juega a Saber:'
     }

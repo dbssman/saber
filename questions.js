@@ -54,8 +54,8 @@
       {
         id: 'mc-04', category: 'film', correct: 1,
         question: {
-          en: 'Who was behind the camera on “Pulp Fiction” (1994)?',
-          es: '¿Quién se puso detrás de la cámara en “Pulp Fiction” (1994)?'
+          en: 'Who directed “Pulp Fiction” (1994)?',
+          es: '¿Quién dirigió “Pulp Fiction” (1994)?'
         },
         options: [
           { en: 'Martin Scorsese', es: 'Martin Scorsese' }, { en: 'Quentin Tarantino', es: 'Quentin Tarantino' },
@@ -131,7 +131,7 @@
           { en: 'Ace', es: 'Ace' }, { en: 'Break', es: 'Break' }
         ],
         explain: {
-          en: 'Possibly from the French “l’œuf” — an egg, because a zero looks just like one.',
+          en: 'Possibly from the French “l’œuf” (egg) — a zero is shaped just like an egg.',
           es: 'Quizá del francés “l’œuf” (huevo): un cero se parece mucho a un huevo.'
         }
       },
@@ -163,7 +163,7 @@
         id: 'mc-12', category: 'geography', correct: 2,
         question: {
           en: 'Which ocean covers more of the planet than all the land combined?',
-          es: '¿Qué océano cubre más planeta que toda la tierra junta?'
+          es: '¿Qué océano cubre más superficie que toda la tierra firme junta?'
         },
         options: [
           { en: 'Atlantic', es: 'Atlántico' }, { en: 'Indian', es: 'Índico' },
@@ -209,7 +209,7 @@
     magnitude: [
       {
         id: 'mag-01', category: 'space', answer: 384400, unit: { en: 'km', es: 'km' },
-        question: { en: 'On average, how many kilometres separate Earth from the Moon?', es: 'En promedio, ¿a cuántos kilómetros está la Luna de la Tierra?' },
+        question: { en: 'On average, how many kilometres separate Earth from the Moon?', es: 'De media, ¿a cuántos kilómetros está la Luna de la Tierra?' },
         hint: { en: 'Somewhere between 100,000 and 1,000,000 km.', es: 'Entre 100.000 y 1.000.000 km.' },
         explain: {
           en: '384,400 km on average — and reflected sunlight takes about 1.3 seconds to travel back to your eyes.',
@@ -227,7 +227,7 @@
       },
       {
         id: 'mag-03', category: 'biology', answer: 5, unit: { en: 'litres', es: 'litros' },
-        question: { en: 'How many litres of blood does an average adult carry?', es: '¿Cuántos litros de sangre tiene un adulto medio?' },
+        question: { en: 'How many litres of blood does an average adult carry?', es: '¿Cuántos litros de sangre tiene de media un adulto?' },
         hint: { en: 'Somewhere between 2 and 10 litres.', es: 'Entre 2 y 10 litros.' },
         explain: {
           en: 'About 4.5–5.5 litres — roughly 7–8% of body weight.',
@@ -299,7 +299,7 @@
       },
       {
         id: 'mag-11', category: 'space', answer: 333000, unit: { en: 'Earths', es: 'Tierras' },
-        question: { en: 'The Sun holds 99.86% of the Solar System’s mass. How many Earths could that mass pack away?', es: 'El Sol concentra el 99,86 % de la masa del sistema solar. ¿Cuántas Tierras caben en esa masa?' },
+        question: { en: 'The Sun holds 99.86% of the Solar System’s mass. How many Earths would it take to match it?', es: 'El Sol concentra el 99,86 % de la masa del sistema solar. ¿Cuántas Tierras harían falta para igualar esa masa?' },
         hint: { en: 'Somewhere between 10,000 and 1,000,000.', es: 'Entre 10.000 y 1.000.000.' },
         explain: {
           en: 'About 333,000 Earth masses — the Sun is the heavyweight of the family.',
@@ -396,7 +396,7 @@
           { en: 'The Fabelmans', es: 'Los Fabelmans', tier: 4 },
           { en: 'Duel', es: 'El diablo sobre ruedas', tier: 5 },
           { en: 'Always', es: 'Para siempre', tier: 5 },
-          { en: 'The BFG', es: 'El buen amigo gigante', tier: 5, aliases: ['BFG'] },
+          { en: 'The BFG', es: 'Mi amigo el gigante', tier: 5, aliases: ['BFG', 'El buen amigo gigante'] },
           { en: 'A.I. Artificial Intelligence', es: 'A.I. Inteligencia artificial', tier: 5, aliases: ['A.I.', 'AI', 'Artificial Intelligence'] }
         ]
       },
