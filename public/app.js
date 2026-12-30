@@ -655,7 +655,7 @@
       else if (ans.text) line += ' — ' + esc(t('fbNotListed'));
       html += '<div class="fb-answer"><small>' + esc(t('fbYourAnswer')) + '</small>' + line + '</div>';
       if (ans.matched) {
-        var share = L.formatShare(L.rarityShareFor(item, ans.matched));
+        var share = L.formatShare(L.rarityShareFor(item, ans.matched), S.lang);
         html += '<div class="fb-answer" style="font-size:13.5px;color:var(--muted)">' + esc(tpl('fbCrowdShare', { p: share })) + '</div>';
       }
       if (ans.fuzzy && ans.matchKind !== 'suggestion') {
@@ -785,7 +785,7 @@
 
   /* ---------------- result ---------------- */
   function resultSubtitle(r) {
-    if (r.mode === 'daily') return S.streak > 0 ? tpl('resStreak', { n: S.streak }) : t('resStreakNone');
+    if (r.mode === 'daily') return S.streak > 0 ? tpl(S.streak === 1 ? 'resStreakOne' : 'resStreak', { n: S.streak }) : t('resStreakNone');
     if (r.mode === 'blitz') return t('resBlitzSub');
     if (r.mode === 'archive') return t('resArchiveSub');
     if (r.mode === 'challenge') return t('resChallengeSub');
@@ -939,7 +939,7 @@
         var shares = L.rarityShares(item);
         var top = shares.slice(0, 6);
         if (a.matched) {
-          html += '<div class="dl-stat">' + esc(tpl('crowdRar', { p: L.formatShare(L.rarityShareFor(item, a.matched)) })) + '</div>';
+          html += '<div class="dl-stat">' + esc(tpl('crowdRar', { p: L.formatShare(L.rarityShareFor(item, a.matched), S.lang) })) + '</div>';
         } else {
           html += '<div class="dl-stat">' + esc(t('fbYourAnswer')) + ': ' + esc(a.text || t('fbNoAnswer')) + ' (+0)</div>';
         }
@@ -954,7 +954,7 @@
           var w = Math.max(4, Math.round(s.share / Math.max(1, top[0].share) * 100));
           html += '<div class="share-row' + (isYou ? ' you' : '') + '"><div class="share-name">' + esc(pick(s.answer)) +
             (isYou ? ' <small>(' + esc(t('crowdYou')) + ')</small>' : '') + '</div>' +
-            '<div class="share-bar"><i style="width:' + w + '%"></i></div><div class="share-pct">' + L.formatShare(s.share) + '</div></div>';
+            '<div class="share-bar"><i style="width:' + w + '%"></i></div><div class="share-pct">' + L.formatShare(s.share, S.lang) + '</div></div>';
         });
         html += '</div>';
       }

@@ -69,7 +69,7 @@
       ],
       "explain": {
         "en": "Nitrogen makes up about 78% of the atmosphere; oxygen is ~21% and argon ~0.9%.",
-        "es": "El nitrógeno supone cerca del 78 % de la atmósfera; el oxígeno, ~21 %, y el argón, ~0,9 %."
+        "es": "El nitrógeno supone cerca del 78 % de la atmósfera; el oxígeno ronda el 21 % y el argón, el 0,9 %."
       }
     },
     {
@@ -362,7 +362,7 @@
       "correct": 2,
       "question": {
         "en": "In which year did the Berlin Wall open?",
-        "es": "¿En qué año se abrió el Muro de Berlín?"
+        "es": "¿En qué año cayó el Muro de Berlín?"
       },
       "options": [
         {
@@ -559,7 +559,7 @@
       ],
       "explain": {
         "en": "Kilimanjaro’s snowy Uhuru Peak sits in northern Tanzania, close to the Kenyan border.",
-        "es": "El nevado pico Uhuru del Kilimanjaro se alza en el norte de Tanzania, cerca de la frontera con Kenia."
+        "es": "La cima nevada del Uhuru, en el Kilimanjaro, se alza en el norte de Tanzania, cerca de la frontera con Kenia."
       }
     },
     {
@@ -607,7 +607,7 @@
       "correct": 3,
       "question": {
         "en": "Which letter is the chemical symbol for potassium?",
-        "es": "¿Qué letra es el símbolo químico del potasio?"
+        "es": "¿Qué letra representa el símbolo químico del potasio?"
       },
       "options": [
         {
@@ -817,7 +817,7 @@
       "correct": 0,
       "question": {
         "en": "Which satellite became the first human-made object to orbit Earth in 1957?",
-        "es": "¿Qué satélite fue, en 1957, el primer objeto construido por el ser humano en orbitar la Tierra?"
+        "es": "¿Qué satélite lanzado en 1957 fue el primer objeto fabricado por el ser humano en orbitar la Tierra?"
       },
       "options": [
         {
@@ -1242,7 +1242,7 @@
       "options": [
         {
           "en": "Australian Open",
-          "es": "Abierto de Australia"
+          "es": "Open de Australia"
         },
         {
           "en": "Wimbledon",
@@ -1254,7 +1254,7 @@
         },
         {
           "en": "US Open",
-          "es": "Abierto de Estados Unidos"
+          "es": "US Open"
         }
       ],
       "explain": {
@@ -1622,7 +1622,7 @@
       "correct": 0,
       "question": {
         "en": "How many sides does a standard stop sign have?",
-        "es": "¿Cuántos lados tiene una señal de stop estándar?"
+        "es": "¿Cuántos lados tiene una señal de STOP?"
       },
       "options": [
         {
@@ -1644,7 +1644,7 @@
       ],
       "explain": {
         "en": "Stop signs are octagons — one of the few eight-sided shapes on the road.",
-        "es": "Las señales de stop son octógonos, una de las pocas formas de ocho lados en la carretera."
+        "es": "La señal de STOP (R-2) es un octógono: una de las pocas señales viales con ocho lados."
       }
     },
     {

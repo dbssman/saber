@@ -162,6 +162,8 @@ assert.strictEqual(L.emojiFor(3, 5), '🟨');
 assert.strictEqual(L.emojiFor(0, 5), '⬜');
 const st = L.shareText({ date: '2026-12-30', dateLabel: '#364 · Wed 30 Dec', score: 26, max: 40, marks: ['🟩', '🟨', '⬜'], streak: 4, lang: 'en' });
 assert.ok(st.includes('26/40') && st.includes('🔥4') && st.includes('🟩🟨⬜') && st.includes('#364'));
+const stEs = L.shareText({ date: '2026-12-30', dateLabel: '#364 · mié 30 dic', score: 10, max: 40, marks: ['🟩', '🟨', '⬜'], streak: 4, lang: 'es' });
+assert.ok(stEs.includes('La ronda de mañana es mía') && stEs.includes('superar mi ronda') && !/mezcla/i.test(stEs), 'ES share copy uses natural ronda wording');
 assert.strictEqual(L.dayIndex('2026-01-01'), 1);
 assert.strictEqual(L.dayIndex('2026-01-02'), 2);
 assert.strictEqual(L.dateKey(new Date(2026, 0, 5)), '2026-01-05');
@@ -225,6 +227,10 @@ assert.strictEqual(L.formatShare(13.4), '13%');
 assert.strictEqual(L.formatShare(5.23), '5.2%');
 assert.strictEqual(L.formatShare(0.37), '<1%');
 assert.strictEqual(L.formatShare(0), '0%');
+assert.strictEqual(L.formatShare(13.4, 'es'), '13 %', 'ES share percent uses a space');
+assert.strictEqual(L.formatShare(5.23, 'es'), '5,2 %', 'ES share percent uses a decimal comma');
+assert.strictEqual(L.formatShare(0.37, 'es'), '<1 %');
+assert.strictEqual(L.formatShare(0, 'es'), '0 %');
 // floor keeps ties honest: 99.6% of the crowd below you reads 99%, not 100%
 const popFloor = new Array(249).fill(1).concat([99]);
 assert.strictEqual(L.percentileOf(99, popFloor), 99);
@@ -404,6 +410,18 @@ const categories = new Set();
 categories.forEach((c) => {
   assert.ok(I18N.en['cat_' + c] && I18N.es['cat_' + c], 'missing category copy for ' + c);
 });
-console.log('ok i18n parity:', enKeys.length, 'keys,', categories.size, 'categories');
+// Spain Spanish copy pass: no leftover literal/English labels in the ES UI.
+const esCopy = enKeys.map((k) => I18N.es[k]).join('\n');
+for (const banned of ['Mezcla', 'mezcla', 'Dive Log', 'Mix Lab', 'experimento', 'experimentos']) {
+  assert.ok(!esCopy.includes(banned), 'ES UI copy should not contain leftover "' + banned + '"');
+}
+assert.ok(I18N.es.resStreakOne.includes('día') && !I18N.es.resStreakOne.includes('días'), 'ES singular streak copy');
+assert.ok(I18N.es.mixLabTitle === 'Elige tu receta' && I18N.es.playToday.includes('ronda de hoy'), 'ES daily-round wording');
+// Spain/DGT-flavoured question copy spot checks (content bank source of truth).
+assert.ok(D.mc.find((q) => q.id === 'mc-47').question.es.includes('señal de STOP'), 'stop sign uses Spain/DGT STOP wording');
+assert.ok(D.mc.find((q) => q.id === 'mc-47').explain.es.includes('R-2'), 'stop sign explanation cites R-2');
+assert.strictEqual(D.mc.find((q) => q.id === 'mc-36').options[0].es, 'Open de Australia', 'tennis Slam uses Spain name');
+assert.ok(!D.rarity.find((q) => q.id === 'rar-07').prompt.es.includes('planeta o planeta'), 'no duplicated planeta wording');
+console.log('ok i18n parity:', enKeys.length, 'keys,', categories.size, 'categories, Spain Spanish copy checks');
 
 console.log('LOGIC-TESTS-OK');

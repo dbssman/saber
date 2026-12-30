@@ -350,7 +350,9 @@ async function checkServer() {
     assert.deepStrictEqual(esLd.data, seo.buildJsonLd(SITE, 'es'), 'ES JSON-LD uses configured site URL + Spanish copy');
     assert.ok(!esLd.raw.includes(PLACEHOLDER));
     assert.ok(graphNode(esLd.data, 'FAQPage').mainEntity[0].name.includes('¿Qué es Saber?'));
-    assert.ok(graphNode(esLd.data, 'WebApplication').description.includes('mezcla diaria'));
+    assert.ok(graphNode(esLd.data, 'WebApplication').description.includes('ronda diaria'));
+    assert.ok(!seo.META.es.description.toLowerCase().includes('mezcla'), 'ES meta description uses natural ronda wording');
+    assert.ok(seo.META.es.title.includes('«nombra uno»'), 'ES title labels the mode naturally');
     assert.strictEqual(graphNode(esLd.data, 'WebApplication').offers.price, 0);
     // Same rendering through /index.html?lang=es.
     r = await fetch(base + '/index.html?lang=es');
