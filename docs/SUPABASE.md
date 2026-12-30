@@ -3,8 +3,12 @@
 Status: **code, schema, provisioning and tests are complete; the live project is
 blocked by Supabase's free-plan quota and Google OAuth credentials are not
 available yet.** The app ships gracefully unconfigured — without
-`SUPABASE_URL` + `SUPABASE_ANON_KEY` it behaves exactly like the local-only solo
-game (no account pill, suggestions stay in localStorage, no external requests).
+`SUPABASE_URL` + `SUPABASE_ANON_KEY` it behaves like the local-only solo game
+(suggestions stay in localStorage, no external requests). The top bar still
+shows a labelled **Sign in / Entrar** entry point; tapping it on an
+unconfigured server opens a clear modal explaining that Google sign-in is not
+set up yet (the Google button is disabled with a "coming soon" badge) while
+local progress stays on device.
 
 ## Current blocked status
 
@@ -316,12 +320,18 @@ with it before a token is attached. Tokens are never stored in
 
 ### Account UI (`public/app.js`)
 
-- Account pill in the topbar (`data-action="account"`, user icon or initial
-  dot) — rendered **only** when `/api/config` reports auth enabled and the
-  module is configured; hidden entirely otherwise.
-- Signed-out modal: explains local progress stays on device + "Continue with
-  Google" (`data-action="login-google"`) → `signInWithGoogle(baseUrl() + '?auth=callback')`
-  → navigates; error banner when a callback failed (e.g. `access_denied`).
+- Always-visible sign-in entry point in the topbar (`data-action="account"`):
+  labelled **Sign in / Entrar** pill with a user icon when signed out, or the
+  signed-in initial avatar when a session exists.
+- Signed-out modal (configured): explains local progress stays on device +
+  "Continue with Google" (`data-action="login-google"`) →
+  `signInWithGoogle(baseUrl() + '?auth=callback')` → navigates; error banner
+  when a callback failed (e.g. `access_denied`).
+- Signed-out modal (unconfigured): explains that Google sign-in is not set up
+  on this server yet, shows a disabled "Continue with Google" button with a
+  "coming soon" badge and keeps local play available.
+- Language switch: visible segmented **EN | ES** toggle with the active
+  language highlighted (`aria-pressed`), independent of auth configuration.
 - Signed-in modal: initial avatar, name, email, local-progress note, "Sign out"
   (`data-action="sign-out"` → awaits `signOut()`, re-renders, toast).
 - `?auth=callback` on boot is handled asynchronously after the first render;
@@ -337,11 +347,12 @@ Local / automated (all green now, no live project required):
 - [ ] `npm test` — syntax, logic + i18n parity, units, server, SEO, PWA
       (including `/auth.js` precache + script order), questions, `test:auth`,
       `test:supabase` (mock Management API + mock Supabase HTTP server).
-- [ ] Unconfigured browser: no account pill, zero console errors, play a daily
-      mix, suggestions stored locally only, `GET /api/config` → `authEnabled:false`,
+- [ ] Unconfigured browser: sign-in pill visible, modal explains Google sign-in
+      is coming soon (button disabled), zero console errors, play a daily mix,
+      suggestions stored locally only, `GET /api/config` → `authEnabled:false`,
       `POST /api/suggestions` → `202 { stored:false, reason:'not_configured' }`.
-- [ ] Configured against mock Supabase (as done during development): account
-      pill appears, modal at 390×844, Continue with Google → PKCE authorize URL
+- [ ] Configured against mock Supabase (as done during development): sign-in
+      pill opens the Google modal at 390×844, Continue with Google → PKCE authorize URL
       → callback code exchange → session stored in localStorage, URL cleaned,
       signed-in modal, reload persists, sign-out clears session + calls
       `/auth/v1/logout`, suggestion inserts carry `Bearer <user token>` +
@@ -405,8 +416,9 @@ After the project + Google credentials exist (live checks still to do):
 
 - `SUPABASE_URL` and/or `SUPABASE_ANON_KEY` missing (or only one set / invalid
   URL): `/api/config` → `{ ok: true, authEnabled: false, supabaseUrl: '',
-  supabaseAnonKey: '' }` (one startup warning when partially set); account pill
-  hidden; `/api/suggestions` validates input and answers `202 { ok: true,
+  supabaseAnonKey: '' }` (one startup warning when partially set); sign-in pill
+  stays visible and its modal explains Google sign-in is coming soon;
+  `/api/suggestions` validates input and answers `202 { ok: true,
   stored: false, reason: 'not_configured' }`; suggestions remain in
   localStorage; app plays offline via the PWA.
 - `/api/config` fetch failure (offline/static host): `auth.js` stays

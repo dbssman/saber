@@ -15,7 +15,7 @@ then synced to the `groups` branch.
 | Deploy source | GitHub `dbssman/saber` `main` (releases triggered via Railway MCP `redeploy(latestCommit)`; Docker builder via `railway.json`) |
 | Runtime env | `NODE_ENV=production`, `SITE_URL=https://web-production-66af03c7.up.railway.app`, `LOG_LEVEL=info`; Supabase vars unset (blocked) |
 | GitHub repo | https://github.com/dbssman/saber (made **public** so Railway's GitHub integration could access it — it started with no remote and was created private) |
-| Groups branch | `groups` synced with main incl. branding (`7f3a383`), tests green in `~/source/saber-groups`; not merged into `main` and not deployed |
+| Groups branch | `groups` synced with main incl. branding (`7f3a383`), tests green in `~/source/saber-groups`; **kept separate/untouched for the user-feedback pass (PRs #16–#17)**, not merged into `main` and not deployed |
 
 Smoke: `npm run smoke -- https://web-production-66af03c7.up.railway.app` → **SMOKE-OK (10 checks)**.
 Live browser smoke (Chromium, 390×844): home renders, full 8-question daily mix
@@ -128,3 +128,39 @@ orchestrator rebuilt the generated bank and resolved cross-PR conflicts in
    Railway's GitHub source connection to deploy `main` via Docker/`railway.json`.
 4. **GitHub Actions runners (external).** Runs queue without a runner assigned;
    no repo-side fix available in this session.
+
+## User feedback follow-up (2026-12-30, PRs #16–#17, deployed)
+
+Live: **https://web-production-66af03c7.up.railway.app** — Railway project
+`saber` / service `web`, deployment `ab5618ec-c567-46ea-85a3-cc0f9f836100`
+(`SUCCESS`) built from `main` commit `f7152de` (merge of PR #17; includes PR #16).
+Verified with `npm run smoke -- https://web-production-66af03c7.up.railway.app`
+→ **SMOKE-OK (10 checks)**, health `v1.5.0 auth=false`.
+
+| PR | Branch | Summary |
+|---|---|---|
+| [#16](https://github.com/dbssman/saber/pull/16) | `feat/visible-auth-language` | Always-visible **Sign in / Entrar** pill in the topbar (signed-out modal runs Google PKCE when Supabase is configured, or explains "coming soon" with disabled Google button when unconfigured); visible segmented **EN \| ES** language switch showing both languages and highlighting the active one (`aria-pressed`), responsive to 320px; asset `?v=13` / SW cache bump; wiring tests |
+| [#17](https://github.com/dbssman/saber/pull/17) | `fix/spanish-copy` | Full Spain-Spanish copy review: UI/buttons/errors/share text (`ronda`, `Elige tu receta`, `Análisis de la ronda`, `Racha de 1 día`, active-voice auth errors, Spain percent formatting `13 %` / `5,2 %`), all 90 question-bank prompts/hints/explanations/options (DGT `señal de STOP (R-2)`, `Open de Australia`/`US Open`, `«El padrino» (1972)`, `teremín`, agreement fixes), Spanish SEO title/description/FAQ/JSON-LD, bilingual offline fallback, regression tests; SW cache `v5` |
+
+**Live mobile verification (Chromium, 390×844, fresh context):**
+
+- `/?reset=1&lang=es` → `<html lang="es">`, Spanish `<title>` / description,
+  Spanish home copy (`RONDA DE HOY`, `ELIGE TU RECETA`, `Empezar la ronda de hoy`),
+  topbar `Saber / Entrar / EN | ES` with ES active (`aria-pressed="true"`),
+  no horizontal overflow (`scrollWidth == clientWidth == 390`).
+- Tapping **Entrar** opens `Iniciar sesión en Saber`: explains Google sign-in is
+  not yet available on this server, local-progress note, disabled
+  `Continuar con Google` + `INICIO DE SESIÓN CON GOOGLE: PRÓXIMAMENTE`, `Cerrar`.
+- Tapping **EN** switches to English (`Know it. Estimate it. Name it.`,
+  `TODAY’S MIX`, `Sign in`, EN active); tapping **ES** switches back.
+- Starting the daily mix renders Spanish question `¿Qué torneo de Grand Slam de
+  tenis se juega sobre hierba?` with the reviewed options `Open de Australia`,
+  `Wimbledon`, `Roland Garros`, `US Open`; zero console errors/warnings.
+- Configured auth verified locally against a mock Supabase server: sign-in pill
+  → Google modal → mock PKCE authorize/callback → signed-in avatar pill (Ada
+  Lovelace). Live Google sign-in remains blocked on Supabase quota/Google OAuth
+  credentials (see Blocked section above).
+
+**Local checks:** `npm test` all suites green; `npm run questions:validate --
+--strict` 0 errors/0 warnings; `npm run questions:rework -- --check --strict`
+no breaches. `groups` branch left separate (not merged into `main`, not deployed).
