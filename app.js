@@ -984,9 +984,15 @@
     render();
   }
 
+  var lastRenderKey = '';
   function render() {
     document.documentElement.lang = S.lang;
     if (view !== 'play') clearTimer();
+    var renderKey = view + '|' + ((view === 'play' && run) ? run.idx : '') + '|' + (view === 'result' && resultView ? (resultView.mode + '|' + resultView.date) : '');
+    if (renderKey !== lastRenderKey) {
+      lastRenderKey = renderKey;
+      try { window.scrollTo(0, 0); } catch (e) {}
+    }
     if (view === 'groups' && window.SaberGroups) {
       window.SaberGroups.render(groupRoute);
       groupRoute = null;
