@@ -31,7 +31,8 @@ const MIME = {
   '.jpeg': 'image/jpeg',
   '.ico': 'image/x-icon',
   '.txt': 'text/plain; charset=utf-8',
-  '.woff2': 'font/woff2'
+  '.woff2': 'font/woff2',
+  '.webmanifest': 'application/manifest+json; charset=utf-8'
 };
 
 function sendJson(res, status, body) {
@@ -103,13 +104,19 @@ function serveStatic(req, res, url, getIndexHtml) {
     }
     const ext = path.extname(target).toLowerCase();
     const type = MIME[ext] || 'application/octet-stream';
-    const cache = /\.(html|js|css)$/.test(ext) ? 'no-cache' : 'public, max-age=3600';
-    res.writeHead(200, {
+    // HTML/JS/CSS and the web app manifest must revalidate (sw.js updates and
+    // new manifest icons are picked up); fonts/images can live longer in HTTP caches.
+    const noCache = /\.(html|js|css)$/.test(ext) || ext === '.webmanifest';
+    const longCache = /\.(png|svg|ico|woff2?)$/.test(ext);
+    const cache = noCache ? 'no-cache' : (longCache ? 'public, max-age=604800' : 'public, max-age=3600');
+    const headers = {
       'Content-Type': type,
       'Content-Length': st.size,
       'Cache-Control': cache,
       'X-Content-Type-Options': 'nosniff'
-    });
+    };
+    if (pathname === '/sw.js') headers['Service-Worker-Allowed'] = '/';
+    res.writeHead(200, headers);
     if (req.method === 'HEAD') return res.end();
     fs.createReadStream(target).on('error', () => res.destroy()).pipe(res);
   });
