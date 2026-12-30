@@ -76,6 +76,10 @@
   var chModal = null;
   var exportText = '';
   var dismissedChallenge = false;
+  var AUTH = window.SaberAuth || null;
+  var authReady = false;
+  var authErrorRaw = '';
+  var authBusy = false;
 
   var CH = parseChallengeParams();
 
@@ -155,7 +159,8 @@
     check: '<path d="M5 12.5l4.5 4.5L19 7.5"/>',
     x: '<path d="M6 6l12 12M18 6L6 18"/>',
     trophy: '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5.5H5.2a2.8 2.8 0 0 0 2.9 3M16 5.5h2.8a2.8 2.8 0 0 1-2.9 3M12 13v3.5M8.5 20h7M10 16.5h4v3.5h-4z"/>',
-    edit: '<path d="M4 20h4l10.5-10.5-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>'
+    edit: '<path d="M4 20h4l10.5-10.5-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',
+    user: '<circle cx="12" cy="8.2" r="3.6"/><path d="M4.8 20c.9-3.6 3.7-5.5 7.2-5.5s6.3 1.9 7.2 5.5"/>'
   };
   function icon(name, cls) {
     return '<svg class="ic' + (cls ? ' ' + cls : '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" ' +
@@ -279,11 +284,37 @@
     } catch (e) {}
     fail();
   }
+  function isSignedInClient() {
+    if (!AUTH) return false;
+    try { return !!(AUTH.isConfigured() && AUTH.isSignedIn()); } catch (e) { return false; }
+  }
+  function authDisplayName(user) {
+    if (!user) return '';
+    var meta = user.user_metadata || {};
+    var name = meta.full_name || meta.name || user.name || user.email || '';
+    return String(name).trim();
+  }
+  /* Topbar account pill: only rendered when Supabase auth is configured so the
+     production/local-only app stays clean without credentials. */
+  function authAccountPill() {
+    if (!authReady || !AUTH || !AUTH.isConfigured()) return '';
+    if (isSignedInClient()) {
+      var user = null;
+      try { user = AUTH.getUser(); } catch (e) {}
+      var name = authDisplayName(user) || t('accountSignedIn');
+      var initial = name.trim().charAt(0).toUpperCase() || 'S';
+      return '<button class="pill-btn round acct-pill signed-in" data-action="account" aria-label="' +
+        esc(tpl('accountAriaSignedIn', { name: name })) + '" title="' + esc(name) + '">' +
+        '<span class="acct-initial" aria-hidden="true">' + esc(initial) + '</span></button>';
+    }
+    return '<button class="pill-btn round acct-pill" data-action="account" aria-label="' + esc(t('accountAria')) +
+      '" title="' + esc(t('accountAria')) + '">' + icon('user') + '</button>';
+  }
   function topbar(extra) {
     return '<div class="topbar">' +
       '<div class="brand"><div class="brand-mark">' + icon('spark') + '</div><div><div class="brand-name">Saber</div>' +
       '<div class="brand-tag">' + esc(t('brandTag')) + '</div></div></div>' +
-      '<div class="top-actions">' + (extra || '') +
+      '<div class="top-actions">' + authAccountPill() + (extra || '') +
       '<button class="pill-btn" data-action="lang" aria-label="' + esc(t('langAria')) + '">' + (S.lang === 'en' ? 'ES' : 'EN') + '</button>' +
       '</div></div>';
   }
@@ -374,7 +405,7 @@
     run = {
       isDaily: !!opts.isDaily, date: date, preset: preset, mode: opts.mode || 'practice',
       blitz: !!opts.blitz, archive: opts.archive || null, challenge: opts.challenge || null,
-      mix: mix, idx: 0, answers: [], hintShown: false, hintHidden: [],
+      mix: mix, idx: 0, answers: [], hintShown: false, hintHidden: [], _suggestSent: {},
       _draftMag: '', _draftUnit: '', _draftRar: '', _deadline: null, _deadlineIdx: -1, _timer: null
     };
     formError = '';
@@ -984,6 +1015,7 @@
   function closeModal() {
     if (adTimer) { clearInterval(adTimer); adTimer = null; }
     chModal = null;
+    authErrorRaw = '';
     document.getElementById('modal-root').innerHTML = '';
   }
   function openModal(inner) {
@@ -1011,6 +1043,41 @@
     openModal('<h2>' + esc(t('quitTitle')) + '</h2><p>' + esc(t('quitBody')) + '</p>' +
       '<div class="btn-row"><button class="btn secondary" data-action="modal-close">' + esc(t('quitStay')) + '</button>' +
       '<button class="btn" data-action="quit-confirm">' + esc(t('quitLeave')) + '</button></div>');
+  }
+  function authErrorText() {
+    var raw = String(authErrorRaw || '').toLowerCase();
+    if (!raw) return t('authErrGeneric');
+    if (raw.indexOf('start_failed') !== -1) return t('authErrStart');
+    if (raw.indexOf('access_denied') !== -1 || raw.indexOf('cancel') !== -1 || raw.indexOf('denied') !== -1) return t('authErrDenied');
+    if (raw.indexOf('network') !== -1 || raw.indexOf('fetch') !== -1) return t('authErrNetwork');
+    return t('authErrGeneric');
+  }
+  function openAccountModal() {
+    if (!AUTH || !authReady || !AUTH.isConfigured()) return;
+    var signed = isSignedInClient();
+    if (signed) {
+      var user = null;
+      try { user = AUTH.getUser(); } catch (e) {}
+      var name = authDisplayName(user) || t('accountSignedIn');
+      var email = user && user.email ? String(user.email) : '';
+      var initial = name.trim().charAt(0).toUpperCase() || 'S';
+      openModal('<h2>' + esc(t('accountTitle')) + '</h2>' +
+        '<div class="auth-profile" role="group" aria-label="' + esc(tpl('signedInAs', { name: name })) + '">' +
+        '<span class="auth-avatar" aria-hidden="true">' + esc(initial) + '</span>' +
+        '<div class="auth-profile-text"><b>' + esc(name) + '</b>' +
+        (email ? '<span>' + esc(email) + '</span>' : '') +
+        '</div></div>' +
+        '<div class="auth-local-note">' + icon('check') + '<span>' + esc(t('accountLocalNote')) + '</span></div>' +
+        '<button class="btn accent" data-action="sign-out">' + esc(t('signOut')) + '</button>' +
+        '<button class="btn secondary" data-action="modal-close">' + esc(t('close')) + '</button>');
+      return;
+    }
+    openModal('<h2>' + esc(t('accountTitle')) + '</h2>' +
+      '<p>' + esc(t('accountSignedOutBody')) + '</p>' +
+      '<div class="auth-local-note">' + icon('check') + '<span>' + esc(t('accountLocalNote')) + '</span></div>' +
+      (authErrorRaw ? '<div class="auth-error" role="alert">' + esc(authErrorText()) + '</div>' : '') +
+      '<button class="btn accent auth-google" data-action="login-google"><span class="google-g" aria-hidden="true">G</span><span data-auth-label>' + esc(t('continueGoogle')) + '</span></button>' +
+      '<button class="btn secondary" data-action="modal-close">' + esc(t('close')) + '</button>');
   }
   function baseUrl() {
     var o = location.origin;
@@ -1137,14 +1204,41 @@
     try { history.replaceState(null, '', location.pathname); } catch (e) {}
     startRun({ isDaily: false, preset: ch.mix, date: ch.date, mode: 'challenge', challenge: ch, customMix: ch.mixItems || null });
   }
+  /* Best-effort remote copy of a suggestion (POST /api/suggestions). Local
+     storage stays the source of truth when offline or unconfigured. */
+  function sendSuggestionRemote(promptId, text) {
+    try {
+      var payload = JSON.stringify({ promptId: promptId, text: text, lang: S.lang, date: todayKey() });
+      function post(token) {
+        var headers = { 'Content-Type': 'application/json' };
+        if (token) headers.Authorization = 'Bearer ' + token;
+        try {
+          var p = fetch('/api/suggestions', { method: 'POST', headers: headers, body: payload });
+          if (p && typeof p.catch === 'function') p.catch(function () {});
+        } catch (e) {}
+      }
+      if (AUTH && authReady && AUTH.isConfigured() && isSignedInClient() && typeof AUTH.getAccessToken === 'function') {
+        Promise.resolve().then(function () { return AUTH.getAccessToken(); }).then(function (token) {
+          post(token || null);
+        }, function () { post(null); });
+      } else {
+        post(null);
+      }
+    } catch (e) {}
+  }
   function onSuggest(promptId) {
     if (!run) return;
     var a = run.answers[run.idx];
     if (!a || !a.text) return;
-    var arr = loadSuggestions();
-    arr.push({ promptId: promptId, text: a.text, date: todayKey() });
-    saveSuggestions(arr);
-    S.metrics.suggestions += 1; saveState();
+    if (!run._suggestSent) run._suggestSent = {};
+    if (!run._suggestSent[run.idx]) {
+      run._suggestSent[run.idx] = true;
+      var arr = loadSuggestions();
+      arr.push({ promptId: promptId, text: a.text, date: todayKey() });
+      saveSuggestions(arr);
+      S.metrics.suggestions += 1; saveState();
+      sendSuggestionRemote(promptId, a.text);
+    }
     openModal('<h2>' + esc(t('suggestBtn')) + '</h2><p>' + esc(t('suggestThanks')) + '</p><p><b>' + esc(a.text) + '</b></p>' +
       '<button class="btn" data-action="modal-close">' + esc(t('close')) + '</button>');
   }
@@ -1153,6 +1247,46 @@
     copyText(exportText, t('exported'), null);
     openModal('<h2>' + esc(t('exportTitle')) + '</h2><div class="fb-explain" style="white-space:pre-wrap;max-height:240px;overflow:auto;font-size:11.5px">' +
       esc(exportText) + '</div><button class="btn" data-action="modal-close">' + esc(t('close')) + '</button>');
+  }
+
+  /* ---------------- auth (Supabase Google login via auth.js) ---------------- */
+  /* Loads /api/config and handles ?auth=callback without blocking the first
+     render; any failure leaves the solo app fully usable and local-only. */
+  function initAuth() {
+    if (!AUTH || typeof AUTH.loadConfig !== 'function') return;
+    try {
+      AUTH.onChange(function () { render(); });
+    } catch (e) {}
+    try {
+      // Returning from Google via the back button (bfcache) must not leave the
+      // "Signing in…" state stuck.
+      window.addEventListener('pageshow', function (ev) {
+        if (!ev || !ev.persisted || !authBusy) return;
+        authBusy = false;
+        if (document.querySelector('[data-action="login-google"]')) openAccountModal();
+        render();
+      });
+    } catch (e) {}
+    Promise.resolve().then(function () { return AUTH.loadConfig(); }).then(function (cfg) {
+      if (!cfg || !cfg.authEnabled || !AUTH.isConfigured()) return null;
+      authReady = true;
+      var href = '';
+      try { href = location.href || ''; } catch (e) {}
+      var hasCallback = /[?&](auth=callback|code=|error=)/.test(href) || /(?:^|[#&])(access_token|error)=/.test(location.hash || '');
+      if (!hasCallback) { render(); return null; }
+      return AUTH.handleCallback(href).then(function (result) {
+        render();
+        if (result && result.status === 'error') {
+          authErrorRaw = String(result.error || 'error');
+          openAccountModal();
+          toast(t('authErrGeneric'));
+        } else if (result && result.status === 'signed_in') {
+          authErrorRaw = '';
+          toast(t('authSignedInToast'));
+        }
+        return null;
+      });
+    }).catch(function () { /* auth is optional: keep playing local-only */ });
   }
 
   /* ---------------- render + events ---------------- */
@@ -1194,6 +1328,45 @@
       closeModal(); return;
     }
     if (a === 'lang') { S.lang = S.lang === 'en' ? 'es' : 'en'; saveState(); render(); return; }
+    if (a === 'account') { openAccountModal(); return; }
+    if (a === 'login-google') {
+      if (!AUTH || !authReady || !AUTH.isConfigured() || authBusy) return;
+      authBusy = true;
+      authErrorRaw = '';
+      el.disabled = true;
+      el.classList.add('is-busy');
+      var loginLabel = el.querySelector('[data-auth-label]');
+      if (loginLabel) loginLabel.textContent = t('authSigningIn');
+      Promise.resolve().then(function () {
+        return AUTH.signInWithGoogle(baseUrl() + '?auth=callback');
+      }).then(function (url) {
+        if (!url) throw new Error('no_url');
+        location.href = url;
+      }).catch(function () {
+        authBusy = false;
+        authErrorRaw = 'start_failed';
+        openAccountModal();
+      });
+      return;
+    }
+    if (a === 'sign-out') {
+      if (!AUTH || authBusy) return;
+      authBusy = true;
+      authErrorRaw = '';
+      el.disabled = true;
+      Promise.resolve().then(function () { return AUTH.signOut(); }).then(function () {
+        authBusy = false;
+        closeModal();
+        render();
+        toast(t('signedOutToast'));
+      }, function () {
+        authBusy = false;
+        closeModal();
+        render();
+        toast(t('signedOutToast'));
+      });
+      return;
+    }
     if (a === 'mix') { S.mix = L.presetOf(el.getAttribute('data-mix')); saveState(); render(); return; }
     if (a === 'start-daily') { startRun({ isDaily: true, preset: S.mix, date: todayKey(), mode: 'daily' }); return; }
     if (a === 'start-practice') { startRun({ randomMix: true, preset: S.mix, mode: 'practice' }); return; }
@@ -1288,4 +1461,8 @@
     if (start === 'daily') startRun({ isDaily: true, preset: S.mix, date: todayKey(), mode: 'daily' });
     else startRun({ randomMix: true, preset: S.mix, mode: 'practice' });
   })();
+
+  // Optional Supabase auth: never blocks the first render; hides the account
+  // pill entirely when /api/config reports auth disabled.
+  initAuth();
 })();

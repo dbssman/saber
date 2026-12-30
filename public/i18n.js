@@ -124,6 +124,17 @@
       pwaDismiss: 'Dismiss install prompt', pwaClose: 'Close',
       pwaUpdate: 'A new version of Saber is ready.', pwaUpdateNow: 'Update', pwaUpdateLater: 'Later',
       pwaOffline: 'Offline — playing from saved cache',
+      accountAria: 'Account', accountAriaSignedIn: 'Account · signed in as {name}', accountSignedIn: 'Signed in',
+      accountTitle: 'Your account',
+      accountSignedOutBody: 'Sign in with Google to keep your profile and suggestions together. You can keep playing without an account.',
+      accountLocalNote: 'Your progress, streak and stats stay on this device — signing in never resets them.',
+      continueGoogle: 'Continue with Google', authSigningIn: 'Signing in…', signOut: 'Sign out',
+      signedInAs: 'Signed in as {name}', signedOutToast: 'Signed out — your local progress is still here.',
+      authSignedInToast: 'Signed in — welcome!',
+      authErrGeneric: 'Sign-in didn’t finish. Please try again.',
+      authErrDenied: 'Google sign-in was cancelled. Try again whenever you like.',
+      authErrNetwork: 'Couldn’t reach the sign-in service. Check your connection and try again.',
+      authErrStart: 'Couldn’t start Google sign-in. Please try again.',
 
     },
 
@@ -248,6 +259,17 @@
       pwaDismiss: 'Descartar sugerencia de instalación', pwaClose: 'Cerrar',
       pwaUpdate: 'Hay una nueva versión de Saber lista.', pwaUpdateNow: 'Actualizar', pwaUpdateLater: 'Más tarde',
       pwaOffline: 'Sin conexión: juegas desde la caché',
+      accountAria: 'Cuenta', accountAriaSignedIn: 'Cuenta · sesión iniciada como {name}', accountSignedIn: 'Sesión iniciada',
+      accountTitle: 'Tu cuenta',
+      accountSignedOutBody: 'Inicia sesión con Google para tener tu perfil y tus sugerencias en un solo sitio. Puedes seguir jugando sin cuenta.',
+      accountLocalNote: 'Tu progreso, tu racha y tus estadísticas siguen en este dispositivo: iniciar sesión no los borra.',
+      continueGoogle: 'Continuar con Google', authSigningIn: 'Iniciando sesión…', signOut: 'Cerrar sesión',
+      signedInAs: 'Sesión iniciada como {name}', signedOutToast: 'Sesión cerrada: tu progreso local sigue aquí.',
+      authSignedInToast: '¡Sesión iniciada!',
+      authErrGeneric: 'No se pudo completar el inicio de sesión. Inténtalo de nuevo.',
+      authErrDenied: 'Se canceló el inicio de sesión con Google. Puedes intentarlo de nuevo cuando quieras.',
+      authErrNetwork: 'No se pudo conectar con el servicio de inicio de sesión. Comprueba tu conexión e inténtalo de nuevo.',
+      authErrStart: 'No se pudo iniciar el acceso con Google. Inténtalo de nuevo.',
 
     }
   };
