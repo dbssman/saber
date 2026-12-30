@@ -6,8 +6,9 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node src/server.js",
-    "test": "node scripts/check-syntax.js && node tests/logic.test.js && node tests/server.test.js && node tests/seo.test.js && node tests/questions.test.js",
+    "test": "node scripts/check-syntax.js && node tests/logic.test.js && node tests/units.test.js && node tests/server.test.js && node tests/seo.test.js && node tests/questions.test.js",
     "test:logic": "node tests/logic.test.js",
+    "test:units": "node tests/units.test.js",
     "test:server": "node tests/server.test.js",
     "test:seo": "node tests/seo.test.js",
     "test:questions": "node tests/questions.test.js",
