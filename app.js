@@ -13,6 +13,8 @@
   var DATE_OVERRIDE = PARAMS.get('date');
   var RESET = PARAMS.get('reset');
   var BLITZ_MS = 25000;
+  /* Opt-in layout mock only: ?ads=1 (both), ?ads=banner, ?ads=native. Default is ad-free. */
+  var ADS_MOCK = (function () { var a = PARAMS.get('ads'); return (a === '1' || a === 'banner' || a === 'native') ? a : ''; })();
 
   /* ---------------- i18n (copy lives in i18n.js) ---------------- */
   var I18N = window.SABER_I18N || { en: {}, es: {} };
@@ -163,6 +165,77 @@
   function kindIcon(kind) { return icon(kind === 'mc' ? 'quiz' : (kind === 'mag' ? 'estimate' : 'name')); }
 
   function $app() { return document.getElementById('app'); }
+
+  /* ---------------- DOM morphing ----------------
+     Update the existing DOM tree in place instead of replacing #app via
+     innerHTML on every state change. Keeps focused inputs, scroll position and
+     running animations intact, so hint/validation/poll updates don't flicker. */
+  function sameNodeKind(a, b) {
+    if (a.nodeType !== b.nodeType) return false;
+    return a.nodeType !== 1 || a.tagName === b.tagName;
+  }
+  function morphAttrs(el, src) {
+    var i, attr, name;
+    for (i = el.attributes.length - 1; i >= 0; i--) {
+      name = el.attributes[i].name;
+      if (!src.hasAttribute(name)) el.removeAttribute(name);
+    }
+    for (i = 0; i < src.attributes.length; i++) {
+      attr = src.attributes[i];
+      name = attr.name;
+      if ((name === 'value' || name === 'checked' || name === 'selected') && (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA' || el.tagName === 'OPTION')) continue;
+      if (el.getAttribute(name) !== attr.value) el.setAttribute(name, attr.value);
+    }
+    if (el.tagName === 'INPUT' || el.tagName === 'TEXTAREA') {
+      if (document.activeElement !== el) {
+        var want = src.getAttribute('value');
+        want = want == null ? '' : want;
+        if (el.value !== want) el.value = want;
+      }
+      if (el.tagName === 'INPUT') el.disabled = !!src.disabled;
+      if (src.hasAttribute('disabled')) el.setAttribute('disabled', ''); else el.removeAttribute('disabled');
+    }
+  }
+  function morphChildren(parent, srcParent) {
+    var cur = parent.firstChild;
+    var srcNodes = [];
+    var n = srcParent.firstChild;
+    while (n) { srcNodes.push(n); n = n.nextSibling; }
+    for (var i = 0; i < srcNodes.length; i++) {
+      var s = srcNodes[i];
+      if (!cur) {
+        parent.appendChild(document.importNode(s, true));
+        continue;
+      }
+      if (!sameNodeKind(cur, s)) {
+        var replacement = document.importNode(s, true);
+        parent.replaceChild(replacement, cur);
+        cur = replacement.nextSibling;
+        continue;
+      }
+      if (cur.nodeType === 1) {
+        morphAttrs(cur, s);
+        morphChildren(cur, s);
+      } else if (cur.nodeType === 3 && cur.nodeValue !== s.nodeValue) {
+        cur.nodeValue = s.nodeValue;
+      }
+      cur = cur.nextSibling;
+    }
+    while (cur) {
+      var rm = cur;
+      cur = cur.nextSibling;
+      parent.removeChild(rm);
+    }
+  }
+  function paintApp(html) {
+    var app = $app();
+    if (!app) return;
+    if (!app.firstChild) { app.innerHTML = html; return; }
+    var tpl = document.createElement('template');
+    if (!('content' in tpl)) { app.innerHTML = html; return; }
+    tpl.innerHTML = html;
+    morphChildren(app, tpl.content);
+  }
   function daysBetween(a, b) {
     var pa = a.split('-').map(Number), pb = b.split('-').map(Number);
     return Math.round((Date.UTC(pb[0], pb[1] - 1, pb[2]) - Date.UTC(pa[0], pa[1] - 1, pa[2])) / 86400000);
@@ -299,7 +372,7 @@
     html += '<div class="footer-nav"><button class="text-link" data-action="stats">' + icon('chart') + esc(t('statsLink')) + '</button>' +
       '<button class="text-link" data-action="store">' + icon('bag') + esc(t('storeBtn')) + '</button></div>' +
       '<div class="fineprint">' + esc(t('fairNote')) + '</div>';
-    $app().innerHTML = html;
+    paintApp(html);
   }
 
   /* ---------------- play ---------------- */
@@ -336,7 +409,7 @@
     var inp = document.getElementById('mag-input');
     if (!inp) return;
     var n = L.parseNumber(inp.value);
-    if (!isFinite(n) || n <= 0) { formError = t('formErrMag'); render(); return; }
+    if (!isFinite(n) || n <= 0) { formError = 'formErrMag'; render(); return; }
     formError = '';
     clearTimer();
     var cur = run.mix[run.idx], item = cur.item;
@@ -353,7 +426,7 @@
       render(); return;
     }
     var txt = String(raw || '').trim();
-    if (!txt) { formError = t('formErrRar'); render(); return; }
+    if (!txt) { formError = 'formErrRar'; render(); return; }
     formError = '';
     clearTimer();
     var m = L.matchRarity(item, txt);
@@ -573,14 +646,14 @@
           '<input id="mag-input" inputmode="decimal" autocomplete="off" placeholder="' + esc(t('phMag')) + '" value="' +
           esc(run._draftMag || '') + '" aria-label="' + esc(t('fbYourGuess')) + '">' +
           '<span class="input-unit">' + esc(pick(item.unit)) + '</span></div></div>' +
-          '<div class="form-error">' + esc(formError) + '</div>' +
+          '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
           '<button class="btn" type="submit">' + esc(t('lockIn')) + '</button></form>';
       } else {
         html += '<p class="q-sub">' + esc(t('qSubRar')) + '</p>' +
           '<form id="rar-form" autocomplete="off" novalidate><div class="input-wrap text">' +
           '<input id="rar-input" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" placeholder="' +
           esc(t('phRar')) + '" value="' + esc(run._draftRar || '') + '"></div>' +
-          '<div class="form-error">' + esc(formError) + '</div>' +
+          '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
           '<button class="btn" type="submit">' + esc(t('lockIn')) + '</button>' +
           '<button class="text-link" type="button" data-action="skip" style="width:100%">' + esc(t('skip')) + '</button></form>';
       }
@@ -591,7 +664,7 @@
       html += feedbackHtml(kind, item, ans);
     }
     html += '</section>';
-    $app().innerHTML = html;
+    paintApp(html);
     if (!ans && run.blitz) {
       if (run._deadlineIdx !== run.idx || !run._deadline) { run._deadlineIdx = run.idx; run._deadline = Date.now() + BLITZ_MS; }
       clearTimer();
@@ -667,6 +740,14 @@
     });
     html += '</div></section>';
 
+    // optional layout mock (feature flag ?ads=...; never shown by default)
+    if (ADS_MOCK === '1' || ADS_MOCK === 'native') {
+      html += '<aside class="ad-slot ad-slot-native" role="complementary" aria-label="' + esc(t('adSlotAria')) + '">' +
+        '<span class="ad-slot-tag">' + esc(t('adSlotTag')) + '</span>' +
+        '<div class="ad-slot-body"><span class="ad-slot-ico">' + icon('bulb') + '</span><div><b>' + esc(t('adSlotNativeTitle')) + '</b>' +
+        '<span>' + esc(t('adSlotNativeMeta')) + '</span></div></div></aside>';
+    }
+
     // fun vote
     html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(r.fun == null ? t('funQ') : t('funThanks')) + '</div>';
     if (r.fun == null) {
@@ -676,6 +757,12 @@
       html += '<div class="result-sub">' + (r.fun ? esc(t('funYes')) : esc(t('funNo'))) + '</div>';
     }
     html += '</section>';
+
+    if (ADS_MOCK === '1' || ADS_MOCK === 'banner') {
+      html += '<aside class="ad-slot ad-slot-banner" role="complementary" aria-label="' + esc(t('adSlotAria')) + '">' +
+        '<span class="ad-slot-tag">' + esc(t('adSlotTag')) + '</span>' +
+        '<div class="ad-slot-banner-box"><b>' + esc(t('adSlotBannerTitle')) + '</b><span>' + esc(t('adSlotBannerMeta')) + '</span></div></aside>';
+    }
 
     html += '<button class="btn" data-action="share">' + icon('share') + esc(t('share')) + '</button>' +
       '<div class="btn-row"><button class="btn secondary" data-action="challenge">' + icon('users') + esc(t('challengeBtn')) + '</button>' +
@@ -695,7 +782,7 @@
       '<div class="fineprint" style="text-align:left;padding:10px 0 0">' + esc(tpl('adsToday', { n: (S.adsToday ? S.adsToday.n : 0) })) + '</div>' +
       '</section>';
     html += '<div class="fineprint">' + esc(t('fairNote')) + '</div>';
-    $app().innerHTML = html;
+    paintApp(html);
   }
 
   /* ---------------- dive log ---------------- */
@@ -769,7 +856,7 @@
     });
     html += '<button class="btn secondary" data-action="back-result">' + esc(t('backToResult')) + '</button>' +
       '<button class="btn ghost" data-action="home">' + esc(t('home')) + '</button>';
-    $app().innerHTML = html;
+    paintApp(html);
   }
 
   /* ---------------- stats / experiment data ---------------- */
@@ -824,7 +911,7 @@
 
     html += '<button class="btn" data-action="export">' + esc(t('exportData')) + '</button>' +
       '<button class="btn ghost" data-action="home">' + esc(t('home')) + '</button>';
-    $app().innerHTML = html;
+    paintApp(html);
   }
 
   /* ---------------- modals ---------------- */
@@ -889,20 +976,25 @@
     var left = 3;
     whyKey = whyKey || 'adWhyHint';
     var root = document.getElementById('modal-root');
-    function draw() {
-      root.innerHTML = '<div class="modal-backdrop"><div class="modal center">' +
-        '<h2>' + esc(t('adTitle')) + '</h2>' +
-        '<div class="ad-box"><div class="ad-label">' + esc(t('adLabel')) + '</div>' +
-        '<div class="ad-count">' + (left > 0 ? left : '✓') + '</div>' +
-        '<div class="ad-note">' + esc(t('adNote')) + '</div></div>' +
-        '<p>' + esc(t(whyKey)) + '</p>' +
-        '<button class="btn" data-ad-ok ' + (left > 0 ? 'disabled' : '') + '>' +
-        (left > 0 ? esc(tpl('adWait', { s: left })) : esc(t('getHint'))) + '</button>' +
-        '<button class="text-link" data-ad-cancel>' + esc(t('cancel')) + '</button></div></div>';
-    }
-    draw();
+    // Draw the sheet once; the countdown only updates the number/label in place
+    // (replacing the modal each tick replayed its entrance animation = flicker).
+    root.innerHTML = '<div class="modal-backdrop"><div class="modal center">' +
+      '<h2>' + esc(t('adTitle')) + '</h2>' +
+      '<div class="ad-box"><div class="ad-label">' + esc(t('adLabel')) + '</div>' +
+      '<div class="ad-count" data-ad-count>' + left + '</div>' +
+      '<div class="ad-note">' + esc(t('adNote')) + '</div></div>' +
+      '<p>' + esc(t(whyKey)) + '</p>' +
+      '<button class="btn" data-ad-ok disabled>' + esc(tpl('adWait', { s: left })) + '</button>' +
+      '<button class="text-link" data-ad-cancel>' + esc(t('cancel')) + '</button></div></div>';
+    var countEl = root.querySelector('[data-ad-count]');
+    var okBtn = root.querySelector('[data-ad-ok]');
     adTimer = setInterval(function () {
-      left -= 1; draw();
+      left -= 1;
+      if (countEl) countEl.textContent = left > 0 ? String(left) : '✓';
+      if (okBtn) {
+        if (left > 0) { okBtn.disabled = true; okBtn.textContent = tpl('adWait', { s: left }); }
+        else { okBtn.disabled = false; okBtn.textContent = t('getHint'); }
+      }
       if (left <= 0) { clearInterval(adTimer); adTimer = null; }
     }, 1000);
     function handler(ev) {
@@ -1005,14 +1097,19 @@
   }
 
   var lastRenderKey = '';
+  var lastPlayPhaseKey = '';
   function render() {
     document.documentElement.lang = S.lang;
     if (view !== 'play') clearTimer();
     var renderKey = view + '|' + ((view === 'play' && run) ? run.idx : '') + '|' + (view === 'result' && resultView ? (resultView.mode + '|' + resultView.date) : '');
-    if (renderKey !== lastRenderKey) {
+    var playPhaseKey = (view === 'play' && run) ? (run.idx + '|' + (run.answers[run.idx] ? 'a' : 'q')) : '';
+    var transition = renderKey !== lastRenderKey;
+    var answered = !transition && view === 'play' && !!playPhaseKey && playPhaseKey !== lastPlayPhaseKey && playPhaseKey.slice(-1) === 'a';
+    if (transition) {
       lastRenderKey = renderKey;
       try { window.scrollTo(0, 0); } catch (e) {}
     }
+    lastPlayPhaseKey = playPhaseKey;
     if (view === 'groups' && window.SaberGroups) {
       window.SaberGroups.render(groupRoute);
       groupRoute = null;
@@ -1024,6 +1121,14 @@
     else if (view === 'divelog' && diveView) renderDiveLog();
     else if (view === 'stats') renderStats();
     else { view = 'home'; renderHome(); }
+    // Entrance animations only on real screen/question transitions; in-question
+    // repaints (hint, validation, fun vote, language switch) stay rock steady.
+    var app = $app();
+    if (app) {
+      app.classList.remove('enter', 'answered');
+      if (transition) { void app.offsetWidth; app.classList.add('enter'); }
+      else if (answered) { void app.offsetWidth; app.classList.add('answered'); }
+    }
   }
 
   document.addEventListener('click', function (ev) {
