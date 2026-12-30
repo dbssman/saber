@@ -62,7 +62,7 @@ Most important product risk is content depth and trust. Pipeline design:
    answer index balance, option-count/length limits, retired items). Supports
    `--check` (CI-friendly report, non-zero on policy breach) and `--apply`
    (deterministic rewrite of source JSON + rebuild + rework log entry).
-6. **Expansion**: grow from 33 to ~88+ bilingual prompts with sources, keeping
+6. **Expansion** *(done: 90 published — 50 trivia · 24 estimates · 16 name-one)*: grow from 33 to 90 bilingual prompts with sources, keeping
    all existing ids stable so archive/challenge links keep working.
 
 Success checks: `npm run questions:validate`, `npm run questions:rework --check`,
