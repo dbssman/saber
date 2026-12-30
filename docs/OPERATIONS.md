@@ -41,9 +41,12 @@ Smoke success prints 10 `ok` lines and `SMOKE-OK`; any `FAIL` line exits `1`.
 Checklist after deploy:
 
 - [ ] `GET /api/health` → `200`, `ok:true`, `app:"saber"`, expected `version`
-      (from `package.json`), `features.auth` matches Supabase config
+      (from `package.json`), `features.auth` matches Supabase config and
+      `features.groups` is `true` (with `groups` room count)
 - [ ] Smoke script passes all 10 checks (SEO, robots/sitemap, manifest, SW
       no-cache, og-image 1200×630, config, gzip, security headers)
+- [ ] Groups API smoke: create a room via `POST /api/groups`, confirm
+      `GET /api/groups/:code` returns it and `/api/health` shows `groups: 1`
 - [ ] Response headers include CSP, `nosniff`, `Referrer-Policy`,
       `Permissions-Policy`, `X-Frame-Options: DENY`, and HSTS on HTTPS
 - [ ] Deployment logs show the `listening` line with `url`, `host`, `port` and
@@ -57,7 +60,7 @@ Checklist after deploy:
 |---|---|---|
 | Railway deploy fails / healthcheck times out | Build logs; runtime logs for `Saber failed to start` / `EADDRINUSE`; `PORT` not set manually | Fix env or code, redeploy. Healthcheck is `/api/health`, timeout 30 s. |
 | `/api/health` 200 but site looks stale / wrong canonical URLs | `SITE_URL` variable vs actual domain; response headers `cache-control: no-cache` | Update `SITE_URL`, redeploy, rerun smoke. Content is cached in memory per process and refreshed on restart. |
-| Login/account pill missing, `/api/config` says `authEnabled:false` | Whether both Supabase vars are set; `SUPABASE_URL` valid http(s); startup warning in logs | Set both variables (public anon key only) and redeploy. Empty both to intentionally stay local-only. |
+| Sign-in pill opens "Google sign-in coming soon" modal, `/api/config` says `authEnabled:false` | Whether both Supabase vars are set; `SUPABASE_URL` valid http(s); startup warning in logs | Set both variables (public anon key only) and redeploy. Empty both to intentionally stay local-only; the sign-in pill remains visible in both modes. |
 | Browser blocks Supabase auth requests (CSP) | CSP header `connect-src` contains the configured Supabase origin + `wss://` | Verify `SUPABASE_URL` is set and redeploy; CSP is derived automatically at startup. |
 | `/api/suggestions` returns `429 rate_limited` | `Retry-After` header; per-IP bucket 30 requests/10 min (in memory per instance) | Wait for window reset; if legitimate traffic, adjust limiter or move to shared store (see scaling notes). |
 | `/api/suggestions` returns `502 upstream_error` | Supabase status; logs `Saber: request failed`; auth token validity | Upstream/network issue or invalid config. App stays usable; suggestions fall back to local copy. |

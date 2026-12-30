@@ -12,10 +12,10 @@ then synced to the `groups` branch.
 | Production URL | https://web-production-66af03c7.up.railway.app |
 | Health | https://web-production-66af03c7.up.railway.app/api/health → `{"ok":true,"app":"saber",...}` |
 | Railway project / service | `saber` (`724f65c5-6ef1-46b4-b88c-ecd48619a849`) / `web` (`329ed3ed-3b74-4f2a-9c40-47d5470e63be`) |
-| Deploy source | GitHub `dbssman/saber` `main` (auto-deploy on push), Docker builder via `railway.json` |
+| Deploy source | GitHub `dbssman/saber` `main` (releases triggered via Railway MCP `redeploy(latestCommit)`; Docker builder via `railway.json`) |
 | Runtime env | `NODE_ENV=production`, `SITE_URL=https://web-production-66af03c7.up.railway.app`, `LOG_LEVEL=info`; Supabase vars unset (blocked) |
 | GitHub repo | https://github.com/dbssman/saber (made **public** so Railway's GitHub integration could access it — it started with no remote and was created private) |
-| Groups branch | `groups` synced with main (`d0b6a2c`), tests green in `~/source/saber-groups`; not merged into `main` and not deployed |
+| Groups branch | `groups` synced with main incl. branding (`7f3a383`), tests green in `~/source/saber-groups`; **kept separate/untouched for the user-feedback pass (PRs #16–#17)**, not merged into `main` and not deployed |
 
 Smoke: `npm run smoke -- https://web-production-66af03c7.up.railway.app` → **SMOKE-OK (10 checks)**.
 Live browser smoke (Chromium, 390×844): home renders, full 8-question daily mix
@@ -72,6 +72,35 @@ orchestrator rebuilt the generated bank and resolved cross-PR conflicts in
   triggered runs stayed `queued` with no runner assigned during the session
   (`runner_name: null`); results were verified locally instead.
 
+## Branding follow-up (queued instruction, PR #14)
+
+- **Logo:** designed in VectorCraft (vectorcraft MCP server) as two artboards in
+  `assets/logo/saber-logo.vectorcraft` — a rounded espresso `#1b1510` tile and
+  a full-bleed maskable artboard, each with a custom cream `S` (vector stroke,
+  no font dependency), a persimmon slash sweep and a 4-point spark. Exported
+  from VectorCraft to `assets/icon.svg` / `assets/icon-maskable.svg` plus PNG
+  sizes; `public/favicon.svg` mirrors `assets/icon.svg`.
+- **Icon set shipped:** `public/favicon.ico` (16/32/48 PNG entries),
+  `favicon.svg`, `favicon-16.png`, `favicon-32.png`, `favicon-48.png`,
+  `apple-touch-icon.png` (180, opaque full-bleed maskable artboard so iOS does
+  not fill corners black), `icons/icon-192.png`, `icon-512.png`,
+  `icon-1024.png`, `icon-maskable-192.png`, `icon-maskable-512.png`.
+- **Wiring:** `index.html` head links (ICO + SVG + 32/16 PNG + apple touch +
+  manifest), manifest icon list (5 icons incl. maskable 192 + 512), service
+  worker precache bumped to `saber-shell-v3` (main) / `v4` (groups) with the
+  new favicon/icon entries, Open Graph image updated with the new logo mark,
+  `scripts/build-icons.js` now renders the entire favicon + PWA set and packs
+  `favicon.ico` from the 16/32/48 PNGs.
+- **Verified:** full `npm test` on `main` (PWA tests validate PNG IHDR of every
+  icon/favicon, ICO directory + embedded PNG signatures, VectorCraft SVG
+  structure/colours, precache coverage; SEO tests validate head links and OG
+  image 1200×630); `groups` worktree `npm test` green after merging main
+  (branding + groups precache `v4`); live Railway deployment (commit `18b33cc`)
+  smoke 10/10 (manifest now reports 5 icons, og-image 110,510 bytes); live
+  head links, `favicon.ico`, SVG/PNG favicons, apple-touch-icon, all PWA icons,
+  manifest, `sw.js` (v3) and OG image fetched and SHA-256-matched against the
+  local files.
+
 ## Blocked on credentials / external accounts
 
 1. **Supabase project creation — free-plan quota.** Management API auth works
@@ -99,3 +128,39 @@ orchestrator rebuilt the generated bank and resolved cross-PR conflicts in
    Railway's GitHub source connection to deploy `main` via Docker/`railway.json`.
 4. **GitHub Actions runners (external).** Runs queue without a runner assigned;
    no repo-side fix available in this session.
+
+## User feedback follow-up (2026-12-30, PRs #16–#17, deployed)
+
+Live: **https://web-production-66af03c7.up.railway.app** — Railway project
+`saber` / service `web`, deployment `ab5618ec-c567-46ea-85a3-cc0f9f836100`
+(`SUCCESS`) built from `main` commit `f7152de` (merge of PR #17; includes PR #16).
+Verified with `npm run smoke -- https://web-production-66af03c7.up.railway.app`
+→ **SMOKE-OK (10 checks)**, health `v1.5.0 auth=false`.
+
+| PR | Branch | Summary |
+|---|---|---|
+| [#16](https://github.com/dbssman/saber/pull/16) | `feat/visible-auth-language` | Always-visible **Sign in / Entrar** pill in the topbar (signed-out modal runs Google PKCE when Supabase is configured, or explains "coming soon" with disabled Google button when unconfigured); visible segmented **EN \| ES** language switch showing both languages and highlighting the active one (`aria-pressed`), responsive to 320px; asset `?v=13` / SW cache bump; wiring tests |
+| [#17](https://github.com/dbssman/saber/pull/17) | `fix/spanish-copy` | Full Spain-Spanish copy review: UI/buttons/errors/share text (`ronda`, `Elige tu receta`, `Análisis de la ronda`, `Racha de 1 día`, active-voice auth errors, Spain percent formatting `13 %` / `5,2 %`), all 90 question-bank prompts/hints/explanations/options (DGT `señal de STOP (R-2)`, `Open de Australia`/`US Open`, `«El padrino» (1972)`, `teremín`, agreement fixes), Spanish SEO title/description/FAQ/JSON-LD, bilingual offline fallback, regression tests; SW cache `v5` |
+
+**Live mobile verification (Chromium, 390×844, fresh context):**
+
+- `/?reset=1&lang=es` → `<html lang="es">`, Spanish `<title>` / description,
+  Spanish home copy (`RONDA DE HOY`, `ELIGE TU RECETA`, `Empezar la ronda de hoy`),
+  topbar `Saber / Entrar / EN | ES` with ES active (`aria-pressed="true"`),
+  no horizontal overflow (`scrollWidth == clientWidth == 390`).
+- Tapping **Entrar** opens `Iniciar sesión en Saber`: explains Google sign-in is
+  not yet available on this server, local-progress note, disabled
+  `Continuar con Google` + `INICIO DE SESIÓN CON GOOGLE: PRÓXIMAMENTE`, `Cerrar`.
+- Tapping **EN** switches to English (`Know it. Estimate it. Name it.`,
+  `TODAY’S MIX`, `Sign in`, EN active); tapping **ES** switches back.
+- Starting the daily mix renders Spanish question `¿Qué torneo de Grand Slam de
+  tenis se juega sobre hierba?` with the reviewed options `Open de Australia`,
+  `Wimbledon`, `Roland Garros`, `US Open`; zero console errors/warnings.
+- Configured auth verified locally against a mock Supabase server: sign-in pill
+  → Google modal → mock PKCE authorize/callback → signed-in avatar pill (Ada
+  Lovelace). Live Google sign-in remains blocked on Supabase quota/Google OAuth
+  credentials (see Blocked section above).
+
+**Local checks:** `npm test` all suites green; `npm run questions:validate --
+--strict` 0 errors/0 warnings; `npm run questions:rework -- --check --strict`
+no breaches. `groups` branch left separate (not merged into `main`, not deployed).

@@ -13,11 +13,11 @@ build-time `rsvg-convert` call for the icon PNGs.
 | Icon sources | `assets/icon.svg`, `assets/icon-maskable.svg` | Exported from the VectorCraft master: espresso `#1b1510` tile, cream `#fbf4e6` S, persimmon gradients `#ff8a55 → #d4431f`; the maskable source is full-bleed with the glyph scaled inside the 80 % safe circle |
 | Generated icons | `public/icons/icon-192.png`, `icon-512.png`, `icon-1024.png`, `icon-maskable-192.png`, `icon-maskable-512.png`, `public/apple-touch-icon.png`, `public/favicon-16.png`, `favicon-32.png`, `favicon-48.png`, `favicon.ico`, `favicon.svg` | PNGs exported from VectorCraft (and reproducible via `scripts/build-icons.js` / `npm run icons:build`, which also packs the 16/32/48 PNGs into `favicon.ico` and mirrors `favicon.svg`) |
 | Head wiring | `public/index.html` | `<link rel="icon" href="favicon.ico" sizes="any">`, SVG favicon, 16/32 PNG favicons, `apple-touch-icon` 180×180 (opaque full-bleed), manifest link |
-| Service worker | `public/sw.js` | Versioned precache (`saber-shell-v3`), network-first navigation with cached `index.html` fallback, stale-while-revalidate static assets, `/api/health` offline JSON, UI-controlled `SKIP_WAITING` |
+| Service worker | `public/sw.js` | Versioned precache (`saber-shell-v6`), network-first navigation with cached `index.html` fallback, stale-while-revalidate static assets, `/api/health` offline JSON, UI-controlled `SKIP_WAITING`; bilingual EN/ES offline fallback page |
 | Client PWA module | `public/pwa.js` | Secure-context SW registration, update bar, install pill (`beforeinstallprompt` + iOS Share hint), offline pill; owns `#pwa-ui` outside `#app` |
 | Copy | `public/i18n.js` | `pwa*` keys in EN + ES (parity-checked by `tests/logic.test.js`) |
 | Styles | `public/styles.css` | `.pwa-*` components using the design tokens, safe-area insets, below modal z-index, reduced-motion friendly |
-| HTML wiring | `public/index.html` | `<link rel="manifest" href="manifest.webmanifest">`, existing apple/mobile web-app meta tags, `<script src="pwa.js?v=12">` after `app.js` |
+| HTML wiring | `public/index.html` | `<link rel="manifest" href="manifest.webmanifest">`, existing apple/mobile web-app meta tags, `<script src="pwa.js?v=14">` after `app.js` |
 | Server | `src/server.js` | `.webmanifest` → `application/manifest+json; charset=utf-8`; `no-cache` for HTML/JS/CSS/manifest (incl. `sw.js`); 7-day cache for PNG/SVG/ICO/woff2; `Service-Worker-Allowed: /` on `/sw.js` |
 | Shortcuts | `public/app.js` | `?start=daily` / `?start=practice` auto-start once at boot, then strip the `start` param with `history.replaceState` |
 | Tests | `tests/pwa.test.js` | Manifest/icon/HTML/SW static checks, a VM harness exercising the SW fetch strategies, server header checks |
@@ -52,12 +52,12 @@ precedence over `start`.
 
 | Request | Strategy |
 |---|---|
-| `install` | `cache.addAll(PRECACHE)` into `saber-shell-<SW_VERSION>`: `/`, `/index.html`, `/styles.css`, `/app.js`, `/logic.js`, `/questions.js`, `/i18n.js`, `/pwa.js`, `/manifest.webmanifest`, all 4 Fraunces woff2 files, icons 192/512/maskable 192+512, `favicon.ico`, `favicon.svg`, `favicon-16.png`, `favicon-32.png`, `apple-touch-icon.png`. **No `skipWaiting()`** — a new version waits for the UI prompt. |
+| `install` | `cache.addAll(PRECACHE)` into `saber-shell-<SW_VERSION>`: `/`, `/index.html`, `/styles.css`, `/app.js`, `/groups.js`, `/logic.js`, `/questions.js`, `/i18n.js`, `/pwa.js`, `/manifest.webmanifest`, all 4 Fraunces woff2 files, icons 192/512/maskable 192+512, `favicon.ico`, `favicon.svg`, `favicon-16.png`, `favicon-32.png`, `apple-touch-icon.png`. **No `skipWaiting()`** — a new version waits for the UI prompt. |
 | `activate` | Delete every cache whose name is not the current `CACHE_NAME`, then `self.clients.claim()`. |
 | Navigation (`request.mode === 'navigate'`) | **Network-first**: a successful HTML response is returned and copied into the cache under `/index.html` (so online visitors pick up a deploy immediately). On network failure, fall back to cached `/index.html` (then `/`), then a minimal offline HTML page (503). `/?lang=es` and `/?start=…` are served by the same cached shell; `app.js` handles language/start client-side. |
 | `/api/health` | **Network-first**; when offline returns `503` JSON `{ "ok": false, "offline": true }` (`application/json`, `no-store`). |
-| Other `/api/*` | **Network-only** — the worker does not call `respondWith`, so requests behave exactly as without a SW (future auth/groups/suggestions endpoints are never served stale). |
-| Static assets (JS, CSS, fonts, images, manifest, JSON; by `destination` or extension) | **Stale-while-revalidate**: cache hit returns immediately and refreshes in the background; a miss fetches from the network, stores successful same-origin non-opaque responses, and returns them. Cache keys ignore the query string, so `/styles.css?v=12` matches the precached `/styles.css`. |
+| Other `/api/*` | **Network-only** — the worker does not call `respondWith`, so requests behave exactly as without a SW (auth, groups and suggestions endpoints are never served stale). |
+| Static assets (JS, CSS, fonts, images, manifest, JSON; by `destination` or extension) | **Stale-while-revalidate**: cache hit returns immediately and refreshes in the background; a miss fetches from the network, stores successful same-origin non-opaque responses, and returns them. Cache keys ignore the query string, so `/styles.css?v=14` matches the precached `/styles.css`. |
 | Everything else | Not intercepted: non-`GET`, cross-origin requests, `Range` requests, and `/sw.js` itself. Opaque (`response.type === 'opaque'`) responses are never cached. |
 
 Cache misses for non-precached static files while offline return `504`.
@@ -69,7 +69,7 @@ Cache misses for non-precached static files while offline return `504`.
    whenever the precache list or caching logic changes. `CACHE_NAME` is derived
    from it (`saber-shell-v2`), so `activate` removes the old cache.
 3. If a static asset changed, bump the `?v=` cache-busting query in
-   `public/index.html` (currently `?v=12`) so browsers and the SW refresh it
+   `public/index.html` (currently `?v=14`) so browsers and the SW refresh it
    even before the new worker activates.
 4. Run `npm test` (checks every `PRECACHE` URL maps to a file in `public/`).
 

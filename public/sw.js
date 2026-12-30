@@ -14,7 +14,7 @@
    Bump SW_VERSION whenever PRECACHE or the caching logic changes. */
 'use strict';
 
-const SW_VERSION = 'v4';
+const SW_VERSION = 'v6';
 const CACHE_NAME = 'saber-shell-' + SW_VERSION;
 const INDEX_PATH = '/index.html';
 
@@ -48,12 +48,15 @@ const PRECACHE = [
 const STATIC_DESTINATIONS = { style: true, script: true, font: true, image: true };
 const STATIC_EXT = /\.(?:js|css|woff2?|ttf|otf|svg|png|jpe?g|gif|webp|ico|json|webmanifest)$/i;
 const OFFLINE_HTML = '<!doctype html><html lang="en"><head><meta charset="utf-8">' +
-  '<meta name="viewport" content="width=device-width, initial-scale=1"><title>Saber — offline</title></head>' +
+  '<meta name="viewport" content="width=device-width, initial-scale=1"><title>Saber — offline / sin conexión</title></head>' +
   '<body style="margin:0;background:#f5efe3;color:#1b1510;font-family:Georgia,serif">' +
   '<main style="max-width:32rem;margin:0 auto;padding:4rem 1.5rem">' +
   '<h1 style="font-size:2rem;margin:0 0 .75rem">Saber is offline</h1>' +
-  '<p style="font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;line-height:1.5;color:#6b6153">' +
+  '<p lang="en" style="font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;line-height:1.5;color:#6b6153">' +
   'Open Saber once while online so the app can be saved for offline play, then try again.</p>' +
+  '<h1 lang="es" style="font-size:2rem;margin:1.75rem 0 .75rem">Saber está sin conexión</h1>' +
+  '<p lang="es" style="font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;line-height:1.5;color:#6b6153">' +
+  'Abre Saber una vez con conexión para guardar la aplicación y poder jugar sin conexión; después vuelve a intentarlo.</p>' +
   '</main></body></html>';
 
 function absoluteUrl(pathname) {

@@ -1,6 +1,6 @@
 # Saber — Deployment (Railway + Docker)
 
-Status: deployed 2026-12-30 (PR #12). **Live:** https://web-production-66af03c7.up.railway.app
+Status: deployed 2026-12-30 (PR #12; includes PRs #16–#17 and the merged Groups feature). **Live:** https://web-production-66af03c7.up.railway.app
 — Railway project `saber` / service `web`, source GitHub `dbssman/saber` `main`
 (Docker builder via `railway.json`), env `NODE_ENV=production`,
 `SITE_URL=https://web-production-66af03c7.up.railway.app`, `LOG_LEVEL=info`;
@@ -22,7 +22,9 @@ Supabase env vars are not set yet (see `docs/SUPABASE.md`). Verify with
 
 The app is a single Node 22 process serving `public/` plus SEO routes
 (`/`, `?lang=es`, `/robots.txt`, `/sitemap.xml`) and APIs (`/api/health`,
-`/api/config`, `/api/suggestions`). There is no build step and no database.
+`/api/config`, `/api/suggestions`, `/api/groups...`). Live groups are in-memory
+per process (rooms reset on restart, no database); there is no build step and
+no database.
 
 ## Railway deployment
 
@@ -144,7 +146,8 @@ returns `202 local-only`, and the CSP has no Supabase origin.
 - `version` comes from `package.json`; `uptime` is process uptime in seconds;
   `features.auth` reflects whether Supabase is configured;
   `features.suggestions` reports that the suggestions API is available
-  (202 local-only or stored when configured).
+  (202 local-only or stored when configured); `features.groups` is `true` and
+  `groups` is the current in-memory room count.
 - `railway.json` uses `/api/health` with `healthcheckTimeout: 30`.
 - The Docker image also has a `HEALTHCHECK` using Node's built-in `fetch`.
 - Request timeouts: 30 s request / 15 s headers. Graceful shutdown on

@@ -133,6 +133,8 @@ h1, h2, h3 { margin: 0; }
 /* ---------- top bar ---------- */
 .topbar { display: flex; align-items: center; justify-content: space-between; gap: 10px; }
 .brand { display: flex; align-items: center; gap: 11px; min-width: 0; }
+.brand-text { min-width: 0; overflow: hidden; }
+.brand-name { white-space: nowrap; }
 .brand-mark {
   width: 40px; height: 40px; border-radius: 13px; flex: none;
   background: linear-gradient(155deg, #ff925f 0%, #e4502a 55%, #c33c19 100%);
@@ -142,7 +144,7 @@ h1, h2, h3 { margin: 0; }
 .brand-mark .ic { width: 21px; height: 21px; vertical-align: 0; }
 .brand-name { font-family: var(--serif); font-weight: 800; font-size: 24px; letter-spacing: -.03em; line-height: 1; }
 .brand-tag { color: var(--muted); font-size: 11px; margin-top: 3px; letter-spacing: .015em; }
-.top-actions { display: flex; align-items: center; gap: 8px; }
+.top-actions { display: flex; align-items: center; gap: 7px; flex: none; margin-left: auto; }
 .pill-btn {
   border: 1px solid var(--line); background: rgba(255, 253, 248, .86);
   border-radius: 999px; min-height: 40px; padding: 0 14px;
@@ -155,9 +157,28 @@ h1, h2, h3 { margin: 0; }
 .pill-btn.round .ic { width: 17px; height: 17px; vertical-align: 0; }
 .pill-btn:active { transform: scale(.94); background: #f5efe2; }
 
-/* account pill + auth modal (only shown when Supabase auth is configured) */
+/* language switch: both EN and ES always visible, active one highlighted */
+.lang-switch {
+  display: inline-flex; align-items: center; gap: 2px; padding: 3px;
+  border: 1px solid var(--line); border-radius: 999px;
+  background: rgba(255, 253, 248, .86);
+  box-shadow: 0 1px 2px rgba(27, 23, 18, .05), inset 0 1px 0 #fff;
+  backdrop-filter: blur(6px);
+}
+.lang-opt {
+  border: 0; background: transparent; border-radius: 999px;
+  min-height: 32px; min-width: 30px; padding: 0 8px;
+  font-size: 11.5px; font-weight: 800; letter-spacing: .04em; color: var(--muted);
+  transition: background .15s, color .15s, transform .12s var(--ease);
+}
+.lang-opt.active { background: var(--ink); color: var(--cream); box-shadow: 0 1px 2px rgba(27, 23, 18, .25); }
+.lang-opt:active { transform: scale(.94); }
+
+/* account pill + auth modal */
 .acct-pill { color: var(--ink-2); }
 .acct-pill .ic { width: 18px; height: 18px; vertical-align: 0; }
+.acct-pill.sign-in { display: inline-flex; align-items: center; gap: 6px; padding: 0 12px; letter-spacing: .01em; }
+.acct-pill.sign-in .acct-label { white-space: nowrap; }
 .acct-pill.signed-in { padding: 0; width: 40px; border-color: rgba(228, 80, 42, .32); background: linear-gradient(180deg, #fffefa, #fdf4ea); }
 .acct-initial {
   width: 28px; height: 28px; border-radius: 50%; display: grid; place-items: center;
@@ -184,6 +205,10 @@ h1, h2, h3 { margin: 0; }
 .auth-error {
   padding: 11px 12px; border-radius: 15px; background: var(--red-soft); border: 1px solid rgba(185, 58, 43, .22);
   color: var(--red); font-size: 13px; font-weight: 650; line-height: 1.4;
+}
+.auth-unavailable-note {
+  text-align: center; color: var(--muted); font-size: 12px; font-weight: 800;
+  letter-spacing: .03em; text-transform: uppercase;
 }
 .auth-google { gap: 10px; }
 .auth-google .google-g {
@@ -934,6 +959,7 @@ body .app { padding-bottom: calc(max(36px, env(safe-area-inset-bottom)) + var(--
   .suggest-card:hover { transform: translateY(-1px); box-shadow: 0 12px 22px -14px rgba(159, 103, 18, .45); }
   .seg-btn:hover:not(.active) { color: var(--ink); }
   .pill-btn:hover { background: #fffefa; border-color: var(--line-2); }
+  .lang-opt:hover:not(.active) { color: var(--ink); }
   .hint-btn:hover { background: #f6f0e4; }
   .g-board-row:hover, .g-result-row:hover, .g-player:hover { filter: brightness(.985); }
   .pwa-install-main:hover { background: rgba(255, 255, 255, .08); }
@@ -966,6 +992,24 @@ body .app { padding-bottom: calc(max(36px, env(safe-area-inset-bottom)) + var(--
   .pwa-update { flex-wrap: wrap; }
   .pwa-update-msg { flex: 1 1 100%; padding-right: 6px; }
   .pwa-update-actions { width: 100%; justify-content: flex-end; }
+}
+
+/* ---------- topbar on phones: keep sign-in + EN/ES visible ---------- */
+@media (max-width: 560px) {
+  .brand-tag { display: none; }
+  .brand { gap: 9px; }
+  .brand-mark { width: 36px; height: 36px; border-radius: 12px; }
+  .brand-mark .ic { width: 19px; height: 19px; }
+  .brand-name { font-size: 22px; }
+  .topbar { gap: 7px; }
+  .top-actions { gap: 5px; }
+}
+@media (max-width: 370px) {
+  .top-actions { gap: 5px; }
+  .acct-pill.sign-in { padding: 0 8px; gap: 4px; font-size: 11.5px; }
+  .acct-pill.sign-in .ic { width: 16px; height: 16px; }
+  .lang-switch { padding: 2px; }
+  .lang-opt { min-width: 26px; padding: 0 6px; font-size: 11px; min-height: 30px; }
 }
 
 /* ---------- small phones ---------- */

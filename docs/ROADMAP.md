@@ -1,6 +1,6 @@
 # Saber — product roadmap (from trends & player evidence, Dec 2026)
 
-> **Status:** PoC v4 ships items 1–6 below in simulated/local form on `main`, plus matcher v2 (accents, word order, articles, abbreviations, plurals, aliases/synonyms, typo tolerance, tappable “did you mean”, rejection of nonsense), EN/ES copy passes and design v4. **Live groups** (rooms with codes/invite links, host-paced synchronized 8-prompt sessions, reveal, final leaderboard + points matrix, rematch, sharing) live on the `groups` branch in `~/source/saber-groups` (see `WORKTREES.md`), not on `main`. Remaining: real backend crowd counts/percentiles across devices, accounts, persistent group storage, real ads/IAP, more content.
+> **Status:** PoC v4 ships items 1–6 below in simulated/local form on `main`, plus matcher v2 (accents, word order, articles, abbreviations, plurals, aliases/synonyms, typo tolerance, tappable “did you mean”, rejection of nonsense), EN/ES copy passes and design v4. **Live groups** (rooms with codes/invite links, host-paced synchronized 8-prompt sessions, reveal, final leaderboard + points matrix, rematch, sharing) are merged into `main` (from the `groups` branch, see `WORKTREES.md`) and deployed. Remaining: real backend crowd counts/percentiles across devices, accounts, persistent group storage, real ads/IAP, more content.
 
 Evidence: `game-miner/studies/daily-trends/TRENDS_BRIEF.md` (review mining of 3,000 word-trivia reviews + 1,903 reviews of trending daily apps + Wordle / NYT Games / Krillion facts). Tags: `[FACT]` from the data, `[SOURCE]` external, `[H]` hypothesis to test.
 
@@ -49,7 +49,7 @@ Krillion's Daily Dive is **7 prompts, almost all naming**; our 4/2/2 mix is more
 - Why: players repeatedly ask to **buy once** and reject subscriptions: `"If it were a one time purchase, I'd have bought premium. But I'm not paying a subscription"`, `"ad free for the year was $6 now it's that a month"`. Subscription/pay mentions: word-trivia 7.6% (168−/32+), Farout 28.2% (23−/12+), NYT Games 20.4% (73−/22+). `[FACT]`
 - Never: locked daily, wait timers (`"wait 9 hrs"`), "5 levels then pay", premium upsells mid-game, subscription-only remove-ads. `[FACT: Farout / Krillion-clone reviews]`
 
-### 7. Groups & live trivia sessions — **shipped in PoC v4 on the `groups` branch** (`~/source/saber-groups`, see `WORKTREES.md`)
+### 7. Groups & live trivia sessions — **shipped in PoC v4 on `main`** (merged from the `groups` branch, see `WORKTREES.md`)
 - Named group/room with a 6-letter code + invite link (`?group=CODE`); lobby with players and host controls; host picks Classic or Naming and starts a **synchronized 8-prompt session** (same mix/order for everyone).
 - Everyone answers the same question; **server-authoritative scoring** (same logic as solo, including matcher v2 and estimate parsing); answers/points stay hidden until the host reveals; reveal shows the correct answer, your result and **every player's answer + points**; host advances. Public room state exposes only separate public player ids (bearer tokens never leak), and a live session cannot be overwritten by a second start.
 - **Final leaderboard** with winner headline (ties handled), ranked bars and a question-by-question points matrix; host can *Play again* (same mix) or *New mix*; everyone can share the group result + code/link.

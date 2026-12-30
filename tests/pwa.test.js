@@ -261,7 +261,21 @@ function checkHtmlAndClient() {
   assert.ok(I18N.es.pwaInstallIos.includes('Compartir') && I18N.es.pwaInstallIos.includes('pantalla de inicio'), 'ES iOS install hint');
   assert.ok(I18N.en.pwaInstallIos.includes('Add to Home Screen'), 'EN iOS install hint');
 
-  console.log('ok PWA wiring: manifest link, pwa.js script, client guards, i18n keys EN/ES');
+  // Always-visible sign-in entry point + explicit EN/ES switch.
+  assert.ok(app.includes('acct-pill sign-in'), 'topbar renders a labelled sign-in pill');
+  assert.ok(!app.includes("if (!authReady || !AUTH || !AUTH.isConfigured()) return '';"), 'sign-in pill is not hidden when auth is unconfigured');
+  assert.ok(app.includes('authUnavailableBody') && app.includes('authUnavailableBadge'), 'unconfigured auth modal explains availability');
+  assert.ok(app.includes('auth-unavailable-note') && app.includes('aria-disabled="true"'), 'unconfigured Google button is visibly disabled');
+  assert.ok(app.includes('function langSwitch()') && app.includes("opt('en', 'langEn', 'EN', 'English')") && app.includes("opt('es', 'langEs', 'ES', 'Español')"), 'language switch renders both EN and ES options');
+  assert.ok(app.includes('aria-pressed=') && app.includes('data-lang="'), 'language switch exposes active state + explicit language values');
+  const stylesCss = fs.readFileSync(path.join(PUBLIC, 'styles.css'), 'utf8');
+  assert.ok(stylesCss.includes('.lang-switch') && stylesCss.includes('.lang-opt.active'), 'language switch styling exists');
+  for (const key of ['langEn', 'langEs', 'signInCta', 'signInAria', 'signInTitle', 'authUnavailableBody', 'authUnavailableBadge']) {
+    assert.ok(typeof I18N.en[key] === 'string' && I18N.en[key].trim().length > 0, 'EN UX string: ' + key);
+    assert.ok(typeof I18N.es[key] === 'string' && I18N.es[key].trim().length > 0, 'ES UX string: ' + key);
+  }
+
+  console.log('ok PWA wiring: manifest link, pwa.js script, client guards, i18n keys EN/ES, sign-in + language switch');
 }
 
 /* ---------------- service worker static checks ---------------- */

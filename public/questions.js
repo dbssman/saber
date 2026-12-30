@@ -65,7 +65,7 @@
       ],
       "explain": {
         "en": "Nitrogen makes up about 78% of the atmosphere; oxygen is ~21% and argon ~0.9%.",
-        "es": "El nitrógeno supone cerca del 78 % de la atmósfera; el oxígeno, ~21 %, y el argón, ~0,9 %."
+        "es": "El nitrógeno supone cerca del 78 % de la atmósfera; el oxígeno ronda el 21 % y el argón, el 0,9 %."
       }
     },
     {
@@ -322,7 +322,7 @@
       "correct": 2,
       "question": {
         "en": "In which year did the Berlin Wall open?",
-        "es": "¿En qué año se abrió el Muro de Berlín?"
+        "es": "¿En qué año cayó el Muro de Berlín?"
       },
       "options": [
         {
@@ -499,7 +499,7 @@
       ],
       "explain": {
         "en": "Kilimanjaro’s snowy Uhuru Peak sits in northern Tanzania, close to the Kenyan border.",
-        "es": "El nevado pico Uhuru del Kilimanjaro se alza en el norte de Tanzania, cerca de la frontera con Kenia."
+        "es": "La cima nevada del Uhuru, en el Kilimanjaro, se alza en el norte de Tanzania, cerca de la frontera con Kenia."
       }
     },
     {
@@ -539,7 +539,7 @@
       "correct": 3,
       "question": {
         "en": "Which letter is the chemical symbol for potassium?",
-        "es": "¿Qué letra es el símbolo químico del potasio?"
+        "es": "¿Qué letra representa el símbolo químico del potasio?"
       },
       "options": [
         {
@@ -725,7 +725,7 @@
       "correct": 0,
       "question": {
         "en": "Which satellite became the first human-made object to orbit Earth in 1957?",
-        "es": "¿Qué satélite fue, en 1957, el primer objeto construido por el ser humano en orbitar la Tierra?"
+        "es": "¿Qué satélite lanzado en 1957 fue el primer objeto fabricado por el ser humano en orbitar la Tierra?"
       },
       "options": [
         {
@@ -1102,7 +1102,7 @@
       "options": [
         {
           "en": "Australian Open",
-          "es": "Abierto de Australia"
+          "es": "Open de Australia"
         },
         {
           "en": "Wimbledon",
@@ -1114,7 +1114,7 @@
         },
         {
           "en": "US Open",
-          "es": "Abierto de Estados Unidos"
+          "es": "US Open"
         }
       ],
       "explain": {
@@ -1438,7 +1438,7 @@
       "correct": 0,
       "question": {
         "en": "How many sides does a standard stop sign have?",
-        "es": "¿Cuántos lados tiene una señal de stop estándar?"
+        "es": "¿Cuántos lados tiene una señal de STOP?"
       },
       "options": [
         {
@@ -1460,7 +1460,7 @@
       ],
       "explain": {
         "en": "Stop signs are octagons — one of the few eight-sided shapes on the road.",
-        "es": "Las señales de stop son octógonos, una de las pocas formas de ocho lados en la carretera."
+        "es": "La señal de STOP (R-2) es un octógono: una de las pocas señales viales con ocho lados."
       }
     },
     {
@@ -1655,7 +1655,7 @@
       },
       "question": {
         "en": "How many people called Spain home around 2025?",
-        "es": "¿Cuántas personas vivían en España alrededor de 2025?"
+        "es": "¿Cuántos habitantes tenía España alrededor de 2025?"
       },
       "hint": {
         "en": "Somewhere between 20 and 100 million.",
@@ -1939,7 +1939,7 @@
       "dimension": "length",
       "question": {
         "en": "How long is the Great Wall of China in total, including its branches and trenches, in kilometres?",
-        "es": "¿Cuántos kilómetros mide en total la Gran Muralla China, incluidos sus ramales y trincheras?"
+        "es": "¿Cuántos kilómetros mide en total la Gran Muralla China, incluidos sus ramales y zanjas?"
       },
       "hint": {
         "en": "Between 5,000 and 50,000 km.",
@@ -2026,7 +2026,7 @@
       "dimension": "time",
       "question": {
         "en": "How long is the original 1972 film The Godfather, in minutes?",
-        "es": "¿Cuánto dura la película original de 1972 El padrino, en minutos?"
+        "es": "¿Cuánto dura «El padrino» (1972), en minutos?"
       },
       "hint": {
         "en": "Between 90 and 300 min.",
@@ -2092,7 +2092,7 @@
       },
       "hint": {
         "en": "A dozen countries count — Ecuador is a sneaky pick; the Guianas are deep-cut territory.",
-        "es": "Valen una docena: Ecuador es una elección astuta; las Guayanas son terreno de expertos."
+        "es": "Hay doce: Ecuador es una elección astuta; las Guayanas son para expertos."
       },
       "answers": [
         {
@@ -2565,7 +2565,7 @@
       },
       "hint": {
         "en": "34 instruments are listed — the theremin is the weird and wonderful deep cut.",
-        "es": "Hay 34 instrumentos: el theremín es la rareza más fascinante."
+        "es": "Hay 34 instrumentos: el teremín es la rareza más fascinante."
       },
       "answers": [
         {
@@ -2897,7 +2897,7 @@
       "category": "space",
       "prompt": {
         "en": "Name a planet or dwarf planet in our Solar System.",
-        "es": "Di un planeta o planeta enano del sistema solar."
+        "es": "Di un planeta del sistema solar (o un planeta enano)."
       },
       "hint": {
         "en": "13 worlds are listed — Haumea is the true deep cut.",
@@ -3173,7 +3173,7 @@
       },
       "hint": {
         "en": "Five seats hold a veto — France and the UK are the ones people forget.",
-        "es": "Cinco escaños tienen veto: Francia y Reino Unido son los que más se olvidan."
+        "es": "Cinco países tienen derecho a veto: Francia y Reino Unido son los que más se olvidan."
       },
       "answers": [
         {
@@ -3232,7 +3232,7 @@
       "category": "sport",
       "prompt": {
         "en": "Name a country that has won the men's FIFA World Cup.",
-        "es": "Di un país que haya ganado la Copa Mundial de Fútbol masculino de la FIFA."
+        "es": "Di un país que haya ganado un Mundial de Fútbol masculino."
       },
       "hint": {
         "en": "Eight nations have lifted the trophy — Uruguay won the very first edition in 1930.",
@@ -3545,7 +3545,7 @@
       },
       "hint": {
         "en": "Six pieces make the set — the bishop is the one people blank on.",
-        "es": "Hay seis piezas: el alfil es la que más se atasca."
+        "es": "Hay seis piezas: el alfil es el que más se atasca."
       },
       "answers": [
         {
