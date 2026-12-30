@@ -76,6 +76,7 @@
   var chModal = null;
   var exportText = '';
   var dismissedChallenge = false;
+  var groupRoute = null;
   var AUTH = window.SaberAuth || null;
   var authReady = false;
   var authErrorRaw = '';
@@ -353,6 +354,19 @@
       '<span class="chip mc">' + icon('quiz') + L.PRESETS[S.mix].counts.mc + ' ' + esc(t('kind_mc')) + '</span>' +
       '<span class="chip mag">' + icon('estimate') + L.PRESETS[S.mix].counts.mag + ' ' + esc(t('kind_mag')) + '</span>' +
       '<span class="chip rar">' + icon('name') + L.PRESETS[S.mix].counts.rarity + ' ' + esc(t('kind_rarity')) + '</span>' +
+      '</div></section>';
+
+    // Groups / live sessions entry
+    html += '<section class="group-cta">' +
+      '<div class="gc-glow" aria-hidden="true"></div>' +
+      '<div class="gc-head"><span class="gc-icon">' + icon('users') + '</span>' +
+      '<div class="gc-titles"><div class="gc-eyebrow">' + esc(t('gEyebrow')) + '</div>' +
+      '<div class="gc-title">' + esc(t('gTitle')) + '</div></div>' +
+      '<span class="gc-pulse" title="' + esc(t('liveTag')) + '"></span></div>' +
+      '<p class="gc-sub">' + esc(t('gSub')) + '</p>' +
+      '<div class="gc-actions">' +
+      '<button class="btn gc-primary" data-action="go-groups" data-mode="create">' + icon('users') + esc(t('gCreateBtn')) + '</button>' +
+      '<button class="btn gc-ghost" data-action="go-groups" data-mode="join">' + esc(t('gJoinTab')) + '</button>' +
       '</div></section>';
 
     html += '<div class="stats">' +
@@ -1311,6 +1325,12 @@
   }
 
   /* ---------------- render + events ---------------- */
+  function openGroups(mode, menu) {
+    groupRoute = { mode: mode || 'menu', menu: !!menu };
+    view = 'groups';
+    render();
+  }
+
   var lastRenderKey = '';
   var lastPlayPhaseKey = '';
   function render() {
@@ -1325,6 +1345,12 @@
       try { window.scrollTo(0, 0); } catch (e) {}
     }
     lastPlayPhaseKey = playPhaseKey;
+    if (view === 'groups' && window.SaberGroups) {
+      window.SaberGroups.render(groupRoute);
+      groupRoute = null;
+      return;
+    }
+    if (window.SaberGroups) window.SaberGroups.stop();
     if (view === 'play' && run) renderPlay();
     else if (view === 'result' && resultView) renderResult();
     else if (view === 'divelog' && diveView) renderDiveLog();
@@ -1436,6 +1462,7 @@
     if (a === 'export') { onExport(); return; }
     if (a === 'suggest') { onSuggest(el.getAttribute('data-id')); return; }
     if (a === 'accept-suggest') { acceptSuggestion(el.getAttribute('data-ai')); return; }
+    if (a === 'go-groups') { openGroups(el.getAttribute('data-mode'), true); return; }
     if (a === 'home') { run = null; view = 'home'; render(); return; }
     if (a === 'quit') { openQuit(); return; }
     if (a === 'quit-confirm') { closeModal(); run = null; view = 'home'; render(); return; }
@@ -1471,6 +1498,18 @@
       if (link) link.textContent = challengeLink(ev.target.value.trim());
     }
   });
+
+  /* Shared bridge for the groups module (groups.js loads right after app.js). */
+  window.SaberUI = {
+    t: t, tpl: tpl, pick: pick, esc: esc, icon: icon, kindIcon: kindIcon, categoryLabel: categoryLabel,
+    topbar: topbar, toast: toast, copyText: copyText, baseUrl: baseUrl,
+    L: L, D: D,
+    lang: function () { return S.lang; },
+    openGroups: openGroups,
+    morph: paintApp,
+    goHome: function () { run = null; view = 'home'; render(); },
+    refresh: render
+  };
 
   render();
 

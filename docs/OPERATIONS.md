@@ -41,9 +41,12 @@ Smoke success prints 10 `ok` lines and `SMOKE-OK`; any `FAIL` line exits `1`.
 Checklist after deploy:
 
 - [ ] `GET /api/health` → `200`, `ok:true`, `app:"saber"`, expected `version`
-      (from `package.json`), `features.auth` matches Supabase config
+      (from `package.json`), `features.auth` matches Supabase config and
+      `features.groups` is `true` (with `groups` room count)
 - [ ] Smoke script passes all 10 checks (SEO, robots/sitemap, manifest, SW
       no-cache, og-image 1200×630, config, gzip, security headers)
+- [ ] Groups API smoke: create a room via `POST /api/groups`, confirm
+      `GET /api/groups/:code` returns it and `/api/health` shows `groups: 1`
 - [ ] Response headers include CSP, `nosniff`, `Referrer-Policy`,
       `Permissions-Policy`, `X-Frame-Options: DENY`, and HSTS on HTTPS
 - [ ] Deployment logs show the `listening` line with `url`, `host`, `port` and

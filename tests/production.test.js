@@ -364,7 +364,8 @@ async function checkHealth() {
     assert.strictEqual(health.version, APP_VERSION);
     assert.strictEqual(typeof health.uptime, 'number');
     assert.ok(health.uptime >= 0, 'uptime seconds');
-    assert.deepStrictEqual(health.features, { auth: false, suggestions: true });
+    assert.deepStrictEqual(health.features, { auth: false, suggestions: true, groups: true });
+    assert.strictEqual(health.groups, 0, 'live group count in health');
   });
 
   await withServer({ config: { supabaseUrl: 'https://proj.supabase.co', supabaseAnonKey: 'anon-key' } }, async (base) => {
