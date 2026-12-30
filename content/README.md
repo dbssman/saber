@@ -1,5 +1,20 @@
 # Content source bank
 
-This directory is reserved for the editable question source bank (trivia, Fermi estimates, name-one prompts, answers, sources and editorial notes) as the project moves toward a versioned content pipeline.
+This directory holds the editable question pipeline sources:
 
-For now the runtime bank is still [`public/questions.js`](../public/questions.js) — the browser loads it directly with no build step, and `tests/logic.test.js` validates it. When the source bank lands here, a script will generate or validate `public/questions.js` from it.
+- `bank/mc.json`, `bank/magnitude.json`, `bank/rarity.json` — **source of truth** for the 33 published bilingual prompts (ids `mc-01..14`, `mag-01..12`, `rar-01..07`) with metadata (`status`, `source`, `difficulty`, `addedAt`). Edit these files, never `public/questions.js`.
+- `seeds/*.json` — curated bilingual fact seeds for the deterministic draft generator (6 demo seeds; see `seeds/README.md`).
+- `drafts/` — generated, **unpublished** draft questions + `REVIEW.md` checklist. Drafts never ship until a human reviews, fact-checks and promotes them into `bank/`.
+- `rework-log.json` — append-only log of rework operations (mc option balancing, retirements).
+
+Runtime files `public/questions.js` and `public/questions.json` are generated from `bank/`:
+
+```bash
+npm run questions:validate
+npm run questions:build
+npm run questions:generate
+npm run questions:rework -- --check --strict
+npm test
+```
+
+See [`docs/QUESTIONS_PIPELINE.md`](../docs/QUESTIONS_PIPELINE.md) for schemas, commands, the seed → draft → review → publish workflow, rework/resize operations and the editorial/fact-check policy.
