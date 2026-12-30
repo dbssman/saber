@@ -178,7 +178,7 @@ function checkHtmlAndClient() {
 
   const scripts = scriptSrcs(html);
   const names = scripts.map((s) => s.split('?')[0]);
-  assert.deepStrictEqual(names, ['questions.js', 'logic.js', 'i18n.js', 'app.js', 'pwa.js'], 'script order (pwa.js after app.js)');
+  assert.deepStrictEqual(names, ['questions.js', 'logic.js', 'i18n.js', 'auth.js', 'app.js', 'pwa.js'], 'script order (auth.js before app.js, pwa.js after app.js)');
   for (const src of scripts) assert.match(src, /\?v=\d+$/, 'cache-busted script: ' + src);
   const css = linkTags(html, 'stylesheet');
   assert.match(css[0].href, /\?v=\d+$/, 'cache-busted stylesheet');
@@ -247,7 +247,7 @@ function checkServiceWorkerStatic() {
   assert.strictEqual(new Set(precache).size, precache.length, 'precache list has no duplicates');
   const required = [
     '/', '/index.html', '/styles.css', '/app.js', '/logic.js', '/questions.js', '/i18n.js',
-    '/pwa.js', '/manifest.webmanifest',
+    '/auth.js', '/pwa.js', '/manifest.webmanifest',
     '/fonts/fraunces-normal-latin.woff2', '/fonts/fraunces-normal-latin-ext.woff2',
     '/fonts/fraunces-italic-latin.woff2', '/fonts/fraunces-italic-latin-ext.woff2',
     '/icons/icon-192.png', '/icons/icon-512.png', '/icons/icon-maskable-512.png'

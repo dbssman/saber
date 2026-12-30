@@ -23,6 +23,7 @@ npm start                 # node src/server.js → http://localhost:4173 — sta
 - `src/server.js` is a zero-dependency Node static server (built-ins only) serving `public/` only. `src/config.js` reads runtime settings (`PORT`, `HOST`, `NODE_ENV`, `SITE_URL`, `SUPABASE_URL`, `SUPABASE_ANON_KEY`; see `.env.example`). Any static host can serve `public/` too.
 - **SEO:** `GET /`, `/index.html`, `/robots.txt` and `/sitemap.xml` are generated at runtime from `SITE_URL` (`src/seo.js`), including `?lang=es` Spanish metadata and JSON-LD for crawlers. The share image `public/og-image.png` is built from `assets/og-image.svg` (`npm run og:build`); static crawler fallbacks are regenerated with `npm run seo:build`. See [docs/SEO.md](docs/SEO.md).
 - **PWA:** installable app (manifest, generated 192/512/maskable/1024 icons, shortcut actions `?start=daily|practice`), offline service worker (`public/sw.js`: network-first navigation with cached app-shell fallback, stale-while-revalidate static assets, `/api/health` offline JSON) and install/update/offline UI (`public/pwa.js`, EN/ES). `npm run icons:build` regenerates the icon PNGs from `assets/icon*.svg`. See [docs/PWA.md](docs/PWA.md).
+- **Accounts & suggestions (optional, Supabase):** when `SUPABASE_URL` + `SUPABASE_ANON_KEY` are set, the topbar shows an account pill with Google login via Supabase Auth (PKCE, no SDK), a session stored in localStorage, and the account modal explains that local progress stays on device. `GET /api/config` exposes only the public anon key; `POST /api/suggestions` validates/rate-limits and relays suggestions to Supabase REST (202 local-only when unconfigured); suggestions are also kept in localStorage. `npm run supabase:provision` creates/reuses the `saber` project and writes `~/.config/saber/supabase.env` (mode 600). Without credentials the app stays local-only: no account pill, no external requests, zero console errors. Schema/RLS, provisioning, Google OAuth setup and current quota blocker are documented in [docs/SUPABASE.md](docs/SUPABASE.md).
 - Groups & live sessions are not part of `main` — run the `groups` branch worktree for `/api/groups` and `groups.js` (`cd ~/source/saber-groups && PORT=4180 node server.js`; see [docs/WORKTREES.md](docs/WORKTREES.md)). The groups worktree still uses the old root-level layout until its restructure is ported separately.
 
 Dev helpers: `?date=2026-12-31` (another day's mix), `?lang=es|en` (also the Spanish alternate URL with server-rendered head metadata), `?reset=1` (wipe local state), `?ads=1|banner|native` (layout-only ad-slot mock on the result screen; the default app has no ads and makes no external requests).
@@ -37,10 +38,12 @@ node tests/server.test.js     # static server + /api/health (solo main)
 node tests/seo.test.js        # SEO meta/JSON-LD, SITE_URL injection, robots/sitemap, og-image
 node tests/pwa.test.js        # manifest/icons, SW precache + offline strategies, PWA headers/UI wiring
 node tests/questions.test.js  # question bank validator/compiler/generator/rework tests
-npm test                      # syntax check + logic + units + server + SEO + PWA + question pipeline suites
+node tests/auth.test.js       # client auth module: PKCE vector, callback, refresh, sign-out, mocks
+node tests/supabase.test.js   # migration/config checks, provisioning script mocks, /api/config + /api/suggestions
+npm test                      # syntax check + logic + units + server + SEO + PWA + questions + auth + supabase suites
 ```
 
-Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:units`, `npm run test:server`, `npm run test:seo`, `npm run test:pwa`, `npm run test:questions`, `npm run seo:build` (static `robots.txt`/`sitemap.xml` from `SITE_URL`), `npm run og:build` (share image via `rsvg-convert`), `npm run icons:build` (PWA icon PNGs via `rsvg-convert`), `npm run dev` (same as `start`). `server.test.js`, `seo.test.js` and `pwa.test.js` need Node 18+ (global `fetch`). CI runs `npm test` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
+Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:units`, `npm run test:server`, `npm run test:seo`, `npm run test:pwa`, `npm run test:questions`, `npm run test:auth`, `npm run test:supabase`, `npm run supabase:provision` (`-- --dry-run` to preview Management API calls; see [docs/SUPABASE.md](docs/SUPABASE.md)), `npm run seo:build` (static `robots.txt`/`sitemap.xml` from `SITE_URL`), `npm run og:build` (share image via `rsvg-convert`), `npm run icons:build` (PWA icon PNGs via `rsvg-convert`), `npm run dev` (same as `start`). `server.test.js`, `seo.test.js`, `pwa.test.js`, `auth.test.js` and `supabase.test.js` need Node 18+ (global `fetch`, and `crypto.subtle` for the auth tests — pure-JS SHA-256 fallback is also tested). CI runs `npm test` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
 
 ### Question pipeline
 
@@ -91,6 +94,7 @@ See [docs/WEB_VS_NATIVE.md](docs/WEB_VS_NATIVE.md). Recommendation: **stay web-f
 - **Mix Lab** — Classic 4·2·2 vs Naming 2·2·4; streak counts once per day either way; stats per mix.
 - **Challenge a friend** — `?ch=28&chdate=…&chmix=…&chitems=…&chn=…` links; same exact mix for daily, archive, practice and Blitz (prompt ids encoded in the link, old links still fall back to the daily mix), win/lose/tie banner; copy falls back to a visible-link modal if the clipboard is blocked.
 - **Streaks / repair / stats** — streak, best, days; streak repair via simulated rewarded ad; fun votes; local experiment stats + JSON export; simulated fair-monetisation shop and rewarded-ad hint flow.
+- **Accounts & suggestions (optional)** — Google login through Supabase Auth with PKCE (`public/auth.js`, zero dependencies; works only when `SUPABASE_URL` + `SUPABASE_ANON_KEY` are configured): account pill + modal in EN/ES, session persistence/auto-refresh/sign-out, "progress stays on device" note, callback error handling. Suggestions keep the local copy and fire a best-effort `POST /api/suggestions` (validated, 8 KB limit, 30/10 min per-IP rate limit, verified bearer token → `user_id`, 202 local-only fallback). SQL migration for `profiles` + `question_suggestions` with RLS and new-user trigger, provisioning script, and full setup docs in [docs/SUPABASE.md](docs/SUPABASE.md). The live project is currently blocked by Supabase's 2/2 free-plan limit; until then the app runs unconfigured with no account pill.
 - **PWA** — installable web app: `manifest.webmanifest` (standalone, cream theme, 192/512/maskable/1024 icons, "Play today's mix"/"Free practice" shortcuts), generated icon set from `assets/icon*.svg`, offline service worker (versioned app-shell precache, network-first navigation with cached `index.html` fallback incl. `?lang=es`, stale-while-revalidate static assets, `/api/health` offline JSON `{ok:false, offline:true}`, network-only other APIs), in-app update bar (Update/Later → `SKIP_WAITING` + single reload), install pill/`beforeinstallprompt` + iOS Share hint, offline pill, EN/ES copy. See [docs/PWA.md](docs/PWA.md).
 - **Content** — 90 published bilingual prompts: 50 trivia · 24 estimate · 16 name-one (with curated answer lists, aliases/synonyms and sources), compiled from the JSON source bank in `content/bank/` via the question pipeline.
 
@@ -107,15 +111,19 @@ public/                  static assets — the only directory the server exposes
   og-image.png           1200×630 share preview (generated from assets/og-image.svg)
   robots.txt · sitemap.xml   static fallback crawler files (generated by scripts/build-seo.js)
   styles.css             design system v4 (Fraunces @font-face, tokens, components, motion, responsive, ad-slot mock, PWA UI)
-  i18n.js                EN/ES UI copy (window.SABER_I18N) — loaded before app.js
+  i18n.js                EN/ES UI copy (window.SABER_I18N) — loaded before auth.js/app.js
+  auth.js                Supabase Auth client (PKCE Google login, session/refresh/sign-out, window.SaberAuth + CommonJS factory)
   questions.js           GENERATED runtime content bank (EN/ES) — SABER_DATA (from content/bank)
   questions.json         GENERATED published runtime data as JSON (same content as questions.js)
   logic.js               PURE logic: seeded mixes, number parsing, unit registry/conversions, Fermi scoring, matcher v2, share text, Dive Log simulation
-  app.js                 solo game: state + morphing renderer + events (localStorage), ?start=daily|practice shortcuts
+  app.js                 solo game: state + morphing renderer + events (localStorage), account pill/modal, suggestions API fire-and-forget, ?start=daily|practice shortcuts
   fonts/                 self-hosted Fraunces woff2 (latin + latin-ext, regular + italic)
+supabase/
+  config.toml            Supabase CLI config (project_id "saber", API/DB/Auth + local Google provider section)
+  migrations/            SQL migrations (20261230000001_saber_init.sql: profiles, question_suggestions, RLS, triggers, indexes)
 src/
-  server.js              zero-dependency Node static server (serves public/ only, + /api/health, SEO head injection, robots/sitemap, PWA MIME/cache headers)
-  config.js              loadConfig(env) — PORT, HOST, NODE_ENV, SITE_URL, SUPABASE_URL, SUPABASE_ANON_KEY
+  server.js              zero-dependency Node static server (serves public/ only, + /api/health, /api/config, /api/suggestions, SEO head injection, robots/sitemap, PWA MIME/cache headers)
+  config.js              loadConfig(env) — PORT, HOST, NODE_ENV, SITE_URL, SUPABASE_URL, SUPABASE_ANON_KEY + getSupabaseConfig public-only helper
 content/                 question pipeline sources (see content/README.md)
   bank/                  mc.json · magnitude.json · rarity.json — source of truth (90 published items + metadata)
   seeds/                 bilingual fact seeds for the draft generator
@@ -124,12 +132,13 @@ content/                 question pipeline sources (see content/README.md)
 assets/                  source artwork (og-image.svg, apple-touch-icon.svg, icon.svg, icon-maskable.svg)
 scripts/
   check-syntax.js        zero-dependency node --check over src/, public/, scripts/, tests/
+  supabase/provision.js  Management API provisioning (create/reuse "saber", poll ACTIVE_HEALTHY, write ~/.config/saber/supabase.env 0600; --dry-run)
   questions/             lib.js · validate.js · build.js · generate.js · promote.js · rework.js
   build-seo.js           generates static public/robots.txt + public/sitemap.xml from SITE_URL
   build-og.js            renders assets/og-image.svg → public/og-image.png via rsvg-convert
   build-icons.js         renders assets/icon*.svg → public/icons/*.png via rsvg-convert + validates PNG IHDR
-tests/                   logic.test.js · units.test.js · server.test.js · seo.test.js · pwa.test.js · questions.test.js
-docs/                    QUESTIONS_PIPELINE.md · ANSWER_UNITS.md · SEO.md · PWA.md · PLAN.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
+tests/                   logic.test.js · units.test.js · server.test.js · seo.test.js · pwa.test.js · questions.test.js · auth.test.js · supabase.test.js
+docs/                    QUESTIONS_PIPELINE.md · ANSWER_UNITS.md · SEO.md · PWA.md · SUPABASE.md · PLAN.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
 .github/workflows/ci.yml CI — npm test on Node 22 for push/PR to main (no install step)
 .env.example             documented runtime env vars (no secrets)
 ```
@@ -139,7 +148,7 @@ URLs are unchanged: `public/index.html` is served at `/`, and `public/<file>` at
 Groups client/server/API/tests are on the `groups` branch (`~/source/saber-groups`).
 
 ## Known PoC limits (on purpose)
-- Local-only state (localStorage). ~~No service worker/offline cache yet~~ **Resolved (Goal 4 PWA):** the app shell, fonts, icons and all prompts are precached by `public/sw.js` after one online visit, so Saber installs as a standalone PWA and plays offline; only `/api/health` and future `/api/*` endpoints stay network-only (see [docs/PWA.md](docs/PWA.md)).
+- Local-only state (localStorage). ~~No service worker/offline cache yet~~ **Resolved (Goal 4 PWA):** the app shell, fonts, icons and all prompts are precached by `public/sw.js` after one online visit, so Saber installs as a standalone PWA and plays offline; only `/api/health` and future `/api/*` endpoints stay network-only (see [docs/PWA.md](docs/PWA.md)). Optional Supabase accounts (Goal 6) add Google sign-in and server-side suggestions, but game progress stays device-local; the live Supabase project + Google OAuth credentials are still pending the quota/credential unblock documented in [docs/SUPABASE.md](docs/SUPABASE.md).
 - Curated name-one lists: missing valid answers still score 0 → the suggestion button + tappable “Did you mean” + “Suggest this answer” mitigate it; production needs a validation/rarity pipeline. Partial tokens like `castilla` that match two communities resolve to the first list entry — deterministic, but ambiguous.
 - Facts and funny copy are curated for the PoC; verify sources before production.
 - Two languages, 90 prompts; daily mixes draw from the whole bank (full coverage within ~4 months of daily draws, ~2 weeks for estimates/name-one).
