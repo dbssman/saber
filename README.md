@@ -31,10 +31,26 @@ Dev helpers: `?date=2026-12-31` (another day's mix), `?lang=es|en`, `?reset=1` (
 node scripts/check-syntax.js  # node --check over src/, public/, scripts/, tests/
 node tests/logic.test.js      # pure logic + content integrity + matcher v2 + i18n parity
 node tests/server.test.js     # static server + /api/health (solo main)
-npm test                      # syntax check + both suites
+node tests/questions.test.js  # question bank validator/compiler/generator/rework tests
+npm test                      # syntax check + all three suites
 ```
 
-Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:server`, `npm run dev` (same as `start`). `server.test.js` needs Node 18+ (global `fetch`). CI runs `npm test` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
+Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:server`, `npm run test:questions`, `npm run dev` (same as `start`). `server.test.js` needs Node 18+ (global `fetch`). CI runs `npm test` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
+
+### Question pipeline
+
+The runtime bank `public/questions.js` (plus `public/questions.json`) is compiled from the JSON source bank in `content/bank/`. Curated seeds generate reviewable drafts in `content/drafts/` that only ship after human review and promotion.
+
+```bash
+npm run questions:validate      # schema, bilingual content, ids, balance + reports
+npm run questions:build         # compile content/bank → public/questions.{js,json}
+npm run questions:generate      # deterministic seed → draft generator + REVIEW.md
+npm run questions:promote -- --id <draft-id> --reviewer "Name"
+npm run questions:rework -- --check          # audit counts, spread, option balance, long items
+npm run questions:rework -- --apply          # balance mc option positions / retire items + log
+```
+
+See [docs/QUESTIONS_PIPELINE.md](docs/QUESTIONS_PIPELINE.md) for schemas, the review/fact-check policy and the full workflow.
 
 ## Follow-up pass (Dec 30, 2026)
 
@@ -75,18 +91,24 @@ public/                  static assets — the only directory the server exposes
   index.html             shell (one #app root, cache-busted script tags, inline SVG favicon)
   styles.css             design system v4 (Fraunces @font-face, tokens, components, motion, responsive, ad-slot mock)
   i18n.js                EN/ES UI copy (window.SABER_I18N) — loaded before app.js
-  questions.js           runtime content bank (EN/ES) — SABER_DATA
+  questions.js           GENERATED runtime content bank (EN/ES) — SABER_DATA (from content/bank)
+  questions.json         GENERATED published runtime data as JSON (same content as questions.js)
   logic.js               PURE logic: seeded mixes, number parsing, Fermi scoring, matcher v2, share text, Dive Log simulation
   app.js                 solo game: state + morphing renderer + events (localStorage)
   fonts/                 self-hosted Fraunces woff2 (latin + latin-ext, regular + italic)
 src/
   server.js              zero-dependency Node static server (serves public/ only, + /api/health)
   config.js              loadConfig(env) — PORT, HOST, NODE_ENV, SITE_URL, SUPABASE_URL, SUPABASE_ANON_KEY
-content/                 reserved for the editable question source bank (see content/README.md)
+content/                 question pipeline sources (see content/README.md)
+  bank/                  mc.json · magnitude.json · rarity.json — source of truth (33 published items + metadata)
+  seeds/                 bilingual fact seeds for the draft generator
+  drafts/                generated unpublished drafts + REVIEW.md checklist
+  rework-log.json        append-only rework/retire log
 scripts/
   check-syntax.js        zero-dependency node --check over src/, public/, scripts/, tests/
-tests/                   logic.test.js (logic + content + matcher + i18n parity) · server.test.js (static + health + config)
-docs/                    ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
+  questions/             lib.js · validate.js · build.js · generate.js · promote.js · rework.js
+tests/                   logic.test.js (logic + content + matcher + i18n parity) · server.test.js (static + health + config) · questions.test.js (pipeline)
+docs/                    QUESTIONS_PIPELINE.md · PLAN.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
 .github/workflows/ci.yml CI — npm test on Node 22 for push/PR to main (no install step)
 .env.example             documented runtime env vars (no secrets)
 ```
