@@ -262,8 +262,10 @@ function checkStaticIndexAndAssets() {
   console.log('ok static SEO: meta tags, icons, JSON-LD, og-image and fallback files');
 }
 
+const silentLogger = { debug() {}, info() {}, warn() {}, error() {} };
+
 async function withServer(options, fn) {
-  const { server } = createSaberServer(options);
+  const { server } = createSaberServer(Object.assign({ logger: silentLogger }, options));
   await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
   const base = 'http://127.0.0.1:' + server.address().port;
   try {
@@ -304,8 +306,10 @@ async function checkServer() {
     assert.deepStrictEqual(enLd.data, seo.buildJsonLd(SITE, 'en'), 'EN JSON-LD uses configured site URL');
     assert.ok(!enLd.raw.includes(PLACEHOLDER), 'JSON-LD has no placeholder origin');
 
-    // HEAD on the page works and advertises the rendered length.
-    r = await fetch(base + '/', { method: 'HEAD' });
+    // HEAD on the page works and advertises the rendered length (identity
+    // encoding so Content-Length reflects the uncompressed HTML; gzip HEAD is
+    // covered in tests/production.test.js).
+    r = await fetch(base + '/', { method: 'HEAD', headers: { 'Accept-Encoding': 'identity' } });
     assert.strictEqual(r.status, 200);
     assert.strictEqual(await r.text(), '');
     assert.strictEqual(Number(r.headers.get('content-length')), Buffer.byteLength(enHtml));

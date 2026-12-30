@@ -83,8 +83,10 @@ function publicPathForUrl(url) {
   return path.join(PUBLIC, pathname.replace(/^\/+/, ''));
 }
 
+const silentLogger = { debug() {}, info() {}, warn() {}, error() {} };
+
 async function withServer(fn) {
-  const { server } = createSaberServer();
+  const { server } = createSaberServer({ logger: silentLogger });
   await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
   const base = 'http://127.0.0.1:' + server.address().port;
   try {
@@ -513,7 +515,7 @@ async function checkServer() {
     assert.strictEqual(r.headers.get('x-content-type-options'), 'nosniff');
     assert.deepStrictEqual(await r.json(), manifest);
 
-    r = await fetch(base + '/manifest.webmanifest', { method: 'HEAD' });
+    r = await fetch(base + '/manifest.webmanifest', { method: 'HEAD', headers: { 'Accept-Encoding': 'identity' } });
     assert.strictEqual(r.status, 200);
     assert.strictEqual(await r.text(), '');
     assert.strictEqual(Number(r.headers.get('content-length')), fs.statSync(path.join(PUBLIC, 'manifest.webmanifest')).size);
