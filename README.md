@@ -1,5 +1,12 @@
 # Saber — daily knowledge mix + live groups
 
+> **Feature expansion (Dec 31, 2026):** presets, categories, six question types and opt-in game modes.
+> - **Question types:** single-choice trivia (`mc`), multiple-correct (`multi`), numeric free-entry with closeness feedback (`numeric` — population/factual recall lives in `geography`/`spain`, not a separate category), Fermi estimates (`magnitude`), Magnetoodle-style relative sizing slider (`sizing`) and name-one rarity (`rarity`).
+> - **Presets** (8 prompts, 40 pts): General trivia, Geography trivia, Geography classic (Fermi + numeric + rarity), Full mix (all six types), Classic and Naming; plus a General/single-category picker that scopes any preset to one category (e.g. Classic + History).
+> - **Game modes** (opt-in, hot-seat, practice-style so streaks stay untouched): Turn-based duel (Trivial Pursuit style categories/wedges), Golden Bullet (sudden-death pot sections) and Answer grid (claim tiles from prompts with many valid answers; valid keeps the turn, a miss passes it).
+> - **Custom presets & tournaments:** create own 8-prompt recipes (categories + type counts) and single quick-run or multi-day tournaments locally; Supabase owner-only schema ready in `supabase/migrations/20261231000001_presets_tournaments.sql`.
+> - **Content:** 122 published bilingual prompts (50 mc · 14 multi · 10 numeric · 24 magnitude · 8 sizing · 16 rarity), strict-validated. Full design/data model: [docs/FEATURE_EXPANSION.md](docs/FEATURE_EXPANSION.md). Tests: `tests/features.test.js` (`npm run test:features`).
+
 
 A small, testable **web PoC** of the trivia concept picked from the 13-genre scan (`game-miner/studies/word-trivia/CONCEPTS.md`, concept #1) — mixing three formats in one 3-minute daily ritual, now with **live group sessions**:
 
@@ -39,7 +46,8 @@ Dev helpers: `?date=2026-12-31` (another day's mix), `?lang=es|en` (also the Spa
 
 ```bash
 node scripts/check-syntax.js  # node --check over src/, public/, scripts/, tests/
-node tests/logic.test.js      # pure logic + content integrity + matcher v2 + i18n parity
+node tests/logic.test.js      # pure logic + content integrity + presets + matcher v2 + i18n parity
+node tests/features.test.js   # categories/presets, new scoring, game-mode engines, custom presets/tournaments, UI copy + migration
 node tests/units.test.js      # number formats, unit conversions, estimate answer validation
 node tests/server.test.js     # static server + /api/health + groups route wiring
 node tests/groups.test.js     # live groups API: rooms/auth tokens, session flow, units, TTL/limits, logging
@@ -49,10 +57,10 @@ node tests/questions.test.js  # question bank validator/compiler/generator/rewor
 node tests/auth.test.js       # client auth module: PKCE vector, callback, refresh, sign-out, mocks
 node tests/supabase.test.js   # migration/config checks, provisioning script mocks, /api/config + /api/suggestions
 node tests/production.test.js # security headers/CSP, gzip/HEAD, caching, logs, shutdown, deploy config + smoke script
-npm test                      # syntax check + logic + units + server + groups + SEO + PWA + questions + auth + supabase + production suites
+npm test                      # syntax check + logic + units + server + groups + features + SEO + PWA + questions + auth + supabase + production suites
 ```
 
-Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:units`, `npm run test:server`, `npm run test:groups`, `npm run test:seo`, `npm run test:pwa`, `npm run test:questions`, `npm run test:auth`, `npm run test:supabase`, `npm run test:production`, `npm run smoke -- <baseUrl>` (live deployment smoke checks), `npm run supabase:provision` (`-- --dry-run` to preview Management API calls; see [docs/SUPABASE.md](docs/SUPABASE.md)), `npm run seo:build` (static `robots.txt`/`sitemap.xml` from `SITE_URL`), `npm run og:build` (share image via `rsvg-convert`), `npm run icons:build` (full favicon + PWA icon set + `favicon.ico` via `rsvg-convert`), `npm run dev` (same as `start`). `server.test.js`, `groups.test.js`, `seo.test.js`, `pwa.test.js`, `auth.test.js`, `supabase.test.js` and `production.test.js` need Node 18+ (global `fetch`, and `crypto.subtle` for the auth tests — pure-JS SHA-256 fallback is also tested). CI runs `npm test` plus `npm run questions:validate -- --strict` and `npm run questions:rework -- --check --strict` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
+Scripts: `npm run check` (syntax only), `npm run test:logic`, `npm run test:features`, `npm run test:units`, `npm run test:server`, `npm run test:groups`, `npm run test:seo`, `npm run test:pwa`, `npm run test:questions`, `npm run test:auth`, `npm run test:supabase`, `npm run test:production`, `npm run smoke -- <baseUrl>` (live deployment smoke checks), `npm run supabase:provision` (`-- --dry-run` to preview Management API calls; see [docs/SUPABASE.md](docs/SUPABASE.md)), `npm run seo:build` (static `robots.txt`/`sitemap.xml` from `SITE_URL`), `npm run og:build` (share image via `rsvg-convert`), `npm run icons:build` (full favicon + PWA icon set + `favicon.ico` via `rsvg-convert`), `npm run dev` (same as `start`). `server.test.js`, `groups.test.js`, `seo.test.js`, `pwa.test.js`, `auth.test.js`, `supabase.test.js` and `production.test.js` need Node 18+ (global `fetch`, and `crypto.subtle` for the auth tests — pure-JS SHA-256 fallback is also tested). CI runs `npm test` plus `npm run questions:validate -- --strict` and `npm run questions:rework -- --check --strict` on Node 22 for pushes and pull requests to `main` (`.github/workflows/ci.yml`).
 
 
 ### Question pipeline
@@ -133,7 +141,7 @@ See [docs/WEB_VS_NATIVE.md](docs/WEB_VS_NATIVE.md). Recommendation: **stay web-f
 - **Accounts & suggestions (optional)** — Google login through Supabase Auth with PKCE (`public/auth.js`, zero dependencies; active when `SUPABASE_URL` + `SUPABASE_ANON_KEY` are configured): always-visible sign-in entry point + account modal in EN/ES (signed-in avatar, session persistence/auto-refresh/sign-out, "progress stays on device" note, callback error handling; unconfigured servers show a clear "coming soon" modal with the Google button disabled). Suggestions keep the local copy and fire a best-effort `POST /api/suggestions` (validated, 8 KB limit, 30/10 min per-IP rate limit, verified bearer token → `user_id`, 202 local-only fallback). SQL migration for `profiles` + `question_suggestions` with RLS and new-user trigger, provisioning script, and full setup docs in [docs/SUPABASE.md](docs/SUPABASE.md). The live project is currently blocked by Supabase's 2/2 free-plan limit; until then the sign-in modal explains that Google sign-in is coming soon.
 - **PWA** — installable web app: `manifest.webmanifest` (standalone, cream theme, 192/512/maskable 192+512/1024 icons, "Play today's mix"/"Free practice" shortcuts), VectorCraft logo + generated favicon/icon set from `assets/icon*.svg`, offline service worker (`public/sw.js` v6 precaches the app shell incl. `groups.js`, network-first navigation with cached `index.html` fallback incl. `?lang=es`, stale-while-revalidate static assets, `/api/health` offline JSON `{ok:false, offline:true}`, network-only other APIs incl. `/api/groups`), in-app update bar (Update/Later → `SKIP_WAITING` + single reload), install pill/`beforeinstallprompt` + iOS Share hint, offline pill, EN/ES copy. See [docs/PWA.md](docs/PWA.md).
 - **Live groups** — create/join a room by 6-character code or `?group=CODE` link, host-paced synchronized 8-prompt sessions (Classic 4·2·2 or Naming 2·2·4 from the full 90-prompt bank), answer lock-in with unit selector on convertible estimates, reveal with every player's answer + points (matcher v2, target `matched` name, entered unit/value), final leaderboard with points matrix, Play again (same mix) / New mix, share result, recent groups per device, reconnect banner + friendly server-unreachable state. API/server logic in `src/groups.js`; client in `public/groups.js`; EN/ES strings + styles included.
-- **Content** — 90 published bilingual prompts: 50 trivia · 24 estimate · 16 name-one (with curated answer lists, aliases/synonyms and sources), compiled from the JSON source bank in `content/bank/` via the question pipeline.
+- **Content** — 122 published bilingual prompts: 50 trivia · 14 multiple-correct · 10 numeric · 24 estimate · 8 sizing · 16 name-one (with curated answer lists, aliases/synonyms and sources), compiled from `content/bank/` via the question pipeline.
 
 ## Architecture (files)
 
@@ -164,7 +172,7 @@ src/
   groups.js              live-groups API module: in-memory rooms (12 h TTL, max 40 players), bearer-token/public-id split, host-paced session state machine, authoritative scoring with matcher v2 + estimate units
   config.js              loadConfig(env) — NODE_ENV, HOST (0.0.0.0 in production), PORT (defensive parse), SITE_URL, SUPABASE_URL, SUPABASE_ANON_KEY, LOG_LEVEL + getSupabaseConfig public-only helper
 content/                 question pipeline sources (see content/README.md)
-  bank/                  mc.json · magnitude.json · rarity.json — source of truth (90 published items + metadata)
+  bank/                  mc.json · multi.json · numeric.json · magnitude.json · sizing.json · rarity.json — source of truth (122 published items + metadata)
   seeds/                 bilingual fact seeds for the draft generator
   drafts/                generated unpublished drafts + REVIEW.md checklist
   rework-log.json        append-only rework/retire log
@@ -177,7 +185,7 @@ scripts/
   build-seo.js           generates static public/robots.txt + public/sitemap.xml from SITE_URL
   build-og.js            renders assets/og-image.svg → public/og-image.png via rsvg-convert
   build-icons.js         renders assets/icon*.svg → public/icons/*.png via rsvg-convert + validates PNG IHDR
-tests/                   logic.test.js · units.test.js · server.test.js · groups.test.js · seo.test.js · pwa.test.js · questions.test.js · auth.test.js · supabase.test.js · production.test.js
+tests/                   logic.test.js · features.test.js · units.test.js · server.test.js · groups.test.js · seo.test.js · pwa.test.js · questions.test.js · auth.test.js · supabase.test.js · production.test.js
 docs/                    REPORT.md · PLAN.md · QUESTIONS_PIPELINE.md · ANSWER_UNITS.md · SEO.md · PWA.md · SUPABASE.md · DEPLOYMENT.md · OPERATIONS.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md
 
 Dockerfile               node:22-alpine production image (non-root, EXPOSE 8080, HEALTHCHECK /api/health, no install step)
@@ -197,7 +205,7 @@ Groups live in `public/groups.js` + `src/groups.js` on `main` (merged from the `
 - **Live groups are in-memory** on the Node server (they disappear on restart), have no accounts/auth beyond the host bearer token, no server-side leave/kick/host reassignment, no chat, and no per-question timer (the host paces); polling gives ~1.5 s worst-case latency. A production version would swap the store for SQLite/Postgres/Redis and add accounts/push/reconnect presence.
 - Curated name-one lists: missing valid answers still score 0 → the suggestion button + tappable “Did you mean” + “Suggest this answer” mitigate it; production needs a validation/rarity pipeline. Partial tokens like `castilla` that match two communities resolve to the first list entry — deterministic, but ambiguous.
 - Facts and funny copy are curated for the PoC; verify sources before production.
-- Two languages, 90 prompts; daily mixes draw from the whole bank (full coverage within ~4 months of daily draws, ~2 weeks for estimates/name-one).
+- Two languages, 122 prompts; daily mixes draw from the whole bank (full coverage within ~4 months of daily draws, ~2 weeks for estimates/name-one). New kinds (`multi`, `numeric`, `sizing`) are solo/game-mode only in live rooms; rooms stay on Classic/Naming until the room UI renders them.
 - No sound/haptics; accessibility basics only (big targets, `focus-visible`, reduced-motion, aria-live root, localized labels). The bright persimmon primary buttons are still below 4.5:1 white-text contrast on their top gradient stop.
 
 ## Product direction

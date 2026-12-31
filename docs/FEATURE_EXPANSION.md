@@ -1,8 +1,16 @@
 # Saber — feature expansion: categories, question types, game modes & presets
 
-Status: design (implemented in phases below). This document is the source of truth for the
-new data model, scoring rules and UX vocabulary. All copy is bilingual EN/ES (natural Spain
-Spanish for ES) and all runtime additions stay zero-dependency and static-host friendly.
+Status: **implemented** (all phases below shipped on `main`). This document is the source of
+truth for the new data model, scoring rules and UX vocabulary. All copy is bilingual EN/ES
+(natural Spain Spanish for ES) and all runtime additions stay zero-dependency and
+static-host friendly.
+
+Shipped bank: **122 published prompts** — `mc` 50, `multi` 14, `numeric` 10, `magnitude` 24,
+`sizing` 8, `rarity` 16. New banks live in `content/bank/{multi,numeric,sizing}.json` and are
+compiled by `npm run questions:build`; `--strict` validation and the rework audit are clean.
+Pure logic + engine tests live in `tests/features.test.js`; content/preset coverage is in
+`tests/logic.test.js` and `tests/questions.test.js`; UI wiring + copy + migration checks are
+in `tests/features.test.js` as well.
 
 ## 1. Goals
 
@@ -187,3 +195,10 @@ wedges/sections/tiles and a rematch button.
 5. `feat(presets): add local custom preset builder and tournaments` — builder/tournament UI,
    local persistence, Supabase migration + docs/tests.
 6. `docs: document shipped feature expansion` — README/report updates after verification.
+
+All six phases are implemented: custom presets and single-run/multi-day tournaments are
+playable locally from the home screen (`My presets & tournaments`), persisted in
+`localStorage` (`saber.v1.customPresets` / `saber.v1.tournaments`), and mirrored by the
+Supabase migration above for future registered-user sync. Game modes are reachable from the
+home **Game modes · opt-in** cards (only compatible modes are shown for the chosen preset,
+e.g. the answer grid appears only when the mix includes a `rarity` prompt).
