@@ -14,7 +14,7 @@ function checkConfig() {
   assert.strictEqual(defaults.host, '127.0.0.1');
   assert.strictEqual(defaults.nodeEnv, 'development');
   assert.strictEqual(defaults.siteUrl, 'http://localhost:4173');
-  assert.strictEqual(defaults.databasePath, ':memory:');
+  assert.strictEqual(defaults.databaseUrl, '');
   assert.strictEqual(defaults.googleClientId, '');
   assert.strictEqual(defaults.googleClientSecret, '');
   assert.deepStrictEqual(getAuthConfig(defaults), { authEnabled: false, provider: 'google' });
@@ -24,7 +24,7 @@ function checkConfig() {
     HOST: '0.0.0.0',
     NODE_ENV: 'production',
     SITE_URL: 'https://saber.example',
-    DATA_DIR: '/tmp/saber-data',
+    DATABASE_URL: 'postgresql://user:pass@postgres.railway.internal:5432/railway',
     GOOGLE_CLIENT_ID: 'client-123',
     GOOGLE_CLIENT_SECRET: 'secret-456'
   });
@@ -32,7 +32,7 @@ function checkConfig() {
   assert.strictEqual(custom.host, '0.0.0.0');
   assert.strictEqual(custom.nodeEnv, 'production');
   assert.strictEqual(custom.siteUrl, 'https://saber.example');
-  assert.strictEqual(custom.databasePath, path.join('/tmp/saber-data', 'saber.sqlite'));
+  assert.strictEqual(custom.databaseUrl, 'postgresql://user:pass@postgres.railway.internal:5432/railway');
   assert.strictEqual(custom.cookieSecure, true);
   assert.deepStrictEqual(getAuthConfig(custom), { authEnabled: true, provider: 'google' });
   assert.strictEqual(loadConfig({ PORT: '5050' }).siteUrl, 'http://localhost:5050');

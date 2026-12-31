@@ -1,5 +1,5 @@
 /* Node integration/unit tests for the custom backend:
-   - SQLite schema/migrations
+   - PostgreSQL schema/migrations (pg-mem in tests)
    - Google OIDC ID-token verification (signature, iss, aud, exp, nonce, sub)
    - OAuth login flow, HttpOnly cookies, sessions, logout, account deletion, export
    - sync merge rules (settings, daily scores, runs, presets, tournaments), validation
@@ -188,7 +188,7 @@ function goodAnswerFor(kind, item) {
 
 /* ---------------- 1. schema + migrations ---------------- */
 
-function checkSchema() {
+async function checkSchema() {
   const migrationPath = path.join(ROOT, 'src', 'migrations', '001_init.sql');
   assert.ok(fs.existsSync(migrationPath), 'initial migration exists');
   const sql = fs.readFileSync(migrationPath, 'utf8');
@@ -217,26 +217,27 @@ function checkSchema() {
   const legacyProviderName = ['super', 'base'].join('');
   assert.ok(!new RegExp('auth\\.users|row level security|' + legacyProviderName, 'i').test(sql), 'no legacy provider schema references');
 
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'saber-db-'));
-  const file = path.join(tmp, 'nested', 'saber.sqlite');
+  const schemaCheckName = 'schema-check-' + Date.now() + '-' + Math.random().toString(36).slice(2);
+  const db1 = openDatabase({ path: schemaCheckName });
   try {
-    const db1 = openDatabase({ path: file });
-    const tables = db1.prepare("SELECT name FROM sqlite_master WHERE type = 'table' ORDER BY name").all().map((r) => r.name);
+    await db1.ready;
+    const tables = (await db1.all("SELECT table_name FROM information_schema.tables WHERE table_schema = 'public' ORDER BY table_name")).map((r) => r.table_name);
     for (const table of ['users', 'sessions', 'groups', 'group_matches', 'daily_results', 'runs', 'user_presets', 'tournaments']) {
       assert.ok(tables.includes(table), 'table created: ' + table);
     }
-    const versions = db1.prepare('SELECT version, name FROM schema_migrations ORDER BY version').all();
+    const versions = await db1.all('SELECT version, name FROM schema_migrations ORDER BY version');
     assert.strictEqual(versions.length, 1);
     assert.strictEqual(versions[0].version, 1);
-    db1.close();
-    const db2 = openDatabase({ path: file });
-    const versions2 = db2.prepare('SELECT version FROM schema_migrations').all();
+    await db1.close();
+    const db2 = openDatabase({ path: schemaCheckName });
+    await db2.ready;
+    const versions2 = await db2.all('SELECT version FROM schema_migrations');
     assert.strictEqual(versions2.length, 1, 'migrations are idempotent');
-    db2.close();
+    await db2.close();
   } finally {
-    fs.rmSync(tmp, { recursive: true, force: true });
+    if (db1) { try { await db1.close(); } catch (err) { /* ignore */ } }
   }
-  console.log('ok schema: SQLite migrations create all custom backend tables and are idempotent');
+  console.log('ok schema: PostgreSQL migrations create all custom backend tables and are idempotent');
 }
 
 /* ---------------- 2. ID-token verifier + redirect validation ---------------- */
@@ -341,7 +342,7 @@ async function checkOAuthFlow() {
       assert.strictEqual(started.oauthHeader.includes('Max-Age=600'), true);
 
       const txnId = cookiePair(started.response.setCookies, OAUTH_COOKIE).split('=')[1];
-      const txn = ctx.db.prepare('SELECT * FROM oauth_transactions WHERE id = ?').get(txnId);
+      const txn = await ctx.db.get('SELECT * FROM oauth_transactions WHERE id = ?', [txnId]);
       assert.ok(txn, 'oauth transaction stored');
       assert.strictEqual(txn.state_hash, sha256Hex(started.state), 'state stored hashed');
       assert.strictEqual(txn.nonce_hash, sha256Hex(started.nonce), 'nonce stored hashed');
@@ -374,11 +375,11 @@ async function checkOAuthFlow() {
       const sessionPair = cookiePair(cb.setCookies, SESSION_COOKIE);
       const rawToken = sessionPair.slice((SESSION_COOKIE + '=').length);
       assert.ok(rawToken.length >= 40, 'opaque session token');
-      const sessionRow = ctx.db.prepare('SELECT * FROM sessions WHERE token_hash = ?').get(sha256Hex(rawToken));
+      const sessionRow = await ctx.db.get('SELECT * FROM sessions WHERE token_hash = ?', [sha256Hex(rawToken)]);
       assert.ok(sessionRow, 'session stored by token hash');
-      assert.strictEqual(ctx.db.prepare('SELECT COUNT(*) AS n FROM sessions WHERE token_hash = ?').get(rawToken).n, 0, 'raw token never stored');
-      assert.strictEqual(ctx.db.prepare('SELECT COUNT(*) AS n FROM oauth_transactions WHERE id = ?').get(txnId).n, 0, 'oauth transaction single-use');
-      const userRow = ctx.db.prepare('SELECT * FROM users WHERE google_sub = ?').get('sub-ada');
+      assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM sessions WHERE token_hash = ?', [rawToken])).n, 0, 'raw token never stored');
+      assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM oauth_transactions WHERE id = ?', [txnId])).n, 0, 'oauth transaction single-use');
+      const userRow = await ctx.db.get('SELECT * FROM users WHERE google_sub = ?', ['sub-ada']);
       assert.ok(userRow, 'user keyed by Google sub');
       assert.strictEqual(userRow.email, 'ada@example.com');
       assert.strictEqual(userRow.email_verified, 1);
@@ -413,7 +414,7 @@ async function checkOAuthFlow() {
       });
       assert.strictEqual(sugUser.status, 201);
       assert.strictEqual(sugUser.json.stored, true);
-      const row = ctx.db.prepare('SELECT * FROM question_suggestions WHERE id = ?').get(sugUser.json.id);
+      const row = await ctx.db.get('SELECT * FROM question_suggestions WHERE id = ?', [sugUser.json.id]);
       assert.strictEqual(row.user_id, userRow.id);
       assert.strictEqual(row.status, 'pending');
       const sugGuest = await ctx.call('POST', '/api/suggestions', {
@@ -421,7 +422,7 @@ async function checkOAuthFlow() {
         body: JSON.stringify({ promptId: 'rar-01', text: 'Saiga', lang: 'es' })
       });
       assert.strictEqual(sugGuest.status, 201);
-      assert.strictEqual(ctx.db.prepare('SELECT user_id FROM question_suggestions WHERE id = ?').get(sugGuest.json.id).user_id, null);
+      assert.strictEqual((await ctx.db.get('SELECT user_id FROM question_suggestions WHERE id = ?', [sugGuest.json.id])).user_id, null);
       const badSessionSug = await ctx.call('POST', '/api/suggestions', {
         headers: { Cookie: SESSION_COOKIE + '=bogus', 'Content-Type': 'application/json' },
         body: JSON.stringify({ promptId: 'rar-01', text: 'Saiga', lang: 'en' })
@@ -473,7 +474,7 @@ async function checkOAuthFlow() {
       const second = await login(ctx, mock, { next: '/play' });
       assert.strictEqual(second.callback.status, 303);
       assert.strictEqual(second.location, '/play?auth=callback');
-      assert.strictEqual(ctx.db.prepare('SELECT COUNT(*) AS n FROM users WHERE google_sub = ?').get('sub-ada').n, 1, 'same Google sub maps to one user');
+      assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM users WHERE google_sub = ?', ['sub-ada'])).n, 1, 'same Google sub maps to one user');
       const me2 = await ctx.call('GET', '/api/auth/me', { headers: authHeaders(second.sessionPair) });
       assert.strictEqual(me2.json.user.id, userRow.id);
       assert.strictEqual(me2.json.user.displayName, 'Ada Byron');
@@ -491,11 +492,11 @@ async function checkOAuthFlow() {
       });
       assert.strictEqual(del.status, 204);
       assert.ok(cookieHeader(del.setCookies, SESSION_COOKIE).includes('Max-Age=0'));
-      assert.strictEqual(ctx.db.prepare('SELECT COUNT(*) AS n FROM users WHERE id = ?').get(userRow.id).n, 0);
-      assert.strictEqual(ctx.db.prepare('SELECT COUNT(*) AS n FROM sessions WHERE user_id = ?').get(userRow.id).n, 0);
-      assert.strictEqual(ctx.db.prepare('SELECT COUNT(*) AS n FROM daily_results WHERE user_id = ?').get(userRow.id).n, 0);
-      assert.strictEqual(ctx.db.prepare('SELECT COUNT(*) AS n FROM runs WHERE user_id = ?').get(userRow.id).n, 0);
-      assert.strictEqual(ctx.db.prepare('SELECT user_id FROM question_suggestions WHERE id = ?').get(sugUser.json.id).user_id, null, 'suggestion kept with user_id null');
+      assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM users WHERE id = ?', [userRow.id])).n, 0);
+      assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM sessions WHERE user_id = ?', [userRow.id])).n, 0);
+      assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM daily_results WHERE user_id = ?', [userRow.id])).n, 0);
+      assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM runs WHERE user_id = ?', [userRow.id])).n, 0);
+      assert.strictEqual((await ctx.db.get('SELECT user_id FROM question_suggestions WHERE id = ?', [sugUser.json.id])).user_id, null, 'suggestion kept with user_id null');
       assert.strictEqual((await ctx.call('GET', '/api/auth/me', { headers: authHeaders(second.sessionPair) })).json.authenticated, false);
     });
     console.log('ok OAuth/session flow: PKCE+state+nonce, secure cookies, me, suggestions, export, logout, account delete');
@@ -527,12 +528,12 @@ async function checkAuthSecurity() {
       const s1 = await beginLogin(ctx, mock, '/');
       const badState = await ctx.call('GET', '/api/auth/google/callback?code=x&state=wrong', { headers: { Cookie: s1.oauthPair } });
       assert.ok(badState.headers.get('location').includes('invalid_state'));
-      assert.strictEqual(ctx.db.prepare('SELECT COUNT(*) AS n FROM oauth_transactions').get().n, 0, 'mismatched state transaction deleted');
+      assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM oauth_transactions')).n, 0, 'mismatched state transaction deleted');
 
       // Expired transaction.
       const s2 = await beginLogin(ctx, mock, '/');
       const txn2 = cookiePair(s2.response.setCookies, OAUTH_COOKIE).split('=')[1];
-      ctx.db.prepare('UPDATE oauth_transactions SET expires_at = ? WHERE id = ?').run(nowIso(Date.now() - 1000), txn2);
+      await ctx.db.run('UPDATE oauth_transactions SET expires_at = ? WHERE id = ?', [nowIso(Date.now() - 1000), txn2]);
       const expired = await ctx.call('GET', '/api/auth/google/callback?code=x&state=' + encodeURIComponent(s2.state), { headers: { Cookie: s2.oauthPair } });
       assert.ok(expired.headers.get('location').includes('auth=error'));
       assert.ok(/invalid_state|expired_state/.test(expired.headers.get('location')), 'expired transaction rejected: ' + expired.headers.get('location'));
@@ -566,11 +567,11 @@ async function checkAuthSecurity() {
         assert.strictEqual(cookieHeader(res.setCookies, SESSION_COOKIE), '', 'no session cookie on ' + code);
       }
       mock.state.overrides = {};
-      assert.strictEqual(ctx.db.prepare('SELECT COUNT(*) AS n FROM users').get().n, 0, 'no user created on failed verification');
+      assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM users')).n, 0, 'no user created on failed verification');
 
       // Open redirect next collapses to '/'.
       const s5 = await beginLogin(ctx, mock, '//evil.example/phish');
-      assert.strictEqual(ctx.db.prepare('SELECT return_to FROM oauth_transactions WHERE id = ?').get(cookiePair(s5.response.setCookies, OAUTH_COOKIE).split('=')[1]).return_to, '/');
+      assert.strictEqual((await ctx.db.get('SELECT return_to FROM oauth_transactions WHERE id = ?', [cookiePair(s5.response.setCookies, OAUTH_COOKIE).split('=')[1]])).return_to, '/');
       const good = await login(ctx, mock, { next: 'https://evil.example/phish' });
       assert.strictEqual(good.location, '/?auth=callback', 'redirect stays on-site');
 
@@ -801,7 +802,7 @@ async function checkSync() {
 
 async function checkGroupsPersistence() {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'saber-groups-'));
-  const dbFile = path.join(tmp, 'saber.sqlite');
+  const dbFile = path.join(tmp, 'saber-pg-test');
   try {
     let code = '';
     let hostId = '';
@@ -809,7 +810,7 @@ async function checkGroupsPersistence() {
     let expectedTotals = null;
     let expectedWinners = null;
     let sessionId = '';
-    await withServer({ env: { NODE_ENV: 'test', DATABASE_PATH: dbFile } }, async (ctx) => {
+    await withServer({ env: { NODE_ENV: 'test' }, db: openDatabase({ path: dbFile }) }, async (ctx) => {
       const create = await ctx.call('POST', '/api/groups', {
         headers: { 'Content-Type': 'application/json' },
         body: JSON.stringify({ name: 'Persistence Room', hostName: 'Host', preset: 'classic' })
@@ -872,17 +873,17 @@ async function checkGroupsPersistence() {
       }
       assert.ok(expectedTotals && Object.keys(expectedTotals).length === 2);
       assert.ok(expectedWinners.length === 1, 'one winner persisted');
-      const groupRow = ctx.db.prepare('SELECT * FROM groups WHERE code = ?').get(code);
+      const groupRow = await ctx.db.get('SELECT * FROM groups WHERE code = ?', [code]);
       assert.ok(groupRow, 'group state row persisted');
-      const matchRow = ctx.db.prepare('SELECT * FROM group_matches WHERE session_id = ?').get(sessionId);
+      const matchRow = await ctx.db.get('SELECT * FROM group_matches WHERE session_id = ?', [sessionId]);
       assert.ok(matchRow, 'finished group match persisted');
       assert.strictEqual(JSON.parse(matchRow.totals_json)[expectedWinners[0]], expectedTotals[expectedWinners[0]]);
       assert.strictEqual(JSON.parse(matchRow.winner_ids_json)[0], expectedWinners[0]);
       assert.strictEqual(matchRow.player_count, 2);
     });
 
-    // Restart with the same database file: room + completed scores survive.
-    await withServer({ env: { NODE_ENV: 'test', DATABASE_PATH: dbFile } }, async (ctx) => {
+    // Restart with the same database: room + completed scores survive.
+    await withServer({ env: { NODE_ENV: 'test' }, db: openDatabase({ path: dbFile }) }, async (ctx) => {
       const health = await ctx.call('GET', '/api/health');
       assert.strictEqual(health.json.groups, 1, 'persisted group loaded after restart');
       const got = await ctx.call('GET', '/api/groups/' + code + '?pid=' + encodeURIComponent(hostId));
@@ -892,7 +893,7 @@ async function checkGroupsPersistence() {
       assert.deepStrictEqual(got.json.group.session.totals, expectedTotals);
       assert.deepStrictEqual(got.json.group.session.winnerIds, expectedWinners);
       assert.strictEqual(got.json.group.isHost, true);
-      const matches = ctx.db.prepare('SELECT COUNT(*) AS n FROM group_matches WHERE code = ?').get(code);
+      const matches = await ctx.db.get('SELECT COUNT(*) AS n FROM group_matches WHERE code = ?', [code]);
       assert.strictEqual(matches.n, 1, 'match score history survived restart');
       // Replaying next after done does not duplicate match rows.
       const again = await ctx.call('POST', '/api/groups/' + code + '/next', {
@@ -900,7 +901,7 @@ async function checkGroupsPersistence() {
         body: JSON.stringify({ playerId: hostId })
       });
       assert.strictEqual(again.status, 200);
-      assert.strictEqual(ctx.db.prepare('SELECT COUNT(*) AS n FROM group_matches WHERE session_id = ?').get(sessionId).n, 1);
+      assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM group_matches WHERE session_id = ?', [sessionId])).n, 1);
     });
     console.log('ok groups persistence: room state and finished match scores survive restart, no duplicate match rows');
   } finally {
@@ -921,7 +922,7 @@ function checkLegacyRemoved() {
 }
 
 async function main() {
-  checkSchema();
+  await checkSchema();
   await checkIdTokenVerifier();
   await checkOAuthFlow();
   await checkAuthSecurity();

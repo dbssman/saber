@@ -435,7 +435,7 @@ async function checkLogging() {
   const testEnvServer = createSaberServer({ env: { NODE_ENV: 'test' } });
   assert.strictEqual(testEnvServer.logger.enabled, false);
   testEnvServer.server.close();
-  const silentEnvServer = createSaberServer({ env: { NODE_ENV: 'production', LOG_LEVEL: 'silent', DATABASE_PATH: ':memory:' } });
+  const silentEnvServer = createSaberServer({ env: { NODE_ENV: 'production', LOG_LEVEL: 'silent' } });
   assert.strictEqual(silentEnvServer.logger.enabled, false);
   silentEnvServer.server.close();
 
@@ -542,7 +542,7 @@ async function checkStartServerAndShutdown() {
   // CLI wiring: production default host 0.0.0.0, PORT=0, SIGTERM logs + exits 0.
   const child = spawn(process.execPath, [path.join(ROOT, 'src', 'server.js')], {
     cwd: ROOT,
-    env: { PATH: process.env.PATH || '', NODE_ENV: 'production', PORT: '0', LOG_LEVEL: 'info', DATABASE_PATH: ':memory:' },
+    env: { PATH: process.env.PATH || '', NODE_ENV: 'production', PORT: '0', LOG_LEVEL: 'info' },
     stdio: ['ignore', 'pipe', 'pipe']
   });
   let stdout = '';
@@ -657,10 +657,11 @@ function checkDeployConfig() {
   assert.ok(/^EXPOSE 8080$/m.test(dockerfile));
   assert.ok(/^CMD \["node", "src\/server\.js"\]$/m.test(dockerfile), 'CMD node src/server.js');
   assert.ok(/COPY[^\n]*package\.json/.test(dockerfile), 'copies package.json');
+  assert.ok(/COPY[^\n]*package-lock\.json/.test(dockerfile), 'copies package-lock.json');
   assert.ok(/COPY[^\n]*\bsrc\b/.test(dockerfile), 'copies src/');
   assert.ok(/COPY[^\n]*\bpublic\b/.test(dockerfile), 'copies public/');
-  assert.ok(!/^\s*RUN\s+npm\s+(install|ci)/m.test(dockerfile), 'no npm install needed');
-  assert.ok(!/\bnpm\s+(install|ci)\b/i.test(dockerfile), 'no npm install command at all');
+  assert.ok(/RUN npm ci --omit=dev/.test(dockerfile), 'installs production dependency (pg) with npm ci');
+  assert.ok(!/DATA_DIR|saber\.sqlite/.test(dockerfile), 'no SQLite volume config in image');
   assert.ok(dockerfile.includes('HEALTHCHECK') && dockerfile.includes('/api/health'), 'optional healthcheck wired');
 
   const dockerignore = fs.readFileSync(path.join(ROOT, '.dockerignore'), 'utf8');
@@ -668,6 +669,7 @@ function checkDeployConfig() {
   for (const entry of ['.git', 'node_modules', 'shots', '.playwright-mcp', '.env*', 'content', 'docs', 'tests', 'assets', 'scripts', '~*']) {
     assert.ok(ignoreLines.includes(entry), '.dockerignore excludes ' + entry);
   }
+  assert.ok(!ignoreLines.includes('package-lock.json'), '.dockerignore keeps package-lock.json');
   for (const kept of ['public', 'public/', 'src', 'src/', 'package.json']) {
     assert.ok(!ignoreLines.includes(kept), '.dockerignore keeps ' + kept);
   }
@@ -687,9 +689,10 @@ function checkDeployConfig() {
     const m = /^([A-Z][A-Z0-9_]*)=(.*)$/.exec(line.trim());
     if (m) envValues[m[1]] = m[2];
   }
-  for (const key of ['NODE_ENV', 'HOST', 'PORT', 'SITE_URL', 'DATA_DIR', 'DATABASE_PATH', 'GOOGLE_CLIENT_ID', 'GOOGLE_CLIENT_SECRET', 'COOKIE_SECURE', 'LOG_LEVEL']) {
+  for (const key of ['NODE_ENV', 'HOST', 'PORT', 'SITE_URL', 'DATABASE_URL', 'GOOGLE_CLIENT_ID', 'GOOGLE_CLIENT_SECRET', 'COOKIE_SECURE', 'LOG_LEVEL']) {
     assert.ok(Object.prototype.hasOwnProperty.call(envValues, key), '.env.example documents ' + key);
   }
+  assert.strictEqual(envValues.DATABASE_URL, '', 'no database URL secret example value');
   assert.strictEqual(envValues.GOOGLE_CLIENT_SECRET, '', 'no Google client secret example value');
   assert.strictEqual(envValues.GOOGLE_CLIENT_ID, '', 'no Google client id example value');
   assert.ok(!/eyJ[a-zA-Z0-9_-]{10,}/.test(envExample), 'no JWT in .env.example');
@@ -712,7 +715,10 @@ function checkDeployConfig() {
   assert.strictEqual(pkg.scripts['test:backend'], 'node tests/backend.test.js');
   assert.ok(pkg.scripts.test.includes('tests/production.test.js'), 'npm test includes production tests');
   assert.ok(pkg.scripts.test.includes('tests/backend.test.js'), 'npm test includes backend tests');
-  assert.strictEqual(Object.keys(pkg.dependencies || {}).length, 0, 'zero runtime dependencies');
+  assert.deepStrictEqual(Object.keys(pkg.dependencies || {}), ['pg'], 'only runtime dependency is pg');
+  assert.ok(pkg.devDependencies && pkg.devDependencies['pg-mem'], 'pg-mem devDependency for self-contained tests');
+  const ciContent = fs.readFileSync(path.join(ROOT, '.github', 'workflows', 'ci.yml'), 'utf8');
+  assert.ok(/run:\s*npm ci/.test(ciContent), 'CI installs dependencies');
   console.log('ok deploy config: Dockerfile, .dockerignore, railway.json, .env.example, CI strict checks, scripts');
 }
 

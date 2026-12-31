@@ -751,7 +751,7 @@ try {
       assert.ok(pkg.scripts && pkg.scripts[name], 'package.json script present: ' + name);
     });
     assert.ok(pkg.scripts.test.includes('tests/questions.test.js'), 'npm test includes questions tests');
-    assert.strictEqual(Object.keys(pkg.dependencies || {}).length, 0, 'zero runtime dependencies');
+    assert.deepStrictEqual(Object.keys(pkg.dependencies || {}), ['pg'], 'only the PostgreSQL driver is a runtime dependency');
   }
   console.log('ok package scripts wired');
 
