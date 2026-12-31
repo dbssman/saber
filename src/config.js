@@ -3,6 +3,8 @@
    can construct config without mutating process.env. */
 'use strict';
 
+const path = require('path');
+
 const DEFAULT_PORT = 4173;
 const DEFAULT_HOST = '127.0.0.1';
 const PRODUCTION_HOST = '0.0.0.0';
@@ -20,6 +22,24 @@ function parsePort(value) {
   return port;
 }
 
+function defaultDatabasePath(source, nodeEnv) {
+  const explicit = String(source.DATABASE_PATH || '').trim();
+  if (explicit) return explicit;
+  const dataDir = String(source.DATA_DIR || '').trim();
+  if (dataDir) return path.join(dataDir, 'saber.sqlite');
+  if (String(nodeEnv).toLowerCase() === 'production') {
+    return path.join(process.cwd(), '.data', 'saber.sqlite');
+  }
+  return ':memory:';
+}
+
+function parseCookieSecure(source, siteUrl) {
+  const raw = String(source.COOKIE_SECURE == null ? '' : source.COOKIE_SECURE).trim().toLowerCase();
+  if (raw === '1' || raw === 'true' || raw === 'yes') return true;
+  if (raw === '0' || raw === 'false' || raw === 'no') return false;
+  return /^https:\/\//i.test(String(siteUrl || ''));
+}
+
 function loadConfig(env = process.env) {
   const source = env || {};
   const nodeEnv = String(source.NODE_ENV || 'development').trim() || 'development';
@@ -33,40 +53,40 @@ function loadConfig(env = process.env) {
     ? 'https://' + railwayDomain
     : 'http://localhost:' + port;
   const siteUrl = String(source.SITE_URL || '').trim() || fallbackSiteUrl;
+  const databasePath = defaultDatabasePath(source, nodeEnv);
   return {
     port,
     host,
     nodeEnv,
     siteUrl,
-    supabaseUrl: source.SUPABASE_URL || '',
-    supabaseAnonKey: source.SUPABASE_ANON_KEY || '',
+    databasePath,
+    googleClientId: String(source.GOOGLE_CLIENT_ID || '').trim(),
+    googleClientSecret: String(source.GOOGLE_CLIENT_SECRET || '').trim(),
+    cookieSecure: parseCookieSecure(source, siteUrl),
     logLevel: String(source.LOG_LEVEL || '').trim()
   };
 }
 
-/* Public Supabase client settings for GET /api/config.
-   Only exposes values when BOTH an http(s) SUPABASE_URL and a non-empty
-   SUPABASE_ANON_KEY are present; a partial or invalid configuration is treated
-   as "auth disabled" and returns empty strings so nothing half-configured leaks
-   to the browser. Only the public anon key is ever represented here — the
-   server never reads a service-role key. */
-function getSupabaseConfig(config) {
+/* Public auth settings for GET /api/config. Google sign-in is enabled only
+   when both GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET are configured; only
+   non-secret booleans/provider are ever exposed to the browser. */
+function getAuthConfig(config) {
   const clean = (value) => String(value == null ? '' : value).trim();
-  const url = clean(config && config.supabaseUrl).replace(/\/+$/, '');
-  const anonKey = clean(config && config.supabaseAnonKey);
-  let validUrl = false;
-  if (url) {
-    try {
-      const parsed = new URL(url);
-      validUrl = parsed.protocol === 'https:' || parsed.protocol === 'http:';
-    } catch (err) {
-      validUrl = false;
-    }
+  const clientId = clean(config && config.googleClientId);
+  const clientSecret = clean(config && config.googleClientSecret);
+  if (!clientId || !clientSecret) {
+    return { authEnabled: false, provider: 'google' };
   }
-  if (!validUrl || !anonKey) {
-    return { supabaseUrl: '', supabaseAnonKey: '', authEnabled: false };
-  }
-  return { supabaseUrl: url, supabaseAnonKey: anonKey, authEnabled: true };
+  return { authEnabled: true, provider: 'google' };
 }
 
-module.exports = { loadConfig, getSupabaseConfig, parsePort, DEFAULT_PORT, DEFAULT_HOST, PRODUCTION_HOST };
+module.exports = {
+  loadConfig,
+  getAuthConfig,
+  parsePort,
+  parseCookieSecure,
+  defaultDatabasePath,
+  DEFAULT_PORT,
+  DEFAULT_HOST,
+  PRODUCTION_HOST
+};
