@@ -36,6 +36,7 @@
         "en": "The Tagus runs 1,007 km, edging out the Ebro at roughly 930 km.",
         "es": "El Tajo recorre 1.007 km y supera por poco al Ebro, que ronda los 930 km."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Tagus"
     },
     {
@@ -68,6 +69,7 @@
         "en": "Nitrogen makes up about 78% of the atmosphere; oxygen is ~21% and argon ~0.9%.",
         "es": "El nitrógeno supone cerca del 78 % de la atmósfera; el oxígeno ronda el 21 % y el argón, el 0,9 %."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Atmosphere_of_Earth"
     },
     {
@@ -100,6 +102,7 @@
         "en": "UVB rays trigger vitamin D production in the skin.",
         "es": "La radiación UVB activa la producción de vitamina D en la piel."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Vitamin_D"
     },
     {
@@ -132,6 +135,7 @@
         "en": "It was Quentin Tarantino’s second feature — and it took the Palme d’Or at Cannes.",
         "es": "Fue el segundo largometraje de Quentin Tarantino y ganó la Palma de Oro en Cannes."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Pulp_Fiction"
     },
     {
@@ -164,6 +168,7 @@
         "en": "Bong Joon-ho’s “Parasite” took Best Picture at the 92nd Academy Awards in 2020.",
         "es": "«Parásitos», de Bong Joon-ho, ganó Mejor Película en la 92.ª edición de los Óscar (2020)."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Parasite_(2019_film)"
     },
     {
@@ -196,6 +201,7 @@
         "en": "Pink Floyd’s eighth studio album, famous for that prism cover.",
         "es": "El octavo álbum de estudio de Pink Floyd, famoso por su portada del prisma."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/The_Dark_Side_of_the_Moon"
     },
     {
@@ -228,6 +234,7 @@
         "en": "G, D, A and E — four strings.",
         "es": "Sol, re, la y mi: cuatro cuerdas."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Violin"
     },
     {
@@ -260,6 +267,7 @@
         "en": "Brazil have five titles (1958, 1962, 1970, 1994, 2002); Germany and Italy have four.",
         "es": "Brasil suma cinco títulos (1958, 1962, 1970, 1994 y 2002); Alemania e Italia tienen cuatro."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
     },
     {
@@ -292,6 +300,7 @@
         "en": "Possibly from the French “l’œuf” (egg) — a zero is shaped just like an egg.",
         "es": "Quizá del francés «l’œuf» (huevo): un cero se parece mucho a un huevo."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Tennis_scoring_system"
     },
     {
@@ -324,6 +333,7 @@
         "en": "17 communities, plus the two autonomous cities of Ceuta and Melilla.",
         "es": "17 comunidades, además de las dos ciudades autónomas de Ceuta y Melilla."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Autonomous_communities_of_Spain"
     },
     {
@@ -356,6 +366,7 @@
         "en": "The border opened on the night of 9 November 1989.",
         "es": "La frontera se abrió la noche del 9 de noviembre de 1989."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Berlin_Wall"
     },
     {
@@ -388,6 +399,7 @@
         "en": "The Pacific covers about a third of Earth’s surface — more than every continent put together.",
         "es": "El Pacífico cubre cerca de un tercio de la superficie terrestre: más que todos los continentes juntos."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Pacific_Ocean"
     },
     {
@@ -420,6 +432,7 @@
         "en": "At its narrowest, the Strait of Gibraltar is only about 14 km wide.",
         "es": "En su punto más estrecho, el estrecho de Gibraltar apenas mide unos 14 km."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Strait_of_Gibraltar"
     },
     {
@@ -452,6 +465,7 @@
         "en": "Iron-oxide dust on its surface gives Mars that rusty colour.",
         "es": "El polvo de óxido de hierro de su superficie da a Marte ese color oxidado."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Mars"
     },
     {
@@ -484,6 +498,7 @@
         "en": "At roughly 14 million km², the Antarctic Polar Desert beats the Sahara — it is mostly ice, not sand.",
         "es": "Con unos 14 millones de km², el desierto polar antártico supera al Sáhara: es sobre todo hielo, no arena."
       },
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Antarctic_desert"
     },
     {
@@ -516,6 +531,7 @@
         "en": "Kilimanjaro’s snowy Uhuru Peak sits in northern Tanzania, close to the Kenyan border.",
         "es": "La cima nevada del Uhuru, en el Kilimanjaro, se alza en el norte de Tanzania, cerca de la frontera con Kenia."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Mount_Kilimanjaro"
     },
     {
@@ -548,6 +564,7 @@
         "en": "Sicily covers about 25,700 km², edging out Sardinia and Cyprus.",
         "es": "Sicilia ocupa unos 25.700 km² y supera a Cerdeña y Chipre."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Sicily"
     },
     {
@@ -580,6 +597,7 @@
         "en": "The symbol comes from “kalium”, the Latin name for potassium.",
         "es": "El símbolo viene de «kalium», el nombre latino del potasio."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Potassium"
     },
     {
@@ -612,6 +630,7 @@
         "en": "Plants absorb carbon dioxide and release oxygen, with sunlight powering the reaction.",
         "es": "Las plantas absorben dióxido de carbono y liberan oxígeno; la luz del sol impulsa la reacción."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Photosynthesis"
     },
     {
@@ -644,6 +663,7 @@
         "en": "Copernicus’s “De revolutionibus” argued that Earth and the planets orbit the Sun.",
         "es": "El «De revolutionibus» de Copérnico sostenía que la Tierra y los planetas giran alrededor del Sol."
       },
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus"
     },
     {
@@ -676,6 +696,7 @@
         "en": "Aluminium makes up about 8% of the crust by weight, ahead of iron at roughly 5%.",
         "es": "El aluminio supone cerca del 8 % de la corteza en peso, por delante del hierro, con un 5 %."
       },
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Aluminium"
     },
     {
@@ -708,6 +729,7 @@
         "en": "A runaway greenhouse effect keeps Venus around 465 °C — hotter than Mercury despite being farther from the Sun.",
         "es": "Un efecto invernadero desbocado mantiene Venus a unos 465 °C, más caliente que Mercurio pese a estar más lejos del Sol."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Venus"
     },
     {
@@ -740,6 +762,7 @@
         "en": "Proxima Centauri lies about 4.24 light-years away, in the Alpha Centauri system.",
         "es": "Próxima Centauri está a unos 4,24 años luz, dentro del sistema Alfa Centauri."
       },
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Proxima_Centauri"
     },
     {
@@ -772,6 +795,7 @@
         "en": "The Soviet Union launched Sputnik 1 on 4 October 1957, igniting the Space Race.",
         "es": "La Unión Soviética lanzó el Sputnik 1 el 4 de octubre de 1957 y encendió la carrera espacial."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Sputnik_1"
     },
     {
@@ -804,6 +828,7 @@
         "en": "O negative red cells carry no A, B or RhD antigens, so most recipients can accept them in an emergency.",
         "es": "Los glóbulos rojos O negativo no llevan antígenos A, B ni RhD, así que casi cualquier receptor puede recibirlos en una urgencia."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Blood_type"
     },
     {
@@ -836,6 +861,7 @@
         "en": "Blue whales can reach around 30 metres and 150 tonnes, outweighing any dinosaur we know of.",
         "es": "La ballena azul puede medir unos 30 metros y pesar 150 toneladas, más que cualquier dinosaurio conocido."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Blue_whale"
     },
     {
@@ -868,6 +894,7 @@
         "en": "Bats power their own flight with flapping wings; flying squirrels and colugos only glide.",
         "es": "Los murciélagos vuelan batiendo sus propias alas; las ardillas voladoras y los colugos solo planean."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Bat"
     },
     {
@@ -900,6 +927,7 @@
         "en": "“Jaws” was Steven Spielberg’s breakthrough and is often called the first summer blockbuster.",
         "es": "«Tiburón» consagró a Steven Spielberg y suele considerarse el primer gran taquillazo del verano."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Jaws_(film)"
     },
     {
@@ -932,6 +960,7 @@
         "en": "Humphrey Bogart played Rick Blaine, owner of Rick’s Café Américain.",
         "es": "Humphrey Bogart interpretó a Rick Blaine, dueño del Rick’s Café Américain."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Casablanca_(film)"
     },
     {
@@ -964,6 +993,7 @@
         "en": "Hayao Miyazaki’s “Spirited Away” took the prize, giving Studio Ghibli its first Oscar.",
         "es": "«El viaje de Chihiro», de Hayao Miyazaki, se llevó el premio y dio a Studio Ghibli su primer Óscar."
       },
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Spirited_Away"
     },
     {
@@ -996,6 +1026,7 @@
         "en": "Beethoven completed the Ninth in 1824, already almost completely deaf.",
         "es": "Beethoven terminó la Novena en 1824, ya casi completamente sordo."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Symphony_No._9_(Beethoven)"
     },
     {
@@ -1028,6 +1059,7 @@
         "en": "“Forte” means loud, often shortened to “f”; its opposite is “piano” (soft).",
         "es": "«Forte» significa fuerte y se abrevia «f»; su contrario es «piano» (suave)."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Dynamics_(music)"
     },
     {
@@ -1060,6 +1092,7 @@
         "en": "Yo-Yo Ma has played the cello since childhood and won numerous Grammy Awards.",
         "es": "Yo-Yo Ma toca el violonchelo desde niño y ha ganado numerosos premios Grammy."
       },
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Yo-Yo_Ma"
     },
     {
@@ -1092,6 +1125,7 @@
         "en": "A slam dunk is a forceful jump and throw that sends the ball straight through the hoop.",
         "es": "Un mate consiste en saltar y hundir el balón con fuerza directamente en la canasta."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Slam_dunk"
     },
     {
@@ -1124,6 +1158,7 @@
         "en": "The odd distance was fixed for the 1908 London Olympics and later standardised at 42.195 km.",
         "es": "La curiosa distancia se fijó en los Juegos de Londres de 1908 y luego se estandarizó en 42,195 km."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Marathon"
     },
     {
@@ -1156,6 +1191,7 @@
         "en": "Wimbledon is the oldest Grand Slam and the only one still played on grass.",
         "es": "Wimbledon es el Grand Slam más antiguo y el único que aún se disputa sobre hierba."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Wimbledon_Championships"
     },
     {
@@ -1188,6 +1224,7 @@
         "en": "The encierro kicks off at 8 a.m. during the San Fermín festival and runs roughly 875 metres.",
         "es": "El encierro arranca a las 8 de la mañana en las fiestas de San Fermín y recorre unos 875 metros."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Running_of_the_bulls"
     },
     {
@@ -1220,6 +1257,7 @@
         "en": "Flamenco grew out of Andalusian traditions and became UNESCO intangible heritage in 2010.",
         "es": "El flamenco nació de las tradiciones andaluzas y es patrimonio inmaterial de la UNESCO desde 2010."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Flamenco"
     },
     {
@@ -1252,6 +1290,7 @@
         "en": "Velázquez painted this royal-family scene in 1656, and it now anchors the Prado’s collection.",
         "es": "Velázquez pintó esta escena de la familia real en 1656 y hoy es una obra estrella del Prado."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Las_Meninas"
     },
     {
@@ -1284,6 +1323,7 @@
         "en": "It began in 1789 with the storming of the Bastille on 14 July.",
         "es": "Comenzó en 1789 con la toma de la Bastilla el 14 de julio."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/French_Revolution"
     },
     {
@@ -1316,6 +1356,7 @@
         "en": "Octavian took the name Augustus in 27 BC; Julius Caesar had been a dictator, not emperor.",
         "es": "Octaviano adoptó el nombre de Augusto en el 27 a. C.; Julio César fue dictador, no emperador."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Augustus"
     },
     {
@@ -1348,6 +1389,7 @@
         "en": "The Mayflower’s 1620 voyage brought the Pilgrims to what became Plymouth, Massachusetts.",
         "es": "El viaje del Mayflower en 1620 llevó a los peregrinos a la futura Plymouth, en Massachusetts."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Mayflower"
     },
     {
@@ -1380,6 +1422,7 @@
         "en": "A leap year adds 29 February, giving 366 days — usually every four years.",
         "es": "El año bisiesto suma el 29 de febrero y tiene 366 días, normalmente cada cuatro años."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Leap_year"
     },
     {
@@ -1412,6 +1455,7 @@
         "en": "“Ante meridiem” is Latin for “before midday”; “p.m.” stands for post meridiem.",
         "es": "«Ante meridiem» significa en latín «antes del mediodía»; «p. m.» viene de post meridiem."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/12-hour_clock"
     },
     {
@@ -1444,6 +1488,7 @@
         "en": "The Taj Mahal rises on the banks of the Yamuna in Agra, built by Shah Jahan for his wife.",
         "es": "El Taj Mahal se alza a orillas del Yamuna, en Agra, mandado construir por Shah Jahan para su esposa."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Taj_Mahal"
     },
     {
@@ -1476,6 +1521,7 @@
         "en": "Machu Picchu sits high in the Peruvian Andes, northwest of Cusco.",
         "es": "Machu Picchu se alza en plenos Andes peruanos, al noroeste del Cusco."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Machu_Picchu"
     },
     {
@@ -1508,6 +1554,7 @@
         "en": "Stop signs are octagons — one of the few eight-sided shapes on the road.",
         "es": "La señal de STOP (R-2) es un octógono: una de las pocas señales viales con ocho lados."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Stop_sign"
     },
     {
@@ -1540,6 +1587,7 @@
         "en": "Guacamole takes its name from the Nahuatl “ahuacamolli” — avocado sauce.",
         "es": "El guacamole debe su nombre al náhuatl «ahuacamolli»: salsa de aguacate."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Guacamole"
     },
     {
@@ -1572,6 +1620,7 @@
         "en": "The United Nations was founded on 24 October 1945, shortly after the Second World War.",
         "es": "Las Naciones Unidas se fundaron el 24 de octubre de 1945, poco después de la Segunda Guerra Mundial."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/United_Nations"
     },
     {
@@ -1604,6 +1653,7 @@
         "en": "Mandarin has roughly 940 million native speakers, well ahead of Spanish and English.",
         "es": "El mandarín ronda los 940 millones de hablantes nativos, muy por delante del español y el inglés."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/List_of_languages_by_number_of_native_speakers"
     },
     {
@@ -1636,6 +1686,7 @@
         "en": "The Nile flows roughly 6,650 km north through eleven countries before forming its delta in Egypt.",
         "es": "El Nilo recorre unos 6.650 km hacia el norte por once países antes de formar su delta en Egipto."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -1683,6 +1734,7 @@
         "en": "The Nobel committee cited his law of the photoelectric effect rather than relativity.",
         "es": "El comité del Nobel premió su ley del efecto fotoeléctrico y no la teoría de la relatividad."
       },
+      "difficulty": 1,
       "categories": [
         "science",
         "everyday"
@@ -1730,6 +1782,7 @@
         "en": "The meridian set 370 leagues west of Cape Verde placed Brazil on Portugal's side and most of the Americas on Spain's.",
         "es": "El meridiano fijado a 370 leguas al oeste de Cabo Verde dejó Brasil para Portugal y casi toda América para Castilla."
       },
+      "difficulty": 2,
       "categories": [
         "history",
         "world"
@@ -1771,6 +1824,7 @@
         "en": "Mount Teide on Tenerife reaches 3,715 m, taller than Mulhacén (3,479 m) on the Iberian Peninsula.",
         "es": "El Teide, en Tenerife, alcanza los 3.715 m, superando al Mulhacén (3.479 m) en la Península."
       },
+      "difficulty": 1,
       "categories": [
         "spain",
         "geography"
@@ -1818,6 +1872,7 @@
         "en": "The UN headquarters complex sits on the East River in Manhattan, New York, though Geneva, Vienna and Nairobi host major offices.",
         "es": "La sede principal de la ONU está junto al East River en Nueva York, aunque Ginebra, Viena y Nairobi acogen oficinas clave."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -1859,6 +1914,7 @@
         "en": "Titan has a thick nitrogen-rich atmosphere and surface lakes of liquid methane and ethane.",
         "es": "Titán tiene una densa atmósfera rica en nitrógeno y lagos superficiales de metano y etano líquidos."
       },
+      "difficulty": 2,
       "categories": [
         "space",
         "science"
@@ -1900,6 +1956,7 @@
         "en": "Chlorophyll absorbs red and blue wavelengths strongly and reflects green light.",
         "es": "La clorofila absorbe sobre todo las longitudes de onda roja y azul y refleja la luz verde."
       },
+      "difficulty": 1,
       "categories": [
         "biology",
         "science"
@@ -1941,6 +1998,7 @@
         "en": "All About My Mother (1999) won Best Foreign Language Film; Talk to Her later won Best Original Screenplay.",
         "es": "Todo sobre mi madre (1999) ganó el Óscar a mejor película extranjera; Hable con ella ganó después el de mejor guion original."
       },
+      "difficulty": 2,
       "categories": [
         "film",
         "spain"
@@ -1982,6 +2040,7 @@
         "en": "241 athletes from 14 nations competed in Athens in April 1896.",
         "es": "En abril de 1896 compitieron en Atenas 241 deportistas de 14 países."
       },
+      "difficulty": 1,
       "categories": [
         "sport",
         "world"
@@ -2023,6 +2082,7 @@
         "en": "Pope Gregory XIII promulgated it in October 1582; Spain, Portugal and Italy adopted it immediately.",
         "es": "El papa Gregorio XIII lo promulgó en octubre de 1582; España, Portugal e Italia lo adoptaron de inmediato."
       },
+      "difficulty": 2,
       "categories": [
         "time",
         "history"
@@ -2064,6 +2124,7 @@
         "en": "Wild Coffea arabica grew in the Ethiopian highlands long before spreading via Yemen to the rest of the world.",
         "es": "El cafeto arábica crecía silvestre en las tierras altas de Etiopía mucho antes de extenderse por Yemen al resto del mundo."
       },
+      "difficulty": 1,
       "categories": [
         "everyday",
         "science"
@@ -2105,6 +2166,7 @@
         "en": "Orbiting L2 roughly 1.5 million km beyond Earth lets JWST keep the Sun, Earth and Moon behind its sunshield.",
         "es": "Orbitar L2, a unos 1,5 millones de km de la Tierra, permite al Webb mantener al Sol, la Tierra y la Luna tras su parasol."
       },
+      "difficulty": 3,
       "categories": [
         "science",
         "space"
@@ -2146,6 +2208,7 @@
         "en": "Semmering railway is a UNESCO World Heritage Site in Austria.",
         "es": "Ferrocarril de Semmering es un sitio del Patrimonio Mundial de la UNESCO en Austria."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -2194,6 +2257,7 @@
         "en": "Lorentz National Park is a UNESCO World Heritage Site in Indonesia.",
         "es": "Parque nacional de Lorentz es un sitio del Patrimonio Mundial de la UNESCO en Indonesia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -2242,6 +2306,7 @@
         "en": "The official language of Saint Vincent and the Grenadines is English.",
         "es": "El idioma oficial de San Vicente y Granadinas es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -2283,6 +2348,7 @@
         "en": "In January, it is 3 hours ahead of UTC. UTC+3 for Nairobi.",
         "es": "En enero, está 3 horas por delante de UTC. (UTC+3, Nairobi)."
       },
+      "difficulty": 2,
       "factKey": "time:Africa/Nairobi:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -2320,6 +2386,7 @@
         "en": "Tubbataha Reef is a UNESCO World Heritage Site in Philippines.",
         "es": "Parque marino del Arrecife de Tubbataha es un sitio del Patrimonio Mundial de la UNESCO en Filipinas."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -2368,6 +2435,7 @@
         "en": "The official language of Denmark is Danish.",
         "es": "El idioma oficial de Dinamarca es danés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -2409,6 +2477,7 @@
         "en": "Black-crowned night heron (Nycticorax nycticorax) is a bird.",
         "es": "Martinete común (Nycticorax nycticorax) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Nycticorax_nycticorax:class-b",
       "source": "https://www.wikidata.org/wiki/Q126216",
       "sourceTitle": {
@@ -2446,6 +2515,7 @@
         "en": "In January, it is 5.5 hours ahead of UTC. UTC+5:30 for Mumbai.",
         "es": "En enero, está 5,5 horas por delante de UTC. (UTC+5:30, Bombay)."
       },
+      "difficulty": 2,
       "factKey": "time:Asia/Kolkata:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -2483,6 +2553,7 @@
         "en": "Great Zimbabwe is a UNESCO World Heritage Site in Zimbabwe.",
         "es": "Gran Zimbabue es un sitio del Patrimonio Mundial de la UNESCO en Zimbabue."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -2531,6 +2602,7 @@
         "en": "Mercury orbits closest to the Sun.",
         "es": "Mercurio orbita más cerca del Sol."
       },
+      "difficulty": 1,
       "factKey": "space:planet:closest",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -2568,6 +2640,7 @@
         "en": "The official currency of Djibouti is the Djiboutian franc.",
         "es": "La moneda oficial de Djibouti es: Franco yibutiano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -2615,6 +2688,7 @@
         "en": "Alexei Lvov composed God Save the Tsar!.",
         "es": "Alekséi Lvov compuso Dios salve al zar."
       },
+      "difficulty": 2,
       "factKey": "music:Q478470:Q241252:composer-mc",
       "variants": [
         {
@@ -2658,6 +2732,7 @@
         "en": "European green toad (Bufo viridis) is an amphibian.",
         "es": "Bufotes viridis (Bufo viridis) es un anfibio."
       },
+      "difficulty": 1,
       "factKey": "species:Bufo_viridis:class-b",
       "source": "https://www.wikidata.org/wiki/Q243242",
       "sourceTitle": {
@@ -2695,6 +2770,7 @@
         "en": "In January, it is 1 hours ahead of UTC. UTC+1 for Lagos.",
         "es": "En enero, está 1 horas por delante de UTC. (UTC+1, Lagos)."
       },
+      "difficulty": 2,
       "factKey": "time:Africa/Lagos:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -2732,6 +2808,7 @@
         "en": "Denis Mukwege won the Nobel Peace Prize in 2018.",
         "es": "Denis Mukwege ganó el Premio Nobel de la Paz en 2018."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q1187542:2018:year-mc",
       "source": "https://www.wikidata.org/wiki/Q1187542",
       "sourceTitle": {
@@ -2769,6 +2846,7 @@
         "en": "Nairobi is the capital of Kenya.",
         "es": "Nairobi es la capital de Kenia."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -2816,6 +2894,7 @@
         "en": "Abbey of Saint Gall is a UNESCO World Heritage Site in Switzerland.",
         "es": "abadía de San Galo es un sitio del Patrimonio Mundial de la UNESCO en Suiza."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -2864,6 +2943,7 @@
         "en": "Mercury is the smallest of the eight planets.",
         "es": "Mercurio es el más pequeño de los ocho planetas."
       },
+      "difficulty": 1,
       "factKey": "space:planet:smallest",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -2901,6 +2981,7 @@
         "en": "Salvador is a UNESCO World Heritage Site in Brazil.",
         "es": "Salvador es un sitio del Patrimonio Mundial de la UNESCO en Brasil."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -2949,6 +3030,7 @@
         "en": "Nie Er composed March of the Volunteers.",
         "es": "Nie Er compuso Yiyonggjun Jinxingqu."
       },
+      "difficulty": 1,
       "factKey": "music:Q156136:Q527143:composer-mc",
       "variants": [
         {
@@ -2992,6 +3074,7 @@
         "en": "Twite (Linaria flavirostris) is classified as a bird.",
         "es": "Pardillo piquigualdo (Linaria flavirostris) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Linaria_flavirostris:class-name",
       "source": "https://www.gbif.org/species/7668711",
       "sourceTitle": {
@@ -3029,6 +3112,7 @@
         "en": "The province of Santa Cruz de Tenerife is part of Canary Islands.",
         "es": "La provincia de Santa Cruz de Tenerife forma parte de Canarias."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q99976:community-mc",
       "source": "https://www.wikidata.org/wiki/Q99976",
       "sourceTitle": {
@@ -3066,6 +3150,7 @@
         "en": "George Clooney won Best Picture at the 2013 Academy Awards.",
         "es": "George Clooney ganó el Óscar a la mejor película en 2013."
       },
+      "difficulty": 2,
       "factKey": "film:Q23844:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q23844",
       "sourceTitle": {
@@ -3103,6 +3188,7 @@
         "en": "In July, it is 3 hours ahead of UTC. UTC+3 for Athens.",
         "es": "En julio, está 3 horas por delante de UTC. (UTC+3, Atenas)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Athens:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -3140,6 +3226,7 @@
         "en": "Karim Benzema won the Ballon d'Or in 2022.",
         "es": "Karim Benzema ganó el Balón de Oro en 2022."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q1912:2022:year-mc",
       "source": "https://www.wikidata.org/wiki/Q1912",
       "sourceTitle": {
@@ -3177,6 +3264,7 @@
         "en": "International Peace Bureau received the Nobel Peace Prize in 1910.",
         "es": "Oficina Internacional por la Paz recibió el Premio Nobel de la Paz en 1910."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q252420:1910:laureate-mc",
       "variants": [
         {
@@ -3220,6 +3308,7 @@
         "en": "Shibam is a UNESCO World Heritage Site in Yemen.",
         "es": "Shibam es un sitio del Patrimonio Mundial de la UNESCO en Yemen."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -3268,6 +3357,7 @@
         "en": "Wood Buffalo National Park is a UNESCO World Heritage Site in Canada.",
         "es": "Parque nacional Búfalo de los Bosques es un sitio del Patrimonio Mundial de la UNESCO en Canadá."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -3316,6 +3406,7 @@
         "en": "Neptune is the outermost of the eight planets.",
         "es": "Neptuno es el más exterior de los ocho planetas."
       },
+      "difficulty": 1,
       "factKey": "space:planet:farthest",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -3353,6 +3444,7 @@
         "en": "The official language of Guinea is French.",
         "es": "El idioma oficial de Guinea es francés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -3394,6 +3486,7 @@
         "en": "Ludwig van Beethoven composed Anthem of Europe.",
         "es": "Ludwig van Beethoven compuso Himno Europeo."
       },
+      "difficulty": 2,
       "factKey": "music:Q11993:Q255:composer-mc",
       "variants": [
         {
@@ -3437,6 +3530,7 @@
         "en": "Lion (Panthera leo) is a mammal.",
         "es": "León (Panthera leo) es un mamífero."
       },
+      "difficulty": 1,
       "factKey": "species:Panthera_leo:class-b",
       "source": "https://www.wikidata.org/wiki/Q140",
       "sourceTitle": {
@@ -3474,6 +3568,7 @@
         "en": "Soria is the capital of the province of Soria.",
         "es": "Soria es la capital de la provincia de Soria."
       },
+      "difficulty": 1,
       "factKey": "spain:province:Q55276:capital-mc",
       "variants": [
         {
@@ -3517,6 +3612,7 @@
         "en": "Peter Jackson won Best Picture at the 2004 Academy Awards.",
         "es": "Peter Jackson ganó el Óscar a la mejor película en 2004."
       },
+      "difficulty": 2,
       "factKey": "film:Q4465:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q4465",
       "sourceTitle": {
@@ -3554,6 +3650,7 @@
         "en": "In July, it is 8 hours ahead of UTC. UTC+8 for Singapore.",
         "es": "En julio, está 8 horas por delante de UTC. (UTC+8, Singapur)."
       },
+      "difficulty": 2,
       "factKey": "time:Asia/Singapore:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -3591,6 +3688,7 @@
         "en": "Rivaldo won the Ballon d'Or in 1999.",
         "es": "Rivaldo ganó el Balón de Oro en 1999."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q483577:1999:year-mc",
       "source": "https://www.wikidata.org/wiki/Q483577",
       "sourceTitle": {
@@ -3628,6 +3726,7 @@
         "en": "Kofi Annan won the Nobel Peace Prize in 2001.",
         "es": "Kofi Annan ganó el Premio Nobel de la Paz en 2001."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q1254:2001:year-mc",
       "source": "https://www.wikidata.org/wiki/Q1254",
       "sourceTitle": {
@@ -3665,6 +3764,7 @@
         "en": "Barium has the symbol Ba and atomic number 56.",
         "es": "Bario tiene el símbolo Ba y el número atómico 56."
       },
+      "difficulty": 2,
       "factKey": "element:Ba:name-from-symbol",
       "variants": [
         {
@@ -3708,6 +3808,7 @@
         "en": "Chavin de Huantar is a UNESCO World Heritage Site in Peru.",
         "es": "Chavín de Huántar es un sitio del Patrimonio Mundial de la UNESCO en Perú."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -3756,6 +3857,7 @@
         "en": "Studenica monastery is a UNESCO World Heritage Site in Serbia.",
         "es": "monasterio de Studenica es un sitio del Patrimonio Mundial de la UNESCO en Serbia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -3804,6 +3906,7 @@
         "en": "Neptune's mean temperature is about -201 °C, the lowest of the eight planets.",
         "es": "La temperatura media de Neptuno es de unos -201 °C, la más baja de los ocho planetas."
       },
+      "difficulty": 1,
       "factKey": "space:planet:coldest",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -3841,6 +3944,7 @@
         "en": "The official language of Estonia is Estonian.",
         "es": "El idioma oficial de Estonia es estonio."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -3882,6 +3986,7 @@
         "en": "Calixa Lavallée composed O Canada.",
         "es": "Calixa Lavallée compuso O Canada."
       },
+      "difficulty": 1,
       "factKey": "music:Q93359:Q1027051:composer-mc",
       "variants": [
         {
@@ -3925,6 +4030,7 @@
         "en": "Purple Heron (Ardea purpurea) is a bird.",
         "es": "Garza imperial (Ardea purpurea) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Ardea_purpurea:class-b",
       "source": "https://www.wikidata.org/wiki/Q160488",
       "sourceTitle": {
@@ -3962,6 +4068,7 @@
         "en": "Santa Cruz de Tenerife is the capital of the province of Santa Cruz de Tenerife.",
         "es": "Santa Cruz de Tenerife es la capital de la provincia de Santa Cruz de Tenerife."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q99976:capital-mc",
       "variants": [
         {
@@ -4005,6 +4112,7 @@
         "en": "How Green Was My Valley won Best Picture at the 1942 Academy Awards.",
         "es": "¡Qué verde era mi valle! ganó el Óscar a la mejor película en 1942."
       },
+      "difficulty": 2,
       "factKey": "film:Q244448:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q244448",
       "sourceTitle": {
@@ -4042,6 +4150,7 @@
         "en": "In July, it is 12 hours ahead of UTC. UTC+12 for Auckland.",
         "es": "En julio, está 12 horas por delante de UTC. (UTC+12, Auckland)."
       },
+      "difficulty": 2,
       "factKey": "time:Pacific/Auckland:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -4079,6 +4188,7 @@
         "en": "Michel Platini won the Ballon d'Or in 1984.",
         "es": "Michel Platini ganó el Balón de Oro en 1984."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1984:winner",
       "variants": [
         {
@@ -4122,6 +4232,7 @@
         "en": "Kim Dae-jung won the Nobel Peace Prize in 2000.",
         "es": "Kim Dae-Jung ganó el Premio Nobel de la Paz en 2000."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q45785:2000:year-mc",
       "source": "https://www.wikidata.org/wiki/Q45785",
       "sourceTitle": {
@@ -4159,6 +4270,7 @@
         "en": "Calcium has the symbol Ca and atomic number 20.",
         "es": "Calcio tiene el símbolo Ca y el número atómico 20."
       },
+      "difficulty": 1,
       "factKey": "element:Ca:name-from-symbol",
       "variants": [
         {
@@ -4202,6 +4314,7 @@
         "en": "Port Vila is the capital of Vanuatu.",
         "es": "Port Vila es la capital de Vanuatu."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -4249,6 +4362,7 @@
         "en": "Island of Mozambique is a UNESCO World Heritage Site in Mozambique.",
         "es": "Isla de Mozambique es un sitio del Patrimonio Mundial de la UNESCO en Mozambique."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -4297,6 +4411,7 @@
         "en": "Jupiter is the largest planet; Saturn is second.",
         "es": "Júpiter es el planeta más grande; Saturno es el segundo."
       },
+      "difficulty": 1,
       "factKey": "space:planet:largest",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -4334,6 +4449,7 @@
         "en": "The official language of Netherlands is Dutch.",
         "es": "El idioma oficial de Países Bajos es neerlandés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -4375,6 +4491,7 @@
         "en": "Maurice Ravel composed Boléro.",
         "es": "Maurice Ravel compuso Bolero."
       },
+      "difficulty": 3,
       "factKey": "music:Q327331:Q1178:composer-mc",
       "variants": [
         {
@@ -4418,6 +4535,7 @@
         "en": "Western capercaillie (Tetrao urogallus) is classified as a bird.",
         "es": "Urogallo (Tetrao urogallus) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Tetrao_urogallus:class-name",
       "source": "https://www.gbif.org/species/2473577",
       "sourceTitle": {
@@ -4455,6 +4573,7 @@
         "en": "Zaragoza is the capital of the province of Zaragoza.",
         "es": "Zaragoza es la capital de la provincia de Zaragoza."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q55180:capital-mc",
       "variants": [
         {
@@ -4498,6 +4617,7 @@
         "en": "Saul Zaentz won Best Picture at the 1976 Academy Awards.",
         "es": "Saul Zaentz ganó el Óscar a la mejor película en 1976."
       },
+      "difficulty": 2,
       "factKey": "film:Q736466:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q736466",
       "sourceTitle": {
@@ -4535,6 +4655,7 @@
         "en": "In January, it is on UTC (no offset). UTC+0 for Dublin.",
         "es": "En enero, está en UTC (sin desfase). (UTC+0, Dublín)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Dublin:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -4572,6 +4693,7 @@
         "en": "Rivaldo won the Ballon d'Or in 1999.",
         "es": "Rivaldo ganó el Balón de Oro en 1999."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1999:winner",
       "variants": [
         {
@@ -4615,6 +4737,7 @@
         "en": "Jane Addams won the Nobel Peace Prize in 1931.",
         "es": "Jane Addams ganó el Premio Nobel de la Paz en 1931."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q180989:1931:year-mc",
       "source": "https://www.wikidata.org/wiki/Q180989",
       "sourceTitle": {
@@ -4652,6 +4775,7 @@
         "en": "The chemical symbol of Krypton is Kr (atomic number 36).",
         "es": "El símbolo químico de Kriptón es Kr (número atómico 36)."
       },
+      "difficulty": 2,
       "factKey": "element:Kr:symbol-from-name",
       "variants": [
         {
@@ -4695,6 +4819,7 @@
         "en": "Palmyra is a UNESCO World Heritage Site in Syria.",
         "es": "Palmira es un sitio del Patrimonio Mundial de la UNESCO en Siria."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -4743,6 +4868,7 @@
         "en": "Yakushima is a UNESCO World Heritage Site in Japan.",
         "es": "Yakushima es un sitio del Patrimonio Mundial de la UNESCO en Japón."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -4791,6 +4917,7 @@
         "en": "Jupiter's surface gravity, about 24.8 m/s², is the highest among the planets.",
         "es": "La gravedad superficial de Júpiter, unos 24,8 m/s², es la mayor entre los planetas."
       },
+      "difficulty": 1,
       "factKey": "space:planet:gravity",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -4828,6 +4955,7 @@
         "en": "The official currency of Gambia is the Dalasi.",
         "es": "La moneda oficial de Gambia es: Dalasi."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -4875,6 +5003,7 @@
         "en": "Manuel María Gutiérrez composed Noble patria, tu hermosa bandera.",
         "es": "Manuel María Gutiérrez Flores compuso Himno nacional de Costa Rica."
       },
+      "difficulty": 3,
       "factKey": "music:Q471849:Q3845020:composer-mc",
       "variants": [
         {
@@ -4918,6 +5047,7 @@
         "en": "Lion (Panthera leo) is classified as a mammal.",
         "es": "León (Panthera leo) se clasifica como un mamífero."
       },
+      "difficulty": 2,
       "factKey": "species:Panthera_leo:class-name",
       "source": "https://www.gbif.org/species/5219404",
       "sourceTitle": {
@@ -4955,6 +5085,7 @@
         "en": "Valencia is the capital of the province of Valencia.",
         "es": "Valencia es la capital de la provincia de Valencia."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q54939:capital-mc",
       "variants": [
         {
@@ -4998,6 +5129,7 @@
         "en": "Brian Grazer won Best Picture at the 2002 Academy Awards.",
         "es": "Brian Grazer ganó el Óscar a la mejor película en 2002."
       },
+      "difficulty": 2,
       "factKey": "film:Q320025:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q320025",
       "sourceTitle": {
@@ -5035,6 +5167,7 @@
         "en": "In January, it is 9 hours ahead of UTC. UTC+9 for Seoul.",
         "es": "En enero, está 9 horas por delante de UTC. (UTC+9, Seúl)."
       },
+      "difficulty": 2,
       "factKey": "time:Asia/Seoul:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -5072,6 +5205,7 @@
         "en": "Michael Owen won the Ballon d'Or in 2001.",
         "es": "Michael Owen ganó el Balón de Oro en 2001."
       },
+      "difficulty": 2,
       "factKey": "sport:ballon:2001:winner",
       "variants": [
         {
@@ -5115,6 +5249,7 @@
         "en": "Martti Ahtisaari received the Nobel Peace Prize in 2008.",
         "es": "Martti Ahtisaari recibió el Premio Nobel de la Paz en 2008."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q29230:2008:laureate-mc",
       "variants": [
         {
@@ -5158,6 +5293,7 @@
         "en": "Hydrogen has the symbol H and atomic number 1.",
         "es": "Hidrógeno tiene el símbolo H y el número atómico 1."
       },
+      "difficulty": 1,
       "factKey": "element:H:name-from-symbol",
       "variants": [
         {
@@ -5201,6 +5337,7 @@
         "en": "Kandy is a UNESCO World Heritage Site in Sri Lanka.",
         "es": "Kandy es un sitio del Patrimonio Mundial de la UNESCO en Sri Lanka."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -5249,6 +5386,7 @@
         "en": "Chitwan National Park is a UNESCO World Heritage Site in Nepal.",
         "es": "Parque nacional de Royal Chitwan es un sitio del Patrimonio Mundial de la UNESCO en Nepal."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -5297,6 +5435,7 @@
         "en": "The official currency of Austria is the Euro.",
         "es": "La moneda oficial de Austria es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -5344,6 +5483,7 @@
         "en": "RedOne composed Bad Romance.",
         "es": "RedOne compuso Bad Romance."
       },
+      "difficulty": 3,
       "factKey": "music:Q153064:Q323470:composer-mc",
       "variants": [
         {
@@ -5387,6 +5527,7 @@
         "en": "Lesser whitethroat (Curruca curruca) is a bird.",
         "es": "Curruca zarcerilla (Curruca curruca) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Curruca_curruca:class-b",
       "source": "https://www.wikidata.org/wiki/Q110257504",
       "sourceTitle": {
@@ -5424,6 +5565,7 @@
         "en": "The province of Palencia is part of Castile and León.",
         "es": "La provincia de Palencia forma parte de Castilla y León."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q55269:community-mc",
       "source": "https://www.wikidata.org/wiki/Q55269",
       "sourceTitle": {
@@ -5461,6 +5603,7 @@
         "en": "Wings won the Academy Award for Best Picture at the 1929 ceremony.",
         "es": "Alas ganó el Óscar a la mejor película en la ceremonia de 1929."
       },
+      "difficulty": 3,
       "factKey": "film:Q272036:best-picture-film",
       "variants": [
         {
@@ -5504,6 +5647,7 @@
         "en": "In January, it is 6 hours behind UTC. UTC-6 for Mexico City.",
         "es": "En enero, está 6 horas por detrás de UTC. (UTC-6, Ciudad de México)."
       },
+      "difficulty": 2,
       "factKey": "time:America/Mexico_City:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -5541,6 +5685,7 @@
         "en": "Ronaldinho won the Ballon d'Or in 2005.",
         "es": "Ronaldinho ganó el Balón de Oro en 2005."
       },
+      "difficulty": 2,
       "factKey": "sport:ballon:2005:winner",
       "variants": [
         {
@@ -5584,6 +5729,7 @@
         "en": "Rigoberta Menchú won the Nobel Peace Prize in 1992.",
         "es": "Rigoberta Menchú ganó el Premio Nobel de la Paz en 1992."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q188620:1992:year-mc",
       "source": "https://www.wikidata.org/wiki/Q188620",
       "sourceTitle": {
@@ -5621,6 +5767,7 @@
         "en": "The chemical symbol of Roentgenium is Rg (atomic number 111).",
         "es": "El símbolo químico de Roentgenio es Rg (número atómico 111)."
       },
+      "difficulty": 3,
       "factKey": "element:Rg:symbol-from-name",
       "variants": [
         {
@@ -5664,6 +5811,7 @@
         "en": "Bryggen is a UNESCO World Heritage Site in Norway.",
         "es": "Bryggen es un sitio del Patrimonio Mundial de la UNESCO en Noruega."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -5712,6 +5860,7 @@
         "en": "Taj Mahal is a UNESCO World Heritage Site in India.",
         "es": "Taj Mahal es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -5760,6 +5909,7 @@
         "en": "The official currency of Egypt is the Egyptian pound.",
         "es": "La moneda oficial de Egipto es: Libra egipcia."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -5807,6 +5957,7 @@
         "en": "Léo Morgan composed Cherifian Anthem.",
         "es": "Léo Morgan compuso Al-nashid al-sharif."
       },
+      "difficulty": 2,
       "factKey": "music:Q238826:Q6983133:composer-mc",
       "variants": [
         {
@@ -5850,6 +6001,7 @@
         "en": "Pallas's cat (Otocolobus manul) is a mammal.",
         "es": "Felis manul (Otocolobus manul) es un mamífero."
       },
+      "difficulty": 1,
       "factKey": "species:Otocolobus_manul:class-b",
       "source": "https://www.wikidata.org/wiki/Q166794",
       "sourceTitle": {
@@ -5887,6 +6039,7 @@
         "en": "The province of Girona is part of Catalonia.",
         "es": "La provincia de Gerona forma parte de Cataluña."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q7194:community-mc",
       "source": "https://www.wikidata.org/wiki/Q7194",
       "sourceTitle": {
@@ -5924,6 +6077,7 @@
         "en": "Kevin Costner won Best Picture at the 1991 Academy Awards.",
         "es": "Kevin Costner ganó el Óscar a la mejor película en 1991."
       },
+      "difficulty": 2,
       "factKey": "film:Q11930:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q11930",
       "sourceTitle": {
@@ -5961,6 +6115,7 @@
         "en": "In July, it is 9 hours ahead of UTC. UTC+9 for Tokyo.",
         "es": "En julio, está 9 horas por delante de UTC. (UTC+9, Tokio)."
       },
+      "difficulty": 2,
       "factKey": "time:Asia/Tokyo:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -5998,6 +6153,7 @@
         "en": "Pavel Nedvěd won the Ballon d'Or in 2003.",
         "es": "Pavel Nedvěd ganó el Balón de Oro en 2003."
       },
+      "difficulty": 2,
       "factKey": "sport:ballon:2003:winner",
       "variants": [
         {
@@ -6041,6 +6197,7 @@
         "en": "Bjørnstjerne Bjørnson won the Nobel Prize in Literature in 1903.",
         "es": "Bjørnstjerne Bjørnson ganó el Premio Nobel de Literatura en 1903."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q46405:1903:year-mc",
       "source": "https://www.wikidata.org/wiki/Q46405",
       "sourceTitle": {
@@ -6078,6 +6235,7 @@
         "en": "The chemical symbol of Livermorium is Lv (atomic number 116).",
         "es": "El símbolo químico de Livermorio es Lv (número atómico 116)."
       },
+      "difficulty": 3,
       "factKey": "element:Lv:symbol-from-name",
       "variants": [
         {
@@ -6121,6 +6279,7 @@
         "en": "Jakarta is the capital of Indonesia.",
         "es": "Yakarta es la capital de Indonesia."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -6168,6 +6327,7 @@
         "en": "Chichen Itza is a UNESCO World Heritage Site in Mexico.",
         "es": "Chichén Itzá es un sitio del Patrimonio Mundial de la UNESCO en México."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -6216,6 +6376,7 @@
         "en": "Apia is the capital city of Samoa.",
         "es": "Apia es la capital de Samoa."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -6263,6 +6424,7 @@
         "en": "Jeremy Howe composed For The Gambia Our Homeland.",
         "es": "Jeremy Howe compuso For The Gambia Our Homeland."
       },
+      "difficulty": 3,
       "factKey": "music:Q273244:Q1687594:composer-mc",
       "variants": [
         {
@@ -6306,6 +6468,7 @@
         "en": "Red Kite (Milvus milvus) is classified as a bird.",
         "es": "Milano real (Milvus milvus) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Milvus_milvus:class-name",
       "source": "https://www.gbif.org/species/5229168",
       "sourceTitle": {
@@ -6343,6 +6506,7 @@
         "en": "The province of Huelva is part of Andalusia.",
         "es": "La provincia de Huelva forma parte de Andalucía."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95015:community-mc",
       "source": "https://www.wikidata.org/wiki/Q95015",
       "sourceTitle": {
@@ -6380,6 +6544,7 @@
         "en": "Jerome Hellman won Best Picture at the 1970 Academy Awards.",
         "es": "Jerome Hellman ganó el Óscar a la mejor película en 1970."
       },
+      "difficulty": 2,
       "factKey": "film:Q6182734:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q6182734",
       "sourceTitle": {
@@ -6417,6 +6582,7 @@
         "en": "In January, it is 5 hours behind UTC. UTC-5 for Bogotá.",
         "es": "En enero, está 5 horas por detrás de UTC. (UTC-5, Bogotá)."
       },
+      "difficulty": 2,
       "factKey": "time:America/Bogota:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -6454,6 +6620,7 @@
         "en": "Harry Kane won the Ballon d'Or in 2026.",
         "es": "Harry Kane ganó el Balón de Oro en 2026."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q969725:2026:year-mc",
       "source": "https://www.wikidata.org/wiki/Q969725",
       "sourceTitle": {
@@ -6491,6 +6658,7 @@
         "en": "Menachem Begin received the Nobel Peace Prize in 1978.",
         "es": "Menájem Beguín recibió el Premio Nobel de la Paz en 1978."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q130873:1978:laureate-mc",
       "variants": [
         {
@@ -6534,6 +6702,7 @@
         "en": "Tantalum has the symbol Ta and atomic number 73.",
         "es": "Tántalo tiene el símbolo Ta y el número atómico 73."
       },
+      "difficulty": 3,
       "factKey": "element:Ta:name-from-symbol",
       "variants": [
         {
@@ -6577,6 +6746,7 @@
         "en": "Kuala Lumpur is the capital of Malaysia.",
         "es": "Kuala Lumpur es la capital de Malasia."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -6624,6 +6794,7 @@
         "en": "Assur is a UNESCO World Heritage Site in Iraq.",
         "es": "Assur es un sitio del Patrimonio Mundial de la UNESCO en Irak."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -6672,6 +6843,7 @@
         "en": "Juba is the capital city of South Sudan.",
         "es": "Yuba es la capital de Sudán del Sur."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -6719,6 +6891,7 @@
         "en": "John Stafford Smith composed The Star-Spangled Banner.",
         "es": "John Stafford Smith compuso The Star-Spangled Banner."
       },
+      "difficulty": 1,
       "factKey": "music:Q44696:Q563098:composer-mc",
       "variants": [
         {
@@ -6762,6 +6935,7 @@
         "en": "Narwhal (Monodon monoceros) is classified as a mammal.",
         "es": "Narval (Monodon monoceros) se clasifica como un mamífero."
       },
+      "difficulty": 2,
       "factKey": "species:Monodon_monoceros:class-name",
       "source": "https://www.gbif.org/species/5220008",
       "sourceTitle": {
@@ -6799,6 +6973,7 @@
         "en": "The province of Zamora is part of Castile and León.",
         "es": "La provincia de Zamora forma parte de Castilla y León."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q71113:community-mc",
       "source": "https://www.wikidata.org/wiki/Q71113",
       "sourceTitle": {
@@ -6836,6 +7011,7 @@
         "en": "Michael Cimino won Best Picture at the 1979 Academy Awards.",
         "es": "Michael Cimino ganó el Óscar a la mejor película en 1979."
       },
+      "difficulty": 2,
       "factKey": "film:Q59129:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q59129",
       "sourceTitle": {
@@ -6873,6 +7049,7 @@
         "en": "In January, it is 4 hours ahead of UTC. UTC+4 for Dubai.",
         "es": "En enero, está 4 horas por delante de UTC. (UTC+4, Dubái)."
       },
+      "difficulty": 2,
       "factKey": "time:Asia/Dubai:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -6910,6 +7087,7 @@
         "en": "Karl-Heinz Rummenigge won the Ballon d'Or in 1981.",
         "es": "Karl-Heinz Rummenigge ganó el Balón de Oro en 1981."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1981:winner",
       "variants": [
         {
@@ -6953,6 +7131,7 @@
         "en": "Rudolf Christoph Eucken won the Nobel Prize in Literature in 1908.",
         "es": "Rudolf Christoph Eucken ganó el Premio Nobel de Literatura en 1908."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q47695:1908:year-mc",
       "source": "https://www.wikidata.org/wiki/Q47695",
       "sourceTitle": {
@@ -6990,6 +7169,7 @@
         "en": "The chemical symbol of Neptunium is Np (atomic number 93).",
         "es": "El símbolo químico de Neptunio es Np (número atómico 93)."
       },
+      "difficulty": 3,
       "factKey": "element:Np:symbol-from-name",
       "variants": [
         {
@@ -7033,6 +7213,7 @@
         "en": "Manama is the capital of Bahrain.",
         "es": "Manama es la capital de Bahrein."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -7080,6 +7261,7 @@
         "en": "Potosí is a UNESCO World Heritage Site in Bolivia.",
         "es": "Potosí es un sitio del Patrimonio Mundial de la UNESCO en Bolivia."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -7128,6 +7310,7 @@
         "en": "Maseru is the capital city of Lesotho.",
         "es": "Maseru es la capital de Lesotho."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -7175,6 +7358,7 @@
         "en": "Gioachino Rossini composed The Barber of Seville.",
         "es": "Gioachino Rossini compuso El barbero de Sevilla."
       },
+      "difficulty": 2,
       "factKey": "music:Q208659:Q9726:composer-mc",
       "variants": [
         {
@@ -7218,6 +7402,7 @@
         "en": "Twite (Linaria flavirostris) is a bird.",
         "es": "Pardillo piquigualdo (Linaria flavirostris) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Linaria_flavirostris:class-b",
       "source": "https://www.wikidata.org/wiki/Q10965357",
       "sourceTitle": {
@@ -7255,6 +7440,7 @@
         "en": "The province of Ávila is part of Castile and León.",
         "es": "La provincia de Ávila forma parte de Castilla y León."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q55288:community-mc",
       "source": "https://www.wikidata.org/wiki/Q55288",
       "sourceTitle": {
@@ -7292,6 +7478,7 @@
         "en": "It Happened One Night won Best Picture at the 1935 Academy Awards.",
         "es": "Sucedió una noche ganó el Óscar a la mejor película en 1935."
       },
+      "difficulty": 2,
       "factKey": "film:Q208632:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q208632",
       "sourceTitle": {
@@ -7329,6 +7516,7 @@
         "en": "In January, it is 2 hours ahead of UTC. UTC+2 for Johannesburg.",
         "es": "En enero, está 2 horas por delante de UTC. (UTC+2, Johannesburgo)."
       },
+      "difficulty": 2,
       "factKey": "time:Africa/Johannesburg:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -7366,6 +7554,7 @@
         "en": "Raymond Kopa won the Ballon d'Or in 1958.",
         "es": "Raymond Kopa ganó el Balón de Oro en 1958."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q123118:1958:year-mc",
       "source": "https://www.wikidata.org/wiki/Q123118",
       "sourceTitle": {
@@ -7403,6 +7592,7 @@
         "en": "Svetlana Alexievich won the Nobel Prize in Literature in 2015.",
         "es": "Svetlana Aleksiévich ganó el Premio Nobel de Literatura en 2015."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q274334:2015:year-mc",
       "source": "https://www.wikidata.org/wiki/Q274334",
       "sourceTitle": {
@@ -7440,6 +7630,7 @@
         "en": "The chemical symbol of Europium is Eu (atomic number 63).",
         "es": "El símbolo químico de Europio es Eu (número atómico 63)."
       },
+      "difficulty": 3,
       "factKey": "element:Eu:symbol-from-name",
       "variants": [
         {
@@ -7483,6 +7674,7 @@
         "en": "Abu Dhabi is the capital of United Arab Emirates.",
         "es": "Abu Dhabi es la capital de Emiratos Árabes Unidos."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -7530,6 +7722,7 @@
         "en": "Stoclet Palace is a UNESCO World Heritage Site in Belgium.",
         "es": "Palacio Stoclet es un sitio del Patrimonio Mundial de la UNESCO en Bélgica."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -7578,6 +7771,7 @@
         "en": "The official currency of Ireland is the Euro.",
         "es": "La moneda oficial de Irlanda es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -7625,6 +7819,7 @@
         "en": "Rikard Nordraak composed Ja, vi elsker dette landet.",
         "es": "Rikard Nordraak compuso Ja, vi elsker dette landet."
       },
+      "difficulty": 2,
       "factKey": "music:Q133198:Q366629:composer-mc",
       "variants": [
         {
@@ -7668,6 +7863,7 @@
         "en": "African crake (Crex egregia) is classified as a bird.",
         "es": "Crecopsis egregia (Crex egregia) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Crex_egregia:class-name",
       "source": "https://www.gbif.org/species/5228155",
       "sourceTitle": {
@@ -7705,6 +7901,7 @@
         "en": "Huelva is the capital of the province of Huelva.",
         "es": "Huelva es la capital de la provincia de Huelva."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95015:capital-mc",
       "variants": [
         {
@@ -7748,6 +7945,7 @@
         "en": "Francis Ford Coppola won Best Picture at the 1975 Academy Awards.",
         "es": "Francis Ford Coppola ganó el Óscar a la mejor película en 1975."
       },
+      "difficulty": 2,
       "factKey": "film:Q56094:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q56094",
       "sourceTitle": {
@@ -7785,6 +7983,7 @@
         "en": "In July, it is 4 hours ahead of UTC. UTC+4 for Dubai.",
         "es": "En julio, está 4 horas por delante de UTC. (UTC+4, Dubái)."
       },
+      "difficulty": 2,
       "factKey": "time:Asia/Dubai:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -7822,6 +8021,7 @@
         "en": "Jean-Pierre Papin won the Ballon d'Or in 1991.",
         "es": "Jean-Pierre Papin ganó el Balón de Oro en 1991."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1991:winner",
       "variants": [
         {
@@ -7865,6 +8065,7 @@
         "en": "Tunisian National Dialogue Quartet received the Nobel Peace Prize in 2015.",
         "es": "Cuarteto para el Diálogo Nacional en Túnez recibió el Premio Nobel de la Paz en 2015."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q21078159:2015:laureate-mc",
       "variants": [
         {
@@ -7908,6 +8109,7 @@
         "en": "Rutherfordium has the symbol Rf and atomic number 104.",
         "es": "Rutherfordio tiene el símbolo Rf y el número atómico 104."
       },
+      "difficulty": 3,
       "factKey": "element:Rf:name-from-symbol",
       "variants": [
         {
@@ -7951,6 +8153,7 @@
         "en": "Lomé is the capital of Togo.",
         "es": "Lomé es la capital de Togo."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -7998,6 +8201,7 @@
         "en": "Malbork Castle is a UNESCO World Heritage Site in Poland.",
         "es": "Castillo de Malbork es un sitio del Patrimonio Mundial de la UNESCO en Polonia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -8046,6 +8250,7 @@
         "en": "The official language of Barbados is English.",
         "es": "El idioma oficial de Barbados es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -8087,6 +8292,7 @@
         "en": "Selwyn Walford Young composed Land of the Free.",
         "es": "Selwyn Walford Young compuso Himno nacional de Belice."
       },
+      "difficulty": 3,
       "factKey": "music:Q336345:Q7448945:composer-mc",
       "variants": [
         {
@@ -8130,6 +8336,7 @@
         "en": "Barred warbler (Curruca nisoria) is classified as a bird.",
         "es": "Curruca gavilana (Curruca nisoria) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Curruca_nisoria:class-name",
       "source": "https://www.gbif.org/species/10983621",
       "sourceTitle": {
@@ -8167,6 +8374,7 @@
         "en": "Girona is the capital of the province of Girona.",
         "es": "Gerona es la capital de la provincia de Gerona."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q7194:capital-mc",
       "variants": [
         {
@@ -8210,6 +8418,7 @@
         "en": "Ron Howard won Best Picture at the 2002 Academy Awards.",
         "es": "Ron Howard ganó el Óscar a la mejor película en 2002."
       },
+      "difficulty": 2,
       "factKey": "film:Q103646:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q103646",
       "sourceTitle": {
@@ -8247,6 +8456,7 @@
         "en": "In January, it is 2 hours ahead of UTC. UTC+2 for Athens.",
         "es": "En enero, está 2 horas por delante de UTC. (UTC+2, Atenas)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Athens:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -8284,6 +8494,7 @@
         "en": "Aitana Bonmatí won the Ballon d'Or in 2024.",
         "es": "Aitana Bonmatí ganó el Balón de Oro en 2024."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q27995553:2024:year-mc",
       "source": "https://www.wikidata.org/wiki/Q27995553",
       "sourceTitle": {
@@ -8321,6 +8532,7 @@
         "en": "Aung San Suu Kyi won the Nobel Peace Prize in 1991.",
         "es": "Aung San Suu Kyi ganó el Premio Nobel de la Paz en 1991."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q36740:1991:year-mc",
       "source": "https://www.wikidata.org/wiki/Q36740",
       "sourceTitle": {
@@ -8358,6 +8570,7 @@
         "en": "Neon has the symbol Ne and atomic number 10.",
         "es": "Neón tiene el símbolo Ne y el número atómico 10."
       },
+      "difficulty": 1,
       "factKey": "element:Ne:name-from-symbol",
       "variants": [
         {
@@ -8401,6 +8614,7 @@
         "en": "Nouakchott is the capital of Mauritania.",
         "es": "Nuakchot es la capital de Mauritania."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -8448,6 +8662,7 @@
         "en": "Himeji Castle is a UNESCO World Heritage Site in Japan.",
         "es": "Castillo Himeji es un sitio del Patrimonio Mundial de la UNESCO en Japón."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -8496,6 +8711,7 @@
         "en": "The official language of Poland is Polish.",
         "es": "El idioma oficial de Polonia es polaco."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -8537,6 +8753,7 @@
         "en": "Pyotr Ilyich Tchaikovsky composed Eugene Onegin.",
         "es": "Piotr Ilich Chaikovski compuso Eugenio Onegin."
       },
+      "difficulty": 3,
       "factKey": "music:Q50956:Q7315:composer-mc",
       "variants": [
         {
@@ -8580,6 +8797,7 @@
         "en": "Bearded vulture (Gypaetus barbatus) is classified as a bird.",
         "es": "Quebrantahuesos (Gypaetus barbatus) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Gypaetus_barbatus:class-name",
       "source": "https://www.gbif.org/species/2480649",
       "sourceTitle": {
@@ -8617,6 +8835,7 @@
         "en": "Ourense is the capital of the province of Ourense.",
         "es": "Orense es la capital de la provincia de Orense."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95038:capital-mc",
       "variants": [
         {
@@ -8660,6 +8879,7 @@
         "en": "Charles H. Joffe won Best Picture at the 1978 Academy Awards.",
         "es": "Charles H. Joffe ganó el Óscar a la mejor película en 1978."
       },
+      "difficulty": 2,
       "factKey": "film:Q376138:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q376138",
       "sourceTitle": {
@@ -8697,6 +8917,7 @@
         "en": "In July, it is 1 hours ahead of UTC. UTC+1 for London.",
         "es": "En julio, está 1 horas por delante de UTC. (UTC+1, Londres)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/London:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -8734,6 +8955,7 @@
         "en": "Alfredo Di Stéfano won the Ballon d'Or in 1957.",
         "es": "Alfredo Di Stéfano ganó el Balón de Oro en 1957."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1957:winner",
       "variants": [
         {
@@ -8777,6 +8999,7 @@
         "en": "Jean-Marie Gustave Le Clézio won the Nobel Prize in Literature in 2008.",
         "es": "Jean-Marie Gustave Le Clézio ganó el Premio Nobel de Literatura en 2008."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q42037:2008:year-mc",
       "source": "https://www.wikidata.org/wiki/Q42037",
       "sourceTitle": {
@@ -8814,6 +9037,7 @@
         "en": "Thorium has the symbol Th and atomic number 90.",
         "es": "Torio tiene el símbolo Th y el número atómico 90."
       },
+      "difficulty": 3,
       "factKey": "element:Th:name-from-symbol",
       "variants": [
         {
@@ -8857,6 +9081,7 @@
         "en": "Tongariro National Park is a UNESCO World Heritage Site in New Zealand.",
         "es": "Parque Nacional de Tongariro es un sitio del Patrimonio Mundial de la UNESCO en Nueva Zelanda."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -8905,6 +9130,7 @@
         "en": "Taxila is a UNESCO World Heritage Site in Pakistan.",
         "es": "Taxila es un sitio del Patrimonio Mundial de la UNESCO en Pakistán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -8953,6 +9179,7 @@
         "en": "San Salvador is the capital city of El Salvador.",
         "es": "San Salvador es la capital de El Salvador."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -9000,6 +9227,7 @@
         "en": "Igor Stravinsky composed The Rite of Spring.",
         "es": "Ígor Stravinsky compuso La consagración de la primavera."
       },
+      "difficulty": 3,
       "factKey": "music:Q206015:Q7314:composer-mc",
       "variants": [
         {
@@ -9043,6 +9271,7 @@
         "en": "Levant Sparrowhawk (Accipiter brevipes) is a bird.",
         "es": "Gavilán griego (Accipiter brevipes) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Accipiter_brevipes:class-b",
       "source": "https://www.wikidata.org/wiki/Q114338",
       "sourceTitle": {
@@ -9080,6 +9309,7 @@
         "en": "The province of Gipuzkoa is part of Basque Country.",
         "es": "La provincia de Guipúzcoa forma parte de País Vasco."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95010:community-mc",
       "source": "https://www.wikidata.org/wiki/Q95010",
       "sourceTitle": {
@@ -9117,6 +9347,7 @@
         "en": "Brad Pitt won Best Picture at the 2014 Academy Awards.",
         "es": "Brad Pitt ganó el Óscar a la mejor película en 2014."
       },
+      "difficulty": 2,
       "factKey": "film:Q35332:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q35332",
       "sourceTitle": {
@@ -9154,6 +9385,7 @@
         "en": "In January, it is 13 hours ahead of UTC. UTC+13 for Auckland.",
         "es": "En enero, está 13 horas por delante de UTC. (UTC+13, Auckland)."
       },
+      "difficulty": 2,
       "factKey": "time:Pacific/Auckland:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -9191,6 +9423,7 @@
         "en": "Zinedine Zidane won the Ballon d'Or in 1998.",
         "es": "Zinedine Zidane ganó el Balón de Oro en 1998."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1998:winner",
       "variants": [
         {
@@ -9234,6 +9467,7 @@
         "en": "Eugenio Montale received the Nobel Prize in Literature in 1975.",
         "es": "Eugenio Montale recibió el Premio Nobel de Literatura en 1975."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q83174:1975:laureate-mc",
       "variants": [
         {
@@ -9277,6 +9511,7 @@
         "en": "The chemical symbol of Meitnerium is Mt (atomic number 109).",
         "es": "El símbolo químico de Meitnerio es Mt (número atómico 109)."
       },
+      "difficulty": 3,
       "factKey": "element:Mt:symbol-from-name",
       "variants": [
         {
@@ -9320,6 +9555,7 @@
         "en": "Muscat is the capital of Oman.",
         "es": "Mascate es la capital de Omán."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -9367,6 +9603,7 @@
         "en": "Derbent is a UNESCO World Heritage Site in Russia.",
         "es": "Derbent es un sitio del Patrimonio Mundial de la UNESCO en Rusia."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -9415,6 +9652,7 @@
         "en": "The official language of São Tomé and Príncipe is Portuguese.",
         "es": "El idioma oficial de Santo Tomé y Príncipe es portugués."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -9456,6 +9694,7 @@
         "en": "Carl Maria von Weber composed Der Freischütz.",
         "es": "Carl Maria von Weber compuso El cazador furtivo."
       },
+      "difficulty": 3,
       "factKey": "music:Q156435:Q154812:composer-mc",
       "variants": [
         {
@@ -9499,6 +9738,7 @@
         "en": "Black Grouse (Lyrurus tetrix) is classified as a bird.",
         "es": "Tetrao tetrix (Lyrurus tetrix) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Lyrurus_tetrix:class-name",
       "source": "https://www.gbif.org/species/2473682",
       "sourceTitle": {
@@ -9536,6 +9776,7 @@
         "en": "The province of Asturias is part of Asturias.",
         "es": "La provincia de Asturias forma parte de Asturias."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q24004403:community-mc",
       "source": "https://www.wikidata.org/wiki/Q24004403",
       "sourceTitle": {
@@ -9573,6 +9814,7 @@
         "en": "Irwin Winkler won Best Picture at the 1977 Academy Awards.",
         "es": "Irwin Winkler ganó el Óscar a la mejor película en 1977."
       },
+      "difficulty": 2,
       "factKey": "film:Q950428:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q950428",
       "sourceTitle": {
@@ -9610,6 +9852,7 @@
         "en": "In July, it is 2 hours ahead of UTC. UTC+2 for Berlin.",
         "es": "En julio, está 2 horas por delante de UTC. (UTC+2, Berlín)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Berlin:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -9647,6 +9890,7 @@
         "en": "Fabio Cannavaro won the Ballon d'Or in 2006.",
         "es": "Fabio Cannavaro ganó el Balón de Oro en 2006."
       },
+      "difficulty": 2,
       "factKey": "sport:ballon:2006:winner",
       "variants": [
         {
@@ -9690,6 +9934,7 @@
         "en": "Nadine Gordimer won the Nobel Prize in Literature in 1991.",
         "es": "Nadine Gordimer ganó el Premio Nobel de Literatura en 1991."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q47619:1991:year-mc",
       "source": "https://www.wikidata.org/wiki/Q47619",
       "sourceTitle": {
@@ -9727,6 +9972,7 @@
         "en": "Californium has the symbol Cf and atomic number 98.",
         "es": "Californio tiene el símbolo Cf y el número atómico 98."
       },
+      "difficulty": 3,
       "factKey": "element:Cf:name-from-symbol",
       "variants": [
         {
@@ -9770,6 +10016,7 @@
         "en": "Dakar is the capital of Senegal.",
         "es": "Dakar es la capital de Senegal."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -9817,6 +10064,7 @@
         "en": "Lençóis Maranhenses National Park is a UNESCO World Heritage Site in Brazil.",
         "es": "Parque Nacional de los Lençóis Maranhenses es un sitio del Patrimonio Mundial de la UNESCO en Brasil."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -9865,6 +10113,7 @@
         "en": "San José is the capital city of Costa Rica.",
         "es": "San José es la capital de Costa Rica."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -9912,6 +10161,7 @@
         "en": "Ludwig van Beethoven composed Symphony No. 3.",
         "es": "Ludwig van Beethoven compuso Sinfonía n.º 3."
       },
+      "difficulty": 3,
       "factKey": "music:Q157489:Q255:composer-mc",
       "variants": [
         {
@@ -9955,6 +10205,7 @@
         "en": "Red Kite (Milvus milvus) is a bird.",
         "es": "Milano real (Milvus milvus) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Milvus_milvus:class-b",
       "source": "https://www.wikidata.org/wiki/Q156250",
       "sourceTitle": {
@@ -9992,6 +10243,7 @@
         "en": "The province of Ourense is part of Galicia.",
         "es": "La provincia de Orense forma parte de Galicia."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95038:community-mc",
       "source": "https://www.wikidata.org/wiki/Q95038",
       "sourceTitle": {
@@ -10029,6 +10281,7 @@
         "en": "Gerald R. Molen won Best Picture at the 1994 Academy Awards.",
         "es": "Gerald R. Molen ganó el Óscar a la mejor película en 1994."
       },
+      "difficulty": 2,
       "factKey": "film:Q1385337:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q1385337",
       "sourceTitle": {
@@ -10066,6 +10319,7 @@
         "en": "In January, it is 11 hours ahead of UTC. UTC+11 for Sydney.",
         "es": "En enero, está 11 horas por delante de UTC. (UTC+11, Sídney)."
       },
+      "difficulty": 2,
       "factKey": "time:Australia/Sydney:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -10103,6 +10357,7 @@
         "en": "Marco van Basten won the Ballon d'Or in 1989.",
         "es": "Marco van Basten ganó el Balón de Oro en 1989."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1989:winner",
       "variants": [
         {
@@ -10146,6 +10401,7 @@
         "en": "Norman Angell received the Nobel Peace Prize in 1933.",
         "es": "Norman Angell recibió el Premio Nobel de la Paz en 1933."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q272224:1933:laureate-mc",
       "variants": [
         {
@@ -10189,6 +10445,7 @@
         "en": "The chemical symbol of Lutetium is Lu (atomic number 71).",
         "es": "El símbolo químico de Lutecio es Lu (número atómico 71)."
       },
+      "difficulty": 3,
       "factKey": "element:Lu:symbol-from-name",
       "variants": [
         {
@@ -10232,6 +10489,7 @@
         "en": "Bridgetown is the capital of Barbados.",
         "es": "Bridgetown es la capital de Barbados."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -10279,6 +10537,7 @@
         "en": "Cyrene is a UNESCO World Heritage Site in Libya.",
         "es": "Cirene es un sitio del Patrimonio Mundial de la UNESCO en Libia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -10327,6 +10586,7 @@
         "en": "The official language of Saudi Arabia is Arabic.",
         "es": "El idioma oficial de Arabia Saudí es árabe."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -10368,6 +10628,7 @@
         "en": "Alexander Alexandrov composed State Anthem of the Russian Federation.",
         "es": "Aleksandr Aleksándrov compuso Himno nacional de Rusia."
       },
+      "difficulty": 1,
       "factKey": "music:Q1225991:Q319708:composer-mc",
       "variants": [
         {
@@ -10411,6 +10672,7 @@
         "en": "Little Tern (Sternula albifrons) is a bird.",
         "es": "Charrancito común (Sternula albifrons) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Sternula_albifrons:class-b",
       "source": "https://www.wikidata.org/wiki/Q12267692",
       "sourceTitle": {
@@ -10448,6 +10710,7 @@
         "en": "The province of Castellón is part of Valencian Community.",
         "es": "La provincia de Castellón forma parte de Comunidad Valenciana."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q54942:community-mc",
       "source": "https://www.wikidata.org/wiki/Q54942",
       "sourceTitle": {
@@ -10485,6 +10748,7 @@
         "en": "Everything Everywhere All at Once won Best Picture at the 2023 Academy Awards.",
         "es": "Everything Everywhere All at Once ganó el Óscar a la mejor película en 2023."
       },
+      "difficulty": 2,
       "factKey": "film:Q83808444:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q83808444",
       "sourceTitle": {
@@ -10522,6 +10786,7 @@
         "en": "In January, it is 3 hours behind UTC. UTC-3 for Santiago.",
         "es": "En enero, está 3 horas por detrás de UTC. (UTC-3, Santiago de Chile)."
       },
+      "difficulty": 2,
       "factKey": "time:America/Santiago:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -10559,6 +10824,7 @@
         "en": "Roberto Baggio won the Ballon d'Or in 1993.",
         "es": "Roberto Baggio ganó el Balón de Oro en 1993."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q67964:1993:year-mc",
       "source": "https://www.wikidata.org/wiki/Q67964",
       "sourceTitle": {
@@ -10596,6 +10862,7 @@
         "en": "Winston Churchill received the Nobel Prize in Literature in 1953.",
         "es": "Winston Churchill recibió el Premio Nobel de Literatura en 1953."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q8016:1953:laureate-mc",
       "variants": [
         {
@@ -10639,6 +10906,7 @@
         "en": "The chemical symbol of Palladium is Pd (atomic number 46).",
         "es": "El símbolo químico de Paladio es Pd (número atómico 46)."
       },
+      "difficulty": 2,
       "factKey": "element:Pd:symbol-from-name",
       "variants": [
         {
@@ -10682,6 +10950,7 @@
         "en": "N'Djamena is the capital of Chad.",
         "es": "Yamena es la capital de Chad."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -10729,6 +10998,7 @@
         "en": "Hypogeum of Ħal Saflieni is a UNESCO World Heritage Site in Malta.",
         "es": "Hipogeo de Hal Saflieni es un sitio del Patrimonio Mundial de la UNESCO en Malta."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -10777,6 +11047,7 @@
         "en": "The official currency of Algeria is the Algerian dinar.",
         "es": "La moneda oficial de Argelia es: Dinar argelino."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -10824,6 +11095,7 @@
         "en": "Francisco Manuel da Silva composed Brazilian National Anthem.",
         "es": "Francisco Manuel da Silva compuso Himno nacional del Brasil."
       },
+      "difficulty": 2,
       "factKey": "music:Q134654:Q504512:composer-mc",
       "variants": [
         {
@@ -10867,6 +11139,7 @@
         "en": "Bearded vulture (Gypaetus barbatus) is a bird.",
         "es": "Quebrantahuesos (Gypaetus barbatus) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Gypaetus_barbatus:class-b",
       "source": "https://www.wikidata.org/wiki/Q126167",
       "sourceTitle": {
@@ -10904,6 +11177,7 @@
         "en": "The province of Teruel is part of Aragon.",
         "es": "La provincia de Teruel forma parte de Aragón."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q54955:community-mc",
       "source": "https://www.wikidata.org/wiki/Q54955",
       "sourceTitle": {
@@ -10941,6 +11215,7 @@
         "en": "Thomas Langmann won Best Picture at the 2012 Academy Awards.",
         "es": "Thomas Langmann ganó el Óscar a la mejor película en 2012."
       },
+      "difficulty": 2,
       "factKey": "film:Q117147:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q117147",
       "sourceTitle": {
@@ -10978,6 +11253,7 @@
         "en": "In July, it is on UTC (no offset). UTC+0 for Reykjavik.",
         "es": "En julio, está en UTC (sin desfase). (UTC+0, Reikiavik)."
       },
+      "difficulty": 2,
       "factKey": "time:Atlantic/Reykjavik:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -11015,6 +11291,7 @@
         "en": "Luís Figo won the Ballon d'Or in 2000.",
         "es": "Luís Figo ganó el Balón de Oro en 2000."
       },
+      "difficulty": 2,
       "factKey": "sport:ballon:2000:winner",
       "variants": [
         {
@@ -11058,6 +11335,7 @@
         "en": "Ivan Bunin won the Nobel Prize in Literature in 1933.",
         "es": "Iván Bunin ganó el Premio Nobel de Literatura en 1933."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q46602:1933:year-mc",
       "source": "https://www.wikidata.org/wiki/Q46602",
       "sourceTitle": {
@@ -11095,6 +11373,7 @@
         "en": "Praseodymium has the symbol Pr and atomic number 59.",
         "es": "Praseodimio tiene el símbolo Pr y el número atómico 59."
       },
+      "difficulty": 2,
       "factKey": "element:Pr:name-from-symbol",
       "variants": [
         {
@@ -11138,6 +11417,7 @@
         "en": "Timgad is a UNESCO World Heritage Site in Algeria.",
         "es": "Timgad es un sitio del Patrimonio Mundial de la UNESCO en Argelia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -11186,6 +11466,7 @@
         "en": "Galapagos Islands is a UNESCO World Heritage Site in Ecuador.",
         "es": "Islas Galápagos es un sitio del Patrimonio Mundial de la UNESCO en Ecuador."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -11234,6 +11515,7 @@
         "en": "The official currency of Antigua and Barbuda is the Eastern Caribbean dollar.",
         "es": "La moneda oficial de Antigua y Barbuda es: Dólar del Caribe Oriental."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -11281,6 +11563,7 @@
         "en": "Leopoldo Benedetto Vincenti composed National Anthem of Bolivia.",
         "es": "Leopoldo Benedetto Vincenti compuso Himno nacional de Bolivia."
       },
+      "difficulty": 2,
       "factKey": "music:Q690016:Q5973435:composer-mc",
       "variants": [
         {
@@ -11324,6 +11607,7 @@
         "en": "Bobcat (Lynx rufus) is classified as a mammal.",
         "es": "Lince rojo (Lynx rufus) se clasifica como un mamífero."
       },
+      "difficulty": 2,
       "factKey": "species:Lynx_rufus:class-name",
       "source": "https://www.gbif.org/species/2435246",
       "sourceTitle": {
@@ -11361,6 +11645,7 @@
         "en": "Badajoz is the capital of the province of Badajoz.",
         "es": "Badajoz es la capital de la provincia de Badajoz."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q81803:capital-mc",
       "variants": [
         {
@@ -11404,6 +11689,7 @@
         "en": "A Man for All Seasons won Best Picture at the 1967 Academy Awards.",
         "es": "A Man for All Seasons ganó el Óscar a la mejor película en 1967."
       },
+      "difficulty": 2,
       "factKey": "film:Q218999:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q218999",
       "sourceTitle": {
@@ -11441,6 +11727,7 @@
         "en": "In July, it is 5 hours behind UTC. UTC-5 for Bogotá.",
         "es": "En julio, está 5 horas por detrás de UTC. (UTC-5, Bogotá)."
       },
+      "difficulty": 2,
       "factKey": "time:America/Bogota:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -11478,6 +11765,7 @@
         "en": "Oleh Blokhin won the Ballon d'Or in 1975.",
         "es": "Oleh Blojín ganó el Balón de Oro en 1975."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q186691:1975:year-mc",
       "source": "https://www.wikidata.org/wiki/Q186691",
       "sourceTitle": {
@@ -11515,6 +11803,7 @@
         "en": "Odysseas Elytis won the Nobel Prize in Literature in 1979.",
         "es": "Odysséas Elýtis ganó el Premio Nobel de Literatura en 1979."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q160478:1979:year-mc",
       "source": "https://www.wikidata.org/wiki/Q160478",
       "sourceTitle": {
@@ -11552,6 +11841,7 @@
         "en": "Fluorine has the symbol F and atomic number 9.",
         "es": "Flúor tiene el símbolo F y el número atómico 9."
       },
+      "difficulty": 1,
       "factKey": "element:F:name-from-symbol",
       "variants": [
         {
@@ -11595,6 +11885,7 @@
         "en": "Dholavira is a UNESCO World Heritage Site in India.",
         "es": "Dholavira es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -11643,6 +11934,7 @@
         "en": "Canal du Midi is a UNESCO World Heritage Site in France.",
         "es": "Canal del Mediodía es un sitio del Patrimonio Mundial de la UNESCO en Francia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -11691,6 +11983,7 @@
         "en": "The official language of Mongolia is Mongolian.",
         "es": "El idioma oficial de Mongolia es mongol."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -11732,6 +12025,7 @@
         "en": "Ahn Eak-tai composed Aegukga.",
         "es": "Ahn Eak-tai compuso Himno nacional de Corea del Sur."
       },
+      "difficulty": 2,
       "factKey": "music:Q193233:Q496386:composer-mc",
       "variants": [
         {
@@ -11775,6 +12069,7 @@
         "en": "Barred warbler (Curruca nisoria) is a bird.",
         "es": "Curruca gavilana (Curruca nisoria) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Curruca_nisoria:class-b",
       "source": "https://www.wikidata.org/wiki/Q104867606",
       "sourceTitle": {
@@ -11812,6 +12107,7 @@
         "en": "Málaga is the capital of the province of Málaga.",
         "es": "Málaga es la capital de la provincia de Málaga."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95028:capital-mc",
       "variants": [
         {
@@ -11855,6 +12151,7 @@
         "en": "The Sound of Music won Best Picture at the 1966 Academy Awards.",
         "es": "Sonrisas y Lágrimas ganó el Óscar a la mejor película en 1966."
       },
+      "difficulty": 2,
       "factKey": "film:Q60072:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q60072",
       "sourceTitle": {
@@ -11892,6 +12189,7 @@
         "en": "In July, it is 2 hours ahead of UTC. UTC+2 for Rome.",
         "es": "En julio, está 2 horas por delante de UTC. (UTC+2, Roma)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Rome:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -11929,6 +12227,7 @@
         "en": "Ruud Gullit won the Ballon d'Or in 1987.",
         "es": "Ruud Gullit ganó el Balón de Oro en 1987."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q173972:1987:year-mc",
       "source": "https://www.wikidata.org/wiki/Q173972",
       "sourceTitle": {
@@ -11966,6 +12265,7 @@
         "en": "Ivo Andrić won the Nobel Prize in Literature in 1961.",
         "es": "Ivo Andrić ganó el Premio Nobel de Literatura en 1961."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q47561:1961:year-mc",
       "source": "https://www.wikidata.org/wiki/Q47561",
       "sourceTitle": {
@@ -12003,6 +12303,7 @@
         "en": "The chemical symbol of Seaborgium is Sg (atomic number 106).",
         "es": "El símbolo químico de Seaborgio es Sg (número atómico 106)."
       },
+      "difficulty": 3,
       "factKey": "element:Sg:symbol-from-name",
       "variants": [
         {
@@ -12046,6 +12347,7 @@
         "en": "Kaziranga National Park is a UNESCO World Heritage Site in India.",
         "es": "Parque nacional de Kaziranga es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -12094,6 +12396,7 @@
         "en": "Hiroshima Peace Memorial is a UNESCO World Heritage Site in Japan.",
         "es": "Monumento de la Paz de Hiroshima es un sitio del Patrimonio Mundial de la UNESCO en Japón."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -12142,6 +12445,7 @@
         "en": "Vaduz is the capital city of Liechtenstein.",
         "es": "Vaduz es la capital de Liechtenstein."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -12189,6 +12493,7 @@
         "en": "W. D. Amaradeva composed Gaumiii salaaam.",
         "es": "W. D. Amaradeva compuso gaoumí del salamo."
       },
+      "difficulty": 3,
       "factKey": "music:Q660117:Q3534869:composer-mc",
       "variants": [
         {
@@ -12232,6 +12537,7 @@
         "en": "Black Grouse (Lyrurus tetrix) is a bird.",
         "es": "Tetrao tetrix (Lyrurus tetrix) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Lyrurus_tetrix:class-b",
       "source": "https://www.wikidata.org/wiki/Q155878",
       "sourceTitle": {
@@ -12269,6 +12575,7 @@
         "en": "Cáceres is the capital of the province of Cáceres.",
         "es": "Cáceres es la capital de la provincia de Cáceres."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q81977:capital-mc",
       "variants": [
         {
@@ -12312,6 +12619,7 @@
         "en": "Tony Richardson won Best Picture at the 1964 Academy Awards.",
         "es": "Tony Richardson ganó el Óscar a la mejor película en 1964."
       },
+      "difficulty": 2,
       "factKey": "film:Q52411:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q52411",
       "sourceTitle": {
@@ -12349,6 +12657,7 @@
         "en": "In January, it is 3 hours behind UTC. UTC-3 for Buenos Aires.",
         "es": "En enero, está 3 horas por detrás de UTC. (UTC-3, Buenos Aires)."
       },
+      "difficulty": 2,
       "factKey": "time:America/Argentina/Buenos_Aires:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -12386,6 +12695,7 @@
         "en": "Oleh Blokhin won the Ballon d'Or in 1975.",
         "es": "Oleh Blojín ganó el Balón de Oro en 1975."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1975:winner",
       "variants": [
         {
@@ -12429,6 +12739,7 @@
         "en": "Nelson Mandela won the Nobel Peace Prize in 1993.",
         "es": "Nelson Mandela ganó el Premio Nobel de la Paz en 1993."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q8023:1993:year-mc",
       "source": "https://www.wikidata.org/wiki/Q8023",
       "sourceTitle": {
@@ -12466,6 +12777,7 @@
         "en": "The chemical symbol of Rutherfordium is Rf (atomic number 104).",
         "es": "El símbolo químico de Rutherfordio es Rf (número atómico 104)."
       },
+      "difficulty": 3,
       "factKey": "element:Rf:symbol-from-name",
       "variants": [
         {
@@ -12509,6 +12821,7 @@
         "en": "Sofia is the capital of Bulgaria.",
         "es": "Sofía es la capital de Bulgaria."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -12556,6 +12869,7 @@
         "en": "Al-Ahsa Oasis is a UNESCO World Heritage Site in Saudi Arabia.",
         "es": "Al-Hasa es un sitio del Patrimonio Mundial de la UNESCO en Arabia Saudí."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -12604,6 +12918,7 @@
         "en": "The official currency of Indonesia is the Rupiah.",
         "es": "La moneda oficial de Indonesia es: Rupia indonesia."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -12651,6 +12966,7 @@
         "en": "Michael-Fredrick Paul Sauka composed Mulungu dalitsa Malaŵi.",
         "es": "Michael-Fredrick Paul Sauka compuso Mulungu dalitsa Malaŵi."
       },
+      "difficulty": 3,
       "factKey": "music:Q215077:Q1926711:composer-mc",
       "variants": [
         {
@@ -12694,6 +13010,7 @@
         "en": "Great Egret (Ardea alba) is classified as a bird.",
         "es": "Garceta grande (Ardea alba) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Ardea_alba:class-name",
       "source": "https://www.gbif.org/species/9752617",
       "sourceTitle": {
@@ -12731,6 +13048,7 @@
         "en": "The province of Burgos is part of Castile and León.",
         "es": "La provincia de Burgos forma parte de Castilla y León."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q55271:community-mc",
       "source": "https://www.wikidata.org/wiki/Q55271",
       "sourceTitle": {
@@ -12768,6 +13086,7 @@
         "en": "Mrs. Miniver won Best Picture at the 1943 Academy Awards.",
         "es": "La señora Miniver ganó el Óscar a la mejor película en 1943."
       },
+      "difficulty": 2,
       "factKey": "film:Q478371:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q478371",
       "sourceTitle": {
@@ -12805,6 +13124,7 @@
         "en": "In July, it is 2 hours ahead of UTC. UTC+2 for Paris.",
         "es": "En julio, está 2 horas por delante de UTC. (UTC+2, París)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Paris:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -12842,6 +13162,7 @@
         "en": "Raymond Kopa won the Ballon d'Or in 1958.",
         "es": "Raymond Kopa ganó el Balón de Oro en 1958."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1958:winner",
       "variants": [
         {
@@ -12885,6 +13206,7 @@
         "en": "Juan Manuel Santos received the Nobel Peace Prize in 2016.",
         "es": "Juan Manuel Santos recibió el Premio Nobel de la Paz en 2016."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q57311:2016:laureate-mc",
       "variants": [
         {
@@ -12928,6 +13250,7 @@
         "en": "The chemical symbol of Tennessine is Ts (atomic number 117).",
         "es": "El símbolo químico de Teneso es Ts (número atómico 117)."
       },
+      "difficulty": 3,
       "factKey": "element:Ts:symbol-from-name",
       "variants": [
         {
@@ -12971,6 +13294,7 @@
         "en": "Val d'Orcia is a UNESCO World Heritage Site in Italy.",
         "es": "Valle de Orcia es un sitio del Patrimonio Mundial de la UNESCO en Italia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -13019,6 +13343,7 @@
         "en": "Liberty Island is a UNESCO World Heritage Site in United States.",
         "es": "Isla de la Libertad es un sitio del Patrimonio Mundial de la UNESCO en Estados Unidos."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -13067,6 +13392,7 @@
         "en": "The official currency of Dominican Republic is the Dominican peso.",
         "es": "La moneda oficial de República Dominicana es: Peso dominicano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -13114,6 +13440,7 @@
         "en": "Giuseppe Verdi composed Don Carlos.",
         "es": "Giuseppe Verdi compuso Don Carlos."
       },
+      "difficulty": 3,
       "factKey": "music:Q179110:Q7317:composer-mc",
       "variants": [
         {
@@ -13157,6 +13484,7 @@
         "en": "Common whitethroat (Curruca communis) is a bird.",
         "es": "Curruca zarcera (Curruca communis) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Curruca_communis:class-b",
       "source": "https://www.wikidata.org/wiki/Q110257516",
       "sourceTitle": {
@@ -13194,6 +13522,7 @@
         "en": "The province of Álava is part of Basque Country.",
         "es": "La provincia de Álava forma parte de País Vasco."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q81801:community-mc",
       "source": "https://www.wikidata.org/wiki/Q81801",
       "sourceTitle": {
@@ -13231,6 +13560,7 @@
         "en": "David Puttnam won Best Picture at the 1982 Academy Awards.",
         "es": "David Puttnam ganó el Óscar a la mejor película en 1982."
       },
+      "difficulty": 2,
       "factKey": "film:Q335507:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q335507",
       "sourceTitle": {
@@ -13268,6 +13598,7 @@
         "en": "In January, it is 7 hours ahead of UTC. UTC+7 for Bangkok.",
         "es": "En enero, está 7 horas por delante de UTC. (UTC+7, Bangkok)."
       },
+      "difficulty": 2,
       "factKey": "time:Asia/Bangkok:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -13305,6 +13636,7 @@
         "en": "Bobby Charlton won the Ballon d'Or in 1966.",
         "es": "Bobby Charlton ganó el Balón de Oro en 1966."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q171583:1966:year-mc",
       "source": "https://www.wikidata.org/wiki/Q171583",
       "sourceTitle": {
@@ -13342,6 +13674,7 @@
         "en": "Tunisian National Dialogue Quartet won the Nobel Peace Prize in 2015.",
         "es": "Cuarteto para el Diálogo Nacional en Túnez ganó el Premio Nobel de la Paz en 2015."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q21078159:2015:year-mc",
       "source": "https://www.wikidata.org/wiki/Q21078159",
       "sourceTitle": {
@@ -13379,6 +13712,7 @@
         "en": "Rubidium has the symbol Rb and atomic number 37.",
         "es": "Rubidio tiene el símbolo Rb y el número atómico 37."
       },
+      "difficulty": 2,
       "factKey": "element:Rb:name-from-symbol",
       "variants": [
         {
@@ -13422,6 +13756,7 @@
         "en": "Amman is the capital of Jordan.",
         "es": "Amán es la capital de Jordania."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -13469,6 +13804,7 @@
         "en": "Great Smoky Mountains National Park is a UNESCO World Heritage Site in United States.",
         "es": "Parque nacional de las Grandes Montañas Humeantes es un sitio del Patrimonio Mundial de la UNESCO en Estados Unidos."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -13517,6 +13853,7 @@
         "en": "Hanoi is the capital city of Vietnam.",
         "es": "Hanói es la capital de Vietnam."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -13564,6 +13901,7 @@
         "en": "Olmstead Luca composed All Hail, Liberia, Hail!.",
         "es": "Olmstead Luca compuso Himno nacional de Liberia."
       },
+      "difficulty": 3,
       "factKey": "music:Q324342:Q239070:composer-mc",
       "variants": [
         {
@@ -13607,6 +13945,7 @@
         "en": "Golden jackal (Canis aureus) is a mammal.",
         "es": "Chacal dorado (Canis aureus) es un mamífero."
       },
+      "difficulty": 1,
       "factKey": "species:Canis_aureus:class-b",
       "source": "https://www.wikidata.org/wiki/Q128098",
       "sourceTitle": {
@@ -13644,6 +13983,7 @@
         "en": "The province of Alicante is part of Valencian Community.",
         "es": "La provincia de Alicante forma parte de Comunidad Valenciana."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q54936:community-mc",
       "source": "https://www.wikidata.org/wiki/Q54936",
       "sourceTitle": {
@@ -13681,6 +14021,7 @@
         "en": "The Lost Weekend won Best Picture at the 1946 Academy Awards.",
         "es": "Días sin huella ganó el Óscar a la mejor película en 1946."
       },
+      "difficulty": 2,
       "factKey": "film:Q237134:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q237134",
       "sourceTitle": {
@@ -13718,6 +14059,7 @@
         "en": "In July, it is 3 hours ahead of UTC. UTC+3 for Istanbul.",
         "es": "En julio, está 3 horas por delante de UTC. (UTC+3, Estambul)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Istanbul:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -13755,6 +14097,7 @@
         "en": "Uruguay won the FIFA World Cup in 1930.",
         "es": "Uruguay ganó la Copa Mundial de Fútbol de 1930."
       },
+      "difficulty": 2,
       "factKey": "sport:worldcup:1930:winner",
       "variants": [
         {
@@ -13798,6 +14141,7 @@
         "en": "Nathan Söderblom received the Nobel Peace Prize in 1930.",
         "es": "Nathan Söderblom recibió el Premio Nobel de la Paz en 1930."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q159723:1930:laureate-mc",
       "variants": [
         {
@@ -13841,6 +14185,7 @@
         "en": "Flerovium has the symbol Fl and atomic number 114.",
         "es": "Flerovio tiene el símbolo Fl y el número atómico 114."
       },
+      "difficulty": 3,
       "factKey": "element:Fl:name-from-symbol",
       "variants": [
         {
@@ -13884,6 +14229,7 @@
         "en": "Port Moresby is the capital of Papua New Guinea.",
         "es": "Puerto Moresby es la capital de Papúa Nueva Guinea."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -13931,6 +14277,7 @@
         "en": "Mount Olympus is a UNESCO World Heritage Site in Greece.",
         "es": "Olimpo es un sitio del Patrimonio Mundial de la UNESCO en Grecia."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -13979,6 +14326,7 @@
         "en": "The official language of Andorra is Catalan.",
         "es": "El idioma oficial de Andorra es catalán."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -14020,6 +14368,7 @@
         "en": "Uzeyir Hajibeyov composed Azərbaycan marşı.",
         "es": "Uzeyir Hajibeyov compuso Himno nacional de Azerbaiyán."
       },
+      "difficulty": 1,
       "factKey": "music:Q483968:Q317397:composer-mc",
       "variants": [
         {
@@ -14063,6 +14412,7 @@
         "en": "Purple Heron (Ardea purpurea) is classified as a bird.",
         "es": "Garza imperial (Ardea purpurea) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Ardea_purpurea:class-name",
       "source": "https://www.gbif.org/species/2480934",
       "sourceTitle": {
@@ -14100,6 +14450,7 @@
         "en": "Cuenca is the capital of the province of Cuenca.",
         "es": "Cuenca es la capital de la provincia de Cuenca."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q54888:capital-mc",
       "variants": [
         {
@@ -14143,6 +14494,7 @@
         "en": "West Side Story won Best Picture at the 1962 Academy Awards.",
         "es": "West Side Story ganó el Óscar a la mejor película en 1962."
       },
+      "difficulty": 2,
       "factKey": "film:Q273704:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q273704",
       "sourceTitle": {
@@ -14180,6 +14532,7 @@
         "en": "In July, it is 1 hours ahead of UTC. UTC+1 for Lisbon.",
         "es": "En julio, está 1 horas por delante de UTC. (UTC+1, Lisboa)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Lisbon:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -14217,6 +14570,7 @@
         "en": "Hristo Stoichkov won the Ballon d'Or in 1994.",
         "es": "Hristo Stoichkov ganó el Balón de Oro en 1994."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q187125:1994:year-mc",
       "source": "https://www.wikidata.org/wiki/Q187125",
       "sourceTitle": {
@@ -14254,6 +14608,7 @@
         "en": "Mother Teresa won the Nobel Peace Prize in 1979.",
         "es": "Teresa de Calcuta ganó el Premio Nobel de la Paz en 1979."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q30547:1979:year-mc",
       "source": "https://www.wikidata.org/wiki/Q30547",
       "sourceTitle": {
@@ -14291,6 +14646,7 @@
         "en": "Plutonium has the symbol Pu and atomic number 94.",
         "es": "Plutonio tiene el símbolo Pu y el número atómico 94."
       },
+      "difficulty": 3,
       "factKey": "element:Pu:name-from-symbol",
       "variants": [
         {
@@ -14334,6 +14690,7 @@
         "en": "Roseau is the capital of Dominica.",
         "es": "Roseau es la capital de Dominica."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -14381,6 +14738,7 @@
         "en": "Humayun's tomb is a UNESCO World Heritage Site in India.",
         "es": "Tumba de Humayun es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -14429,6 +14787,7 @@
         "en": "Rabat is the capital city of Morocco.",
         "es": "Rabat es la capital de Marruecos."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -14476,6 +14835,7 @@
         "en": "John Lennon composed Imagine.",
         "es": "John Lennon compuso Imagine."
       },
+      "difficulty": 2,
       "factKey": "music:Q1971:Q1203:composer-mc",
       "variants": [
         {
@@ -14519,6 +14879,7 @@
         "en": "Narwhal (Monodon monoceros) is a mammal.",
         "es": "Narval (Monodon monoceros) es un mamífero."
       },
+      "difficulty": 1,
       "factKey": "species:Monodon_monoceros:class-b",
       "source": "https://www.wikidata.org/wiki/Q159426",
       "sourceTitle": {
@@ -14556,6 +14917,7 @@
         "en": "Cádiz is the capital of the province of Cádiz.",
         "es": "Cádiz es la capital de la provincia de Cádiz."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q81978:capital-mc",
       "variants": [
         {
@@ -14599,6 +14961,7 @@
         "en": "The Life of Emile Zola won Best Picture at the 1938 Academy Awards.",
         "es": "The Life of Emile Zola ganó el Óscar a la mejor película en 1938."
       },
+      "difficulty": 2,
       "factKey": "film:Q738552:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q738552",
       "sourceTitle": {
@@ -14636,6 +14999,7 @@
         "en": "In January, it is 1 hours ahead of UTC. UTC+1 for Madrid.",
         "es": "En enero, está 1 horas por delante de UTC. (UTC+1, Madrid)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Madrid:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -14673,6 +15037,7 @@
         "en": "Harry Kane won the Ballon d'Or in 2026.",
         "es": "Harry Kane ganó el Balón de Oro en 2026."
       },
+      "difficulty": 2,
       "factKey": "sport:ballon:2026:winner",
       "variants": [
         {
@@ -14716,6 +15081,7 @@
         "en": "Léon Jouhaux won the Nobel Peace Prize in 1951.",
         "es": "Léon Jouhaux ganó el Premio Nobel de la Paz en 1951."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q155415:1951:year-mc",
       "source": "https://www.wikidata.org/wiki/Q155415",
       "sourceTitle": {
@@ -14753,6 +15119,7 @@
         "en": "The chemical symbol of Platinum is Pt (atomic number 78).",
         "es": "El símbolo químico de Platino es Pt (número atómico 78)."
       },
+      "difficulty": 3,
       "factKey": "element:Pt:symbol-from-name",
       "variants": [
         {
@@ -14796,6 +15163,7 @@
         "en": "Funafuti is the capital of Tuvalu.",
         "es": "Funafuti es la capital de Tuvalu."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -14843,6 +15211,7 @@
         "en": "Kronborg is a UNESCO World Heritage Site in Denmark.",
         "es": "Castillo de Kronborg es un sitio del Patrimonio Mundial de la UNESCO en Dinamarca."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -14891,6 +15260,7 @@
         "en": "The official currency of Germany is the Euro.",
         "es": "La moneda oficial de Alemania es: Euro."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -14938,6 +15308,7 @@
         "en": "Juan José Landaeta composed gloria al bravo pueblo.",
         "es": "Juan José Landaeta compuso Gloria al Bravo Pueblo."
       },
+      "difficulty": 2,
       "factKey": "music:Q208153:Q1710520:composer-mc",
       "variants": [
         {
@@ -14981,6 +15352,7 @@
         "en": "Bobcat (Lynx rufus) is a mammal.",
         "es": "Lince rojo (Lynx rufus) es un mamífero."
       },
+      "difficulty": 1,
       "factKey": "species:Lynx_rufus:class-b",
       "source": "https://www.wikidata.org/wiki/Q131907",
       "sourceTitle": {
@@ -15018,6 +15390,7 @@
         "en": "Palencia is the capital of the province of Palencia.",
         "es": "Palencia es la capital de la provincia de Palencia."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q55269:capital-mc",
       "variants": [
         {
@@ -15061,6 +15434,7 @@
         "en": "My Fair Lady won Best Picture at the 1965 Academy Awards.",
         "es": "My Fair Lady ganó el Óscar a la mejor película en 1965."
       },
+      "difficulty": 2,
       "factKey": "film:Q201215:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q201215",
       "sourceTitle": {
@@ -15098,6 +15472,7 @@
         "en": "In January, it is 1 hours ahead of UTC. UTC+1 for Paris.",
         "es": "En enero, está 1 horas por delante de UTC. (UTC+1, París)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Paris:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -15135,6 +15510,7 @@
         "en": "Alfredo Di Stéfano won the Ballon d'Or in 1959.",
         "es": "Alfredo Di Stéfano ganó el Balón de Oro en 1959."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1959:winner",
       "variants": [
         {
@@ -15178,6 +15554,7 @@
         "en": "Japan Confederation of A- and H-Bomb Sufferers Organizations won the Nobel Peace Prize in 2024.",
         "es": "Nihon Hidankyō ganó el Premio Nobel de la Paz en 2024."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q1989908:2024:year-mc",
       "source": "https://www.wikidata.org/wiki/Q1989908",
       "sourceTitle": {
@@ -15215,6 +15592,7 @@
         "en": "The chemical symbol of Carbon is C (atomic number 6).",
         "es": "El símbolo químico de Carbono es C (número atómico 6)."
       },
+      "difficulty": 1,
       "factKey": "element:C:symbol-from-name",
       "variants": [
         {
@@ -15258,6 +15636,7 @@
         "en": "Georgetown is the capital of Guyana.",
         "es": "Georgetown es la capital de Guyana."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -15305,6 +15684,7 @@
         "en": "Keoladeo National Park is a UNESCO World Heritage Site in India.",
         "es": "Parque Nacional de Keoladeo es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -15353,6 +15733,7 @@
         "en": "The official currency of United Arab Emirates is the United Arab Emirates dirham.",
         "es": "La moneda oficial de Emiratos Árabes Unidos es: Dírham de los Emiratos Árabes Unidos."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -15400,6 +15781,7 @@
         "en": "Wadia Sabra composed Lebanese national anthem.",
         "es": "Wadia Sabra compuso Himno nacional de Líbano."
       },
+      "difficulty": 2,
       "factKey": "music:Q329961:Q3565029:composer-mc",
       "variants": [
         {
@@ -15443,6 +15825,7 @@
         "en": "African crake (Crex egregia) is a bird.",
         "es": "Crecopsis egregia (Crex egregia) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Crex_egregia:class-b",
       "source": "https://www.wikidata.org/wiki/Q1267654",
       "sourceTitle": {
@@ -15480,6 +15863,7 @@
         "en": "The province of Cáceres is part of Extremadura.",
         "es": "La provincia de Cáceres forma parte de Extremadura."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q81977:community-mc",
       "source": "https://www.wikidata.org/wiki/Q81977",
       "sourceTitle": {
@@ -15517,6 +15901,7 @@
         "en": "Frances McDormand won Best Picture at the 2021 Academy Awards.",
         "es": "Frances McDormand ganó el Óscar a la mejor película en 2021."
       },
+      "difficulty": 2,
       "factKey": "film:Q204299:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q204299",
       "sourceTitle": {
@@ -15554,6 +15939,7 @@
         "en": "In January, it is 5 hours behind UTC. UTC-5 for New York.",
         "es": "En enero, está 5 horas por detrás de UTC. (UTC-5, Nueva York)."
       },
+      "difficulty": 2,
       "factKey": "time:America/New_York:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -15591,6 +15977,7 @@
         "en": "Pavel Nedvěd won the Ballon d'Or in 2003.",
         "es": "Pavel Nedvěd ganó el Balón de Oro en 2003."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q171295:2003:year-mc",
       "source": "https://www.wikidata.org/wiki/Q171295",
       "sourceTitle": {
@@ -15628,6 +16015,7 @@
         "en": "Pearl S. Buck received the Nobel Prize in Literature in 1938.",
         "es": "Pearl S. Buck recibió el Premio Nobel de Literatura en 1938."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q80900:1938:laureate-mc",
       "variants": [
         {
@@ -15671,6 +16059,7 @@
         "en": "The chemical symbol of Barium is Ba (atomic number 56).",
         "es": "El símbolo químico de Bario es Ba (número atómico 56)."
       },
+      "difficulty": 2,
       "factKey": "element:Ba:symbol-from-name",
       "variants": [
         {
@@ -15714,6 +16103,7 @@
         "en": "Agra Fort is a UNESCO World Heritage Site in India.",
         "es": "Fuerte de Agra es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -15762,6 +16152,7 @@
         "en": "Fasil Ghebbi is a UNESCO World Heritage Site in Ethiopia.",
         "es": "Fasil Ghebi es un sitio del Patrimonio Mundial de la UNESCO en Etiopía."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -15810,6 +16201,7 @@
         "en": "The official currency of Monaco is the Euro.",
         "es": "La moneda oficial de Mónaco es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -15857,6 +16249,7 @@
         "en": "Spiro Samara composed Olympic Hymn.",
         "es": "Spyridon Samaras compuso Himno Olímpico."
       },
+      "difficulty": 3,
       "factKey": "music:Q215484:Q381436:composer-mc",
       "variants": [
         {
@@ -15900,6 +16293,7 @@
         "en": "Eurasian Nuthatch (Sitta europaea) is classified as a bird.",
         "es": "Trepador azul (Sitta europaea) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Sitta_europaea:class-name",
       "source": "https://www.gbif.org/species/2484916",
       "sourceTitle": {
@@ -15937,6 +16331,7 @@
         "en": "The province of Cádiz is part of Andalusia.",
         "es": "La provincia de Cádiz forma parte de Andalucía."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q81978:community-mc",
       "source": "https://www.wikidata.org/wiki/Q81978",
       "sourceTitle": {
@@ -15974,6 +16369,7 @@
         "en": "Sydney Pollack won Best Picture at the 1986 Academy Awards.",
         "es": "Sydney Pollack ganó el Óscar a la mejor película en 1986."
       },
+      "difficulty": 2,
       "factKey": "film:Q51522:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q51522",
       "sourceTitle": {
@@ -16011,6 +16407,7 @@
         "en": "In July, it is 8 hours ahead of UTC. UTC+8 for Beijing.",
         "es": "En julio, está 8 horas por delante de UTC. (UTC+8, Pekín)."
       },
+      "difficulty": 2,
       "factKey": "time:Asia/Shanghai:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -16048,6 +16445,7 @@
         "en": "Andriy Shevchenko won the Ballon d'Or in 2004.",
         "es": "Andriy Shevchenko ganó el Balón de Oro en 2004."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q41244:2004:year-mc",
       "source": "https://www.wikidata.org/wiki/Q41244",
       "sourceTitle": {
@@ -16085,6 +16483,7 @@
         "en": "Fridtjof Nansen received the Nobel Peace Prize in 1922.",
         "es": "Fridtjof Nansen recibió el Premio Nobel de la Paz en 1922."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q72292:1922:laureate-mc",
       "variants": [
         {
@@ -16128,6 +16527,7 @@
         "en": "Molybdenum has the symbol Mo and atomic number 42.",
         "es": "Molibdeno tiene el símbolo Mo y el número atómico 42."
       },
+      "difficulty": 2,
       "factKey": "element:Mo:name-from-symbol",
       "variants": [
         {
@@ -16171,6 +16571,7 @@
         "en": "Saint Sophia Cathedral is a UNESCO World Heritage Site in Ukraine.",
         "es": "Catedral de Santa Sofía es un sitio del Patrimonio Mundial de la UNESCO en Ucrania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -16219,6 +16620,7 @@
         "en": "Kahuzi-Biéga National Park is a UNESCO World Heritage Site in Democratic Republic of the Congo.",
         "es": "Parque Nacional Kahuzi-Biega es un sitio del Patrimonio Mundial de la UNESCO en República Democrática del Congo."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -16267,6 +16669,7 @@
         "en": "Libreville is the capital city of Gabon.",
         "es": "Libreville es la capital de Gabón."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -16314,6 +16717,7 @@
         "en": "Tsvetan Radoslavov composed Mila Rodino.",
         "es": "Tsvetan Radoslavov compuso Himno nacional de Bulgaria."
       },
+      "difficulty": 2,
       "factKey": "music:Q182115:Q721642:composer-mc",
       "variants": [
         {
@@ -16357,6 +16761,7 @@
         "en": "Lesser whitethroat (Curruca curruca) is classified as a bird.",
         "es": "Curruca zarcerilla (Curruca curruca) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Curruca_curruca:class-name",
       "source": "https://www.gbif.org/species/11034996",
       "sourceTitle": {
@@ -16394,6 +16799,7 @@
         "en": "Guadalajara is the capital of the province of Guadalajara.",
         "es": "Guadalajara es la capital de la provincia de Guadalajara."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q54925:capital-mc",
       "variants": [
         {
@@ -16437,6 +16843,7 @@
         "en": "The Greatest Show on Earth won Best Picture at the 1953 Academy Awards.",
         "es": "El mayor espectáculo del mundo ganó el Óscar a la mejor película en 1953."
       },
+      "difficulty": 2,
       "factKey": "film:Q641061:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q641061",
       "sourceTitle": {
@@ -16474,6 +16881,7 @@
         "en": "In July, it is 1 hours ahead of UTC. UTC+1 for Dublin.",
         "es": "En julio, está 1 horas por delante de UTC. (UTC+1, Dublín)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Dublin:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -16511,6 +16919,7 @@
         "en": "Kaká won the Ballon d'Or in 2007.",
         "es": "Kaká ganó el Balón de Oro en 2007."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q531814:2007:year-mc",
       "source": "https://www.wikidata.org/wiki/Q531814",
       "sourceTitle": {
@@ -16548,6 +16957,7 @@
         "en": "Mother Teresa received the Nobel Peace Prize in 1979.",
         "es": "Teresa de Calcuta recibió el Premio Nobel de la Paz en 1979."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q30547:1979:laureate-mc",
       "variants": [
         {
@@ -16591,6 +17001,7 @@
         "en": "The chemical symbol of Einsteinium is Es (atomic number 99).",
         "es": "El símbolo químico de Einstenio es Es (número atómico 99)."
       },
+      "difficulty": 3,
       "factKey": "element:Es:symbol-from-name",
       "variants": [
         {
@@ -16634,6 +17045,7 @@
         "en": "Maseru is the capital of Lesotho.",
         "es": "Maseru es la capital de Lesotho."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -16681,6 +17093,7 @@
         "en": "Leptis Magna is a UNESCO World Heritage Site in Libya.",
         "es": "Leptis Magna es un sitio del Patrimonio Mundial de la UNESCO en Libia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -16729,6 +17142,7 @@
         "en": "Hill Forts of Rajasthan is a UNESCO World Heritage Site in India.",
         "es": "fuertes de las colinas del Rajastán es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -16777,6 +17191,7 @@
         "en": "Freddie Mercury composed Bohemian Rhapsody.",
         "es": "Freddie Mercury compuso Bohemian Rhapsody."
       },
+      "difficulty": 2,
       "factKey": "music:Q187745:Q15869:composer-mc",
       "variants": [
         {
@@ -16820,6 +17235,7 @@
         "en": "Canada lynx (Lynx canadensis) is a mammal.",
         "es": "Lince canadiense (Lynx canadensis) es un mamífero."
       },
+      "difficulty": 1,
       "factKey": "species:Lynx_canadensis:class-b",
       "source": "https://www.wikidata.org/wiki/Q146457",
       "sourceTitle": {
@@ -16857,6 +17273,7 @@
         "en": "Ávila is the capital of the province of Ávila.",
         "es": "Ávila es la capital de la provincia de Ávila."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q55288:capital-mc",
       "variants": [
         {
@@ -16900,6 +17317,7 @@
         "en": "Mel Gibson won Best Picture at the 1996 Academy Awards.",
         "es": "Mel Gibson ganó el Óscar a la mejor película en 1996."
       },
+      "difficulty": 2,
       "factKey": "film:Q42229:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q42229",
       "sourceTitle": {
@@ -16937,6 +17355,7 @@
         "en": "In July, it is 9 hours ahead of UTC. UTC+9 for Seoul.",
         "es": "En julio, está 9 horas por delante de UTC. (UTC+9, Seúl)."
       },
+      "difficulty": 2,
       "factKey": "time:Asia/Seoul:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -16974,6 +17393,7 @@
         "en": "Marco van Basten won the Ballon d'Or in 1992.",
         "es": "Marco van Basten ganó el Balón de Oro en 1992."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1992:winner",
       "variants": [
         {
@@ -17017,6 +17437,7 @@
         "en": "Rabindranath Tagore won the Nobel Prize in Literature in 1913.",
         "es": "Rabindranath Tagore ganó el Premio Nobel de Literatura en 1913."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q7241:1913:year-mc",
       "source": "https://www.wikidata.org/wiki/Q7241",
       "sourceTitle": {
@@ -17054,6 +17475,7 @@
         "en": "The chemical symbol of Radon is Rn (atomic number 86).",
         "es": "El símbolo químico de Radón es Rn (número atómico 86)."
       },
+      "difficulty": 3,
       "factKey": "element:Rn:symbol-from-name",
       "variants": [
         {
@@ -17097,6 +17519,7 @@
         "en": "Forth Bridge is a UNESCO World Heritage Site in United Kingdom.",
         "es": "Forth Bridge es un sitio del Patrimonio Mundial de la UNESCO en Reino Unido."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -17145,6 +17568,7 @@
         "en": "Ambohimanga is a UNESCO World Heritage Site in Madagascar.",
         "es": "Colina real de Ambohimanga es un sitio del Patrimonio Mundial de la UNESCO en Madagascar."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -17193,6 +17617,7 @@
         "en": "The official currency of Central African Republic is the Central African CFA franc.",
         "es": "La moneda oficial de República Centroafricana es: Franco CFA de África Central."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -17240,6 +17665,7 @@
         "en": "Richard Wagner composed Das Rheingold.",
         "es": "Richard Wagner compuso El oro del Rin."
       },
+      "difficulty": 3,
       "factKey": "music:Q327717:Q1511:composer-mc",
       "variants": [
         {
@@ -17283,6 +17709,7 @@
         "en": "Golden jackal (Canis aureus) is classified as a mammal.",
         "es": "Chacal dorado (Canis aureus) se clasifica como un mamífero."
       },
+      "difficulty": 2,
       "factKey": "species:Canis_aureus:class-name",
       "source": "https://www.gbif.org/species/5219219",
       "sourceTitle": {
@@ -17320,6 +17747,7 @@
         "en": "Las Palmas is the capital of the province of Las Palmas.",
         "es": "Las Palmas de Gran Canaria es la capital de la provincia de Las Palmas."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95080:capital-mc",
       "variants": [
         {
@@ -17363,6 +17791,7 @@
         "en": "Jim Burke won Best Picture at the 2019 Academy Awards.",
         "es": "Jim Burke ganó el Óscar a la mejor película en 2019."
       },
+      "difficulty": 2,
       "factKey": "film:Q1689053:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q1689053",
       "sourceTitle": {
@@ -17400,6 +17829,7 @@
         "en": "In January, it is 9 hours ahead of UTC. UTC+9 for Tokyo.",
         "es": "En enero, está 9 horas por delante de UTC. (UTC+9, Tokio)."
       },
+      "difficulty": 2,
       "factKey": "time:Asia/Tokyo:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -17437,6 +17867,7 @@
         "en": "Karl-Heinz Rummenigge won the Ballon d'Or in 1980.",
         "es": "Karl-Heinz Rummenigge ganó el Balón de Oro en 1980."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1980:winner",
       "variants": [
         {
@@ -17480,6 +17911,7 @@
         "en": "Albert John Mvumbi Luthuli received the Nobel Peace Prize in 1960.",
         "es": "Albert John Lutuli recibió el Premio Nobel de la Paz en 1960."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q212955:1960:laureate-mc",
       "variants": [
         {
@@ -17523,6 +17955,7 @@
         "en": "The chemical symbol of Promethium is Pm (atomic number 61).",
         "es": "El símbolo químico de Prometio es Pm (número atómico 61)."
       },
+      "difficulty": 3,
       "factKey": "element:Pm:symbol-from-name",
       "variants": [
         {
@@ -17566,6 +17999,7 @@
         "en": "Caracas is the capital of Venezuela.",
         "es": "Caracas es la capital de Venezuela."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -17613,6 +18047,7 @@
         "en": "Serra da Capivara National Park is a UNESCO World Heritage Site in Brazil.",
         "es": "Parque nacional de la Sierra de Capivara es un sitio del Patrimonio Mundial de la UNESCO en Brasil."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -17661,6 +18096,7 @@
         "en": "The official currency of Yemen is the Yemeni rial.",
         "es": "La moneda oficial de Yemen es: Rial yemení."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -17708,6 +18144,7 @@
         "en": "Thongdy Sounthone Vichit composed Pheng Xat Lao.",
         "es": "Thongdy Sounthone Vichit compuso Pheng Xat Lao."
       },
+      "difficulty": 3,
       "factKey": "music:Q623034:Q102334393:composer-mc",
       "variants": [
         {
@@ -17751,6 +18188,7 @@
         "en": "Bactrian camel (Camelus bactrianus) is classified as a mammal.",
         "es": "Camello bactriano (Camelus bactrianus) se clasifica como un mamífero."
       },
+      "difficulty": 2,
       "factKey": "species:Camelus_bactrianus:class-name",
       "source": "https://www.gbif.org/species/2441238",
       "sourceTitle": {
@@ -17788,6 +18226,7 @@
         "en": "Castellón de la Plana is the capital of the province of Castellón.",
         "es": "Castellón de la Plana es la capital de la provincia de Castellón."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q54942:capital-mc",
       "variants": [
         {
@@ -17831,6 +18270,7 @@
         "en": "Sean Baker won Best Picture at the 2025 Academy Awards.",
         "es": "Sean Baker ganó el Óscar a la mejor película en 2025."
       },
+      "difficulty": 2,
       "factKey": "film:Q7441419:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q7441419",
       "sourceTitle": {
@@ -17868,6 +18308,7 @@
         "en": "In July, it is 8 hours behind UTC. UTC-8 for Anchorage.",
         "es": "En julio, está 8 horas por detrás de UTC. (UTC-8, Anchorage)."
       },
+      "difficulty": 2,
       "factKey": "time:America/Anchorage:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -17905,6 +18346,7 @@
         "en": "Omar Sívori won the Ballon d'Or in 1961.",
         "es": "Omar Sívori ganó el Balón de Oro en 1961."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q220700:1961:year-mc",
       "source": "https://www.wikidata.org/wiki/Q220700",
       "sourceTitle": {
@@ -17942,6 +18384,7 @@
         "en": "V. S. Naipaul received the Nobel Prize in Literature in 2001.",
         "es": "V. S. Naipaul recibió el Premio Nobel de Literatura en 2001."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q44593:2001:laureate-mc",
       "variants": [
         {
@@ -17985,6 +18428,7 @@
         "en": "Xenon has the symbol Xe and atomic number 54.",
         "es": "Xenón tiene el símbolo Xe y el número atómico 54."
       },
+      "difficulty": 2,
       "factKey": "element:Xe:name-from-symbol",
       "variants": [
         {
@@ -18028,6 +18472,7 @@
         "en": "Bangui is the capital of Central African Republic.",
         "es": "Bangui es la capital de República Centroafricana."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -18075,6 +18520,7 @@
         "en": "prehistoric pile dwellings around the Alps is a UNESCO World Heritage Site in Italy.",
         "es": "sitios palafíticos prehistóricos de los Alpes es un sitio del Patrimonio Mundial de la UNESCO en Italia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -18123,6 +18569,7 @@
         "en": "Port Moresby is the capital city of Papua New Guinea.",
         "es": "Puerto Moresby es la capital de Papúa Nueva Guinea."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -18170,6 +18617,7 @@
         "en": "Johann Strauss II composed The Blue Danube.",
         "es": "Johann Strauss compuso Danubio azul."
       },
+      "difficulty": 3,
       "factKey": "music:Q482621:Q83309:composer-mc",
       "variants": [
         {
@@ -18213,6 +18661,7 @@
         "en": "Chamois (Rupicapra rupicapra) is classified as a mammal.",
         "es": "Rebeco de los Alpes (Rupicapra rupicapra) se clasifica como un mamífero."
       },
+      "difficulty": 2,
       "factKey": "species:Rupicapra_rupicapra:class-name",
       "source": "https://www.gbif.org/species/5220170",
       "sourceTitle": {
@@ -18250,6 +18699,7 @@
         "en": "Pontevedra city is the capital of the province of Pontevedra.",
         "es": "Ciudad de Pontevedra es la capital de la provincia de Pontevedra."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95086:capital-mc",
       "variants": [
         {
@@ -18293,6 +18743,7 @@
         "en": "Kwak Sin-ae won Best Picture at the 2020 Academy Awards.",
         "es": "Kwak Sin-ae ganó el Óscar a la mejor película en 2020."
       },
+      "difficulty": 2,
       "factKey": "film:Q83945397:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q83945397",
       "sourceTitle": {
@@ -18330,6 +18781,7 @@
         "en": "In January, it is 8 hours ahead of UTC. UTC+8 for Singapore.",
         "es": "En enero, está 8 horas por delante de UTC. (UTC+8, Singapur)."
       },
+      "difficulty": 2,
       "factKey": "time:Asia/Singapore:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -18367,6 +18819,7 @@
         "en": "Matthias Sammer won the Ballon d'Or in 1996.",
         "es": "Matthias Sammer ganó el Balón de Oro en 1996."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1996:winner",
       "variants": [
         {
@@ -18410,6 +18863,7 @@
         "en": "Sully Prudhomme received the Nobel Prize in Literature in 1901.",
         "es": "Sully Prudhomme recibió el Premio Nobel de Literatura en 1901."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q42247:1901:laureate-mc",
       "variants": [
         {
@@ -18453,6 +18907,7 @@
         "en": "The chemical symbol of Arsenic is As (atomic number 33).",
         "es": "El símbolo químico de Arsénico es As (número atómico 33)."
       },
+      "difficulty": 2,
       "factKey": "element:As:symbol-from-name",
       "variants": [
         {
@@ -18496,6 +18951,7 @@
         "en": "Andorra la Vella is the capital of Andorra.",
         "es": "Andorra la Vieja es la capital de Andorra."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -18543,6 +18999,7 @@
         "en": "Purnululu National Park is a UNESCO World Heritage Site in Australia.",
         "es": "Parque nacional Purnululu es un sitio del Patrimonio Mundial de la UNESCO en Australia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -18591,6 +19048,7 @@
         "en": "The official currency of Angola is the Kwanza.",
         "es": "La moneda oficial de Angola es: Kwanza angoleño."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -18638,6 +19096,7 @@
         "en": "Alexander Alexandrov composed State Anthem of the Soviet Union.",
         "es": "Aleksandr Aleksándrov compuso Himno nacional de la Unión Soviética."
       },
+      "difficulty": 1,
       "factKey": "music:Q251918:Q319708:composer-mc",
       "variants": [
         {
@@ -18681,6 +19140,7 @@
         "en": "Iberian lynx (Lynx pardinus) is classified as a mammal.",
         "es": "Lince ibérico (Lynx pardinus) se clasifica como un mamífero."
       },
+      "difficulty": 2,
       "factKey": "species:Lynx_pardinus:class-name",
       "source": "https://www.gbif.org/species/2435261",
       "sourceTitle": {
@@ -18718,6 +19178,7 @@
         "en": "The province of Huesca is part of Aragon.",
         "es": "La provincia de Huesca forma parte de Aragón."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q55182:community-mc",
       "source": "https://www.wikidata.org/wiki/Q55182",
       "sourceTitle": {
@@ -18755,6 +19216,7 @@
         "en": "Chloé Zhao won Best Picture at the 2021 Academy Awards.",
         "es": "Chloé Zhao ganó el Óscar a la mejor película en 2021."
       },
+      "difficulty": 2,
       "factKey": "film:Q21078321:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q21078321",
       "sourceTitle": {
@@ -18792,6 +19254,7 @@
         "en": "In July, it is 3 hours ahead of UTC. UTC+3 for Nairobi.",
         "es": "En julio, está 3 horas por delante de UTC. (UTC+3, Nairobi)."
       },
+      "difficulty": 2,
       "factKey": "time:Africa/Nairobi:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -18829,6 +19292,7 @@
         "en": "Michel Platini won the Ballon d'Or in 1985.",
         "es": "Michel Platini ganó el Balón de Oro en 1985."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1985:winner",
       "variants": [
         {
@@ -18872,6 +19336,7 @@
         "en": "Kenzaburō Ōe won the Nobel Prize in Literature in 1994.",
         "es": "Kenzaburō Ōe ganó el Premio Nobel de Literatura en 1994."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q80095:1994:year-mc",
       "source": "https://www.wikidata.org/wiki/Q80095",
       "sourceTitle": {
@@ -18909,6 +19374,7 @@
         "en": "The chemical symbol of Cadmium is Cd (atomic number 48).",
         "es": "El símbolo químico de Cadmio es Cd (número atómico 48)."
       },
+      "difficulty": 2,
       "factKey": "element:Cd:symbol-from-name",
       "variants": [
         {
@@ -18952,6 +19418,7 @@
         "en": "Palikir is the capital of Micronesia.",
         "es": "Palikir es la capital de Micronesia."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -18999,6 +19466,7 @@
         "en": "Omo River is a UNESCO World Heritage Site in Ethiopia.",
         "es": "Valle bajo del Omo es un sitio del Patrimonio Mundial de la UNESCO en Etiopía."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -19047,6 +19515,7 @@
         "en": "The official currency of Belize is the Belize dollar.",
         "es": "La moneda oficial de Belice es: Dólar beliceño."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -19094,6 +19563,7 @@
         "en": "Kurt Weill composed The Threepenny Opera.",
         "es": "Kurt Weill compuso La ópera de los tres centavos."
       },
+      "difficulty": 3,
       "factKey": "music:Q212495:Q55004:composer-mc",
       "variants": [
         {
@@ -19137,6 +19607,7 @@
         "en": "Chamois (Rupicapra rupicapra) is a mammal.",
         "es": "Rebeco de los Alpes (Rupicapra rupicapra) es un mamífero."
       },
+      "difficulty": 1,
       "factKey": "species:Rupicapra_rupicapra:class-b",
       "source": "https://www.wikidata.org/wiki/Q131340",
       "sourceTitle": {
@@ -19174,6 +19645,7 @@
         "en": "The province of León is part of Castile and León.",
         "es": "La provincia de León forma parte de Castilla y León."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q71140:community-mc",
       "source": "https://www.wikidata.org/wiki/Q71140",
       "sourceTitle": {
@@ -19211,6 +19683,7 @@
         "en": "Richard Attenborough won Best Picture at the 1983 Academy Awards.",
         "es": "Richard Attenborough ganó el Óscar a la mejor película en 1983."
       },
+      "difficulty": 2,
       "factKey": "film:Q51506:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q51506",
       "sourceTitle": {
@@ -19248,6 +19721,7 @@
         "en": "In January, it is 3 hours ahead of UTC. UTC+3 for Moscow.",
         "es": "En enero, está 3 horas por delante de UTC. (UTC+3, Moscú)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Moscow:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -19285,6 +19759,7 @@
         "en": "Karim Benzema won the Ballon d'Or in 2022.",
         "es": "Karim Benzema ganó el Balón de Oro en 2022."
       },
+      "difficulty": 2,
       "factKey": "sport:ballon:2022:winner",
       "variants": [
         {
@@ -19328,6 +19803,7 @@
         "en": "Louise Glück won the Nobel Prize in Literature in 2020.",
         "es": "Louise Glück ganó el Premio Nobel de Literatura en 2020."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q2344210:2020:year-mc",
       "source": "https://www.wikidata.org/wiki/Q2344210",
       "sourceTitle": {
@@ -19365,6 +19841,7 @@
         "en": "The chemical symbol of Actinium is Ac (atomic number 89).",
         "es": "El símbolo químico de Actinio es Ac (número atómico 89)."
       },
+      "difficulty": 3,
       "factKey": "element:Ac:symbol-from-name",
       "variants": [
         {
@@ -19408,6 +19885,7 @@
         "en": "Soltaniyeh is a UNESCO World Heritage Site in Iran.",
         "es": "Soltaniyeh es un sitio del Patrimonio Mundial de la UNESCO en Irán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -19456,6 +19934,7 @@
         "en": "Dasht-e Lut is a UNESCO World Heritage Site in Iran.",
         "es": "Desierto de Lut es un sitio del Patrimonio Mundial de la UNESCO en Irán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -19504,6 +19983,7 @@
         "en": "Bratislava is the capital city of Slovakia.",
         "es": "Bratislava es la capital de República Eslovaca."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -19551,6 +20031,7 @@
         "en": "Laurence Henry Hicks composed Nauru Bwiema.",
         "es": "Laurence Henry Hicks compuso Nauru Bwiema."
       },
+      "difficulty": 3,
       "factKey": "music:Q209951:Q2564957:composer-mc",
       "variants": [
         {
@@ -19594,6 +20075,7 @@
         "en": "Western capercaillie (Tetrao urogallus) is a bird.",
         "es": "Urogallo (Tetrao urogallus) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Tetrao_urogallus:class-b",
       "source": "https://www.wikidata.org/wiki/Q129059",
       "sourceTitle": {
@@ -19631,6 +20113,7 @@
         "en": "The province of Valladolid is part of Castile and León.",
         "es": "La provincia de Valladolid forma parte de Castilla y León."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q71097:community-mc",
       "source": "https://www.wikidata.org/wiki/Q71097",
       "sourceTitle": {
@@ -19668,6 +20151,7 @@
         "en": "The Great Ziegfeld won Best Picture at the 1937 Academy Awards.",
         "es": "El gran Ziegfeld ganó el Óscar a la mejor película en 1937."
       },
+      "difficulty": 2,
       "factKey": "film:Q470218:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q470218",
       "sourceTitle": {
@@ -19705,6 +20189,7 @@
         "en": "In July, it is 3 hours ahead of UTC. UTC+3 for Cairo.",
         "es": "En julio, está 3 horas por delante de UTC. (UTC+3, El Cairo)."
       },
+      "difficulty": 2,
       "factKey": "time:Africa/Cairo:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -19742,6 +20227,7 @@
         "en": "Johan Cruyff won the Ballon d'Or in 1971.",
         "es": "Johan Cruyff ganó el Balón de Oro en 1971."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1971:winner",
       "variants": [
         {
@@ -19785,6 +20271,7 @@
         "en": "Maria Ressa won the Nobel Peace Prize in 2021.",
         "es": "María Ressa ganó el Premio Nobel de la Paz en 2021."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q6761526:2021:year-mc",
       "source": "https://www.wikidata.org/wiki/Q6761526",
       "sourceTitle": {
@@ -19822,6 +20309,7 @@
         "en": "Ytterbium has the symbol Yb and atomic number 70.",
         "es": "Iterbio tiene el símbolo Yb y el número atómico 70."
       },
+      "difficulty": 3,
       "factKey": "element:Yb:name-from-symbol",
       "variants": [
         {
@@ -19865,6 +20353,7 @@
         "en": "Jerónimos Monastery is a UNESCO World Heritage Site in Portugal.",
         "es": "Monasterio de los Jerónimos de Belém es un sitio del Patrimonio Mundial de la UNESCO en Portugal."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -19913,6 +20402,7 @@
         "en": "Khirokitia is a UNESCO World Heritage Site in Cyprus.",
         "es": "Khirokitia es un sitio del Patrimonio Mundial de la UNESCO en Chipre."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -19961,6 +20451,7 @@
         "en": "New Delhi is the capital city of India.",
         "es": "Nueva Delhi es la capital de India."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -20008,6 +20499,7 @@
         "en": "Giuseppe Verdi composed Un ballo in maschera.",
         "es": "Giuseppe Verdi compuso Un baile de máscaras."
       },
+      "difficulty": 3,
       "factKey": "music:Q221757:Q7317:composer-mc",
       "variants": [
         {
@@ -20051,6 +20543,7 @@
         "en": "Canada lynx (Lynx canadensis) is classified as a mammal.",
         "es": "Lince canadiense (Lynx canadensis) se clasifica como un mamífero."
       },
+      "difficulty": 2,
       "factKey": "species:Lynx_canadensis:class-name",
       "source": "https://www.gbif.org/species/2435263",
       "sourceTitle": {
@@ -20088,6 +20581,7 @@
         "en": "A Coruña is the capital of the province of A Coruña.",
         "es": "La Coruña es la capital de la provincia de La Coruña."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q82119:capital-mc",
       "variants": [
         {
@@ -20131,6 +20625,7 @@
         "en": "Billy Wilder won Best Picture at the 1961 Academy Awards.",
         "es": "Billy Wilder ganó el Óscar a la mejor película en 1961."
       },
+      "difficulty": 2,
       "factKey": "film:Q51547:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q51547",
       "sourceTitle": {
@@ -20168,6 +20663,7 @@
         "en": "In July, it is 7 hours behind UTC. UTC-7 for Los Angeles.",
         "es": "En julio, está 7 horas por detrás de UTC. (UTC-7, Los Ángeles)."
       },
+      "difficulty": 2,
       "factKey": "time:America/Los_Angeles:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -20205,6 +20701,7 @@
         "en": "Rodri won the Ballon d'Or in 2024.",
         "es": "Rodri Hernández ganó el Balón de Oro en 2024."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q20994118:2024:year-mc",
       "source": "https://www.wikidata.org/wiki/Q20994118",
       "sourceTitle": {
@@ -20242,6 +20739,7 @@
         "en": "Philip Noel-Baker, Baron Noel-Baker won the Nobel Peace Prize in 1959.",
         "es": "Philip J. Noel-Baker ganó el Premio Nobel de la Paz en 1959."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q211856:1959:year-mc",
       "source": "https://www.wikidata.org/wiki/Q211856",
       "sourceTitle": {
@@ -20279,6 +20777,7 @@
         "en": "Holmium has the symbol Ho and atomic number 67.",
         "es": "Holmio tiene el símbolo Ho y el número atómico 67."
       },
+      "difficulty": 3,
       "factKey": "element:Ho:name-from-symbol",
       "variants": [
         {
@@ -20322,6 +20821,7 @@
         "en": "Joya de Cerén is a UNESCO World Heritage Site in El Salvador.",
         "es": "Joya de Cerén es un sitio del Patrimonio Mundial de la UNESCO en El Salvador."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -20370,6 +20870,7 @@
         "en": "Merv is a UNESCO World Heritage Site in Turkmenistan.",
         "es": "Merv es un sitio del Patrimonio Mundial de la UNESCO en Turkmenistán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -20418,6 +20919,7 @@
         "en": "Palikir is the capital city of Micronesia.",
         "es": "Palikir es la capital de Micronesia."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -20465,6 +20967,7 @@
         "en": "Rob Fusari composed Paparazzi.",
         "es": "Rob Fusari compuso Paparazzi."
       },
+      "difficulty": 3,
       "factKey": "music:Q1025916:Q796594:composer-mc",
       "variants": [
         {
@@ -20508,6 +21011,7 @@
         "en": "American bullfrog (Rana catesbeiana) is an amphibian.",
         "es": "Aquarana catesbeiana (Rana catesbeiana) es un anfibio."
       },
+      "difficulty": 1,
       "factKey": "species:Rana_catesbeiana:class-b",
       "source": "https://www.wikidata.org/wiki/Q159404",
       "sourceTitle": {
@@ -20545,6 +21049,7 @@
         "en": "Tarragona is the capital of the province of Tarragona.",
         "es": "Tarragona es la capital de la provincia de Tarragona."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q98392:capital-mc",
       "variants": [
         {
@@ -20588,6 +21093,7 @@
         "en": "Steven Spielberg won Best Picture at the 1994 Academy Awards.",
         "es": "Steven Spielberg ganó el Óscar a la mejor película en 1994."
       },
+      "difficulty": 2,
       "factKey": "film:Q8877:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q8877",
       "sourceTitle": {
@@ -20625,6 +21131,7 @@
         "en": "In January, it is 5 hours behind UTC. UTC-5 for Lima.",
         "es": "En enero, está 5 horas por detrás de UTC. (UTC-5, Lima)."
       },
+      "difficulty": 2,
       "factKey": "time:America/Lima:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -20662,6 +21169,7 @@
         "en": "Ronaldo won the Ballon d'Or in 2002.",
         "es": "Ronaldo ganó el Balón de Oro en 2002."
       },
+      "difficulty": 2,
       "factKey": "sport:ballon:2002:winner",
       "variants": [
         {
@@ -20705,6 +21213,7 @@
         "en": "José Echegaray received the Nobel Prize in Literature in 1904.",
         "es": "José Echegaray recibió el Premio Nobel de Literatura en 1904."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q127349:1904:laureate-mc",
       "variants": [
         {
@@ -20748,6 +21257,7 @@
         "en": "The chemical symbol of Hassium is Hs (atomic number 108).",
         "es": "El símbolo químico de Hasio es Hs (número atómico 108)."
       },
+      "difficulty": 3,
       "factKey": "element:Hs:symbol-from-name",
       "variants": [
         {
@@ -20791,6 +21301,7 @@
         "en": "Accra is the capital of Ghana.",
         "es": "Acra es la capital de Ghana."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -20838,6 +21349,7 @@
         "en": "Muskau Park is a UNESCO World Heritage Site in Germany.",
         "es": "Parque de Muskau es un sitio del Patrimonio Mundial de la UNESCO en Alemania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -20886,6 +21398,7 @@
         "en": "The official language of Chile is Spanish.",
         "es": "El idioma oficial de Chile es español."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -20927,6 +21440,7 @@
         "en": "Peter Dodds McCormick composed Advance Australia Fair.",
         "es": "Peter Dodds McCormick compuso Advance Australia Fair."
       },
+      "difficulty": 1,
       "factKey": "music:Q170601:Q3544059:composer-mc",
       "variants": [
         {
@@ -20970,6 +21484,7 @@
         "en": "American bullfrog (Rana catesbeiana) is classified as an amphibian.",
         "es": "Aquarana catesbeiana (Rana catesbeiana) se clasifica como un anfibio."
       },
+      "difficulty": 2,
       "factKey": "species:Rana_catesbeiana:class-name",
       "source": "https://www.gbif.org/species/2427092",
       "sourceTitle": {
@@ -21007,6 +21522,7 @@
         "en": "León is the capital of the province of León.",
         "es": "León es la capital de la provincia de León."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q71140:capital-mc",
       "variants": [
         {
@@ -21050,6 +21566,7 @@
         "en": "Mutiny on the Bounty won Best Picture at the 1936 Academy Awards.",
         "es": "Mutiny on the Bounty ganó el Óscar a la mejor película en 1936."
       },
+      "difficulty": 2,
       "factKey": "film:Q329709:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q329709",
       "sourceTitle": {
@@ -21087,6 +21604,7 @@
         "en": "In January, it is 1 hours ahead of UTC. UTC+1 for Rome.",
         "es": "En enero, está 1 horas por delante de UTC. (UTC+1, Roma)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Rome:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -21124,6 +21642,7 @@
         "en": "Hristo Stoichkov won the Ballon d'Or in 1994.",
         "es": "Hristo Stoichkov ganó el Balón de Oro en 1994."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1994:winner",
       "variants": [
         {
@@ -21167,6 +21686,7 @@
         "en": "International Campaign to Abolish Nuclear Weapons received the Nobel Peace Prize in 2017.",
         "es": "International Campaign to Abolish Nuclear Weapons recibió el Premio Nobel de la Paz en 2017."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q547940:2017:laureate-mc",
       "variants": [
         {
@@ -21210,6 +21730,7 @@
         "en": "The chemical symbol of Flerovium is Fl (atomic number 114).",
         "es": "El símbolo químico de Flerovio es Fl (número atómico 114)."
       },
+      "difficulty": 3,
       "factKey": "element:Fl:symbol-from-name",
       "variants": [
         {
@@ -21253,6 +21774,7 @@
         "en": "Lilongwe is the capital of Malawi.",
         "es": "Lilongüe es la capital de Malawi."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -21300,6 +21822,7 @@
         "en": "Vredefort impact structure is a UNESCO World Heritage Site in South Africa.",
         "es": "Cráter de Vredefort es un sitio del Patrimonio Mundial de la UNESCO en Sudáfrica."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -21348,6 +21871,7 @@
         "en": "Jaipur is a UNESCO World Heritage Site in India.",
         "es": "Jaipur es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -21396,6 +21920,7 @@
         "en": "Ludwig van Beethoven composed Symphony No. 9.",
         "es": "Ludwig van Beethoven compuso Sinfonía n.º 9."
       },
+      "difficulty": 2,
       "factKey": "music:Q11989:Q255:composer-mc",
       "variants": [
         {
@@ -21439,6 +21964,7 @@
         "en": "African Jacana (Actophilornis africanus) is a bird.",
         "es": "Actophilornis africana (Actophilornis africanus) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Actophilornis_africanus:class-b",
       "source": "https://www.wikidata.org/wiki/Q132201",
       "sourceTitle": {
@@ -21476,6 +22002,7 @@
         "en": "The province of Jaén is part of Andalusia.",
         "es": "La provincia de Jaén forma parte de Andalucía."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95025:community-mc",
       "source": "https://www.wikidata.org/wiki/Q95025",
       "sourceTitle": {
@@ -21513,6 +22040,7 @@
         "en": "Branko Lustig won Best Picture at the 1994 Academy Awards.",
         "es": "Branko Lustig ganó el Óscar a la mejor película en 1994."
       },
+      "difficulty": 2,
       "factKey": "film:Q703611:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q703611",
       "sourceTitle": {
@@ -21550,6 +22078,7 @@
         "en": "In July, it is 1 hours ahead of UTC. UTC+1 for Lagos.",
         "es": "En julio, está 1 horas por delante de UTC. (UTC+1, Lagos)."
       },
+      "difficulty": 2,
       "factKey": "time:Africa/Lagos:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -21587,6 +22116,7 @@
         "en": "Ronaldinho won the Ballon d'Or in 2005.",
         "es": "Ronaldinho ganó el Balón de Oro en 2005."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q39444:2005:year-mc",
       "source": "https://www.wikidata.org/wiki/Q39444",
       "sourceTitle": {
@@ -21624,6 +22154,7 @@
         "en": "Tomas Tranströmer received the Nobel Prize in Literature in 2011.",
         "es": "Tomas Tranströmer recibió el Premio Nobel de Literatura en 2011."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q42122:2011:laureate-mc",
       "variants": [
         {
@@ -21667,6 +22198,7 @@
         "en": "Phosphorus has the symbol P and atomic number 15.",
         "es": "Fósforo tiene el símbolo P y el número atómico 15."
       },
+      "difficulty": 1,
       "factKey": "element:P:name-from-symbol",
       "variants": [
         {
@@ -21710,6 +22242,7 @@
         "en": "Pattadakal is a UNESCO World Heritage Site in India.",
         "es": "Pattadakal es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -21758,6 +22291,7 @@
         "en": "Chhatrapati Shivaji Terminus is a UNESCO World Heritage Site in India.",
         "es": "Estación Chhatrapati Shivaji Maharaj es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -21806,6 +22340,7 @@
         "en": "The official currency of Sudan is the Sudanese pound.",
         "es": "La moneda oficial de Sudán es: Libra sudanesa."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -21853,6 +22388,7 @@
         "en": "Georges Bizet composed Carmen.",
         "es": "Georges Bizet compuso Carmen."
       },
+      "difficulty": 2,
       "factKey": "music:Q185968:Q56158:composer-mc",
       "variants": [
         {
@@ -21896,6 +22432,7 @@
         "en": "Great Egret (Ardea alba) is a bird.",
         "es": "Garceta grande (Ardea alba) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Ardea_alba:class-b",
       "source": "https://www.wikidata.org/wiki/Q130730",
       "sourceTitle": {
@@ -21933,6 +22470,7 @@
         "en": "Salamanca is the capital of the province of Salamanca.",
         "es": "Salamanca es la capital de la provincia de Salamanca."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q71080:capital-mc",
       "variants": [
         {
@@ -21976,6 +22514,7 @@
         "en": "Graham King won Best Picture at the 2007 Academy Awards.",
         "es": "Graham King ganó el Óscar a la mejor película en 2007."
       },
+      "difficulty": 2,
       "factKey": "film:Q653159:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q653159",
       "sourceTitle": {
@@ -22013,6 +22552,7 @@
         "en": "In January, it is on UTC (no offset). UTC+0 for Reykjavik.",
         "es": "En enero, está en UTC (sin desfase). (UTC+0, Reikiavik)."
       },
+      "difficulty": 2,
       "factKey": "time:Atlantic/Reykjavik:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -22050,6 +22590,7 @@
         "en": "Michael Owen won the Ballon d'Or in 2001.",
         "es": "Michael Owen ganó el Balón de Oro en 2001."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q128829:2001:year-mc",
       "source": "https://www.wikidata.org/wiki/Q128829",
       "sourceTitle": {
@@ -22087,6 +22628,7 @@
         "en": "Cordell Hull received the Nobel Peace Prize in 1945.",
         "es": "Cordell Hull recibió el Premio Nobel de la Paz en 1945."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q202979:1945:laureate-mc",
       "variants": [
         {
@@ -22130,6 +22672,7 @@
         "en": "The chemical symbol of Phosphorus is P (atomic number 15).",
         "es": "El símbolo químico de Fósforo es P (número atómico 15)."
       },
+      "difficulty": 1,
       "factKey": "element:P:symbol-from-name",
       "variants": [
         {
@@ -22173,6 +22716,7 @@
         "en": "Surtsey is a UNESCO World Heritage Site in Iceland.",
         "es": "Surtsey es un sitio del Patrimonio Mundial de la UNESCO en Islandia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -22221,6 +22765,7 @@
         "en": "Gelati Monastery is a UNESCO World Heritage Site in Georgia.",
         "es": "Monasterio de Gelati es un sitio del Patrimonio Mundial de la UNESCO en Georgia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -22269,6 +22814,7 @@
         "en": "The official currency of Gabon is the Central African CFA franc.",
         "es": "La moneda oficial de Gabón es: Franco CFA de África Central."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -22316,6 +22862,7 @@
         "en": "Ferdinand Samuel Laur composed Lesotho Fatse La Bontata Rona.",
         "es": "Ferdinand Samuel Laur compuso Lesōthō fatše la bo ntat'a rōna."
       },
+      "difficulty": 3,
       "factKey": "music:Q463986:Q44717769:composer-mc",
       "variants": [
         {
@@ -22359,6 +22906,7 @@
         "en": "Iberian lynx (Lynx pardinus) is a mammal.",
         "es": "Lince ibérico (Lynx pardinus) es un mamífero."
       },
+      "difficulty": 1,
       "factKey": "species:Lynx_pardinus:class-b",
       "source": "https://www.wikidata.org/wiki/Q129727",
       "sourceTitle": {
@@ -22396,6 +22944,7 @@
         "en": "The province of Granada is part of Andalusia.",
         "es": "La provincia de Granada forma parte de Andalucía."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q82142:community-mc",
       "source": "https://www.wikidata.org/wiki/Q82142",
       "sourceTitle": {
@@ -22433,6 +22982,7 @@
         "en": "Mark Boal won Best Picture at the 2010 Academy Awards.",
         "es": "Mark Boal ganó el Óscar a la mejor película en 2010."
       },
+      "difficulty": 2,
       "factKey": "film:Q370765:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q370765",
       "sourceTitle": {
@@ -22470,6 +23020,7 @@
         "en": "In January, it is 2 hours ahead of UTC. UTC+2 for Cairo.",
         "es": "En enero, está 2 horas por delante de UTC. (UTC+2, El Cairo)."
       },
+      "difficulty": 2,
       "factKey": "time:Africa/Cairo:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -22507,6 +23058,7 @@
         "en": "Andriy Shevchenko won the Ballon d'Or in 2004.",
         "es": "Andriy Shevchenko ganó el Balón de Oro en 2004."
       },
+      "difficulty": 2,
       "factKey": "sport:ballon:2004:winner",
       "variants": [
         {
@@ -22550,6 +23102,7 @@
         "en": "Pär Lagerkvist received the Nobel Prize in Literature in 1951.",
         "es": "Pär Lagerkvist recibió el Premio Nobel de Literatura en 1951."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q93137:1951:laureate-mc",
       "variants": [
         {
@@ -22593,6 +23146,7 @@
         "en": "The chemical symbol of Beryllium is Be (atomic number 4).",
         "es": "El símbolo químico de Berilio es Be (número atómico 4)."
       },
+      "difficulty": 1,
       "factKey": "element:Be:symbol-from-name",
       "variants": [
         {
@@ -22636,6 +23190,7 @@
         "en": "Port Royal is a UNESCO World Heritage Site in Jamaica.",
         "es": "Port Royal es un sitio del Patrimonio Mundial de la UNESCO en Jamaica."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -22684,6 +23239,7 @@
         "en": "Quiriguá is a UNESCO World Heritage Site in Guatemala.",
         "es": "Quiriguá es un sitio del Patrimonio Mundial de la UNESCO en Guatemala."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -22732,6 +23288,7 @@
         "en": "Abuja is the capital city of Nigeria.",
         "es": "Abuya es la capital de Nigeria."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -22779,6 +23336,7 @@
         "en": "Giacomo Puccini composed Madama Butterfly.",
         "es": "Giacomo Puccini compuso Madama Butterfly."
       },
+      "difficulty": 2,
       "factKey": "music:Q19005:Q7311:composer-mc",
       "variants": [
         {
@@ -22822,6 +23380,7 @@
         "en": "Common whitethroat (Curruca communis) is classified as a bird.",
         "es": "Curruca zarcera (Curruca communis) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Curruca_communis:class-name",
       "source": "https://www.gbif.org/species/10507373",
       "sourceTitle": {
@@ -22859,6 +23418,7 @@
         "en": "Valladolid is the capital of the province of Valladolid.",
         "es": "Valladolid es la capital de la provincia de Valladolid."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q71097:capital-mc",
       "variants": [
         {
@@ -22902,6 +23462,7 @@
         "en": "The Best Years of Our Lives won Best Picture at the 1947 Academy Awards.",
         "es": "Los mejores años de nuestra vida ganó el Óscar a la mejor película en 1947."
       },
+      "difficulty": 2,
       "factKey": "film:Q645094:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q645094",
       "sourceTitle": {
@@ -22939,6 +23500,7 @@
         "en": "In January, it is on UTC (no offset). UTC+0 for London.",
         "es": "En enero, está en UTC (sin desfase). (UTC+0, Londres)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/London:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -22976,6 +23538,7 @@
         "en": "Roberto Baggio won the Ballon d'Or in 1993.",
         "es": "Roberto Baggio ganó el Balón de Oro en 1993."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1993:winner",
       "variants": [
         {
@@ -23019,6 +23582,7 @@
         "en": "Peter Handke received the Nobel Prize in Literature in 2019.",
         "es": "Peter Handke recibió el Premio Nobel de Literatura en 2019."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q44107:2019:laureate-mc",
       "variants": [
         {
@@ -23062,6 +23626,7 @@
         "en": "Lawrencium has the symbol Lr and atomic number 103.",
         "es": "Lawrencio tiene el símbolo Lr y el número atómico 103."
       },
+      "difficulty": 3,
       "factKey": "element:Lr:name-from-symbol",
       "variants": [
         {
@@ -23105,6 +23670,7 @@
         "en": "Nassau is the capital of Bahamas.",
         "es": "Nasáu es la capital de Bahamas."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -23152,6 +23718,7 @@
         "en": "Jongmyo is a UNESCO World Heritage Site in South Korea.",
         "es": "Santuario de Chongmyo es un sitio del Patrimonio Mundial de la UNESCO en Corea del Sur."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -23200,6 +23767,7 @@
         "en": "Cairo is the capital city of Egypt.",
         "es": "El Cairo es la capital de Egipto."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -23247,6 +23815,7 @@
         "en": "Richard Wagner composed Die Walküre.",
         "es": "Richard Wagner compuso La valquiria."
       },
+      "difficulty": 3,
       "factKey": "music:Q324319:Q1511:composer-mc",
       "variants": [
         {
@@ -23290,6 +23859,7 @@
         "en": "Eurasian Nuthatch (Sitta europaea) is a bird.",
         "es": "Trepador azul (Sitta europaea) es un ave."
       },
+      "difficulty": 1,
       "factKey": "species:Sitta_europaea:class-b",
       "source": "https://www.wikidata.org/wiki/Q156767",
       "sourceTitle": {
@@ -23327,6 +23897,7 @@
         "en": "The province of Guadalajara is part of Castilla–La Mancha.",
         "es": "La provincia de Guadalajara forma parte de Castilla-La Mancha."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q54925:community-mc",
       "source": "https://www.wikidata.org/wiki/Q54925",
       "sourceTitle": {
@@ -23364,6 +23935,7 @@
         "en": "Kramer vs. Kramer won Best Picture at the 1980 Academy Awards.",
         "es": "Kramer vs. Kramer ganó el Óscar a la mejor película en 1980."
       },
+      "difficulty": 2,
       "factKey": "film:Q193577:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q193577",
       "sourceTitle": {
@@ -23401,6 +23973,7 @@
         "en": "In January, it is 1 hours ahead of UTC. UTC+1 for Berlin.",
         "es": "En enero, está 1 horas por delante de UTC. (UTC+1, Berlín)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Berlin:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -23438,6 +24011,7 @@
         "en": "Ousmane Dembélé won the Ballon d'Or in 2025.",
         "es": "Ousmane Dembélé ganó el Balón de Oro en 2025."
       },
+      "difficulty": 2,
       "factKey": "sport:ballon:2025:winner",
       "variants": [
         {
@@ -23481,6 +24055,7 @@
         "en": "Élie Ducommun won the Nobel Peace Prize in 1902.",
         "es": "Élie Ducommun ganó el Premio Nobel de la Paz en 1902."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q122368:1902:year-mc",
       "source": "https://www.wikidata.org/wiki/Q122368",
       "sourceTitle": {
@@ -23518,6 +24093,7 @@
         "en": "Bismuth has the symbol Bi and atomic number 83.",
         "es": "Bismuto tiene el símbolo Bi y el número atómico 83."
       },
+      "difficulty": 3,
       "factKey": "element:Bi:name-from-symbol",
       "variants": [
         {
@@ -23561,6 +24137,7 @@
         "en": "Western Ghats is a UNESCO World Heritage Site in India.",
         "es": "Ghats occidentales es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -23609,6 +24186,7 @@
         "en": "Nalanda mahavihara is a UNESCO World Heritage Site in India.",
         "es": "Nalanda es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -23657,6 +24235,7 @@
         "en": "The official language of Russia is Russian.",
         "es": "El idioma oficial de Rusia es ruso."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -23698,6 +24277,7 @@
         "en": "Giuseppe Verdi composed Nabucco.",
         "es": "Giuseppe Verdi compuso Nabucco."
       },
+      "difficulty": 2,
       "factKey": "music:Q202230:Q7317:composer-mc",
       "variants": [
         {
@@ -23741,6 +24321,7 @@
         "en": "Levant Sparrowhawk (Accipiter brevipes) is classified as a bird.",
         "es": "Gavilán griego (Accipiter brevipes) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Accipiter_brevipes:class-name",
       "source": "https://www.gbif.org/species/2480578",
       "sourceTitle": {
@@ -23778,6 +24359,7 @@
         "en": "The province of Cuenca is part of Castilla–La Mancha.",
         "es": "La provincia de Cuenca forma parte de Castilla-La Mancha."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q54888:community-mc",
       "source": "https://www.wikidata.org/wiki/Q54888",
       "sourceTitle": {
@@ -23815,6 +24397,7 @@
         "en": "Wings won Best Picture at the 1929 Academy Awards.",
         "es": "Alas ganó el Óscar a la mejor película en 1929."
       },
+      "difficulty": 2,
       "factKey": "film:Q272036:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q272036",
       "sourceTitle": {
@@ -23852,6 +24435,7 @@
         "en": "In July, it is 5.5 hours ahead of UTC. UTC+5:30 for Mumbai.",
         "es": "En julio, está 5,5 horas por delante de UTC. (UTC+5:30, Bombay)."
       },
+      "difficulty": 2,
       "factKey": "time:Asia/Kolkata:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -23889,6 +24473,7 @@
         "en": "Ronaldo won the Ballon d'Or in 1997.",
         "es": "Ronaldo ganó el Balón de Oro en 1997."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1997:winner",
       "variants": [
         {
@@ -23932,6 +24517,7 @@
         "en": "Fridtjof Nansen won the Nobel Peace Prize in 1922.",
         "es": "Fridtjof Nansen ganó el Premio Nobel de la Paz en 1922."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q72292:1922:year-mc",
       "source": "https://www.wikidata.org/wiki/Q72292",
       "sourceTitle": {
@@ -23969,6 +24555,7 @@
         "en": "Nihonium has the symbol Nh and atomic number 113.",
         "es": "Nihonio tiene el símbolo Nh y el número atómico 113."
       },
+      "difficulty": 3,
       "factKey": "element:Nh:name-from-symbol",
       "variants": [
         {
@@ -24012,6 +24599,7 @@
         "en": "Khartoum is the capital of Sudan.",
         "es": "Jartum es la capital de Sudán."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -24059,6 +24647,7 @@
         "en": "Itsukushima Shrine is a UNESCO World Heritage Site in Japan.",
         "es": "Santuario Itsukushima es un sitio del Patrimonio Mundial de la UNESCO en Japón."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -24107,6 +24696,7 @@
         "en": "The official currency of Libya is the Libyan dinar.",
         "es": "La moneda oficial de Libia es: Dinar libio."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -24154,6 +24744,7 @@
         "en": "Rouget de Lisle composed La Marseillaise.",
         "es": "Rouget de Lisle compuso La Marsellesa."
       },
+      "difficulty": 1,
       "factKey": "music:Q41180:Q207660:composer-mc",
       "variants": [
         {
@@ -24197,6 +24788,7 @@
         "en": "Bactrian camel (Camelus bactrianus) is a mammal.",
         "es": "Camello bactriano (Camelus bactrianus) es un mamífero."
       },
+      "difficulty": 1,
       "factKey": "species:Camelus_bactrianus:class-b",
       "source": "https://www.wikidata.org/wiki/Q132922",
       "sourceTitle": {
@@ -24234,6 +24826,7 @@
         "en": "Granada is the capital of the province of Granada.",
         "es": "Granada es la capital de la provincia de Granada."
       },
+      "difficulty": 1,
       "factKey": "spain:province:Q82142:capital-mc",
       "variants": [
         {
@@ -24277,6 +24870,7 @@
         "en": "The Broadway Melody won Best Picture at the 1930 Academy Awards.",
         "es": "La melodía de Broadway ganó el Óscar a la mejor película en 1930."
       },
+      "difficulty": 2,
       "factKey": "film:Q463620:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q463620",
       "sourceTitle": {
@@ -24314,6 +24908,7 @@
         "en": "In July, it is 10 hours ahead of UTC. UTC+10 for Sydney.",
         "es": "En julio, está 10 horas por delante de UTC. (UTC+10, Sídney)."
       },
+      "difficulty": 2,
       "factKey": "time:Australia/Sydney:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -24351,6 +24946,7 @@
         "en": "Kaká won the Ballon d'Or in 2007.",
         "es": "Kaká ganó el Balón de Oro en 2007."
       },
+      "difficulty": 2,
       "factKey": "sport:ballon:2007:winner",
       "variants": [
         {
@@ -24394,6 +24990,7 @@
         "en": "Selma Lagerlöf won the Nobel Prize in Literature in 1909.",
         "es": "Selma Lagerlöf ganó el Premio Nobel de Literatura en 1909."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q44519:1909:year-mc",
       "source": "https://www.wikidata.org/wiki/Q44519",
       "sourceTitle": {
@@ -24431,6 +25028,7 @@
         "en": "Scandium has the symbol Sc and atomic number 21.",
         "es": "Escandio tiene el símbolo Sc y el número atómico 21."
       },
+      "difficulty": 2,
       "factKey": "element:Sc:name-from-symbol",
       "variants": [
         {
@@ -24474,6 +25072,7 @@
         "en": "Baku is the capital of Azerbaijan.",
         "es": "Bakú es la capital de Azerbaiyán."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -24521,6 +25120,7 @@
         "en": "Lake Neusiedl is a UNESCO World Heritage Site in Hungary.",
         "es": "Neusiedl es un sitio del Patrimonio Mundial de la UNESCO en Hungría."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -24569,6 +25169,7 @@
         "en": "Berlin is the capital city of Germany.",
         "es": "Berlín es la capital de Alemania."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -24616,6 +25217,7 @@
         "en": "Franz Xaver Süssmayr composed Requiem.",
         "es": "Franz Xaver Süssmayr compuso Réquiem."
       },
+      "difficulty": 2,
       "factKey": "music:Q207875:Q310518:composer-mc",
       "variants": [
         {
@@ -24659,6 +25261,7 @@
         "en": "African Jacana (Actophilornis africanus) is classified as a bird.",
         "es": "Actophilornis africana (Actophilornis africanus) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Actophilornis_africanus:class-name",
       "source": "https://www.gbif.org/species/2481853",
       "sourceTitle": {
@@ -24696,6 +25299,7 @@
         "en": "San Sebastián is the capital of the province of Gipuzkoa.",
         "es": "San Sebastián es la capital de la provincia de Guipúzcoa."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95010:capital-mc",
       "variants": [
         {
@@ -24739,6 +25343,7 @@
         "en": "Albert S. Ruddy won Best Picture at the 1973 Academy Awards.",
         "es": "Albert S. Ruddy ganó el Óscar a la mejor película en 1973."
       },
+      "difficulty": 2,
       "factKey": "film:Q280490:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q280490",
       "sourceTitle": {
@@ -24776,6 +25381,7 @@
         "en": "In January, it is 8 hours ahead of UTC. UTC+8 for Beijing.",
         "es": "En enero, está 8 horas por delante de UTC. (UTC+8, Pekín)."
       },
+      "difficulty": 2,
       "factKey": "time:Asia/Shanghai:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -24813,6 +25419,7 @@
         "en": "Matthias Sammer won the Ballon d'Or in 1996.",
         "es": "Matthias Sammer ganó el Balón de Oro en 1996."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q57183:1996:year-mc",
       "source": "https://www.wikidata.org/wiki/Q57183",
       "sourceTitle": {
@@ -24850,6 +25457,7 @@
         "en": "Charles Albert Gobat won the Nobel Peace Prize in 1902.",
         "es": "Charles Albert Gobat ganó el Premio Nobel de la Paz en 1902."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q179458:1902:year-mc",
       "source": "https://www.wikidata.org/wiki/Q179458",
       "sourceTitle": {
@@ -24887,6 +25495,7 @@
         "en": "Antimony has the symbol Sb and atomic number 51.",
         "es": "Antimonio tiene el símbolo Sb y el número atómico 51."
       },
+      "difficulty": 2,
       "factKey": "element:Sb:name-from-symbol",
       "variants": [
         {
@@ -24930,6 +25539,7 @@
         "en": "Victoria is the capital of Seychelles.",
         "es": "Victoria es la capital de Seychelles."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -24977,6 +25587,7 @@
         "en": "Boyana Church is a UNESCO World Heritage Site in Bulgaria.",
         "es": "iglesia de Boyana es un sitio del Patrimonio Mundial de la UNESCO en Bulgaria."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -25025,6 +25636,7 @@
         "en": "Shahrisabz is a UNESCO World Heritage Site in Uzbekistan.",
         "es": "Shahrisabz es un sitio del Patrimonio Mundial de la UNESCO en Uzbekistán."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -25073,6 +25685,7 @@
         "en": "RedOne composed Judas.",
         "es": "RedOne compuso Judas."
       },
+      "difficulty": 3,
       "factKey": "music:Q188766:Q323470:composer-mc",
       "variants": [
         {
@@ -25116,6 +25729,7 @@
         "en": "Little Tern (Sternula albifrons) is classified as a bird.",
         "es": "Charrancito común (Sternula albifrons) se clasifica como un ave."
       },
+      "difficulty": 2,
       "factKey": "species:Sternula_albifrons:class-name",
       "source": "https://www.gbif.org/species/5789279",
       "sourceTitle": {
@@ -25153,6 +25767,7 @@
         "en": "The province of Pontevedra is part of Galicia.",
         "es": "La provincia de Pontevedra forma parte de Galicia."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95086:community-mc",
       "source": "https://www.wikidata.org/wiki/Q95086",
       "sourceTitle": {
@@ -25190,6 +25805,7 @@
         "en": "Christian Colson won Best Picture at the 2009 Academy Awards.",
         "es": "Christian Colson ganó el Óscar a la mejor película en 2009."
       },
+      "difficulty": 2,
       "factKey": "film:Q144896:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q144896",
       "sourceTitle": {
@@ -25227,6 +25843,7 @@
         "en": "In January, it is 10 hours behind UTC. UTC-10 for Honolulu.",
         "es": "En enero, está 10 horas por detrás de UTC. (UTC-10, Honolulú)."
       },
+      "difficulty": 2,
       "factKey": "time:Pacific/Honolulu:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -25264,6 +25881,7 @@
         "en": "Jean-Pierre Papin won the Ballon d'Or in 1991.",
         "es": "Jean-Pierre Papin ganó el Balón de Oro en 1991."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q13494:1991:year-mc",
       "source": "https://www.wikidata.org/wiki/Q13494",
       "sourceTitle": {
@@ -25301,6 +25919,7 @@
         "en": "Mikhail Gorbachev won the Nobel Peace Prize in 1990.",
         "es": "Mijaíl Gorbachov ganó el Premio Nobel de la Paz en 1990."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q30487:1990:year-mc",
       "source": "https://www.wikidata.org/wiki/Q30487",
       "sourceTitle": {
@@ -25338,6 +25957,7 @@
         "en": "Zinc has the symbol Zn and atomic number 30.",
         "es": "Zinc tiene el símbolo Zn y el número atómico 30."
       },
+      "difficulty": 2,
       "factKey": "element:Zn:name-from-symbol",
       "variants": [
         {
@@ -25381,6 +26001,7 @@
         "en": "Centennial Hall is a UNESCO World Heritage Site in Poland.",
         "es": "Centro del Centenario de Wrocław es un sitio del Patrimonio Mundial de la UNESCO en Polonia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -25429,6 +26050,7 @@
         "en": "Abu Mena is a UNESCO World Heritage Site in Egypt.",
         "es": "Abu Mena es un sitio del Patrimonio Mundial de la UNESCO en Egipto."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -25477,6 +26099,7 @@
         "en": "Coiba is a UNESCO World Heritage Site in Panama.",
         "es": "Parque Nacional Coiba es un sitio del Patrimonio Mundial de la UNESCO en Panamá."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -25525,6 +26148,7 @@
         "en": "Văn Cao composed Tiến Quân Ca.",
         "es": "Văn Cao compuso Tien Quan Ca."
       },
+      "difficulty": 2,
       "factKey": "music:Q208016:Q967468:composer-mc",
       "variants": [
         {
@@ -25568,6 +26192,7 @@
         "en": "The province of Zaragoza is part of Aragon.",
         "es": "La provincia de Zaragoza forma parte de Aragón."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q55180:community-mc",
       "source": "https://www.wikidata.org/wiki/Q55180",
       "sourceTitle": {
@@ -25605,6 +26230,7 @@
         "en": "Walter Mirisch won Best Picture at the 1968 Academy Awards.",
         "es": "Walter Mirisch ganó el Óscar a la mejor película en 1968."
       },
+      "difficulty": 2,
       "factKey": "film:Q707064:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q707064",
       "sourceTitle": {
@@ -25642,6 +26268,7 @@
         "en": "In July, it is 2 hours ahead of UTC. UTC+2 for Johannesburg.",
         "es": "En julio, está 2 horas por delante de UTC. (UTC+2, Johannesburgo)."
       },
+      "difficulty": 2,
       "factKey": "time:Africa/Johannesburg:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -25679,6 +26306,7 @@
         "en": "Omar Sívori won the Ballon d'Or in 1961.",
         "es": "Omar Sívori ganó el Balón de Oro en 1961."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1961:winner",
       "variants": [
         {
@@ -25722,6 +26350,7 @@
         "en": "Rabindranath Tagore received the Nobel Prize in Literature in 1913.",
         "es": "Rabindranath Tagore recibió el Premio Nobel de Literatura en 1913."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q7241:1913:laureate-mc",
       "variants": [
         {
@@ -25765,6 +26394,7 @@
         "en": "The chemical symbol of Molybdenum is Mo (atomic number 42).",
         "es": "El símbolo químico de Molibdeno es Mo (número atómico 42)."
       },
+      "difficulty": 2,
       "factKey": "element:Mo:symbol-from-name",
       "variants": [
         {
@@ -25808,6 +26438,7 @@
         "en": "Brussels is the capital of Belgium.",
         "es": "Bruselas es la capital de Bélgica."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -25855,6 +26486,7 @@
         "en": "Chogha Zanbil is a UNESCO World Heritage Site in Iran.",
         "es": "Choga Zanbil es un sitio del Patrimonio Mundial de la UNESCO en Irán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -25903,6 +26535,7 @@
         "en": "Andorra la Vella is the capital city of Andorra.",
         "es": "Andorra la Vieja es la capital de Andorra."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -25950,6 +26583,7 @@
         "en": "Andrew Lloyd Webber composed The Phantom of the Opera.",
         "es": "Andrew Lloyd Webber compuso The Phantom of the Opera."
       },
+      "difficulty": 3,
       "factKey": "music:Q382353:Q180975:composer-mc",
       "variants": [
         {
@@ -25993,6 +26627,7 @@
         "en": "The province of Lleida is part of Catalonia.",
         "es": "La provincia de Lérida forma parte de Cataluña."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q13904:community-mc",
       "source": "https://www.wikidata.org/wiki/Q13904",
       "sourceTitle": {
@@ -26030,6 +26665,7 @@
         "en": "Arthur Freed won Best Picture at the 1952 Academy Awards.",
         "es": "Arthur Freed ganó el Óscar a la mejor película en 1952."
       },
+      "difficulty": 2,
       "factKey": "film:Q709413:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q709413",
       "sourceTitle": {
@@ -26067,6 +26703,7 @@
         "en": "In January, it is 9 hours behind UTC. UTC-9 for Anchorage.",
         "es": "En enero, está 9 horas por detrás de UTC. (UTC-9, Anchorage)."
       },
+      "difficulty": 2,
       "factKey": "time:America/Anchorage:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -26104,6 +26741,7 @@
         "en": "Zinedine Zidane won the Ballon d'Or in 1998.",
         "es": "Zinedine Zidane ganó el Balón de Oro en 1998."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q1835:1998:year-mc",
       "source": "https://www.wikidata.org/wiki/Q1835",
       "sourceTitle": {
@@ -26141,6 +26779,7 @@
         "en": "Menachem Begin won the Nobel Peace Prize in 1978.",
         "es": "Menájem Beguín ganó el Premio Nobel de la Paz en 1978."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q130873:1978:year-mc",
       "source": "https://www.wikidata.org/wiki/Q130873",
       "sourceTitle": {
@@ -26178,6 +26817,7 @@
         "en": "Seaborgium has the symbol Sg and atomic number 106.",
         "es": "Seaborgio tiene el símbolo Sg y el número atómico 106."
       },
+      "difficulty": 3,
       "factKey": "element:Sg:name-from-symbol",
       "variants": [
         {
@@ -26221,6 +26861,7 @@
         "en": "Tripoli is the capital of Libya.",
         "es": "Trípoli es la capital de Libia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -26268,6 +26909,7 @@
         "en": "Islamic Cairo is a UNESCO World Heritage Site in Egypt.",
         "es": "El Cairo Histórico es un sitio del Patrimonio Mundial de la UNESCO en Egipto."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -26316,6 +26958,7 @@
         "en": "Citadel of the Hồ Dynasty is a UNESCO World Heritage Site in Vietnam.",
         "es": "Ciudadela de la dinastía Ho es un sitio del Patrimonio Mundial de la UNESCO en Vietnam."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -26364,6 +27007,7 @@
         "en": "Rafael Núñez composed National Anthem of Colombia.",
         "es": "Rafael Núñez compuso Himno nacional de Colombia."
       },
+      "difficulty": 2,
       "factKey": "music:Q233391:Q6097750:composer-mc",
       "variants": [
         {
@@ -26407,6 +27051,7 @@
         "en": "The province of Valencia is part of Valencian Community.",
         "es": "La provincia de Valencia forma parte de Comunidad Valenciana."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q54939:community-mc",
       "source": "https://www.wikidata.org/wiki/Q54939",
       "sourceTitle": {
@@ -26444,6 +27089,7 @@
         "en": "Cecil B. DeMille won Best Picture at the 1953 Academy Awards.",
         "es": "Cecil B. DeMille ganó el Óscar a la mejor película en 1953."
       },
+      "difficulty": 2,
       "factKey": "film:Q72267:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q72267",
       "sourceTitle": {
@@ -26481,6 +27127,7 @@
         "en": "In January, it is 3 hours ahead of UTC. UTC+3 for Istanbul.",
         "es": "En enero, está 3 horas por delante de UTC. (UTC+3, Estambul)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Istanbul:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -26518,6 +27165,7 @@
         "en": "Bobby Charlton won the Ballon d'Or in 1966.",
         "es": "Bobby Charlton ganó el Balón de Oro en 1966."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1966:winner",
       "variants": [
         {
@@ -26561,6 +27209,7 @@
         "en": "Tomas Tranströmer won the Nobel Prize in Literature in 2011.",
         "es": "Tomas Tranströmer ganó el Premio Nobel de Literatura en 2011."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q42122:2011:year-mc",
       "source": "https://www.wikidata.org/wiki/Q42122",
       "sourceTitle": {
@@ -26598,6 +27247,7 @@
         "en": "Polonium has the symbol Po and atomic number 84.",
         "es": "Polonio tiene el símbolo Po y el número atómico 84."
       },
+      "difficulty": 3,
       "factKey": "element:Po:name-from-symbol",
       "variants": [
         {
@@ -26641,6 +27291,7 @@
         "en": "Phnom Penh is the capital of Cambodia.",
         "es": "Nom Pen es la capital de Camboya."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -26688,6 +27339,7 @@
         "en": "Taï National Park is a UNESCO World Heritage Site in Ivory Coast.",
         "es": "Parque Nacional de Taï es un sitio del Patrimonio Mundial de la UNESCO en Costa de Marfil."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -26736,6 +27388,7 @@
         "en": "The official language of Jordan is Arabic.",
         "es": "El idioma oficial de Jordania es árabe."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -26777,6 +27430,7 @@
         "en": "Giuseppe Verdi composed Aida.",
         "es": "Giuseppe Verdi compuso Aida."
       },
+      "difficulty": 2,
       "factKey": "music:Q171277:Q7317:composer-mc",
       "variants": [
         {
@@ -26820,6 +27474,7 @@
         "en": "The province of Salamanca is part of Castile and León.",
         "es": "La provincia de Salamanca forma parte de Castilla y León."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q71080:community-mc",
       "source": "https://www.wikidata.org/wiki/Q71080",
       "sourceTitle": {
@@ -26857,6 +27512,7 @@
         "en": "Gentleman's Agreement won Best Picture at the 1948 Academy Awards.",
         "es": "Gentleman's Agreement ganó el Óscar a la mejor película en 1948."
       },
+      "difficulty": 2,
       "factKey": "film:Q898840:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q898840",
       "sourceTitle": {
@@ -26894,6 +27550,7 @@
         "en": "In July, it is 2 hours ahead of UTC. UTC+2 for Madrid.",
         "es": "En julio, está 2 horas por delante de UTC. (UTC+2, Madrid)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Madrid:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -26931,6 +27588,7 @@
         "en": "Ousmane Dembélé won the Ballon d'Or in 2025.",
         "es": "Ousmane Dembélé ganó el Balón de Oro en 2025."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q20851003:2025:year-mc",
       "source": "https://www.wikidata.org/wiki/Q20851003",
       "sourceTitle": {
@@ -26968,6 +27626,7 @@
         "en": "Eisaku Satō won the Nobel Peace Prize in 1974.",
         "es": "Satō Eisaku ganó el Premio Nobel de la Paz en 1974."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q179871:1974:year-mc",
       "source": "https://www.wikidata.org/wiki/Q179871",
       "sourceTitle": {
@@ -27005,6 +27664,7 @@
         "en": "Platinum has the symbol Pt and atomic number 78.",
         "es": "Platino tiene el símbolo Pt y el número atómico 78."
       },
+      "difficulty": 3,
       "factKey": "element:Pt:name-from-symbol",
       "variants": [
         {
@@ -27048,6 +27708,7 @@
         "en": "Vilnius is the capital of Lithuania.",
         "es": "Vilna es la capital de Lituania."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -27095,6 +27756,7 @@
         "en": "Noel Kempff Mercado National Park is a UNESCO World Heritage Site in Bolivia.",
         "es": "Parque Nacional Noel Kempff Mercado es un sitio del Patrimonio Mundial de la UNESCO en Bolivia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -27143,6 +27805,7 @@
         "en": "The official currency of Canada is the Canadian dollar.",
         "es": "La moneda oficial de Canadá es: Dólar canadiense."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -27190,6 +27853,7 @@
         "en": "Blas Parera composed Argentine National Anthem.",
         "es": "Blas Parera compuso Himno Nacional Argentino."
       },
+      "difficulty": 2,
       "factKey": "music:Q172495:Q881745:composer-mc",
       "variants": [
         {
@@ -27233,6 +27897,7 @@
         "en": "Córdoba is the capital of the province of Córdoba.",
         "es": "Córdoba es la capital de la provincia de Córdoba."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q81972:capital-mc",
       "variants": [
         {
@@ -27276,6 +27941,7 @@
         "en": "The Last Emperor won Best Picture at the 1988 Academy Awards.",
         "es": "El último emperador ganó el Óscar a la mejor película en 1988."
       },
+      "difficulty": 2,
       "factKey": "film:Q212775:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q212775",
       "sourceTitle": {
@@ -27313,6 +27979,7 @@
         "en": "In July, it is 10 hours behind UTC. UTC-10 for Honolulu.",
         "es": "En julio, está 10 horas por detrás de UTC. (UTC-10, Honolulú)."
       },
+      "difficulty": 2,
       "factKey": "time:Pacific/Honolulu:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -27350,6 +28017,7 @@
         "en": "Johan Cruyff won the Ballon d'Or in 1973.",
         "es": "Johan Cruyff ganó el Balón de Oro en 1973."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1973:winner",
       "variants": [
         {
@@ -27393,6 +28061,7 @@
         "en": "Mario Vargas Llosa received the Nobel Prize in Literature in 2010.",
         "es": "Mario Vargas Llosa recibió el Premio Nobel de Literatura en 2010."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q39803:2010:laureate-mc",
       "variants": [
         {
@@ -27436,6 +28105,7 @@
         "en": "Iodine has the symbol I and atomic number 53.",
         "es": "Yodo tiene el símbolo I y el número atómico 53."
       },
+      "difficulty": 2,
       "factKey": "element:I:name-from-symbol",
       "variants": [
         {
@@ -27479,6 +28149,7 @@
         "en": "Abuja is the capital of Nigeria.",
         "es": "Abuya es la capital de Nigeria."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -27526,6 +28197,7 @@
         "en": "Urnes Stave Church is a UNESCO World Heritage Site in Norway.",
         "es": "iglesia de madera de Urnes es un sitio del Patrimonio Mundial de la UNESCO en Noruega."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -27574,6 +28246,7 @@
         "en": "Warsaw is the capital city of Poland.",
         "es": "Varsovia es la capital de Polonia."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -27621,6 +28294,7 @@
         "en": "Jaume Nunó composed National Anthem of Mexico.",
         "es": "Jaime Nunó compuso Himno Nacional Mexicano."
       },
+      "difficulty": 2,
       "factKey": "music:Q200742:Q1136795:composer-mc",
       "variants": [
         {
@@ -27664,6 +28338,7 @@
         "en": "Lugo is the capital of the province of Lugo.",
         "es": "Lugo es la capital de la provincia de Lugo."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95027:capital-mc",
       "variants": [
         {
@@ -27707,6 +28382,7 @@
         "en": "Scott Rudin won Best Picture at the 2008 Academy Awards.",
         "es": "Scott Rudin ganó el Óscar a la mejor película en 2008."
       },
+      "difficulty": 2,
       "factKey": "film:Q461529:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q461529",
       "sourceTitle": {
@@ -27744,6 +28420,7 @@
         "en": "In January, it is 3 hours behind UTC. UTC-3 for São Paulo.",
         "es": "En enero, está 3 horas por detrás de UTC. (UTC-3, São Paulo)."
       },
+      "difficulty": 2,
       "factKey": "time:America/Sao_Paulo:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -27781,6 +28458,7 @@
         "en": "Ruud Gullit won the Ballon d'Or in 1987.",
         "es": "Ruud Gullit ganó el Balón de Oro en 1987."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:1987:winner",
       "variants": [
         {
@@ -27824,6 +28502,7 @@
         "en": "Lech Wałęsa won the Nobel Peace Prize in 1983.",
         "es": "Lech Wałęsa ganó el Premio Nobel de la Paz en 1983."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q444:1983:year-mc",
       "source": "https://www.wikidata.org/wiki/Q444",
       "sourceTitle": {
@@ -27861,6 +28540,7 @@
         "en": "Sulfur has the symbol S and atomic number 16.",
         "es": "Azufre tiene el símbolo S y el número atómico 16."
       },
+      "difficulty": 1,
       "factKey": "element:S:name-from-symbol",
       "variants": [
         {
@@ -27904,6 +28584,7 @@
         "en": "Reykjavik is the capital of Iceland.",
         "es": "Reikiavik es la capital de Islandia."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -27951,6 +28632,7 @@
         "en": "Aldabra is a UNESCO World Heritage Site in Seychelles.",
         "es": "Aldabra es un sitio del Patrimonio Mundial de la UNESCO en Seychelles."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -27999,6 +28681,7 @@
         "en": "Sigiriya is a UNESCO World Heritage Site in Sri Lanka.",
         "es": "Sigiriya es un sitio del Patrimonio Mundial de la UNESCO en Sri Lanka."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -28047,6 +28730,7 @@
         "en": "Ruggero Leoncavallo composed Pagliacci.",
         "es": "Ruggero Leoncavallo compuso Pagliacci."
       },
+      "difficulty": 3,
       "factKey": "music:Q248644:Q189015:composer-mc",
       "variants": [
         {
@@ -28090,6 +28774,7 @@
         "en": "The province of Lugo is part of Galicia.",
         "es": "La provincia de Lugo forma parte de Galicia."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95027:community-mc",
       "source": "https://www.wikidata.org/wiki/Q95027",
       "sourceTitle": {
@@ -28127,6 +28812,7 @@
         "en": "Around the World in 80 Days won Best Picture at the 1957 Academy Awards.",
         "es": "La vuelta al mundo en ochenta días ganó el Óscar a la mejor película en 1957."
       },
+      "difficulty": 2,
       "factKey": "film:Q696057:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q696057",
       "sourceTitle": {
@@ -28164,6 +28850,7 @@
         "en": "In January, it is on UTC (no offset). UTC+0 for Lisbon.",
         "es": "En enero, está en UTC (sin desfase). (UTC+0, Lisboa)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Lisbon:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -28201,6 +28888,7 @@
         "en": "Luís Figo won the Ballon d'Or in 2000.",
         "es": "Luís Figo ganó el Balón de Oro en 2000."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q483145:2000:year-mc",
       "source": "https://www.wikidata.org/wiki/Q483145",
       "sourceTitle": {
@@ -28238,6 +28926,7 @@
         "en": "World Food Programme won the Nobel Peace Prize in 2020.",
         "es": "Programa Mundial de Alimentos ganó el Premio Nobel de la Paz en 2020."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q204344:2020:year-mc",
       "source": "https://www.wikidata.org/wiki/Q204344",
       "sourceTitle": {
@@ -28275,6 +28964,7 @@
         "en": "Gadolinium has the symbol Gd and atomic number 64.",
         "es": "Gadolinio tiene el símbolo Gd y el número atómico 64."
       },
+      "difficulty": 3,
       "factKey": "element:Gd:name-from-symbol",
       "variants": [
         {
@@ -28318,6 +29008,7 @@
         "en": "Beirut is the capital of Lebanon.",
         "es": "Beirut es la capital de Líbano."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -28365,6 +29056,7 @@
         "en": "Samarra is a UNESCO World Heritage Site in Iraq.",
         "es": "Samarra es un sitio del Patrimonio Mundial de la UNESCO en Irak."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -28413,6 +29105,7 @@
         "en": "Rohtas Fort is a UNESCO World Heritage Site in Pakistan.",
         "es": "Fuerte de Rohtas es un sitio del Patrimonio Mundial de la UNESCO en Pakistán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -28461,6 +29154,7 @@
         "en": "Giacomo Puccini composed Tosca.",
         "es": "Giacomo Puccini compuso Tosca."
       },
+      "difficulty": 2,
       "factKey": "music:Q192941:Q7311:composer-mc",
       "variants": [
         {
@@ -28504,6 +29198,7 @@
         "en": "Barcelona is the capital of the province of Barcelona.",
         "es": "Barcelona es la capital de la provincia de Barcelona."
       },
+      "difficulty": 1,
       "factKey": "spain:province:Q81949:capital-mc",
       "variants": [
         {
@@ -28547,6 +29242,7 @@
         "en": "Gone with the Wind won Best Picture at the 1940 Academy Awards.",
         "es": "Lo que el viento se llevó ganó el Óscar a la mejor película en 1940."
       },
+      "difficulty": 2,
       "factKey": "film:Q2875:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q2875",
       "sourceTitle": {
@@ -28584,6 +29280,7 @@
         "en": "In July, it is 5 hours behind UTC. UTC-5 for Lima.",
         "es": "En julio, está 5 horas por detrás de UTC. (UTC-5, Lima)."
       },
+      "difficulty": 2,
       "factKey": "time:America/Lima:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -28621,6 +29318,7 @@
         "en": "Fabio Cannavaro won the Ballon d'Or in 2006.",
         "es": "Fabio Cannavaro ganó el Balón de Oro en 2006."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q102027:2006:year-mc",
       "source": "https://www.wikidata.org/wiki/Q102027",
       "sourceTitle": {
@@ -28658,6 +29356,7 @@
         "en": "Olga Tokarczuk won the Nobel Prize in Literature in 2018.",
         "es": "Olga Tokarczuk ganó el Premio Nobel de Literatura en 2018."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q254032:2018:year-mc",
       "source": "https://www.wikidata.org/wiki/Q254032",
       "sourceTitle": {
@@ -28695,6 +29394,7 @@
         "en": "The chemical symbol of Mendelevium is Md (atomic number 101).",
         "es": "El símbolo químico de Mendelevio es Md (número atómico 101)."
       },
+      "difficulty": 3,
       "factKey": "element:Md:symbol-from-name",
       "variants": [
         {
@@ -28738,6 +29438,7 @@
         "en": "Windhoek is the capital of Namibia.",
         "es": "Windhoek es la capital de Namibia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -28785,6 +29486,7 @@
         "en": "Basilica and Expiatory Church of the Holy Family is a UNESCO World Heritage Site in Spain.",
         "es": "Templo Expiatorio de la Sagrada Familia es un sitio del Patrimonio Mundial de la UNESCO en España."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -28833,6 +29535,7 @@
         "en": "Bucharest is the capital city of Romania.",
         "es": "Bucarest es la capital de Rumania."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -28880,6 +29583,7 @@
         "en": "Perucho Figueredo composed El Himno de Bayamo.",
         "es": "Pedro Figueredo compuso La Bayamesa."
       },
+      "difficulty": 2,
       "factKey": "music:Q237591:Q1349561:composer-mc",
       "variants": [
         {
@@ -28923,6 +29627,7 @@
         "en": "Burgos is the capital of the province of Burgos.",
         "es": "Burgos es la capital de la provincia de Burgos."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q55271:capital-mc",
       "variants": [
         {
@@ -28966,6 +29671,7 @@
         "en": "All Quiet on the Western Front won Best Picture at the 1930 Academy Awards.",
         "es": "Sin novedad en el frente ganó el Óscar a la mejor película en 1930."
       },
+      "difficulty": 2,
       "factKey": "film:Q272599:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q272599",
       "sourceTitle": {
@@ -29003,6 +29709,7 @@
         "en": "In July, it is 3 hours ahead of UTC. UTC+3 for Moscow.",
         "es": "En julio, está 3 horas por delante de UTC. (UTC+3, Moscú)."
       },
+      "difficulty": 2,
       "factKey": "time:Europe/Moscow:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -29040,6 +29747,7 @@
         "en": "George Marshall received the Nobel Peace Prize in 1953.",
         "es": "George Marshall recibió el Premio Nobel de la Paz en 1953."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q151414:1953:laureate-mc",
       "variants": [
         {
@@ -29083,6 +29791,7 @@
         "en": "Gallium has the symbol Ga and atomic number 31.",
         "es": "Galio tiene el símbolo Ga y el número atómico 31."
       },
+      "difficulty": 2,
       "factKey": "element:Ga:name-from-symbol",
       "variants": [
         {
@@ -29126,6 +29835,7 @@
         "en": "Nan Madol is a UNESCO World Heritage Site in Federated States of Micronesia.",
         "es": "Nan Madol es un sitio del Patrimonio Mundial de la UNESCO en Estados Federados de Micronesia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -29174,6 +29884,7 @@
         "en": "Tropical Rainforest Heritage of Sumatra is a UNESCO World Heritage Site in Indonesia.",
         "es": "Patrimonio de los bosques tropicales ombrófilos de Sumatra es un sitio del Patrimonio Mundial de la UNESCO en Indonesia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -29222,6 +29933,7 @@
         "en": "The official language of Thailand is Thai.",
         "es": "El idioma oficial de Tailandia es tailandés."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -29263,6 +29975,7 @@
         "en": "Don Felder composed Hotel California.",
         "es": "Don Felder compuso Hotel California."
       },
+      "difficulty": 3,
       "factKey": "music:Q780394:Q704399:composer-mc",
       "variants": [
         {
@@ -29306,6 +30019,7 @@
         "en": "Alicante is the capital of the province of Alicante.",
         "es": "Alicante es la capital de la provincia de Alicante."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q54936:capital-mc",
       "variants": [
         {
@@ -29349,6 +30063,7 @@
         "en": "Bong Joon-ho won Best Picture at the 2020 Academy Awards.",
         "es": "Bong Joon-ho ganó el Óscar a la mejor película en 2020."
       },
+      "difficulty": 2,
       "factKey": "film:Q495980:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q495980",
       "sourceTitle": {
@@ -29386,6 +30101,7 @@
         "en": "In January, it is 8 hours behind UTC. UTC-8 for Los Angeles.",
         "es": "En enero, está 8 horas por detrás de UTC. (UTC-8, Los Ángeles)."
       },
+      "difficulty": 2,
       "factKey": "time:America/Los_Angeles:offset:january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -29423,6 +30139,7 @@
         "en": "Verner von Heidenstam received the Nobel Prize in Literature in 1916.",
         "es": "Verner von Heidenstam recibió el Premio Nobel de Literatura en 1916."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q129173:1916:laureate-mc",
       "variants": [
         {
@@ -29466,6 +30183,7 @@
         "en": "The chemical symbol of Protactinium is Pa (atomic number 91).",
         "es": "El símbolo químico de Protactinio es Pa (número atómico 91)."
       },
+      "difficulty": 3,
       "factKey": "element:Pa:symbol-from-name",
       "variants": [
         {
@@ -29509,6 +30227,7 @@
         "en": "Malé is the capital of Maldives.",
         "es": "Malé es la capital de Maldivas."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -29556,6 +30275,7 @@
         "en": "Delos is a UNESCO World Heritage Site in Greece.",
         "es": "Delos es un sitio del Patrimonio Mundial de la UNESCO en Grecia."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -29604,6 +30324,7 @@
         "en": "Tehran is the capital city of Iran.",
         "es": "Teherán es la capital de Iran."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -29651,6 +30372,7 @@
         "en": "Leonard Bernstein composed West Side Story.",
         "es": "Leonard Bernstein compuso West Side Story."
       },
+      "difficulty": 3,
       "factKey": "music:Q669010:Q152505:composer-mc",
       "variants": [
         {
@@ -29694,6 +30416,7 @@
         "en": "Zamora is the capital of the province of Zamora.",
         "es": "Zamora es la capital de la provincia de Zamora."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q71113:capital-mc",
       "variants": [
         {
@@ -29737,6 +30460,7 @@
         "en": "The Bridge on the River Kwai won Best Picture at the 1958 Academy Awards.",
         "es": "El puente sobre el río Kwai ganó el Óscar a la mejor película en 1958."
       },
+      "difficulty": 2,
       "factKey": "film:Q188718:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q188718",
       "sourceTitle": {
@@ -29774,6 +30498,7 @@
         "en": "In July, it is 7 hours ahead of UTC. UTC+7 for Bangkok.",
         "es": "En julio, está 7 horas por delante de UTC. (UTC+7, Bangkok)."
       },
+      "difficulty": 2,
       "factKey": "time:Asia/Bangkok:offset:july",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -29811,6 +30536,7 @@
         "en": "Bertha von Suttner won the Nobel Peace Prize in 1905.",
         "es": "Bertha von Suttner ganó el Premio Nobel de la Paz en 1905."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q18456:1905:year-mc",
       "source": "https://www.wikidata.org/wiki/Q18456",
       "sourceTitle": {
@@ -29848,6 +30574,7 @@
         "en": "The chemical symbol of Dysprosium is Dy (atomic number 66).",
         "es": "El símbolo químico de Disprosio es Dy (número atómico 66)."
       },
+      "difficulty": 3,
       "factKey": "element:Dy:symbol-from-name",
       "variants": [
         {
@@ -29891,6 +30618,7 @@
         "en": "Sarajevo is the capital of Bosnia and Herzegovina.",
         "es": "Sarajevo es la capital de Bosnia y Herzegovina."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -29938,6 +30666,7 @@
         "en": "Petra is a UNESCO World Heritage Site in Jordan.",
         "es": "Petra es un sitio del Patrimonio Mundial de la UNESCO en Jordania."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -29986,6 +30715,7 @@
         "en": "The official currency of South Africa is the Rand.",
         "es": "La moneda oficial de Sudáfrica es: Rand sudafricano."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -30033,6 +30763,7 @@
         "en": "Ludwig van Beethoven composed Symphony No. 5.",
         "es": "Ludwig van Beethoven compuso Sinfonía n.º 5."
       },
+      "difficulty": 2,
       "factKey": "music:Q188709:Q255:composer-mc",
       "variants": [
         {
@@ -30076,6 +30807,7 @@
         "en": "The province of Barcelona is part of Catalonia.",
         "es": "La provincia de Barcelona forma parte de Cataluña."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q81949:community-mc",
       "source": "https://www.wikidata.org/wiki/Q81949",
       "sourceTitle": {
@@ -30113,6 +30845,7 @@
         "en": "Midnight Cowboy won Best Picture at the 1970 Academy Awards.",
         "es": "Midnight Cowboy ganó el Óscar a la mejor película en 1970."
       },
+      "difficulty": 2,
       "factKey": "film:Q61696:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q61696",
       "sourceTitle": {
@@ -30150,6 +30883,7 @@
         "en": "Paul Heyse received the Nobel Prize in Literature in 1910.",
         "es": "Paul von Heyse recibió el Premio Nobel de Literatura en 1910."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q76487:1910:laureate-mc",
       "variants": [
         {
@@ -30193,6 +30927,7 @@
         "en": "The chemical symbol of Indium is In (atomic number 49).",
         "es": "El símbolo químico de Indio es In (número atómico 49)."
       },
+      "difficulty": 2,
       "factKey": "element:In:symbol-from-name",
       "variants": [
         {
@@ -30236,6 +30971,7 @@
         "en": "Gitega is the capital of Burundi.",
         "es": "Guitega es la capital de Burundi."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -30283,6 +31019,7 @@
         "en": "Ngorongoro Conservation Area is a UNESCO World Heritage Site in Tanzania.",
         "es": "Zona de conservación de Ngorongoro es un sitio del Patrimonio Mundial de la UNESCO en Tanzania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -30331,6 +31068,7 @@
         "en": "Yamoussoukro is the capital city of Ivory Coast.",
         "es": "Yamusukro es la capital de Costa de Marfil."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -30378,6 +31116,7 @@
         "en": "Giacomo Puccini composed La bohème.",
         "es": "Giacomo Puccini compuso La bohème."
       },
+      "difficulty": 3,
       "factKey": "music:Q188621:Q7311:composer-mc",
       "variants": [
         {
@@ -30421,6 +31160,7 @@
         "en": "The province of Seville is part of Andalusia.",
         "es": "La provincia de Sevilla forma parte de Andalucía."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95088:community-mc",
       "source": "https://www.wikidata.org/wiki/Q95088",
       "sourceTitle": {
@@ -30458,6 +31198,7 @@
         "en": "Clint Eastwood won Best Picture at the 1993 Academy Awards.",
         "es": "Clint Eastwood ganó el Óscar a la mejor película en 1993."
       },
+      "difficulty": 2,
       "factKey": "film:Q43203:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q43203",
       "sourceTitle": {
@@ -30495,6 +31236,7 @@
         "en": "Halldór Laxness won the Nobel Prize in Literature in 1955.",
         "es": "Halldór Laxness ganó el Premio Nobel de Literatura en 1955."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q80321:1955:year-mc",
       "source": "https://www.wikidata.org/wiki/Q80321",
       "sourceTitle": {
@@ -30532,6 +31274,7 @@
         "en": "The chemical symbol of Neon is Ne (atomic number 10).",
         "es": "El símbolo químico de Neón es Ne (número atómico 10)."
       },
+      "difficulty": 1,
       "factKey": "element:Ne:symbol-from-name",
       "variants": [
         {
@@ -30575,6 +31318,7 @@
         "en": "Nicosia is the capital of Cyprus.",
         "es": "Nicosia es la capital de Chipre."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -30622,6 +31366,7 @@
         "en": "San Cristóbal de La Laguna is a UNESCO World Heritage Site in Spain.",
         "es": "San Cristóbal de La Laguna es un sitio del Patrimonio Mundial de la UNESCO en España."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -30670,6 +31415,7 @@
         "en": "Nassau is the capital city of Bahamas.",
         "es": "Nasáu es la capital de Bahamas."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -30717,6 +31463,7 @@
         "en": "Consuelo Velázquez composed Bésame Mucho.",
         "es": "Consuelo Velázquez compuso Bésame mucho."
       },
+      "difficulty": 3,
       "factKey": "music:Q391180:Q232750:composer-mc",
       "variants": [
         {
@@ -30760,6 +31507,7 @@
         "en": "The province of Badajoz is part of Extremadura.",
         "es": "La provincia de Badajoz forma parte de Extremadura."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q81803:community-mc",
       "source": "https://www.wikidata.org/wiki/Q81803",
       "sourceTitle": {
@@ -30797,6 +31545,7 @@
         "en": "Grand Hotel won Best Picture at the 1932 Academy Awards.",
         "es": "Grand Hotel ganó el Óscar a la mejor película en 1932."
       },
+      "difficulty": 2,
       "factKey": "film:Q246656:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q246656",
       "sourceTitle": {
@@ -30834,6 +31583,7 @@
         "en": "Miguel Ángel Asturias received the Nobel Prize in Literature in 1967.",
         "es": "Miguel Ángel Asturias recibió el Premio Nobel de Literatura en 1967."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q75603:1967:laureate-mc",
       "variants": [
         {
@@ -30877,6 +31627,7 @@
         "en": "Lutetium has the symbol Lu and atomic number 71.",
         "es": "Lutecio tiene el símbolo Lu y el número atómico 71."
       },
+      "difficulty": 3,
       "factKey": "element:Lu:name-from-symbol",
       "variants": [
         {
@@ -30920,6 +31671,7 @@
         "en": "Santiago is the capital of Chile.",
         "es": "Santiago de Chile es la capital de Chile."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -30967,6 +31719,7 @@
         "en": "Polonnaruwa is a UNESCO World Heritage Site in Sri Lanka.",
         "es": "Polonnaruwa es un sitio del Patrimonio Mundial de la UNESCO en Sri Lanka."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -31015,6 +31768,7 @@
         "en": "The official currency of Mali is the West African CFA franc.",
         "es": "La moneda oficial de Mali es: Franco CFA de África Occidental."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -31062,6 +31816,7 @@
         "en": "George Michael composed Last Christmas.",
         "es": "George Michael compuso Last Christmas."
       },
+      "difficulty": 3,
       "factKey": "music:Q1318118:Q130311:composer-mc",
       "variants": [
         {
@@ -31105,6 +31860,7 @@
         "en": "Seville is the capital of the province of Seville.",
         "es": "Sevilla es la capital de la provincia de Sevilla."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95088:capital-mc",
       "variants": [
         {
@@ -31148,6 +31904,7 @@
         "en": "An American in Paris won Best Picture at the 1952 Academy Awards.",
         "es": "An american in Paris ganó el Óscar a la mejor película en 1952."
       },
+      "difficulty": 2,
       "factKey": "film:Q747570:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q747570",
       "sourceTitle": {
@@ -31185,6 +31942,7 @@
         "en": "Frans Eemil Sillanpää won the Nobel Prize in Literature in 1939.",
         "es": "Frans Eemil Sillanpää ganó el Premio Nobel de Literatura en 1939."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q132723:1939:year-mc",
       "source": "https://www.wikidata.org/wiki/Q132723",
       "sourceTitle": {
@@ -31222,6 +31980,7 @@
         "en": "The chemical symbol of Thorium is Th (atomic number 90).",
         "es": "El símbolo químico de Torio es Th (número atómico 90)."
       },
+      "difficulty": 3,
       "factKey": "element:Th:symbol-from-name",
       "variants": [
         {
@@ -31265,6 +32024,7 @@
         "en": "Kabul is the capital of Afghanistan.",
         "es": "Kabul es la capital de Afganistán."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -31312,6 +32072,7 @@
         "en": "Mehmed Paša Sokolović Bridge is a UNESCO World Heritage Site in Bosnia and Herzegovina.",
         "es": "puente Mehmed Paša Sokolović es un sitio del Patrimonio Mundial de la UNESCO en Bosnia y Herzegovina."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -31360,6 +32121,7 @@
         "en": "Bangui is the capital city of Central African Republic.",
         "es": "Bangui es la capital de República Centroafricana."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -31407,6 +32169,7 @@
         "en": "Axali Doëseb composed Namibia, Land of the Brave.",
         "es": "Axali Doëseb compuso Namibia, Land of the Brave."
       },
+      "difficulty": 3,
       "factKey": "music:Q233961:Q791856:composer-mc",
       "variants": [
         {
@@ -31450,6 +32213,7 @@
         "en": "The province of Córdoba is part of Andalusia.",
         "es": "La provincia de Córdoba forma parte de Andalucía."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q81972:community-mc",
       "source": "https://www.wikidata.org/wiki/Q81972",
       "sourceTitle": {
@@ -31487,6 +32251,7 @@
         "en": "Julia Phillips won Best Picture at the 1974 Academy Awards.",
         "es": "Julia Phillips ganó el Óscar a la mejor película en 1974."
       },
+      "difficulty": 2,
       "factKey": "film:Q2613709:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q2613709",
       "sourceTitle": {
@@ -31524,6 +32289,7 @@
         "en": "Nadia Murad won the Nobel Peace Prize in 2018.",
         "es": "Nadia Murad ganó el Premio Nobel de la Paz en 2018."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q22007112:2018:year-mc",
       "source": "https://www.wikidata.org/wiki/Q22007112",
       "sourceTitle": {
@@ -31561,6 +32327,7 @@
         "en": "Palladium has the symbol Pd and atomic number 46.",
         "es": "Paladio tiene el símbolo Pd y el número atómico 46."
       },
+      "difficulty": 2,
       "factKey": "element:Pd:name-from-symbol",
       "variants": [
         {
@@ -31604,6 +32371,7 @@
         "en": "Cidade Velha is a UNESCO World Heritage Site in Cape Verde.",
         "es": "Cidade Velha es un sitio del Patrimonio Mundial de la UNESCO en Cabo Verde."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -31652,6 +32420,7 @@
         "en": "Qal'at Bani Hammad is a UNESCO World Heritage Site in Algeria.",
         "es": "Al-Qal'a de Beni Hammad es un sitio del Patrimonio Mundial de la UNESCO en Argelia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -31700,6 +32469,7 @@
         "en": "Guatemala City is the capital city of Guatemala.",
         "es": "Ciudad de Guatemala es la capital de Guatemala."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -31747,6 +32517,7 @@
         "en": "Abdi Robleh composed Djibouti.",
         "es": "Abdi Robleh compuso Himno nacional de Yibuti."
       },
+      "difficulty": 3,
       "factKey": "music:Q503135:Q27916760:composer-mc",
       "variants": [
         {
@@ -31790,6 +32561,7 @@
         "en": "Lleida is the capital of the province of Lleida.",
         "es": "Lérida es la capital de la provincia de Lérida."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q13904:capital-mc",
       "variants": [
         {
@@ -31833,6 +32605,7 @@
         "en": "Steve McQueen won Best Picture at the 2014 Academy Awards.",
         "es": "Steve McQueen ganó el Óscar a la mejor película en 2014."
       },
+      "difficulty": 2,
       "factKey": "film:Q706475:best-picture-year-mc",
       "source": "https://www.wikidata.org/wiki/Q706475",
       "sourceTitle": {
@@ -31870,6 +32643,7 @@
         "en": "International Campaign to Abolish Nuclear Weapons won the Nobel Peace Prize in 2017.",
         "es": "International Campaign to Abolish Nuclear Weapons ganó el Premio Nobel de la Paz en 2017."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q547940:2017:year-mc",
       "source": "https://www.wikidata.org/wiki/Q547940",
       "sourceTitle": {
@@ -31907,6 +32681,7 @@
         "en": "The chemical symbol of Chromium is Cr (atomic number 24).",
         "es": "El símbolo químico de Cromo es Cr (número atómico 24)."
       },
+      "difficulty": 2,
       "factKey": "element:Cr:symbol-from-name",
       "variants": [
         {
@@ -31950,6 +32725,7 @@
         "en": "Nesvizh Castle is a UNESCO World Heritage Site in Belarus.",
         "es": "Castillo de Nesvizh es un sitio del Patrimonio Mundial de la UNESCO en Bielorrusia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -31998,6 +32774,7 @@
         "en": "Volubilis is a UNESCO World Heritage Site in Morocco.",
         "es": "Volubilis es un sitio del Patrimonio Mundial de la UNESCO en Marruecos."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -32046,6 +32823,7 @@
         "en": "The official currency of Seychelles is the Seychellois rupee.",
         "es": "La moneda oficial de Seychelles es: Rupia seychelense."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -32093,6 +32871,7 @@
         "en": "Michael Jackson composed Earth Song.",
         "es": "Michael Jackson compuso Earth Song."
       },
+      "difficulty": 3,
       "factKey": "music:Q164599:Q2831:composer-mc",
       "variants": [
         {
@@ -32136,6 +32915,7 @@
         "en": "The province of Las Palmas is part of Canary Islands.",
         "es": "La provincia de Las Palmas forma parte de Canarias."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95080:community-mc",
       "source": "https://www.wikidata.org/wiki/Q95080",
       "sourceTitle": {
@@ -32173,6 +32953,7 @@
         "en": "Dario Fo won the Nobel Prize in Literature in 1997.",
         "es": "Darío Fo ganó el Premio Nobel de Literatura en 1997."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q765:1997:year-mc",
       "source": "https://www.wikidata.org/wiki/Q765",
       "sourceTitle": {
@@ -32210,6 +32991,7 @@
         "en": "Terbium has the symbol Tb and atomic number 65.",
         "es": "Terbio tiene el símbolo Tb y el número atómico 65."
       },
+      "difficulty": 3,
       "factKey": "element:Tb:name-from-symbol",
       "variants": [
         {
@@ -32253,6 +33035,7 @@
         "en": "Kilimanjaro National Park is a UNESCO World Heritage Site in Tanzania.",
         "es": "Parque nacional del Kilimanjaro es un sitio del Patrimonio Mundial de la UNESCO en Tanzania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -32301,6 +33084,7 @@
         "en": "Auschwitz is a UNESCO World Heritage Site in Poland.",
         "es": "Campo de concentración de Auschwitz es un sitio del Patrimonio Mundial de la UNESCO en Polonia."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -32349,6 +33133,7 @@
         "en": "Accra is the capital city of Ghana.",
         "es": "Acra es la capital de Ghana."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -32396,6 +33181,7 @@
         "en": "Giuseppe Verdi composed Rigoletto.",
         "es": "Giuseppe Verdi compuso Rigoletto."
       },
+      "difficulty": 2,
       "factKey": "music:Q189234:Q7317:composer-mc",
       "variants": [
         {
@@ -32439,6 +33225,7 @@
         "en": "The province of Tarragona is part of Catalonia.",
         "es": "La provincia de Tarragona forma parte de Cataluña."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q98392:community-mc",
       "source": "https://www.wikidata.org/wiki/Q98392",
       "sourceTitle": {
@@ -32476,6 +33263,7 @@
         "en": "Ivan Bunin received the Nobel Prize in Literature in 1933.",
         "es": "Iván Bunin recibió el Premio Nobel de Literatura en 1933."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q46602:1933:laureate-mc",
       "variants": [
         {
@@ -32519,6 +33307,7 @@
         "en": "The chemical symbol of Darmstadtium is Ds (atomic number 110).",
         "es": "El símbolo químico de Darmstatio es Ds (número atómico 110)."
       },
+      "difficulty": 3,
       "factKey": "element:Ds:symbol-from-name",
       "variants": [
         {
@@ -32562,6 +33351,7 @@
         "en": "Mỹ Sơn Sanctuary is a UNESCO World Heritage Site in Vietnam.",
         "es": "Santuario Mi-Sön es un sitio del Patrimonio Mundial de la UNESCO en Vietnam."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -32610,6 +33400,7 @@
         "en": "Grand Canyon National Park is a UNESCO World Heritage Site in United States.",
         "es": "Parque nacional del Gran Cañón es un sitio del Patrimonio Mundial de la UNESCO en Estados Unidos."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -32658,6 +33449,7 @@
         "en": "The official currency of DR Congo is the Congolese franc.",
         "es": "La moneda oficial de Congo (Rep. Dem.) es: Franco congoleño."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -32705,6 +33497,7 @@
         "en": "James Horner composed My Heart Will Go On.",
         "es": "James Horner compuso My Heart Will Go On."
       },
+      "difficulty": 3,
       "factKey": "music:Q155577:Q106221:composer-mc",
       "variants": [
         {
@@ -32748,6 +33541,7 @@
         "en": "Huesca is the capital of the province of Huesca.",
         "es": "Huesca es la capital de la provincia de Huesca."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q55182:capital-mc",
       "variants": [
         {
@@ -32791,6 +33585,7 @@
         "en": "Shirin Ebadi won the Nobel Peace Prize in 2003.",
         "es": "Shirin Ebadi ganó el Premio Nobel de la Paz en 2003."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q131152:2003:year-mc",
       "source": "https://www.wikidata.org/wiki/Q131152",
       "sourceTitle": {
@@ -32828,6 +33623,7 @@
         "en": "Hassium has the symbol Hs and atomic number 108.",
         "es": "Hasio tiene el símbolo Hs y el número atómico 108."
       },
+      "difficulty": 3,
       "factKey": "element:Hs:name-from-symbol",
       "variants": [
         {
@@ -32871,6 +33667,7 @@
         "en": "Podgorica is the capital of Montenegro.",
         "es": "Podgorica es la capital de Montenegro."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -32918,6 +33715,7 @@
         "en": "Lumbini is a UNESCO World Heritage Site in Nepal.",
         "es": "Lumbini es un sitio del Patrimonio Mundial de la UNESCO en Nepal."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -32966,6 +33764,7 @@
         "en": "Santiago is the capital city of Chile.",
         "es": "Santiago de Chile es la capital de Chile."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -33013,6 +33812,7 @@
         "en": "Ciprian Porumbescu composed Himni i Flamurit.",
         "es": "Ciprian Porumbescu compuso Hymni i Flamurit."
       },
+      "difficulty": 2,
       "factKey": "music:Q168731:Q389000:composer-mc",
       "variants": [
         {
@@ -33056,6 +33856,7 @@
         "en": "Jaén is the capital of the province of Jaén.",
         "es": "Jaén es la capital de la provincia de Jaén."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95025:capital-mc",
       "variants": [
         {
@@ -33099,6 +33900,7 @@
         "en": "Wisława Szymborska won the Nobel Prize in Literature in 1996.",
         "es": "Maria Wisława Anna Szymborska ganó el Premio Nobel de Literatura en 1996."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q42552:1996:year-mc",
       "source": "https://www.wikidata.org/wiki/Q42552",
       "sourceTitle": {
@@ -33136,6 +33938,7 @@
         "en": "The chemical symbol of Hafnium is Hf (atomic number 72).",
         "es": "El símbolo químico de Hafnio es Hf (número atómico 72)."
       },
+      "difficulty": 3,
       "factKey": "element:Hf:symbol-from-name",
       "variants": [
         {
@@ -33179,6 +33982,7 @@
         "en": "Havana is the capital of Cuba.",
         "es": "La Habana es la capital de Cuba."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -33226,6 +34030,7 @@
         "en": "Cusco is a UNESCO World Heritage Site in Peru.",
         "es": "Cusco es un sitio del Patrimonio Mundial de la UNESCO en Perú."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -33274,6 +34079,7 @@
         "en": "The official currency of Paraguay is the Paraguayan guaraní.",
         "es": "La moneda oficial de Paraguay es: Guaraní."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -33321,6 +34127,7 @@
         "en": "Pyotr Ilyich Tchaikovsky composed 1812 Overture.",
         "es": "Piotr Ilich Chaikovski compuso Obertura 1812."
       },
+      "difficulty": 3,
       "factKey": "music:Q212776:Q7315:composer-mc",
       "variants": [
         {
@@ -33364,6 +34171,7 @@
         "en": "Segovia is the capital of the province of Segovia.",
         "es": "Segovia es la capital de la provincia de Segovia."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q55283:capital-mc",
       "variants": [
         {
@@ -33407,6 +34215,7 @@
         "en": "Pugwash Conferences on Science and World Affairs won the Nobel Peace Prize in 1995.",
         "es": "Conferencia Pugwash ganó el Premio Nobel de la Paz en 1995."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q381282:1995:year-mc",
       "source": "https://www.wikidata.org/wiki/Q381282",
       "sourceTitle": {
@@ -33444,6 +34253,7 @@
         "en": "Helium has the symbol He and atomic number 2.",
         "es": "Helio tiene el símbolo He y el número atómico 2."
       },
+      "difficulty": 1,
       "factKey": "element:He:name-from-symbol",
       "variants": [
         {
@@ -33487,6 +34297,7 @@
         "en": "M'banza-Kongo is a UNESCO World Heritage Site in Angola.",
         "es": "M'Banza Kongo es un sitio del Patrimonio Mundial de la UNESCO en Angola."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -33535,6 +34346,7 @@
         "en": "Heard Island and McDonald Islands is a UNESCO World Heritage Site in Australia.",
         "es": "Islas Heard y McDonald es un sitio del Patrimonio Mundial de la UNESCO en Australia."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -33583,6 +34395,7 @@
         "en": "The official language of Zambia is English.",
         "es": "El idioma oficial de Zambia es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -33624,6 +34437,7 @@
         "en": "Osman Zeki Üngör composed İstiklâl Marşı.",
         "es": "Osman Zeki Üngör compuso İstiklâl Marşı."
       },
+      "difficulty": 1,
       "factKey": "music:Q344452:Q3775246:composer-mc",
       "variants": [
         {
@@ -33667,6 +34481,7 @@
         "en": "The province of Málaga is part of Andalusia.",
         "es": "La provincia de Málaga forma parte de Andalucía."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q95028:community-mc",
       "source": "https://www.wikidata.org/wiki/Q95028",
       "sourceTitle": {
@@ -33704,6 +34519,7 @@
         "en": "Institut de Droit International won the Nobel Peace Prize in 1904.",
         "es": "Instituto de Derecho Internacional ganó el Premio Nobel de la Paz en 1904."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q115095:1904:year-mc",
       "source": "https://www.wikidata.org/wiki/Q115095",
       "sourceTitle": {
@@ -33741,6 +34557,7 @@
         "en": "Potassium has the symbol K and atomic number 19.",
         "es": "Potasio tiene el símbolo K y el número atómico 19."
       },
+      "difficulty": 1,
       "factKey": "element:K:name-from-symbol",
       "variants": [
         {
@@ -33784,6 +34601,7 @@
         "en": "Thimphu is the capital of Bhutan.",
         "es": "Timbu es la capital de Bután."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -33831,6 +34649,7 @@
         "en": "Danube Delta is a UNESCO World Heritage Site in Ukraine.",
         "es": "delta del Danubio es un sitio del Patrimonio Mundial de la UNESCO en Ucrania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -33879,6 +34698,7 @@
         "en": "The official currency of Greece is the Euro.",
         "es": "La moneda oficial de Grecia es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -33926,6 +34746,7 @@
         "en": "Harold Arlen composed Over the Rainbow.",
         "es": "Harold Arlen compuso Over the Rainbow."
       },
+      "difficulty": 3,
       "factKey": "music:Q161402:Q448644:composer-mc",
       "variants": [
         {
@@ -33969,6 +34790,7 @@
         "en": "Toledo is the capital of the province of Toledo.",
         "es": "Toledo es la capital de la provincia de Toledo."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q54929:capital-mc",
       "variants": [
         {
@@ -34012,6 +34834,7 @@
         "en": "José Echegaray won the Nobel Prize in Literature in 1904.",
         "es": "José Echegaray ganó el Premio Nobel de Literatura en 1904."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q127349:1904:year-mc",
       "source": "https://www.wikidata.org/wiki/Q127349",
       "sourceTitle": {
@@ -34049,6 +34872,7 @@
         "en": "The chemical symbol of Helium is He (atomic number 2).",
         "es": "El símbolo químico de Helio es He (número atómico 2)."
       },
+      "difficulty": 1,
       "factKey": "element:He:symbol-from-name",
       "variants": [
         {
@@ -34092,6 +34916,7 @@
         "en": "Baalbek is a UNESCO World Heritage Site in Lebanon.",
         "es": "Baalbek es un sitio del Patrimonio Mundial de la UNESCO en Líbano."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -34140,6 +34965,7 @@
         "en": "Belize Barrier Reef is a UNESCO World Heritage Site in Belize.",
         "es": "Sistema de Reservas de la Barrera del Arrecife de Belice es un sitio del Patrimonio Mundial de la UNESCO en Belice."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -34188,6 +35014,7 @@
         "en": "Bandar Seri Begawan is the capital city of Brunei.",
         "es": "Bandar Seri Begawan es la capital de Brunei."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -34235,6 +35062,7 @@
         "en": "Patrick Heeney composed Amhrán na bhFiann.",
         "es": "Patrick Heeney compuso Himno nacional de Irlanda."
       },
+      "difficulty": 2,
       "factKey": "music:Q160672:Q3897739:composer-mc",
       "variants": [
         {
@@ -34278,6 +35106,7 @@
         "en": "Bilbao is the capital of the province of Biscay.",
         "es": "Bilbao es la capital de la provincia de Vizcaya."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q93366:capital-mc",
       "variants": [
         {
@@ -34321,6 +35150,7 @@
         "en": "International Peace Bureau won the Nobel Peace Prize in 1910.",
         "es": "Oficina Internacional por la Paz ganó el Premio Nobel de la Paz en 1910."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q252420:1910:year-mc",
       "source": "https://www.wikidata.org/wiki/Q252420",
       "sourceTitle": {
@@ -34358,6 +35188,7 @@
         "en": "The chemical symbol of Technetium is Tc (atomic number 43).",
         "es": "El símbolo químico de Tecnecio es Tc (número atómico 43)."
       },
+      "difficulty": 2,
       "factKey": "element:Tc:symbol-from-name",
       "variants": [
         {
@@ -34401,6 +35232,7 @@
         "en": "San José is the capital of Costa Rica.",
         "es": "San José es la capital de Costa Rica."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -34448,6 +35280,7 @@
         "en": "Los Glaciares National Park is a UNESCO World Heritage Site in Argentina.",
         "es": "Parque Nacional Los Glaciares es un sitio del Patrimonio Mundial de la UNESCO en Argentina."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -34496,6 +35329,7 @@
         "en": "Podgorica is the capital city of Montenegro.",
         "es": "Podgorica es la capital de Montenegro."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -34543,6 +35377,7 @@
         "en": "Matvei Blanter composed Katyusha.",
         "es": "Matvey Blanter compuso Katiusha."
       },
+      "difficulty": 2,
       "factKey": "music:Q18288:Q928993:composer-mc",
       "variants": [
         {
@@ -34586,6 +35421,7 @@
         "en": "Vitoria-Gasteiz is the capital of the province of Álava.",
         "es": "Vitoria es la capital de la provincia de Álava."
       },
+      "difficulty": 1,
       "factKey": "spain:province:Q81801:capital-mc",
       "variants": [
         {
@@ -34629,6 +35465,7 @@
         "en": "Dag Hammarskjöld received the Nobel Peace Prize in 1961.",
         "es": "Dag Hammarskjöld recibió el Premio Nobel de la Paz en 1961."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q1267:1961:laureate-mc",
       "variants": [
         {
@@ -34672,6 +35509,7 @@
         "en": "Radium has the symbol Ra and atomic number 88.",
         "es": "Radio tiene el símbolo Ra y el número atómico 88."
       },
+      "difficulty": 3,
       "factKey": "element:Ra:name-from-symbol",
       "variants": [
         {
@@ -34715,6 +35553,7 @@
         "en": "St. George's is the capital of Grenada.",
         "es": "Saint George es la capital de Grenada."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -34762,6 +35601,7 @@
         "en": "Bhimbetka rock shelters is a UNESCO World Heritage Site in India.",
         "es": "Abrigos rupestres de Bhimbetka es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -34810,6 +35650,7 @@
         "en": "The official language of Colombia is Spanish.",
         "es": "El idioma oficial de Colombia es español."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -34851,6 +35692,7 @@
         "en": "Freddie Mercury composed Somebody to Love.",
         "es": "Freddie Mercury compuso Somebody to Love."
       },
+      "difficulty": 3,
       "factKey": "music:Q744564:Q15869:composer-mc",
       "variants": [
         {
@@ -34894,6 +35736,7 @@
         "en": "Albacete is the capital of the province of Albacete.",
         "es": "Albacete es la capital de la provincia de Albacete."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q54889:capital-mc",
       "variants": [
         {
@@ -34937,6 +35780,7 @@
         "en": "Derek Walcott won the Nobel Prize in Literature in 1992.",
         "es": "Derek Walcott ganó el Premio Nobel de Literatura en 1992."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q132701:1992:year-mc",
       "source": "https://www.wikidata.org/wiki/Q132701",
       "sourceTitle": {
@@ -34974,6 +35818,7 @@
         "en": "The chemical symbol of Vanadium is V (atomic number 23).",
         "es": "El símbolo químico de Vanadio es V (número atómico 23)."
       },
+      "difficulty": 2,
       "factKey": "element:V:symbol-from-name",
       "variants": [
         {
@@ -35017,6 +35862,7 @@
         "en": "Budapest is the capital of Hungary.",
         "es": "Budapest es la capital de Hungría."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -35064,6 +35910,7 @@
         "en": "Komodo National Park is a UNESCO World Heritage Site in Indonesia.",
         "es": "Parque nacional de Komodo es un sitio del Patrimonio Mundial de la UNESCO en Indonesia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -35112,6 +35959,7 @@
         "en": "The official language of Liechtenstein is German.",
         "es": "El idioma oficial de Liechtenstein es alemán."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -35153,6 +36001,7 @@
         "en": "Ferenc Erkel composed Himnusz.",
         "es": "Ferenc Erkel compuso Himno Nacional de Hungría."
       },
+      "difficulty": 1,
       "factKey": "music:Q45788:Q316820:composer-mc",
       "variants": [
         {
@@ -35196,6 +36045,7 @@
         "en": "The province of Segovia is part of Castile and León.",
         "es": "La provincia de Segovia forma parte de Castilla y León."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q55283:community-mc",
       "source": "https://www.wikidata.org/wiki/Q55283",
       "sourceTitle": {
@@ -35233,6 +36083,7 @@
         "en": "Liu Xiaobo won the Nobel Peace Prize in 2010.",
         "es": "Liu Xiaobo ganó el Premio Nobel de la Paz en 2010."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q41617:2010:year-mc",
       "source": "https://www.wikidata.org/wiki/Q41617",
       "sourceTitle": {
@@ -35270,6 +36121,7 @@
         "en": "Cobalt has the symbol Co and atomic number 27.",
         "es": "Cobalto tiene el símbolo Co y el número atómico 27."
       },
+      "difficulty": 2,
       "factKey": "element:Co:name-from-symbol",
       "variants": [
         {
@@ -35313,6 +36165,7 @@
         "en": "Djibouti is the capital of Djibouti.",
         "es": "Ciudad de Yibuti es la capital de Djibouti."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -35360,6 +36213,7 @@
         "en": "Hampi is a UNESCO World Heritage Site in India.",
         "es": "Hampi es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -35408,6 +36262,7 @@
         "en": "The official currency of Mauritania is the Mauritanian ouguiya.",
         "es": "La moneda oficial de Mauritania es: Uguiya."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -35455,6 +36310,7 @@
         "en": "Freddie Mercury composed We Are the Champions.",
         "es": "Freddie Mercury compuso We Are the Champions."
       },
+      "difficulty": 2,
       "factKey": "music:Q238564:Q15869:composer-mc",
       "variants": [
         {
@@ -35498,6 +36354,7 @@
         "en": "The province of A Coruña is part of Galicia.",
         "es": "La provincia de La Coruña forma parte de Galicia."
       },
+      "difficulty": 2,
       "factKey": "spain:province:Q82119:community-mc",
       "source": "https://www.wikidata.org/wiki/Q82119",
       "sourceTitle": {
@@ -35535,6 +36392,7 @@
         "en": "Narges Mohammadi won the Nobel Peace Prize in 2023.",
         "es": "Narges Mohammadi ganó el Premio Nobel de la Paz en 2023."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q4967771:2023:year-mc",
       "source": "https://www.wikidata.org/wiki/Q4967771",
       "sourceTitle": {
@@ -35572,6 +36430,7 @@
         "en": "Cadmium has the symbol Cd and atomic number 48.",
         "es": "Cadmio tiene el símbolo Cd y el número atómico 48."
       },
+      "difficulty": 2,
       "factKey": "element:Cd:name-from-symbol",
       "variants": [
         {
@@ -35615,6 +36474,7 @@
         "en": "M'zab is a UNESCO World Heritage Site in Algeria.",
         "es": "Valle de M'Zab es un sitio del Patrimonio Mundial de la UNESCO en Argelia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -35663,6 +36523,7 @@
         "en": "Virgin Komi Forests is a UNESCO World Heritage Site in Russia.",
         "es": "Bosques vírgenes de Komi es un sitio del Patrimonio Mundial de la UNESCO en Rusia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -35711,6 +36572,7 @@
         "en": "The official language of Ghana is English.",
         "es": "El idioma oficial de Ghana es inglés."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -35752,6 +36614,7 @@
         "en": "Joseph Haydn composed Deutschlandlied.",
         "es": "Joseph Haydn compuso Deutschlandlied."
       },
+      "difficulty": 1,
       "factKey": "music:Q44042:Q7349:composer-mc",
       "variants": [
         {
@@ -35795,6 +36658,7 @@
         "en": "T. S. Eliot received the Nobel Prize in Literature in 1948.",
         "es": "T. S. Eliot recibió el Premio Nobel de Literatura en 1948."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q37767:1948:laureate-mc",
       "variants": [
         {
@@ -35838,6 +36702,7 @@
         "en": "Copernicium has the symbol Cn and atomic number 112.",
         "es": "Copernicio tiene el símbolo Cn y el número atómico 112."
       },
+      "difficulty": 3,
       "factKey": "element:Cn:name-from-symbol",
       "variants": [
         {
@@ -35881,6 +36746,7 @@
         "en": "Valletta is the capital of Malta.",
         "es": "La Valeta es la capital de Malta."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -35928,6 +36794,7 @@
         "en": "Great Living Chola Temples is a UNESCO World Heritage Site in India.",
         "es": "Grandes templos vivientes Chola es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -35976,6 +36843,7 @@
         "en": "Conakry is the capital city of Guinea.",
         "es": "Conakri es la capital de Guinea."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -36023,6 +36891,7 @@
         "en": "James James composed Hen Wlad Fy Nhadau.",
         "es": "James James compuso Hen Wlad Fy Nhadau."
       },
+      "difficulty": 2,
       "factKey": "music:Q160036:Q3161184:composer-mc",
       "variants": [
         {
@@ -36066,6 +36935,7 @@
         "en": "Samuel Beckett received the Nobel Prize in Literature in 1969.",
         "es": "Samuel Beckett recibió el Premio Nobel de Literatura en 1969."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q37327:1969:laureate-mc",
       "variants": [
         {
@@ -36109,6 +36979,7 @@
         "en": "Moscovium has the symbol Mc and atomic number 115.",
         "es": "Moscovio tiene el símbolo Mc y el número atómico 115."
       },
+      "difficulty": 3,
       "factKey": "element:Mc:name-from-symbol",
       "variants": [
         {
@@ -36152,6 +37023,7 @@
         "en": "Tegucigalpa is the capital of Honduras.",
         "es": "Tegucigalpa es la capital de Honduras."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -36199,6 +37071,7 @@
         "en": "Roskilde Cathedral is a UNESCO World Heritage Site in Denmark.",
         "es": "Catedral de Roskilde es un sitio del Patrimonio Mundial de la UNESCO en Dinamarca."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -36247,6 +37120,7 @@
         "en": "Yaoundé is the capital city of Cameroon.",
         "es": "Yaundé es la capital de Camerún."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -36294,6 +37168,7 @@
         "en": "Madonna composed Born This Way.",
         "es": "Madonna compuso Born This Way."
       },
+      "difficulty": 3,
       "factKey": "music:Q189002:Q1744:composer-mc",
       "variants": [
         {
@@ -36337,6 +37212,7 @@
         "en": "Jon Fosse received the Nobel Prize in Literature in 2023.",
         "es": "Jon Fosse recibió el Premio Nobel de Literatura en 2023."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q443868:2023:laureate-mc",
       "variants": [
         {
@@ -36380,6 +37256,7 @@
         "en": "Samarium has the symbol Sm and atomic number 62.",
         "es": "Samario tiene el símbolo Sm y el número atómico 62."
       },
+      "difficulty": 3,
       "factKey": "element:Sm:name-from-symbol",
       "variants": [
         {
@@ -36423,6 +37300,7 @@
         "en": "Buenos Aires is the capital of Argentina.",
         "es": "Buenos Aires es la capital de Argentina."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -36470,6 +37348,7 @@
         "en": "Tsodilo is a UNESCO World Heritage Site in Botswana.",
         "es": "Tsodilo es un sitio del Patrimonio Mundial de la UNESCO en Botsuana."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -36518,6 +37397,7 @@
         "en": "The official currency of Burundi is the Burundian franc.",
         "es": "La moneda oficial de Burundi es: Franco burundés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -36565,6 +37445,7 @@
         "en": "Ahmed Ghulamali Chagla composed Qaumi Taranah.",
         "es": "Ahmed Ghulamali Chagla compuso Pak sarzamin shad bad."
       },
+      "difficulty": 2,
       "factKey": "music:Q213267:Q3246408:composer-mc",
       "variants": [
         {
@@ -36608,6 +37489,7 @@
         "en": "Eugenio Montale won the Nobel Prize in Literature in 1975.",
         "es": "Eugenio Montale ganó el Premio Nobel de Literatura en 1975."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q83174:1975:year-mc",
       "source": "https://www.wikidata.org/wiki/Q83174",
       "sourceTitle": {
@@ -36645,6 +37527,7 @@
         "en": "Magnesium has the symbol Mg and atomic number 12.",
         "es": "Magnesio tiene el símbolo Mg y el número atómico 12."
       },
+      "difficulty": 1,
       "factKey": "element:Mg:name-from-symbol",
       "variants": [
         {
@@ -36688,6 +37571,7 @@
         "en": "Nazca Lines is a UNESCO World Heritage Site in Peru.",
         "es": "Líneas de Nazca es un sitio del Patrimonio Mundial de la UNESCO en Perú."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -36736,6 +37620,7 @@
         "en": "Gorée is a UNESCO World Heritage Site in Senegal.",
         "es": "Isla de Gorea es un sitio del Patrimonio Mundial de la UNESCO en Senegal."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -36784,6 +37669,7 @@
         "en": "The official currency of Moldova is the Moldovan leu.",
         "es": "La moneda oficial de Moldavia es: Leu moldavo."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -36831,6 +37717,7 @@
         "en": "Antonio Vivaldi composed The Four Seasons.",
         "es": "Antonio Vivaldi compuso Las cuatro estaciones."
       },
+      "difficulty": 2,
       "factKey": "music:Q12016:Q1340:composer-mc",
       "variants": [
         {
@@ -36874,6 +37761,7 @@
         "en": "Albert Camus received the Nobel Prize in Literature in 1957.",
         "es": "Albert Camus recibió el Premio Nobel de Literatura en 1957."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q34670:1957:laureate-mc",
       "variants": [
         {
@@ -36917,6 +37805,7 @@
         "en": "The chemical symbol of Iridium is Ir (atomic number 77).",
         "es": "El símbolo químico de Iridio es Ir (número atómico 77)."
       },
+      "difficulty": 3,
       "factKey": "element:Ir:symbol-from-name",
       "variants": [
         {
@@ -36960,6 +37849,7 @@
         "en": "Belmopan is the capital of Belize.",
         "es": "Belmopán es la capital de Belice."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -37007,6 +37897,7 @@
         "en": "Qasr Amra is a UNESCO World Heritage Site in Jordan.",
         "es": "Qusair Amra es un sitio del Patrimonio Mundial de la UNESCO en Jordania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -37055,6 +37946,7 @@
         "en": "Blenheim Palace is a UNESCO World Heritage Site in United Kingdom.",
         "es": "Palacio de Blenheim es un sitio del Patrimonio Mundial de la UNESCO en Reino Unido."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -37103,6 +37995,7 @@
         "en": "George Frideric Handel composed Messiah.",
         "es": "Georg Friedrich Händel compuso El Mesías."
       },
+      "difficulty": 3,
       "factKey": "music:Q207732:Q7302:composer-mc",
       "variants": [
         {
@@ -37146,6 +38039,7 @@
         "en": "Czesław Miłosz received the Nobel Prize in Literature in 1980.",
         "es": "Czesław Miłosz recibió el Premio Nobel de Literatura en 1980."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q45970:1980:laureate-mc",
       "variants": [
         {
@@ -37189,6 +38083,7 @@
         "en": "The chemical symbol of Plutonium is Pu (atomic number 94).",
         "es": "El símbolo químico de Plutonio es Pu (número atómico 94)."
       },
+      "difficulty": 3,
       "factKey": "element:Pu:symbol-from-name",
       "variants": [
         {
@@ -37232,6 +38127,7 @@
         "en": "Addis Ababa is the capital of Ethiopia.",
         "es": "Adís Abeba es la capital de Etiopía."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -37279,6 +38175,7 @@
         "en": "Reichenau Island is a UNESCO World Heritage Site in Germany.",
         "es": "Reichenau es un sitio del Patrimonio Mundial de la UNESCO en Alemania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -37327,6 +38224,7 @@
         "en": "The official language of Indonesia is Indonesian.",
         "es": "El idioma oficial de Indonesia es indonesio."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -37368,6 +38266,7 @@
         "en": "Richard Wagner composed Lohengrin.",
         "es": "Richard Wagner compuso Lohengrin."
       },
+      "difficulty": 3,
       "factKey": "music:Q23085:Q1511:composer-mc",
       "variants": [
         {
@@ -37411,6 +38310,7 @@
         "en": "Aristide Briand won the Nobel Peace Prize in 1926.",
         "es": "Aristide Briand ganó el Premio Nobel de la Paz en 1926."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q179888:1926:year-mc",
       "source": "https://www.wikidata.org/wiki/Q179888",
       "sourceTitle": {
@@ -37448,6 +38348,7 @@
         "en": "The chemical symbol of Ruthenium is Ru (atomic number 44).",
         "es": "El símbolo químico de Rutenio es Ru (número atómico 44)."
       },
+      "difficulty": 2,
       "factKey": "element:Ru:symbol-from-name",
       "variants": [
         {
@@ -37491,6 +38392,7 @@
         "en": "Tallinn is the capital of Estonia.",
         "es": "Tallin es la capital de Estonia."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -37538,6 +38440,7 @@
         "en": "Göbekli Tepe is a UNESCO World Heritage Site in Turkey.",
         "es": "Göbekli Tepe es un sitio del Patrimonio Mundial de la UNESCO en Turquía."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -37586,6 +38489,7 @@
         "en": "The official language of Iran is Persian.",
         "es": "El idioma oficial de Iran es persa."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -37627,6 +38531,7 @@
         "en": "Ludwig van Beethoven composed Fidelio.",
         "es": "Ludwig van Beethoven compuso Fidelio."
       },
+      "difficulty": 3,
       "factKey": "music:Q193778:Q255:composer-mc",
       "variants": [
         {
@@ -37670,6 +38575,7 @@
         "en": "Tenzin Gyatso won the Nobel Peace Prize in 1989.",
         "es": "Tenzin Gyatso ganó el Premio Nobel de la Paz en 1989."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q17293:1989:year-mc",
       "source": "https://www.wikidata.org/wiki/Q17293",
       "sourceTitle": {
@@ -37707,6 +38613,7 @@
         "en": "Meitnerium has the symbol Mt and atomic number 109.",
         "es": "Meitnerio tiene el símbolo Mt y el número atómico 109."
       },
+      "difficulty": 3,
       "factKey": "element:Mt:name-from-symbol",
       "variants": [
         {
@@ -37750,6 +38657,7 @@
         "en": "Gunung Mulu National Park is a UNESCO World Heritage Site in Malaysia.",
         "es": "Parque nacional de Gunung Mulu es un sitio del Patrimonio Mundial de la UNESCO en Malasia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -37798,6 +38706,7 @@
         "en": "Sydney Opera House is a UNESCO World Heritage Site in Australia.",
         "es": "Ópera de Sídney es un sitio del Patrimonio Mundial de la UNESCO en Australia."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -37846,6 +38755,7 @@
         "en": "The official currency of Slovenia is the Euro.",
         "es": "La moneda oficial de Eslovenia es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -37893,6 +38803,7 @@
         "en": "traditional composed Auld Lang Syne.",
         "es": "tradicional compuso Auld Lang Syne."
       },
+      "difficulty": 2,
       "factKey": "music:Q211939:Q56260622:composer-mc",
       "variants": [
         {
@@ -37936,6 +38847,7 @@
         "en": "Wole Soyinka received the Nobel Prize in Literature in 1986.",
         "es": "Wole Soyinka recibió el Premio Nobel de Literatura en 1986."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q41488:1986:laureate-mc",
       "variants": [
         {
@@ -37979,6 +38891,7 @@
         "en": "The chemical symbol of Manganese is Mn (atomic number 25).",
         "es": "El símbolo químico de Manganeso es Mn (número atómico 25)."
       },
+      "difficulty": 2,
       "factKey": "element:Mn:symbol-from-name",
       "variants": [
         {
@@ -38022,6 +38935,7 @@
         "en": "Sagarmatha National Park is a UNESCO World Heritage Site in Nepal.",
         "es": "Parque nacional de Sagarmatha es un sitio del Patrimonio Mundial de la UNESCO en Nepal."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -38070,6 +38984,7 @@
         "en": "Doñana National Park is a UNESCO World Heritage Site in Spain.",
         "es": "Parque Nacional de Doñana es un sitio del Patrimonio Mundial de la UNESCO en España."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -38118,6 +39033,7 @@
         "en": "Kakadu National Park is a UNESCO World Heritage Site in Australia.",
         "es": "Parque Nacional Kakadu es un sitio del Patrimonio Mundial de la UNESCO en Australia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -38166,6 +39082,7 @@
         "en": "Simon-Pierre Boka composed Debout Congolais.",
         "es": "Simon-Pierre Boka compuso Debout Congolaise."
       },
+      "difficulty": 3,
       "factKey": "music:Q222294:Q3484177:composer-mc",
       "variants": [
         {
@@ -38209,6 +39126,7 @@
         "en": "Henri La Fontaine won the Nobel Peace Prize in 1913.",
         "es": "Henri La Fontaine ganó el Premio Nobel de la Paz en 1913."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q190894:1913:year-mc",
       "source": "https://www.wikidata.org/wiki/Q190894",
       "sourceTitle": {
@@ -38246,6 +39164,7 @@
         "en": "Tungsten has the symbol W and atomic number 74.",
         "es": "Wolframio tiene el símbolo W y el número atómico 74."
       },
+      "difficulty": 3,
       "factKey": "element:W:name-from-symbol",
       "variants": [
         {
@@ -38289,6 +39208,7 @@
         "en": "Guatemala City is the capital of Guatemala.",
         "es": "Ciudad de Guatemala es la capital de Guatemala."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -38336,6 +39256,7 @@
         "en": "Wooden Tserkvas of the Carpathian Region in Poland and Ukraine is a UNESCO World Heritage Site in Poland.",
         "es": "Tserkvas de madera de la región de los Cárpatos en Polonia y Ucrania es un sitio del Patrimonio Mundial de la UNESCO en Polonia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -38384,6 +39305,7 @@
         "en": "The official currency of Benin is the West African CFA franc.",
         "es": "La moneda oficial de Benín es: Franco CFA de África Occidental."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -38431,6 +39353,7 @@
         "en": "Giacomo Puccini composed Turandot.",
         "es": "Giacomo Puccini compuso Turandot."
       },
+      "difficulty": 2,
       "factKey": "music:Q207990:Q7311:composer-mc",
       "variants": [
         {
@@ -38474,6 +39397,7 @@
         "en": "Heinrich Böll received the Nobel Prize in Literature in 1972.",
         "es": "Heinrich Böll recibió el Premio Nobel de Literatura en 1972."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q42747:1972:laureate-mc",
       "variants": [
         {
@@ -38517,6 +39441,7 @@
         "en": "Thulium has the symbol Tm and atomic number 69.",
         "es": "Tulio tiene el símbolo Tm y el número atómico 69."
       },
+      "difficulty": 3,
       "factKey": "element:Tm:name-from-symbol",
       "variants": [
         {
@@ -38560,6 +39485,7 @@
         "en": "Hanoi is the capital of Vietnam.",
         "es": "Hanói es la capital de Vietnam."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -38607,6 +39533,7 @@
         "en": "Salonga National Park is a UNESCO World Heritage Site in Democratic Republic of the Congo.",
         "es": "Parque nacional Salonga es un sitio del Patrimonio Mundial de la UNESCO en República Democrática del Congo."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -38655,6 +39582,7 @@
         "en": "The official currency of Uruguay is the Uruguayan peso.",
         "es": "La moneda oficial de Uruguay es: Peso uruguayo."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -38702,6 +39630,7 @@
         "en": "Walter Afanasieff composed All I Want for Christmas Is You.",
         "es": "Walter Afanasieff compuso All I Want for Christmas Is You."
       },
+      "difficulty": 3,
       "factKey": "music:Q653991:Q721684:composer-mc",
       "variants": [
         {
@@ -38745,6 +39674,7 @@
         "en": "Henryk Sienkiewicz received the Nobel Prize in Literature in 1905.",
         "es": "Henryk Sienkiewicz recibió el Premio Nobel de Literatura en 1905."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q41502:1905:laureate-mc",
       "variants": [
         {
@@ -38788,6 +39718,7 @@
         "en": "The chemical symbol of Nobelium is No (atomic number 102).",
         "es": "El símbolo químico de Nobelio es No (número atómico 102)."
       },
+      "difficulty": 3,
       "factKey": "element:No:symbol-from-name",
       "variants": [
         {
@@ -38831,6 +39762,7 @@
         "en": "Sundarbans National Park is a UNESCO World Heritage Site in India.",
         "es": "Parque nacional de Sundarbans es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -38879,6 +39811,7 @@
         "en": "Mosque City of Bagerhat is a UNESCO World Heritage Site in Bangladesh.",
         "es": "Ciudad-mezquita de Bagerhat es un sitio del Patrimonio Mundial de la UNESCO en Bangladés."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -38927,6 +39860,7 @@
         "en": "The official currency of Dominica is the Eastern Caribbean dollar.",
         "es": "La moneda oficial de Dominica es: Dólar del Caribe Oriental."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -38974,6 +39908,7 @@
         "en": "Johann Sebastian Bach composed The Well-Tempered Clavier.",
         "es": "Johann Sebastian Bach compuso El clave bien temperado."
       },
+      "difficulty": 3,
       "factKey": "music:Q211971:Q1339:composer-mc",
       "variants": [
         {
@@ -39017,6 +39952,7 @@
         "en": "Nansen International Office for Refugees received the Nobel Peace Prize in 1938.",
         "es": "Oficina Internacional Nansen para los Refugiados recibió el Premio Nobel de la Paz en 1938."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q743558:1938:laureate-mc",
       "variants": [
         {
@@ -39060,6 +39996,7 @@
         "en": "Titanium has the symbol Ti and atomic number 22.",
         "es": "Titanio tiene el símbolo Ti y el número atómico 22."
       },
+      "difficulty": 2,
       "factKey": "element:Ti:name-from-symbol",
       "variants": [
         {
@@ -39103,6 +40040,7 @@
         "en": "Warsaw is the capital of Poland.",
         "es": "Varsovia es la capital de Polonia."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -39150,6 +40088,7 @@
         "en": "St Kilda is a UNESCO World Heritage Site in United Kingdom.",
         "es": "San Kilda es un sitio del Patrimonio Mundial de la UNESCO en Reino Unido."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -39198,6 +40137,7 @@
         "en": "The official currency of Albania is the Albanian lek.",
         "es": "La moneda oficial de Albania es: Lek albanés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -39245,6 +40185,7 @@
         "en": "Giuseppe Verdi composed Il trovatore.",
         "es": "Giuseppe Verdi compuso El trovador."
       },
+      "difficulty": 3,
       "factKey": "music:Q203470:Q7317:composer-mc",
       "variants": [
         {
@@ -39288,6 +40229,7 @@
         "en": "Ellen Johnson Sirleaf won the Nobel Peace Prize in 2011.",
         "es": "Ellen Johnson-Sirleaf ganó el Premio Nobel de la Paz en 2011."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q43179:2011:year-mc",
       "source": "https://www.wikidata.org/wiki/Q43179",
       "sourceTitle": {
@@ -39325,6 +40267,7 @@
         "en": "Carbon has the symbol C and atomic number 6.",
         "es": "Carbono tiene el símbolo C y el número atómico 6."
       },
+      "difficulty": 1,
       "factKey": "element:C:name-from-symbol",
       "variants": [
         {
@@ -39368,6 +40311,7 @@
         "en": "Copenhagen is the capital of Denmark.",
         "es": "Copenhague es la capital de Dinamarca."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -39415,6 +40359,7 @@
         "en": "Mir Castle Complex is a UNESCO World Heritage Site in Belarus.",
         "es": "Castillo de Mir es un sitio del Patrimonio Mundial de la UNESCO en Bielorrusia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -39463,6 +40408,7 @@
         "en": "Montevideo is the capital city of Uruguay.",
         "es": "Montevideo es la capital de Uruguay."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -39510,6 +40456,7 @@
         "en": "Roy Williamson composed Flower of Scotland.",
         "es": "Roy Williamson compuso Flower of Scotland."
       },
+      "difficulty": 3,
       "factKey": "music:Q208275:Q638583:composer-mc",
       "variants": [
         {
@@ -39553,6 +40500,7 @@
         "en": "Mikhail Sholokhov received the Nobel Prize in Literature in 1965.",
         "es": "Mijaíl Shólojov recibió el Premio Nobel de Literatura en 1965."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q42398:1965:laureate-mc",
       "variants": [
         {
@@ -39596,6 +40544,7 @@
         "en": "The chemical symbol of Nihonium is Nh (atomic number 113).",
         "es": "El símbolo químico de Nihonio es Nh (número atómico 113)."
       },
+      "difficulty": 3,
       "factKey": "element:Nh:symbol-from-name",
       "variants": [
         {
@@ -39639,6 +40588,7 @@
         "en": "Luanda is the capital of Angola.",
         "es": "Luanda es la capital de Angola."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -39686,6 +40636,7 @@
         "en": "Rock-hewn Churches of Ivanovo is a UNESCO World Heritage Site in Bulgaria.",
         "es": "iglesias rupestres de Ivanovo es un sitio del Patrimonio Mundial de la UNESCO en Bulgaria."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -39734,6 +40685,7 @@
         "en": "Macquarie Island is a UNESCO World Heritage Site in Australia.",
         "es": "Isla Macquarie es un sitio del Patrimonio Mundial de la UNESCO en Australia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -39782,6 +40734,7 @@
         "en": "Alberich Zwyssig composed Swiss Psalm.",
         "es": "Alberik Zwyssig compuso Himno de Suiza."
       },
+      "difficulty": 2,
       "factKey": "music:Q182536:Q667651:composer-mc",
       "variants": [
         {
@@ -39825,6 +40778,7 @@
         "en": "Randal Cremer won the Nobel Peace Prize in 1903.",
         "es": "William Randal Cremer ganó el Premio Nobel de la Paz en 1903."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q189841:1903:year-mc",
       "source": "https://www.wikidata.org/wiki/Q189841",
       "sourceTitle": {
@@ -39862,6 +40816,7 @@
         "en": "Americium has the symbol Am and atomic number 95.",
         "es": "Americio tiene el símbolo Am y el número atómico 95."
       },
+      "difficulty": 3,
       "factKey": "element:Am:name-from-symbol",
       "variants": [
         {
@@ -39905,6 +40860,7 @@
         "en": "Stockholm is the capital of Sweden.",
         "es": "Estocolmo es la capital de Suecia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -39952,6 +40908,7 @@
         "en": "Butrint is a UNESCO World Heritage Site in Albania.",
         "es": "Butrinto es un sitio del Patrimonio Mundial de la UNESCO en Albania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -40000,6 +40957,7 @@
         "en": "The official currency of Iraq is the Iraqi dinar.",
         "es": "La moneda oficial de Irak es: Dinar iraquí."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -40047,6 +41005,7 @@
         "en": "Michael Jackson composed Billie Jean.",
         "es": "Michael Jackson compuso Billie Jean."
       },
+      "difficulty": 2,
       "factKey": "music:Q193319:Q2831:composer-mc",
       "variants": [
         {
@@ -40090,6 +41049,7 @@
         "en": "William Faulkner won the Nobel Prize in Literature in 1949.",
         "es": "William Faulkner ganó el Premio Nobel de Literatura en 1949."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q38392:1949:year-mc",
       "source": "https://www.wikidata.org/wiki/Q38392",
       "sourceTitle": {
@@ -40127,6 +41087,7 @@
         "en": "The chemical symbol of Moscovium is Mc (atomic number 115).",
         "es": "El símbolo químico de Moscovio es Mc (número atómico 115)."
       },
+      "difficulty": 3,
       "factKey": "element:Mc:symbol-from-name",
       "variants": [
         {
@@ -40170,6 +41131,7 @@
         "en": "L'Anse aux Meadows is a UNESCO World Heritage Site in Canada.",
         "es": "L'Anse aux Meadows es un sitio del Patrimonio Mundial de la UNESCO en Canadá."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -40218,6 +41180,7 @@
         "en": "Cradle of Humankind is a UNESCO World Heritage Site in South Africa.",
         "es": "Cuna de la Humanidad es un sitio del Patrimonio Mundial de la UNESCO en Sudáfrica."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -40266,6 +41229,7 @@
         "en": "Freetown is the capital city of Sierra Leone.",
         "es": "Freetown es la capital de Sierra Leone."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -40313,6 +41277,7 @@
         "en": "Luvsanjambyn Mördorj composed National anthem of Mongolia.",
         "es": "Luvsanjambyn Mördorj compuso Himno nacional de Mongolia."
       },
+      "difficulty": 3,
       "factKey": "music:Q271864:Q2153979:composer-mc",
       "variants": [
         {
@@ -40356,6 +41321,7 @@
         "en": "Joseph Brodsky won the Nobel Prize in Literature in 1987.",
         "es": "Joseph Brodsky ganó el Premio Nobel de Literatura en 1987."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q862:1987:year-mc",
       "source": "https://www.wikidata.org/wiki/Q862",
       "sourceTitle": {
@@ -40393,6 +41359,7 @@
         "en": "The chemical symbol of Silver is Ag (atomic number 47).",
         "es": "El símbolo químico de Plata es Ag (número atómico 47)."
       },
+      "difficulty": 2,
       "factKey": "element:Ag:symbol-from-name",
       "variants": [
         {
@@ -40436,6 +41403,7 @@
         "en": "Niokolo-Koba National Park is a UNESCO World Heritage Site in Senegal.",
         "es": "Parque nacional Niokolo-Koba es un sitio del Patrimonio Mundial de la UNESCO en Senegal."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -40484,6 +41452,7 @@
         "en": "Porto Venere is a UNESCO World Heritage Site in Italy.",
         "es": "Porto Venere es un sitio del Patrimonio Mundial de la UNESCO en Italia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -40532,6 +41501,7 @@
         "en": "The official currency of Sri Lanka is the Sri Lankan rupee.",
         "es": "La moneda oficial de Sri Lanka es: Rupia esrilanquesa."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -40579,6 +41549,7 @@
         "en": "Andrew Lloyd Webber composed Jesus Christ Superstar.",
         "es": "Andrew Lloyd Webber compuso Jesus Christ Superstar."
       },
+      "difficulty": 3,
       "factKey": "music:Q242667:Q180975:composer-mc",
       "variants": [
         {
@@ -40622,6 +41593,7 @@
         "en": "Johannes V. Jensen received the Nobel Prize in Literature in 1944.",
         "es": "Johannes Vilhelm Jensen recibió el Premio Nobel de Literatura en 1944."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q159552:1944:laureate-mc",
       "variants": [
         {
@@ -40665,6 +41637,7 @@
         "en": "The chemical symbol of Copper is Cu (atomic number 29).",
         "es": "El símbolo químico de Cobre es Cu (número atómico 29)."
       },
+      "difficulty": 2,
       "factKey": "element:Cu:symbol-from-name",
       "variants": [
         {
@@ -40708,6 +41681,7 @@
         "en": "Cueva de las Manos is a UNESCO World Heritage Site in Argentina.",
         "es": "Cueva de las Manos es un sitio del Patrimonio Mundial de la UNESCO en Argentina."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -40756,6 +41730,7 @@
         "en": "Bam is a UNESCO World Heritage Site in Iran.",
         "es": "Bam es un sitio del Patrimonio Mundial de la UNESCO en Irán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -40804,6 +41779,7 @@
         "en": "Paramaribo is the capital city of Suriname.",
         "es": "Paramaribo es la capital de Surinam."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -40851,6 +41827,7 @@
         "en": "Herbert Pepper composed La Renaissance.",
         "es": "Herbert Pepper compuso La Renaissance."
       },
+      "difficulty": 3,
       "factKey": "music:Q467988:Q18223409:composer-mc",
       "variants": [
         {
@@ -40894,6 +41871,7 @@
         "en": "Léon Jouhaux received the Nobel Peace Prize in 1951.",
         "es": "Léon Jouhaux recibió el Premio Nobel de la Paz en 1951."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q155415:1951:laureate-mc",
       "variants": [
         {
@@ -40937,6 +41915,7 @@
         "en": "Mendelevium has the symbol Md and atomic number 101.",
         "es": "Mendelevio tiene el símbolo Md y el número atómico 101."
       },
+      "difficulty": 3,
       "factKey": "element:Md:name-from-symbol",
       "variants": [
         {
@@ -40980,6 +41959,7 @@
         "en": "Puerto Princesa Subterranean River National Park is a UNESCO World Heritage Site in Philippines.",
         "es": "Parque nacional del río subterráneo de Puerto Princesa es un sitio del Patrimonio Mundial de la UNESCO en Filipinas."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -41028,6 +42008,7 @@
         "en": "Holašovice is a UNESCO World Heritage Site in Czech Republic.",
         "es": "Holašovice es un sitio del Patrimonio Mundial de la UNESCO en República Checa."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -41076,6 +42057,7 @@
         "en": "The official currency of Malaysia is the Malaysian ringgit.",
         "es": "La moneda oficial de Malasia es: Ringgit."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -41123,6 +42105,7 @@
         "en": "Pyotr Ilyich Tchaikovsky composed Swan Lake.",
         "es": "Piotr Ilich Chaikovski compuso El lago de los cisnes."
       },
+      "difficulty": 2,
       "factKey": "music:Q199786:Q7315:composer-mc",
       "variants": [
         {
@@ -41166,6 +42149,7 @@
         "en": "Frank B. Kellogg won the Nobel Peace Prize in 1929.",
         "es": "Frank Billings Kellogg ganó el Premio Nobel de la Paz en 1929."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q193009:1929:year-mc",
       "source": "https://www.wikidata.org/wiki/Q193009",
       "sourceTitle": {
@@ -41203,6 +42187,7 @@
         "en": "Iron has the symbol Fe and atomic number 26.",
         "es": "Hierro tiene el símbolo Fe y el número atómico 26."
       },
+      "difficulty": 2,
       "factKey": "element:Fe:name-from-symbol",
       "variants": [
         {
@@ -41246,6 +42231,7 @@
         "en": "Paris is the capital of France.",
         "es": "París es la capital de Francia."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -41293,6 +42279,7 @@
         "en": "Mystras is a UNESCO World Heritage Site in Greece.",
         "es": "Mistrá es un sitio del Patrimonio Mundial de la UNESCO en Grecia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -41341,6 +42328,7 @@
         "en": "Washington, D.C. is the capital city of United States.",
         "es": "Washington D. C. es la capital de Estados Unidos."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -41388,6 +42376,7 @@
         "en": "Fredrik Pacius composed Maamme.",
         "es": "Fredrik Pacius compuso Maamme."
       },
+      "difficulty": 2,
       "factKey": "music:Q162483:Q327024:composer-mc",
       "variants": [
         {
@@ -41431,6 +42420,7 @@
         "en": "Władysław Reymont received the Nobel Prize in Literature in 1924.",
         "es": "Władysław Reymont recibió el Premio Nobel de Literatura en 1924."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q121180:1924:laureate-mc",
       "variants": [
         {
@@ -41474,6 +42464,7 @@
         "en": "Dysprosium has the symbol Dy and atomic number 66.",
         "es": "Disprosio tiene el símbolo Dy y el número atómico 66."
       },
+      "difficulty": 3,
       "factKey": "element:Dy:name-from-symbol",
       "variants": [
         {
@@ -41517,6 +42508,7 @@
         "en": "Riga is the capital of Latvia.",
         "es": "Riga es la capital de Letonia."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -41564,6 +42556,7 @@
         "en": "Copán is a UNESCO World Heritage Site in Honduras.",
         "es": "Copán es un sitio del Patrimonio Mundial de la UNESCO en Honduras."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -41612,6 +42605,7 @@
         "en": "Honiara is the capital city of Solomon Islands.",
         "es": "Honiara es la capital de Islas Salomón."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -41659,6 +42653,7 @@
         "en": "Afonso Redentor Araújo composed Pátria.",
         "es": "Afonso Redentor Araújo compuso Pátria."
       },
+      "difficulty": 3,
       "factKey": "music:Q327746:Q383463:composer-mc",
       "variants": [
         {
@@ -41702,6 +42697,7 @@
         "en": "Grazia Deledda received the Nobel Prize in Literature in 1926.",
         "es": "Grazia Deledda recibió el Premio Nobel de Literatura en 1926."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q7728:1926:laureate-mc",
       "variants": [
         {
@@ -41745,6 +42741,7 @@
         "en": "The chemical symbol of Cobalt is Co (atomic number 27).",
         "es": "El símbolo químico de Cobalto es Co (número atómico 27)."
       },
+      "difficulty": 2,
       "factKey": "element:Co:symbol-from-name",
       "variants": [
         {
@@ -41788,6 +42785,7 @@
         "en": "Solovetsky Islands is a UNESCO World Heritage Site in Russia.",
         "es": "Islas Solovetsky es un sitio del Patrimonio Mundial de la UNESCO en Rusia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -41836,6 +42834,7 @@
         "en": "Hạ Long Bay is a UNESCO World Heritage Site in Vietnam.",
         "es": "bahía de Ha-Long es un sitio del Patrimonio Mundial de la UNESCO en Vietnam."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -41884,6 +42883,7 @@
         "en": "Ouagadougou is the capital city of Burkina Faso.",
         "es": "Uagadugú es la capital de Burkina Faso."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -41931,6 +42931,7 @@
         "en": "Kgalemang Tumediso Motsete composed Fatshe leno la rona.",
         "es": "Kgalemang Tumedisco Motsete compuso Fatshe leno la rona."
       },
+      "difficulty": 3,
       "factKey": "music:Q221708:Q18609709:composer-mc",
       "variants": [
         {
@@ -41974,6 +42975,7 @@
         "en": "Arthur Henderson received the Nobel Peace Prize in 1934.",
         "es": "Arthur Henderson recibió el Premio Nobel de la Paz en 1934."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q208665:1934:laureate-mc",
       "variants": [
         {
@@ -42017,6 +43019,7 @@
         "en": "Rhenium has the symbol Re and atomic number 75.",
         "es": "Renio tiene el símbolo Re y el número atómico 75."
       },
+      "difficulty": 3,
       "factKey": "element:Re:name-from-symbol",
       "variants": [
         {
@@ -42060,6 +43063,7 @@
         "en": "Mesa Verde National Park is a UNESCO World Heritage Site in United States.",
         "es": "Parque nacional Mesa Verde es un sitio del Patrimonio Mundial de la UNESCO en Estados Unidos."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -42108,6 +43112,7 @@
         "en": "Hatra is a UNESCO World Heritage Site in Iraq.",
         "es": "Hatra es un sitio del Patrimonio Mundial de la UNESCO en Irak."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -42156,6 +43161,7 @@
         "en": "Doha is the capital city of Qatar.",
         "es": "Doha es la capital de Catar."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -42203,6 +43209,7 @@
         "en": "Pyotr Ilyich Tchaikovsky composed The Nutcracker.",
         "es": "Piotr Ilich Chaikovski compuso El cascanueces."
       },
+      "difficulty": 2,
       "factKey": "music:Q193705:Q7315:composer-mc",
       "variants": [
         {
@@ -42246,6 +43253,7 @@
         "en": "Carlos Saavedra Lamas won the Nobel Peace Prize in 1936.",
         "es": "Carlos Saavedra Lamas ganó el Premio Nobel de la Paz en 1936."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q193672:1936:year-mc",
       "source": "https://www.wikidata.org/wiki/Q193672",
       "sourceTitle": {
@@ -42283,6 +43291,7 @@
         "en": "The chemical symbol of Scandium is Sc (atomic number 21).",
         "es": "El símbolo químico de Escandio es Sc (número atómico 21)."
       },
+      "difficulty": 2,
       "factKey": "element:Sc:symbol-from-name",
       "variants": [
         {
@@ -42326,6 +43335,7 @@
         "en": "Porto-Novo is the capital of Benin.",
         "es": "Porto Novo es la capital de Benín."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -42373,6 +43383,7 @@
         "en": "Kinabalu Park is a UNESCO World Heritage Site in Malaysia.",
         "es": "Parque nacional de Kinabalu es un sitio del Patrimonio Mundial de la UNESCO en Malasia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -42421,6 +43432,7 @@
         "en": "The official language of Slovakia is Slovak.",
         "es": "El idioma oficial de República Eslovaca es eslovaco."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -42462,6 +43474,7 @@
         "en": "Richard Wagner composed The Flying Dutchman.",
         "es": "Richard Wagner compuso El holandés errante."
       },
+      "difficulty": 3,
       "factKey": "music:Q114640:Q1511:composer-mc",
       "variants": [
         {
@@ -42505,6 +43518,7 @@
         "en": "Elfriede Jelinek received the Nobel Prize in Literature in 2004.",
         "es": "Elfriede Jelinek recibió el Premio Nobel de Literatura en 2004."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q47243:2004:laureate-mc",
       "variants": [
         {
@@ -42548,6 +43562,7 @@
         "en": "Cesium has the symbol Cs and atomic number 55.",
         "es": "Cesio tiene el símbolo Cs y el número atómico 55."
       },
+      "difficulty": 2,
       "factKey": "element:Cs:name-from-symbol",
       "variants": [
         {
@@ -42591,6 +43606,7 @@
         "en": "Niamey is the capital of Niger.",
         "es": "Niamey es la capital de Níger."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -42638,6 +43654,7 @@
         "en": "Aït Benhaddou is a UNESCO World Heritage Site in Morocco.",
         "es": "Ksar de Ait Ben Hadu es un sitio del Patrimonio Mundial de la UNESCO en Marruecos."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -42686,6 +43703,7 @@
         "en": "Bamako is the capital city of Mali.",
         "es": "Bamako es la capital de Mali."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -42733,6 +43751,7 @@
         "en": "Rezső Seress composed Gloomy Sunday.",
         "es": "Rezső Seress compuso Gloomy Sunday."
       },
+      "difficulty": 3,
       "factKey": "music:Q747869:Q449638:composer-mc",
       "variants": [
         {
@@ -42776,6 +43795,7 @@
         "en": "Bertrand Russell won the Nobel Prize in Literature in 1950.",
         "es": "Bertrand Russell ganó el Premio Nobel de Literatura en 1950."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q33760:1950:year-mc",
       "source": "https://www.wikidata.org/wiki/Q33760",
       "sourceTitle": {
@@ -42813,6 +43833,7 @@
         "en": "Berkelium has the symbol Bk and atomic number 97.",
         "es": "Berkelio tiene el símbolo Bk y el número atómico 97."
       },
+      "difficulty": 3,
       "factKey": "element:Bk:name-from-symbol",
       "variants": [
         {
@@ -42856,6 +43877,7 @@
         "en": "Church of the Nativity is a UNESCO World Heritage Site in Palestine.",
         "es": "basílica de la Natividad es un sitio del Patrimonio Mundial de la UNESCO en Palestina."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -42904,6 +43926,7 @@
         "en": "Dhaka is the capital city of Bangladesh.",
         "es": "Daca es la capital de Bangladesh."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -42951,6 +43974,7 @@
         "en": "Brian May composed We Will Rock You.",
         "es": "Brian May compuso We Will Rock You."
       },
+      "difficulty": 3,
       "factKey": "music:Q326487:Q15873:composer-mc",
       "variants": [
         {
@@ -42994,6 +44018,7 @@
         "en": "Robert Cecil won the Nobel Peace Prize in 1937.",
         "es": "Robert Cecil ganó el Premio Nobel de la Paz en 1937."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q12702:1937:year-mc",
       "source": "https://www.wikidata.org/wiki/Q12702",
       "sourceTitle": {
@@ -43031,6 +44056,7 @@
         "en": "Chlorine has the symbol Cl and atomic number 17.",
         "es": "Cloro tiene el símbolo Cl y el número atómico 17."
       },
+      "difficulty": 1,
       "factKey": "element:Cl:name-from-symbol",
       "variants": [
         {
@@ -43074,6 +44100,7 @@
         "en": "Moroni is the capital of Comoros.",
         "es": "Moroni es la capital de Comoras."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -43121,6 +44148,7 @@
         "en": "Belgrade is the capital city of Serbia.",
         "es": "Belgrado es la capital de Serbia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -43168,6 +44196,7 @@
         "en": "Mykhailo Verbytskyi composed Shche ne vmerla Ukrainy i slava, i volia.",
         "es": "Mikaylo Verbitski compuso Shche ne vmerla Ukrayiny i slava, i volia."
       },
+      "difficulty": 1,
       "factKey": "music:Q161744:Q1155078:composer-mc",
       "variants": [
         {
@@ -43211,6 +44240,7 @@
         "en": "Boris Pasternak won the Nobel Prize in Literature in 1958.",
         "es": "Borís Pasternak ganó el Premio Nobel de Literatura en 1958."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q41223:1958:year-mc",
       "source": "https://www.wikidata.org/wiki/Q41223",
       "sourceTitle": {
@@ -43248,6 +44278,7 @@
         "en": "Copper has the symbol Cu and atomic number 29.",
         "es": "Cobre tiene el símbolo Cu y el número atómico 29."
       },
+      "difficulty": 2,
       "factKey": "element:Cu:name-from-symbol",
       "variants": [
         {
@@ -43291,6 +44322,7 @@
         "en": "Kampala is the capital of Uganda.",
         "es": "Kampala es la capital de Uganda."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -43338,6 +44370,7 @@
         "en": "The official currency of United States is the United States dollar.",
         "es": "La moneda oficial de Estados Unidos es: Dólar estadounidense."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -43385,6 +44418,7 @@
         "en": "Alexandru Cristea composed Limba noastră.",
         "es": "Alexandru Cristea compuso Limba noastră."
       },
+      "difficulty": 2,
       "factKey": "music:Q242744:Q4721126:composer-mc",
       "variants": [
         {
@@ -43428,6 +44462,7 @@
         "en": "Anatole France won the Nobel Prize in Literature in 1921.",
         "es": "Anatole France ganó el Premio Nobel de Literatura en 1921."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q42443:1921:year-mc",
       "source": "https://www.wikidata.org/wiki/Q42443",
       "sourceTitle": {
@@ -43465,6 +44500,7 @@
         "en": "The chemical symbol of Strontium is Sr (atomic number 38).",
         "es": "El símbolo químico de Estroncio es Sr (número atómico 38)."
       },
+      "difficulty": 2,
       "factKey": "element:Sr:symbol-from-name",
       "variants": [
         {
@@ -43508,6 +44544,7 @@
         "en": "Dodoma is the capital of Tanzania.",
         "es": "Dodoma es la capital de Tanzania."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -43555,6 +44592,7 @@
         "en": "The official currency of Ghana is the Ghana cedi.",
         "es": "La moneda oficial de Ghana es: Cedi."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -43602,6 +44640,7 @@
         "en": "Pierre De Geyter composed The Internationale.",
         "es": "Pierre Degeyter compuso La Internacional."
       },
+      "difficulty": 1,
       "factKey": "music:Q49617:Q279103:composer-mc",
       "variants": [
         {
@@ -43645,6 +44684,7 @@
         "en": "Gabriela Mistral won the Nobel Prize in Literature in 1945.",
         "es": "Gabriela Mistral ganó el Premio Nobel de Literatura en 1945."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q80871:1945:year-mc",
       "source": "https://www.wikidata.org/wiki/Q80871",
       "sourceTitle": {
@@ -43682,6 +44722,7 @@
         "en": "The chemical symbol of Californium is Cf (atomic number 98).",
         "es": "El símbolo químico de Californio es Cf (número atómico 98)."
       },
+      "difficulty": 3,
       "factKey": "element:Cf:symbol-from-name",
       "variants": [
         {
@@ -43725,6 +44766,7 @@
         "en": "Drottningholm Palace is a UNESCO World Heritage Site in Sweden.",
         "es": "Palacio de Drottningholm es un sitio del Patrimonio Mundial de la UNESCO en Suecia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -43773,6 +44815,7 @@
         "en": "Kigali is the capital city of Rwanda.",
         "es": "Kigali es la capital de Ruanda."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -43820,6 +44863,7 @@
         "en": "Rabindranath Tagore composed Amar Sonar Bangla.",
         "es": "Rabindranath Tagore compuso Amar Sonar Bangla."
       },
+      "difficulty": 2,
       "factKey": "music:Q199739:Q7241:composer-mc",
       "variants": [
         {
@@ -43863,6 +44907,7 @@
         "en": "Dag Hammarskjöld won the Nobel Peace Prize in 1961.",
         "es": "Dag Hammarskjöld ganó el Premio Nobel de la Paz en 1961."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q1267:1961:year-mc",
       "source": "https://www.wikidata.org/wiki/Q1267",
       "sourceTitle": {
@@ -43900,6 +44945,7 @@
         "en": "Roentgenium has the symbol Rg and atomic number 111.",
         "es": "Roentgenio tiene el símbolo Rg y el número atómico 111."
       },
+      "difficulty": 3,
       "factKey": "element:Rg:name-from-symbol",
       "variants": [
         {
@@ -43943,6 +44989,7 @@
         "en": "Dublin is the capital of Ireland.",
         "es": "Dublín es la capital de Irlanda."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -43990,6 +45037,7 @@
         "en": "The official language of Croatia is Croatian.",
         "es": "El idioma oficial de Croacia es croata."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -44031,6 +45079,7 @@
         "en": "Ludwig van Beethoven composed Piano Sonata No. 14.",
         "es": "Ludwig van Beethoven compuso Sonata para piano n.º 14."
       },
+      "difficulty": 3,
       "factKey": "music:Q12008:Q255:composer-mc",
       "variants": [
         {
@@ -44074,6 +45123,7 @@
         "en": "Abdulrazak Gurnah won the Nobel Prize in Literature in 2021.",
         "es": "Abdulrazak Gurnah ganó el Premio Nobel de Literatura en 2021."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q317877:2021:year-mc",
       "source": "https://www.wikidata.org/wiki/Q317877",
       "sourceTitle": {
@@ -44111,6 +45161,7 @@
         "en": "The chemical symbol of Tin is Sn (atomic number 50).",
         "es": "El símbolo químico de Estaño es Sn (número atómico 50)."
       },
+      "difficulty": 2,
       "factKey": "element:Sn:symbol-from-name",
       "variants": [
         {
@@ -44154,6 +45205,7 @@
         "en": "Managua is the capital of Nicaragua.",
         "es": "Managua es la capital de Nicaragua."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -44201,6 +45253,7 @@
         "en": "Luang Prabang is a UNESCO World Heritage Site in Laos.",
         "es": "Lūang Phabāng es un sitio del Patrimonio Mundial de la UNESCO en Laos."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -44249,6 +45302,7 @@
         "en": "Jonathan Petersen composed Nunarput utoqqarsuanngoravit.",
         "es": "Jonathan Petersen compuso Nunarput utoqqarsuanngoravit."
       },
+      "difficulty": 3,
       "factKey": "music:Q223537:Q4963183:composer-mc",
       "variants": [
         {
@@ -44292,6 +45346,7 @@
         "en": "Óscar Arias Sánchez won the Nobel Peace Prize in 1987.",
         "es": "Óscar Rafael de Jesús Arias Sánchez ganó el Premio Nobel de la Paz en 1987."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q49344:1987:year-mc",
       "source": "https://www.wikidata.org/wiki/Q49344",
       "sourceTitle": {
@@ -44329,6 +45384,7 @@
         "en": "The chemical symbol of Neodymium is Nd (atomic number 60).",
         "es": "El símbolo químico de Neodimio es Nd (número atómico 60)."
       },
+      "difficulty": 2,
       "factKey": "element:Nd:symbol-from-name",
       "variants": [
         {
@@ -44372,6 +45428,7 @@
         "en": "Kingstown is the capital of Saint Vincent and the Grenadines.",
         "es": "Kingstown es la capital de San Vicente y Granadinas."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -44419,6 +45476,7 @@
         "en": "Amsterdam is the capital city of Netherlands.",
         "es": "Ámsterdam es la capital de Países Bajos."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -44466,6 +45524,7 @@
         "en": "George Wilberforce Kakoma composed Oh Uganda, Land of Beauty.",
         "es": "George Wilberforce Kakoma compuso Oh Uganda, Land of Beauty."
       },
+      "difficulty": 3,
       "factKey": "music:Q110193:Q335479:composer-mc",
       "variants": [
         {
@@ -44509,6 +45568,7 @@
         "en": "Theodore Roosevelt won the Nobel Peace Prize in 1906.",
         "es": "Theodore Roosevelt ganó el Premio Nobel de la Paz en 1906."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q33866:1906:year-mc",
       "source": "https://www.wikidata.org/wiki/Q33866",
       "sourceTitle": {
@@ -44546,6 +45606,7 @@
         "en": "The chemical symbol of Argon is Ar (atomic number 18).",
         "es": "El símbolo químico de Argón es Ar (número atómico 18)."
       },
+      "difficulty": 1,
       "factKey": "element:Ar:symbol-from-name",
       "variants": [
         {
@@ -44589,6 +45650,7 @@
         "en": "Vatnajökull National Park is a UNESCO World Heritage Site in Iceland.",
         "es": "Parque nacional Vatnajökull es un sitio del Patrimonio Mundial de la UNESCO en Islandia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -44637,6 +45699,7 @@
         "en": "Brussels is the capital city of Belgium.",
         "es": "Bruselas es la capital de Bélgica."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -44684,6 +45747,7 @@
         "en": "Giuseppe Verdi composed Falstaff.",
         "es": "Giuseppe Verdi compuso Falstaff."
       },
+      "difficulty": 3,
       "factKey": "music:Q318455:Q7317:composer-mc",
       "variants": [
         {
@@ -44727,6 +45791,7 @@
         "en": "Knut Hamsun won the Nobel Prize in Literature in 1920.",
         "es": "Knut Hamsun ganó el Premio Nobel de Literatura en 1920."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q40826:1920:year-mc",
       "source": "https://www.wikidata.org/wiki/Q40826",
       "sourceTitle": {
@@ -44764,6 +45829,7 @@
         "en": "The chemical symbol of Tungsten is W (atomic number 74).",
         "es": "El símbolo químico de Wolframio es W (número atómico 74)."
       },
+      "difficulty": 3,
       "factKey": "element:W:symbol-from-name",
       "variants": [
         {
@@ -44807,6 +45873,7 @@
         "en": "Spiš Castle is a UNESCO World Heritage Site in Slovakia.",
         "es": "Castillo de Spiš es un sitio del Patrimonio Mundial de la UNESCO en Eslovaquia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -44855,6 +45922,7 @@
         "en": "Škocjan Caves is a UNESCO World Heritage Site in Slovenia.",
         "es": "Grutas de Škocjan es un sitio del Patrimonio Mundial de la UNESCO en Eslovenia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -44903,6 +45971,7 @@
         "en": "Giuseppe Verdi composed La forza del destino.",
         "es": "Giuseppe Verdi compuso La fuerza del destino."
       },
+      "difficulty": 3,
       "factKey": "music:Q212451:Q7317:composer-mc",
       "variants": [
         {
@@ -44946,6 +46015,7 @@
         "en": "Anatole France received the Nobel Prize in Literature in 1921.",
         "es": "Anatole France recibió el Premio Nobel de Literatura en 1921."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q42443:1921:laureate-mc",
       "variants": [
         {
@@ -44989,6 +46059,7 @@
         "en": "The chemical symbol of Oxygen is O (atomic number 8).",
         "es": "El símbolo químico de Oxígeno es O (número atómico 8)."
       },
+      "difficulty": 1,
       "factKey": "element:O:symbol-from-name",
       "variants": [
         {
@@ -45032,6 +46103,7 @@
         "en": "Tasmanian Wilderness is a UNESCO World Heritage Site in Australia.",
         "es": "Reserva natural de Tasmania es un sitio del Patrimonio Mundial de la UNESCO en Australia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -45080,6 +46152,7 @@
         "en": "The official currency of Saudi Arabia is the Saudi riyal.",
         "es": "La moneda oficial de Arabia Saudí es: Riyal saudí."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -45127,6 +46200,7 @@
         "en": "Sveinbjörn Sveinbjörnsson composed Lofsöngur.",
         "es": "Sveinbjörn Sveinbjörnsson compuso Lofsöngur."
       },
+      "difficulty": 2,
       "factKey": "music:Q170582:Q548023:composer-mc",
       "variants": [
         {
@@ -45170,6 +46244,7 @@
         "en": "International Physicians for the Prevention of Nuclear War won the Nobel Peace Prize in 1985.",
         "es": "Asociación Internacional de Médicos para la Prevención de la Guerra Nuclear ganó el Premio Nobel de la Paz en 1985."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q245385:1985:year-mc",
       "source": "https://www.wikidata.org/wiki/Q245385",
       "sourceTitle": {
@@ -45207,6 +46282,7 @@
         "en": "The chemical symbol of Lanthanum is La (atomic number 57).",
         "es": "El símbolo químico de Lantano es La (número atómico 57)."
       },
+      "difficulty": 2,
       "factKey": "element:La:symbol-from-name",
       "variants": [
         {
@@ -45250,6 +46326,7 @@
         "en": "Athens is the capital of Greece.",
         "es": "Atenas es la capital de Grecia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -45297,6 +46374,7 @@
         "en": "Kyiv is the capital city of Ukraine.",
         "es": "Kiev es la capital de Ucrania."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -45344,6 +46422,7 @@
         "en": "Pietro Mascagni composed Cavalleria rusticana.",
         "es": "Pietro Mascagni compuso Cavalleria rusticana."
       },
+      "difficulty": 3,
       "factKey": "music:Q221806:Q181894:composer-mc",
       "variants": [
         {
@@ -45387,6 +46466,7 @@
         "en": "John Boyd Orr received the Nobel Peace Prize in 1949.",
         "es": "John Boyd Orr recibió el Premio Nobel de la Paz en 1949."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q315143:1949:laureate-mc",
       "variants": [
         {
@@ -45430,6 +46510,7 @@
         "en": "Mercury has the symbol Hg and atomic number 80.",
         "es": "Mercurio tiene el símbolo Hg y el número atómico 80."
       },
+      "difficulty": 3,
       "factKey": "element:Hg:name-from-symbol",
       "variants": [
         {
@@ -45473,6 +46554,7 @@
         "en": "Lusaka is the capital of Zambia.",
         "es": "Lusaka es la capital de Zambia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -45520,6 +46602,7 @@
         "en": "Thingvellir National Park is a UNESCO World Heritage Site in Iceland.",
         "es": "Þingvellir es un sitio del Patrimonio Mundial de la UNESCO en Islandia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -45568,6 +46651,7 @@
         "en": "Michele Novaro composed Il Canto degli Italiani.",
         "es": "Michele Novaro compuso Il Canto degli Italiani."
       },
+      "difficulty": 1,
       "factKey": "music:Q187:Q1407455:composer-mc",
       "variants": [
         {
@@ -45611,6 +46695,7 @@
         "en": "Gerhart Hauptmann won the Nobel Prize in Literature in 1912.",
         "es": "Gerhart Hauptmann ganó el Premio Nobel de Literatura en 1912."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q43523:1912:year-mc",
       "source": "https://www.wikidata.org/wiki/Q43523",
       "sourceTitle": {
@@ -45648,6 +46733,7 @@
         "en": "The chemical symbol of Thulium is Tm (atomic number 69).",
         "es": "El símbolo químico de Tulio es Tm (número atómico 69)."
       },
+      "difficulty": 3,
       "factKey": "element:Tm:symbol-from-name",
       "variants": [
         {
@@ -45691,6 +46777,7 @@
         "en": "Gobustan State Historical and Cultural Reserve is a UNESCO World Heritage Site in Azerbaijan.",
         "es": "Parque nacional de Gobustán es un sitio del Patrimonio Mundial de la UNESCO en Azerbaiyán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -45739,6 +46826,7 @@
         "en": "Havana is the capital city of Cuba.",
         "es": "La Habana es la capital de Cuba."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -45786,6 +46874,7 @@
         "en": "Alfredo Keil composed A Portuguesa.",
         "es": "Alfredo Keil compuso Himno nacional de Portugal."
       },
+      "difficulty": 2,
       "factKey": "music:Q161049:Q1437304:composer-mc",
       "variants": [
         {
@@ -45829,6 +46918,7 @@
         "en": "J. M. Coetzee received the Nobel Prize in Literature in 2003.",
         "es": "John Coetzee recibió el Premio Nobel de Literatura en 2003."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q43293:2003:laureate-mc",
       "variants": [
         {
@@ -45872,6 +46962,7 @@
         "en": "Ruthenium has the symbol Ru and atomic number 44.",
         "es": "Rutenio tiene el símbolo Ru y el número atómico 44."
       },
+      "difficulty": 2,
       "factKey": "element:Ru:name-from-symbol",
       "variants": [
         {
@@ -45915,6 +47006,7 @@
         "en": "Baghdad is the capital of Iraq.",
         "es": "Bagdad es la capital de Irak."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -45962,6 +47054,7 @@
         "en": "Lima is the capital city of Peru.",
         "es": "Lima es la capital de Perú."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -46009,6 +47102,7 @@
         "en": "Richard Wagner composed Tristan und Isolde.",
         "es": "Richard Wagner compuso Tristán e Isolda."
       },
+      "difficulty": 2,
       "factKey": "music:Q1324254:Q1511:composer-mc",
       "variants": [
         {
@@ -46052,6 +47146,7 @@
         "en": "Kenzaburō Ōe received the Nobel Prize in Literature in 1994.",
         "es": "Kenzaburō Ōe recibió el Premio Nobel de Literatura en 1994."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q80095:1994:laureate-mc",
       "variants": [
         {
@@ -46095,6 +47190,7 @@
         "en": "The chemical symbol of Gallium is Ga (atomic number 31).",
         "es": "El símbolo químico de Galio es Ga (número atómico 31)."
       },
+      "difficulty": 2,
       "factKey": "element:Ga:symbol-from-name",
       "variants": [
         {
@@ -46138,6 +47234,7 @@
         "en": "Vizcaya Bridge is a UNESCO World Heritage Site in Spain.",
         "es": "puente Vizcaya es un sitio del Patrimonio Mundial de la UNESCO en España."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -46186,6 +47283,7 @@
         "en": "Yaren is the capital city of Nauru.",
         "es": "Yaren es la capital de Nauru."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -46233,6 +47331,7 @@
         "en": "Thomas Sankara composed Une Seule Nuit.",
         "es": "Thomas Sankara compuso Une Seule Nuit."
       },
+      "difficulty": 3,
       "factKey": "music:Q464551:Q202155:composer-mc",
       "variants": [
         {
@@ -46276,6 +47375,7 @@
         "en": "Mo Yan won the Nobel Prize in Literature in 2012.",
         "es": "Mo Yan ganó el Premio Nobel de Literatura en 2012."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q8998:2012:year-mc",
       "source": "https://www.wikidata.org/wiki/Q8998",
       "sourceTitle": {
@@ -46313,6 +47413,7 @@
         "en": "Francium has the symbol Fr and atomic number 87.",
         "es": "Francio tiene el símbolo Fr y el número atómico 87."
       },
+      "difficulty": 3,
       "factKey": "element:Fr:name-from-symbol",
       "variants": [
         {
@@ -46356,6 +47457,7 @@
         "en": "Itchan Kala is a UNESCO World Heritage Site in Uzbekistan.",
         "es": "Itchan Kala es un sitio del Patrimonio Mundial de la UNESCO en Uzbekistán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -46404,6 +47506,7 @@
         "en": "Qutb Minar is a UNESCO World Heritage Site in India.",
         "es": "Qutab Minar es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -46452,6 +47555,7 @@
         "en": "Roger Taylor composed Radio Ga Ga.",
         "es": "Roger Taylor compuso Radio Ga Ga."
       },
+      "difficulty": 3,
       "factKey": "music:Q605031:Q15880:composer-mc",
       "variants": [
         {
@@ -46495,6 +47599,7 @@
         "en": "Carlos Filipe Ximenes Belo won the Nobel Peace Prize in 1996.",
         "es": "Carlos Felipe Ximenes Belo ganó el Premio Nobel de la Paz en 1996."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q234001:1996:year-mc",
       "source": "https://www.wikidata.org/wiki/Q234001",
       "sourceTitle": {
@@ -46532,6 +47637,7 @@
         "en": "Niobium has the symbol Nb and atomic number 41.",
         "es": "Niobio tiene el símbolo Nb y el número atómico 41."
       },
+      "difficulty": 2,
       "factKey": "element:Nb:name-from-symbol",
       "variants": [
         {
@@ -46575,6 +47681,7 @@
         "en": "Shirakami-Sanchi is a UNESCO World Heritage Site in Japan.",
         "es": "Shirakami-Sanchi es un sitio del Patrimonio Mundial de la UNESCO en Japón."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -46623,6 +47730,7 @@
         "en": "Quebrada de Humahuaca is a UNESCO World Heritage Site in Argentina.",
         "es": "Quebrada de Humahuaca es un sitio del Patrimonio Mundial de la UNESCO en Argentina."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -46671,6 +47779,7 @@
         "en": "Enric Marfany Bons composed El gran Carlemany.",
         "es": "Enric Marfany Bons compuso El gran Carlemany."
       },
+      "difficulty": 2,
       "factKey": "music:Q199506:Q110040271:composer-mc",
       "variants": [
         {
@@ -46714,6 +47823,7 @@
         "en": "Theodor Mommsen won the Nobel Prize in Literature in 1902.",
         "es": "Theodor Mommsen ganó el Premio Nobel de Literatura en 1902."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q25351:1902:year-mc",
       "source": "https://www.wikidata.org/wiki/Q25351",
       "sourceTitle": {
@@ -46751,6 +47861,7 @@
         "en": "Europium has the symbol Eu and atomic number 63.",
         "es": "Europio tiene el símbolo Eu y el número atómico 63."
       },
+      "difficulty": 3,
       "factKey": "element:Eu:name-from-symbol",
       "variants": [
         {
@@ -46794,6 +47905,7 @@
         "en": "Simien Mountains National Park is a UNESCO World Heritage Site in Ethiopia.",
         "es": "Parque nacional de Simen es un sitio del Patrimonio Mundial de la UNESCO en Etiopía."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -46842,6 +47954,7 @@
         "en": "Port-au-Prince is the capital city of Haiti.",
         "es": "Puerto Príncipe es la capital de Haití."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -46889,6 +48002,7 @@
         "en": "Giuseppe Verdi composed Otello.",
         "es": "Giuseppe Verdi compuso Otelo."
       },
+      "difficulty": 3,
       "factKey": "music:Q172324:Q7317:composer-mc",
       "variants": [
         {
@@ -46932,6 +48046,7 @@
         "en": "Norman Angell won the Nobel Peace Prize in 1933.",
         "es": "Norman Angell ganó el Premio Nobel de la Paz en 1933."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q272224:1933:year-mc",
       "source": "https://www.wikidata.org/wiki/Q272224",
       "sourceTitle": {
@@ -46969,6 +48084,7 @@
         "en": "Argon has the symbol Ar and atomic number 18.",
         "es": "Argón tiene el símbolo Ar y el número atómico 18."
       },
+      "difficulty": 1,
       "factKey": "element:Ar:name-from-symbol",
       "variants": [
         {
@@ -47012,6 +48128,7 @@
         "en": "Bucharest is the capital of Romania.",
         "es": "Bucarest es la capital de Rumania."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -47059,6 +48176,7 @@
         "en": "Kingstown is the capital city of Saint Vincent and the Grenadines.",
         "es": "Kingstown es la capital de San Vicente y Granadinas."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -47106,6 +48224,7 @@
         "en": "Aku Tongmi composed Druk Tsenden.",
         "es": "Aku Tongmi compuso Druk tsendhen."
       },
+      "difficulty": 2,
       "factKey": "music:Q235441:Q23071928:composer-mc",
       "variants": [
         {
@@ -47149,6 +48268,7 @@
         "en": "Verner von Heidenstam won the Nobel Prize in Literature in 1916.",
         "es": "Verner von Heidenstam ganó el Premio Nobel de Literatura en 1916."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q129173:1916:year-mc",
       "source": "https://www.wikidata.org/wiki/Q129173",
       "sourceTitle": {
@@ -47186,6 +48306,7 @@
         "en": "The chemical symbol of Lawrencium is Lr (atomic number 103).",
         "es": "El símbolo químico de Lawrencio es Lr (número atómico 103)."
       },
+      "difficulty": 3,
       "factKey": "element:Lr:symbol-from-name",
       "variants": [
         {
@@ -47229,6 +48350,7 @@
         "en": "Vientiane is the capital of Laos.",
         "es": "Vientián es la capital de Laos."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -47276,6 +48398,7 @@
         "en": "The official currency of Mauritius is the Mauritian rupee.",
         "es": "La moneda oficial de Mauricio es: Rupia mauricia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -47323,6 +48446,7 @@
         "en": "Jean Antoine Zinnen composed Ons Heemecht.",
         "es": "Jean Antoine Zinnen compuso Ons Hémécht."
       },
+      "difficulty": 2,
       "factKey": "music:Q202166:Q945994:composer-mc",
       "variants": [
         {
@@ -47366,6 +48490,7 @@
         "en": "Johannes V. Jensen won the Nobel Prize in Literature in 1944.",
         "es": "Johannes Vilhelm Jensen ganó el Premio Nobel de Literatura en 1944."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q159552:1944:year-mc",
       "source": "https://www.wikidata.org/wiki/Q159552",
       "sourceTitle": {
@@ -47403,6 +48528,7 @@
         "en": "The chemical symbol of Rubidium is Rb (atomic number 37).",
         "es": "El símbolo químico de Rubidio es Rb (número atómico 37)."
       },
+      "difficulty": 2,
       "factKey": "element:Rb:symbol-from-name",
       "variants": [
         {
@@ -47446,6 +48572,7 @@
         "en": "Ngerulmud is the capital of Palau.",
         "es": "Ngerulmud es la capital de Palau."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -47493,6 +48620,7 @@
         "en": "Masada is a UNESCO World Heritage Site in Israel.",
         "es": "Masada es un sitio del Patrimonio Mundial de la UNESCO en Israel."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -47541,6 +48669,7 @@
         "en": "Richard Wagner composed Parsifal.",
         "es": "Richard Wagner compuso Parsifal."
       },
+      "difficulty": 3,
       "factKey": "music:Q220340:Q1511:composer-mc",
       "variants": [
         {
@@ -47584,6 +48713,7 @@
         "en": "Hermann Hesse received the Nobel Prize in Literature in 1946.",
         "es": "Hermann Hesse recibió el Premio Nobel de Literatura en 1946."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q25973:1946:laureate-mc",
       "variants": [
         {
@@ -47627,6 +48757,7 @@
         "en": "The chemical symbol of Antimony is Sb (atomic number 51).",
         "es": "El símbolo químico de Antimonio es Sb (número atómico 51)."
       },
+      "difficulty": 2,
       "factKey": "element:Sb:symbol-from-name",
       "variants": [
         {
@@ -47670,6 +48801,7 @@
         "en": "Praia is the capital of Cape Verde.",
         "es": "Praia es la capital de Cabo Verde."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -47717,6 +48849,7 @@
         "en": "The official language of Liberia is English.",
         "es": "El idioma oficial de Liberia es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -47758,6 +48891,7 @@
         "en": "Todor Skalovski composed Denes nad Makedonija.",
         "es": "Todor Skalovski compuso Denes Nad Makedonija."
       },
+      "difficulty": 2,
       "factKey": "music:Q185128:Q3399128:composer-mc",
       "variants": [
         {
@@ -47801,6 +48935,7 @@
         "en": "Elie Wiesel received the Nobel Peace Prize in 1986.",
         "es": "Elie Wiesel recibió el Premio Nobel de la Paz en 1986."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q18391:1986:laureate-mc",
       "variants": [
         {
@@ -47844,6 +48979,7 @@
         "en": "The chemical symbol of Gold is Au (atomic number 79).",
         "es": "El símbolo químico de Oro es Au (número atómico 79)."
       },
+      "difficulty": 3,
       "factKey": "element:Au:symbol-from-name",
       "variants": [
         {
@@ -47887,6 +49023,7 @@
         "en": "Manila is the capital of Philippines.",
         "es": "Manila es la capital de Filipinas."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -47934,6 +49071,7 @@
         "en": "The official currency of Estonia is the Euro.",
         "es": "La moneda oficial de Estonia es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -47981,6 +49119,7 @@
         "en": "Michael Jackson composed We Are the World.",
         "es": "Michael Jackson compuso We Are the World."
       },
+      "difficulty": 3,
       "factKey": "music:Q308895:Q2831:composer-mc",
       "variants": [
         {
@@ -48024,6 +49163,7 @@
         "en": "Organisation for the Prohibition of Chemical Weapons received the Nobel Peace Prize in 2013.",
         "es": "Organización para la Prohibición de Armas Químicas recibió el Premio Nobel de la Paz en 2013."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q842490:2013:laureate-mc",
       "variants": [
         {
@@ -48067,6 +49207,7 @@
         "en": "Tin has the symbol Sn and atomic number 50.",
         "es": "Estaño tiene el símbolo Sn y el número atómico 50."
       },
+      "difficulty": 2,
       "factKey": "element:Sn:name-from-symbol",
       "variants": [
         {
@@ -48110,6 +49251,7 @@
         "en": "Pyongyang is the capital of North Korea.",
         "es": "Pionyang es la capital de Corea del Norte."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -48157,6 +49299,7 @@
         "en": "The official language of Togo is French.",
         "es": "El idioma oficial de Togo es francés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -48198,6 +49341,7 @@
         "en": "Ananda Samarakoon composed Sri Lanka Matha.",
         "es": "Ananda Samarakone compuso Sri Lanka Matha."
       },
+      "difficulty": 3,
       "factKey": "music:Q745806:Q3305779:composer-mc",
       "variants": [
         {
@@ -48241,6 +49385,7 @@
         "en": "Erik Axel Karlfeldt received the Nobel Prize in Literature in 1931.",
         "es": "Erik Axel Karlfeldt recibió el Premio Nobel de Literatura en 1931."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q134641:1931:laureate-mc",
       "variants": [
         {
@@ -48284,6 +49429,7 @@
         "en": "Lead has the symbol Pb and atomic number 82.",
         "es": "Plomo tiene el símbolo Pb y el número atómico 82."
       },
+      "difficulty": 3,
       "factKey": "element:Pb:name-from-symbol",
       "variants": [
         {
@@ -48327,6 +49473,7 @@
         "en": "Takht-e Soleyman is a UNESCO World Heritage Site in Iran.",
         "es": "Tajt-e Soleimán es un sitio del Patrimonio Mundial de la UNESCO en Irán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -48375,6 +49522,7 @@
         "en": "The official currency of Guatemala is the Quetzal.",
         "es": "La moneda oficial de Guatemala es: Quetzal."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -48422,6 +49570,7 @@
         "en": "Zubir Said composed Onward Singapore.",
         "es": "Zubir Said compuso Majulah Singapura."
       },
+      "difficulty": 2,
       "factKey": "music:Q209973:Q2838542:composer-mc",
       "variants": [
         {
@@ -48465,6 +49614,7 @@
         "en": "Camilo José Cela won the Nobel Prize in Literature in 1989.",
         "es": "Camilo José Cela ganó el Premio Nobel de Literatura en 1989."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q132589:1989:year-mc",
       "source": "https://www.wikidata.org/wiki/Q132589",
       "sourceTitle": {
@@ -48502,6 +49652,7 @@
         "en": "Bromine has the symbol Br and atomic number 35.",
         "es": "Bromo tiene el símbolo Br y el número atómico 35."
       },
+      "difficulty": 2,
       "factKey": "element:Br:name-from-symbol",
       "variants": [
         {
@@ -48545,6 +49696,7 @@
         "en": "Madrid is the capital of Spain.",
         "es": "Madrid es la capital de España."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -48592,6 +49744,7 @@
         "en": "The official currency of Pakistan is the Pakistani rupee.",
         "es": "La moneda oficial de Pakistán es: Rupia pakistaní."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -48639,6 +49792,7 @@
         "en": "RedOne composed Poker Face.",
         "es": "RedOne compuso Poker Face."
       },
+      "difficulty": 3,
       "factKey": "music:Q153029:Q323470:composer-mc",
       "variants": [
         {
@@ -48682,6 +49836,7 @@
         "en": "Lester B. Pearson won the Nobel Peace Prize in 1957.",
         "es": "Lester Bowles Pearson ganó el Premio Nobel de la Paz en 1957."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q128604:1957:year-mc",
       "source": "https://www.wikidata.org/wiki/Q128604",
       "sourceTitle": {
@@ -48719,6 +49874,7 @@
         "en": "The chemical symbol of Ytterbium is Yb (atomic number 70).",
         "es": "El símbolo químico de Iterbio es Yb (número atómico 70)."
       },
+      "difficulty": 3,
       "factKey": "element:Yb:symbol-from-name",
       "variants": [
         {
@@ -48762,6 +49918,7 @@
         "en": "Olympic National Park is a UNESCO World Heritage Site in United States.",
         "es": "Parque nacional Olympic es un sitio del Patrimonio Mundial de la UNESCO en Estados Unidos."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -48810,6 +49967,7 @@
         "en": "Chan Chan is a UNESCO World Heritage Site in Peru.",
         "es": "Chan Chan es un sitio del Patrimonio Mundial de la UNESCO en Perú."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -48858,6 +50016,7 @@
         "en": "Georges Aleka Damas composed La Concorde.",
         "es": "Georges Aleka Damas compuso La Concorde."
       },
+      "difficulty": 3,
       "factKey": "music:Q242723:Q2720046:composer-mc",
       "variants": [
         {
@@ -48901,6 +50060,7 @@
         "en": "Alva Myrdal won the Nobel Peace Prize in 1982.",
         "es": "Alva Myrdal ganó el Premio Nobel de la Paz en 1982."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q152437:1982:year-mc",
       "source": "https://www.wikidata.org/wiki/Q152437",
       "sourceTitle": {
@@ -48938,6 +50098,7 @@
         "en": "Thallium has the symbol Tl and atomic number 81.",
         "es": "Talio tiene el símbolo Tl y el número atómico 81."
       },
+      "difficulty": 3,
       "factKey": "element:Tl:name-from-symbol",
       "variants": [
         {
@@ -48981,6 +50142,7 @@
         "en": "Freetown is the capital of Sierra Leone.",
         "es": "Freetown es la capital de Sierra Leone."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -49028,6 +50190,7 @@
         "en": "Antananarivo is the capital city of Madagascar.",
         "es": "Antananarivo es la capital de Madagascar."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -49075,6 +50238,7 @@
         "en": "Amber Gurung composed Sayaun Thunga Phulka.",
         "es": "Amber Gurung compuso Sayaun Thunga Phool Ka."
       },
+      "difficulty": 2,
       "factKey": "music:Q371559:Q4741248:composer-mc",
       "variants": [
         {
@@ -49118,6 +50282,7 @@
         "en": "Jacinto Benavente received the Nobel Prize in Literature in 1922.",
         "es": "Jacinto Benavente recibió el Premio Nobel de Literatura en 1922."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q83184:1922:laureate-mc",
       "variants": [
         {
@@ -49161,6 +50326,7 @@
         "en": "The chemical symbol of Zirconium is Zr (atomic number 40).",
         "es": "El símbolo químico de Circonio es Zr (número atómico 40)."
       },
+      "difficulty": 2,
       "factKey": "element:Zr:symbol-from-name",
       "variants": [
         {
@@ -49204,6 +50370,7 @@
         "en": "Port of Spain is the capital of Trinidad and Tobago.",
         "es": "Puerto España es la capital de Trinidad y Tobago."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -49251,6 +50418,7 @@
         "en": "Gros Morne National Park is a UNESCO World Heritage Site in Canada.",
         "es": "Parque nacional Gros Morne es un sitio del Patrimonio Mundial de la UNESCO en Canadá."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -49299,6 +50467,7 @@
         "en": "Juan Aberle composed National anthem of El Salvador.",
         "es": "Juan Aberle compuso Himno Nacional de El Salvador."
       },
+      "difficulty": 3,
       "factKey": "music:Q505728:Q3187543:composer-mc",
       "variants": [
         {
@@ -49342,6 +50511,7 @@
         "en": "Rigoberta Menchú received the Nobel Peace Prize in 1992.",
         "es": "Rigoberta Menchú recibió el Premio Nobel de la Paz en 1992."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q188620:1992:laureate-mc",
       "variants": [
         {
@@ -49385,6 +50555,7 @@
         "en": "The chemical symbol of Terbium is Tb (atomic number 65).",
         "es": "El símbolo químico de Terbio es Tb (número atómico 65)."
       },
+      "difficulty": 3,
       "factKey": "element:Tb:symbol-from-name",
       "variants": [
         {
@@ -49428,6 +50599,7 @@
         "en": "Vaduz is the capital of Liechtenstein.",
         "es": "Vaduz es la capital de Liechtenstein."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -49475,6 +50647,7 @@
         "en": "The official currency of Laos is the Lao kip.",
         "es": "La moneda oficial de Laos es: Kip laosiano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -49522,6 +50695,7 @@
         "en": "Ludwig van Beethoven composed Für Elise.",
         "es": "Ludwig van Beethoven compuso Para Elisa."
       },
+      "difficulty": 2,
       "factKey": "music:Q11980:Q255:composer-mc",
       "variants": [
         {
@@ -49565,6 +50739,7 @@
         "en": "Klas Pontus Arnoldson won the Nobel Peace Prize in 1908.",
         "es": "Klas Pontus Arnoldson ganó el Premio Nobel de la Paz en 1908."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q192618:1908:year-mc",
       "source": "https://www.wikidata.org/wiki/Q192618",
       "sourceTitle": {
@@ -49602,6 +50777,7 @@
         "en": "Technetium has the symbol Tc and atomic number 43.",
         "es": "Tecnecio tiene el símbolo Tc y el número atómico 43."
       },
+      "difficulty": 2,
       "factKey": "element:Tc:name-from-symbol",
       "variants": [
         {
@@ -49645,6 +50821,7 @@
         "en": "Apia is the capital of Samoa.",
         "es": "Apia es la capital de Samoa."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -49692,6 +50869,7 @@
         "en": "The official language of Nicaragua is Spanish.",
         "es": "El idioma oficial de Nicaragua es español."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -49733,6 +50911,7 @@
         "en": "Adolphe Adam composed Giselle.",
         "es": "Adolphe Adam compuso Giselle."
       },
+      "difficulty": 3,
       "factKey": "music:Q827436:Q189544:composer-mc",
       "variants": [
         {
@@ -49776,6 +50955,7 @@
         "en": "Norman Borlaug received the Nobel Peace Prize in 1970.",
         "es": "Norman Borlaug recibió el Premio Nobel de la Paz en 1970."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q154824:1970:laureate-mc",
       "variants": [
         {
@@ -49819,6 +50999,7 @@
         "en": "The chemical symbol of Praseodymium is Pr (atomic number 59).",
         "es": "El símbolo químico de Praseodimio es Pr (número atómico 59)."
       },
+      "difficulty": 2,
       "factKey": "element:Pr:symbol-from-name",
       "variants": [
         {
@@ -49862,6 +51043,7 @@
         "en": "Richtersveld is a UNESCO World Heritage Site in South Africa.",
         "es": "Parque nacional de Richtersveld es un sitio del Patrimonio Mundial de la UNESCO en Sudáfrica."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -49910,6 +51092,7 @@
         "en": "Okapi Wildlife Reserve is a UNESCO World Heritage Site in Democratic Republic of the Congo.",
         "es": "Reserva de fauna de okapis es un sitio del Patrimonio Mundial de la UNESCO en República Democrática del Congo."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -49958,6 +51141,7 @@
         "en": "Carl Orff composed Carmina Burana.",
         "es": "Carl Orff compuso Carmina Burana."
       },
+      "difficulty": 3,
       "factKey": "music:Q253716:Q44086:composer-mc",
       "variants": [
         {
@@ -50001,6 +51185,7 @@
         "en": "Ralph Bunche won the Nobel Peace Prize in 1950.",
         "es": "Ralph Bunche ganó el Premio Nobel de la Paz en 1950."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q213500:1950:year-mc",
       "source": "https://www.wikidata.org/wiki/Q213500",
       "sourceTitle": {
@@ -50038,6 +51223,7 @@
         "en": "Silver has the symbol Ag and atomic number 47.",
         "es": "Plata tiene el símbolo Ag y el número atómico 47."
       },
+      "difficulty": 2,
       "factKey": "element:Ag:name-from-symbol",
       "variants": [
         {
@@ -50081,6 +51267,7 @@
         "en": "Axum is a UNESCO World Heritage Site in Ethiopia.",
         "es": "Aksum es un sitio del Patrimonio Mundial de la UNESCO en Etiopía."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -50129,6 +51316,7 @@
         "en": "Brazzaville is the capital city of Republic of the Congo.",
         "es": "Brazzaville es la capital de Congo."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -50176,6 +51364,7 @@
         "en": "Richard Wagner composed Der Ring des Nibelungen.",
         "es": "Richard Wagner compuso El anillo del nibelungo."
       },
+      "difficulty": 2,
       "factKey": "music:Q190237:Q1511:composer-mc",
       "variants": [
         {
@@ -50219,6 +51408,7 @@
         "en": "Wole Soyinka won the Nobel Prize in Literature in 1986.",
         "es": "Wole Soyinka ganó el Premio Nobel de Literatura en 1986."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q41488:1986:year-mc",
       "source": "https://www.wikidata.org/wiki/Q41488",
       "sourceTitle": {
@@ -50256,6 +51446,7 @@
         "en": "Strontium has the symbol Sr and atomic number 38.",
         "es": "Estroncio tiene el símbolo Sr y el número atómico 38."
       },
+      "difficulty": 2,
       "factKey": "element:Sr:name-from-symbol",
       "variants": [
         {
@@ -50299,6 +51490,7 @@
         "en": "Cologne Cathedral is a UNESCO World Heritage Site in Germany.",
         "es": "Catedral de Colonia es un sitio del Patrimonio Mundial de la UNESCO en Alemania."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -50347,6 +51539,7 @@
         "en": "The official currency of Azerbaijan is the Azerbaijani manat.",
         "es": "La moneda oficial de Azerbaiyán es: Manat azerbaiyano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -50394,6 +51587,7 @@
         "en": "Isaac Bashevis Singer won the Nobel Prize in Literature in 1978.",
         "es": "Isaac Bashevis Singer ganó el Premio Nobel de Literatura en 1978."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q75612:1978:year-mc",
       "source": "https://www.wikidata.org/wiki/Q75612",
       "sourceTitle": {
@@ -50431,6 +51625,7 @@
         "en": "The chemical symbol of Samarium is Sm (atomic number 62).",
         "es": "El símbolo químico de Samario es Sm (número atómico 62)."
       },
+      "difficulty": 3,
       "factKey": "element:Sm:symbol-from-name",
       "variants": [
         {
@@ -50474,6 +51669,7 @@
         "en": "Valdés Peninsula is a UNESCO World Heritage Site in Argentina.",
         "es": "Península Valdés es un sitio del Patrimonio Mundial de la UNESCO en Argentina."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -50522,6 +51718,7 @@
         "en": "The official language of Oman is Arabic.",
         "es": "El idioma oficial de Omán es árabe."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -50563,6 +51760,7 @@
         "en": "Ferdinand Buisson won the Nobel Peace Prize in 1927.",
         "es": "Ferdinand Buisson ganó el Premio Nobel de la Paz en 1927."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q273607:1927:year-mc",
       "source": "https://www.wikidata.org/wiki/Q273607",
       "sourceTitle": {
@@ -50600,6 +51798,7 @@
         "en": "Dubnium has the symbol Db and atomic number 105.",
         "es": "Dubnio tiene el símbolo Db y el número atómico 105."
       },
+      "difficulty": 3,
       "factKey": "element:Db:name-from-symbol",
       "variants": [
         {
@@ -50643,6 +51842,7 @@
         "en": "Wadi Al-Hitan is a UNESCO World Heritage Site in Egypt.",
         "es": "Wadi Al-Hitan es un sitio del Patrimonio Mundial de la UNESCO en Egipto."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -50691,6 +51891,7 @@
         "en": "The official language of Dominican Republic is Spanish.",
         "es": "El idioma oficial de República Dominicana es español."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -50732,6 +51933,7 @@
         "en": "Shirin Ebadi received the Nobel Peace Prize in 2003.",
         "es": "Shirin Ebadi recibió el Premio Nobel de la Paz en 2003."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q131152:2003:laureate-mc",
       "variants": [
         {
@@ -50775,6 +51977,7 @@
         "en": "The chemical symbol of Calcium is Ca (atomic number 20).",
         "es": "El símbolo químico de Calcio es Ca (número atómico 20)."
       },
+      "difficulty": 1,
       "factKey": "element:Ca:symbol-from-name",
       "variants": [
         {
@@ -50818,6 +52021,7 @@
         "en": "Canberra is the capital of Australia.",
         "es": "Canberra es la capital de Australia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -50865,6 +52069,7 @@
         "en": "The official currency of Luxembourg is the Euro.",
         "es": "La moneda oficial de Luxemburgo es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -50912,6 +52117,7 @@
         "en": "T. S. Eliot won the Nobel Prize in Literature in 1948.",
         "es": "T. S. Eliot ganó el Premio Nobel de Literatura en 1948."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q37767:1948:year-mc",
       "source": "https://www.wikidata.org/wiki/Q37767",
       "sourceTitle": {
@@ -50949,6 +52155,7 @@
         "en": "Fermium has the symbol Fm and atomic number 100.",
         "es": "Fermio tiene el símbolo Fm y el número atómico 100."
       },
+      "difficulty": 3,
       "factKey": "element:Fm:name-from-symbol",
       "variants": [
         {
@@ -50992,6 +52199,7 @@
         "en": "Kinshasa is the capital of DR Congo.",
         "es": "Kinsasa es la capital de Congo (Rep. Dem.)."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -51039,6 +52247,7 @@
         "en": "Windhoek is the capital city of Namibia.",
         "es": "Windhoek es la capital de Namibia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -51086,6 +52295,7 @@
         "en": "John Steinbeck received the Nobel Prize in Literature in 1962.",
         "es": "John Steinbeck recibió el Premio Nobel de Literatura en 1962."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q39212:1962:laureate-mc",
       "variants": [
         {
@@ -51129,6 +52339,7 @@
         "en": "The chemical symbol of Silicon is Si (atomic number 14).",
         "es": "El símbolo químico de Silicio es Si (número atómico 14)."
       },
+      "difficulty": 1,
       "factKey": "element:Si:symbol-from-name",
       "variants": [
         {
@@ -51172,6 +52383,7 @@
         "en": "Beijing is the capital of China.",
         "es": "Pekín es la capital de China."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -51219,6 +52431,7 @@
         "en": "The official language of Cambodia is Khmer.",
         "es": "El idioma oficial de Camboya es camboyano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -51260,6 +52473,7 @@
         "en": "Pablo Neruda received the Nobel Prize in Literature in 1971.",
         "es": "Pablo Neruda recibió el Premio Nobel de Literatura en 1971."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q34189:1971:laureate-mc",
       "variants": [
         {
@@ -51303,6 +52517,7 @@
         "en": "Oganesson has the symbol Og and atomic number 118.",
         "es": "Oganesón tiene el símbolo Og y el número atómico 118."
       },
+      "difficulty": 3,
       "factKey": "element:Og:name-from-symbol",
       "variants": [
         {
@@ -51346,6 +52561,7 @@
         "en": "Changdeokgung is a UNESCO World Heritage Site in South Korea.",
         "es": "Changdeokgung es un sitio del Patrimonio Mundial de la UNESCO en Corea del Sur."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -51394,6 +52610,7 @@
         "en": "Addis Ababa is the capital city of Ethiopia.",
         "es": "Adís Abeba es la capital de Etiopía."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -51441,6 +52658,7 @@
         "en": "Peter Handke won the Nobel Prize in Literature in 2019.",
         "es": "Peter Handke ganó el Premio Nobel de Literatura en 2019."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q44107:2019:year-mc",
       "source": "https://www.wikidata.org/wiki/Q44107",
       "sourceTitle": {
@@ -51478,6 +52696,7 @@
         "en": "Lithium has the symbol Li and atomic number 3.",
         "es": "Litio tiene el símbolo Li y el número atómico 3."
       },
+      "difficulty": 1,
       "factKey": "element:Li:name-from-symbol",
       "variants": [
         {
@@ -51521,6 +52740,7 @@
         "en": "Banjul is the capital of Gambia.",
         "es": "Banjul es la capital de Gambia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -51568,6 +52788,7 @@
         "en": "The official currency of Nigeria is the Naira.",
         "es": "La moneda oficial de Nigeria es: Naira."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -51615,6 +52836,7 @@
         "en": "Doris Lessing won the Nobel Prize in Literature in 2007.",
         "es": "Doris Lessing ganó el Premio Nobel de Literatura en 2007."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q40874:2007:year-mc",
       "source": "https://www.wikidata.org/wiki/Q40874",
       "sourceTitle": {
@@ -51652,6 +52874,7 @@
         "en": "The chemical symbol of Bromine is Br (atomic number 35).",
         "es": "El símbolo químico de Bromo es Br (número atómico 35)."
       },
+      "difficulty": 2,
       "factKey": "element:Br:symbol-from-name",
       "variants": [
         {
@@ -51695,6 +52918,7 @@
         "en": "Pirin National Park is a UNESCO World Heritage Site in Bulgaria.",
         "es": "Parque nacional del Pirin es un sitio del Patrimonio Mundial de la UNESCO en Bulgaria."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -51743,6 +52967,7 @@
         "en": "The official language of Costa Rica is Spanish.",
         "es": "El idioma oficial de Costa Rica es español."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -51784,6 +53009,7 @@
         "en": "Malala Yousafzai won the Nobel Peace Prize in 2014.",
         "es": "Malala Yousafzai ganó el Premio Nobel de la Paz en 2014."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q32732:2014:year-mc",
       "source": "https://www.wikidata.org/wiki/Q32732",
       "sourceTitle": {
@@ -51821,6 +53047,7 @@
         "en": "Gold has the symbol Au and atomic number 79.",
         "es": "Oro tiene el símbolo Au y el número atómico 79."
       },
+      "difficulty": 3,
       "factKey": "element:Au:name-from-symbol",
       "variants": [
         {
@@ -51864,6 +53091,7 @@
         "en": "Damascus is the capital of Syria.",
         "es": "Damasco es la capital de Siria."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -51911,6 +53139,7 @@
         "en": "The official currency of Vietnam is the Vietnamese đồng.",
         "es": "La moneda oficial de Vietnam es: Đồng vietnamita."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -51958,6 +53187,7 @@
         "en": "Austen Chamberlain won the Nobel Peace Prize in 1925.",
         "es": "Austen Chamberlain ganó el Premio Nobel de la Paz en 1925."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q188999:1925:year-mc",
       "source": "https://www.wikidata.org/wiki/Q188999",
       "sourceTitle": {
@@ -51995,6 +53225,7 @@
         "en": "Promethium has the symbol Pm and atomic number 61.",
         "es": "Prometio tiene el símbolo Pm y el número atómico 61."
       },
+      "difficulty": 3,
       "factKey": "element:Pm:name-from-symbol",
       "variants": [
         {
@@ -52038,6 +53269,7 @@
         "en": "Mohenjo-daro is a UNESCO World Heritage Site in Pakistan.",
         "es": "Mohenjo-Daro es un sitio del Patrimonio Mundial de la UNESCO en Pakistán."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -52086,6 +53318,7 @@
         "en": "London is the capital city of United Kingdom.",
         "es": "Londres es la capital de Reino Unido."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -52133,6 +53366,7 @@
         "en": "Theodore Roosevelt received the Nobel Peace Prize in 1906.",
         "es": "Theodore Roosevelt recibió el Premio Nobel de la Paz en 1906."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q33866:1906:laureate-mc",
       "variants": [
         {
@@ -52176,6 +53410,7 @@
         "en": "Actinium has the symbol Ac and atomic number 89.",
         "es": "Actinio tiene el símbolo Ac y el número atómico 89."
       },
+      "difficulty": 3,
       "factKey": "element:Ac:name-from-symbol",
       "variants": [
         {
@@ -52219,6 +53454,7 @@
         "en": "Castries is the capital of Saint Lucia.",
         "es": "Castries es la capital de Santa Lucía."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -52266,6 +53502,7 @@
         "en": "Riga is the capital city of Latvia.",
         "es": "Riga es la capital de Letonia."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -52313,6 +53550,7 @@
         "en": "Carl Spitteler received the Nobel Prize in Literature in 1919.",
         "es": "Carl Spitteler recibió el Premio Nobel de Literatura en 1919."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q226525:1919:laureate-mc",
       "variants": [
         {
@@ -52356,6 +53594,7 @@
         "en": "The chemical symbol of Nitrogen is N (atomic number 7).",
         "es": "El símbolo químico de Nitrógeno es N (número atómico 7)."
       },
+      "difficulty": 1,
       "factKey": "element:N:symbol-from-name",
       "variants": [
         {
@@ -52399,6 +53638,7 @@
         "en": "Asunción is the capital of Paraguay.",
         "es": "Asunción es la capital de Paraguay."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -52446,6 +53686,7 @@
         "en": "Vientiane is the capital city of Laos.",
         "es": "Vientián es la capital de Laos."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -52493,6 +53734,7 @@
         "en": "Saul Bellow received the Nobel Prize in Literature in 1976.",
         "es": "Saul Bellow recibió el Premio Nobel de Literatura en 1976."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q83059:1976:laureate-mc",
       "variants": [
         {
@@ -52536,6 +53778,7 @@
         "en": "The chemical symbol of Aluminum is Al (atomic number 13).",
         "es": "El símbolo químico de Aluminio es Al (número atómico 13)."
       },
+      "difficulty": 1,
       "factKey": "element:Al:symbol-from-name",
       "variants": [
         {
@@ -52579,6 +53822,7 @@
         "en": "City of San Marino is the capital of San Marino.",
         "es": "San Marino es la capital de San Marino."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -52626,6 +53870,7 @@
         "en": "The official currency of Brazil is the Brazilian real.",
         "es": "La moneda oficial de Brasil es: Real brasileño."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -52673,6 +53918,7 @@
         "en": "Samuel Beckett won the Nobel Prize in Literature in 1969.",
         "es": "Samuel Beckett ganó el Premio Nobel de Literatura en 1969."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q37327:1969:year-mc",
       "source": "https://www.wikidata.org/wiki/Q37327",
       "sourceTitle": {
@@ -52710,6 +53956,7 @@
         "en": "The chemical symbol of Sodium is Na (atomic number 11).",
         "es": "El símbolo químico de Sodio es Na (número atómico 11)."
       },
+      "difficulty": 1,
       "factKey": "element:Na:symbol-from-name",
       "variants": [
         {
@@ -52753,6 +54000,7 @@
         "en": "Dushanbe is the capital of Tajikistan.",
         "es": "Dusambé es la capital de Tayikistán."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -52800,6 +54048,7 @@
         "en": "Majuro is the capital city of Marshall Islands.",
         "es": "Majuro es la capital de Islas Marshall."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -52847,6 +54096,7 @@
         "en": "Fredrik Bajer won the Nobel Peace Prize in 1908.",
         "es": "Fredrik Bajer ganó el Premio Nobel de la Paz en 1908."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q191016:1908:year-mc",
       "source": "https://www.wikidata.org/wiki/Q191016",
       "sourceTitle": {
@@ -52884,6 +54134,7 @@
         "en": "Nitrogen has the symbol N and atomic number 7.",
         "es": "Nitrógeno tiene el símbolo N y el número atómico 7."
       },
+      "difficulty": 1,
       "factKey": "element:N:name-from-symbol",
       "variants": [
         {
@@ -52927,6 +54178,7 @@
         "en": "Sinharaja Forest Reserve is a UNESCO World Heritage Site in Sri Lanka.",
         "es": "Reserva forestal de Sinharaja es un sitio del Patrimonio Mundial de la UNESCO en Sri Lanka."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -52975,6 +54227,7 @@
         "en": "Mammoth Cave National Park is a UNESCO World Heritage Site in United States.",
         "es": "Parque nacional Cueva Colosal es un sitio del Patrimonio Mundial de la UNESCO en Estados Unidos."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -53023,6 +54276,7 @@
         "en": "Luigi Pirandello received the Nobel Prize in Literature in 1934.",
         "es": "Luigi Pirandello recibió el Premio Nobel de Literatura en 1934."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q1403:1934:laureate-mc",
       "variants": [
         {
@@ -53066,6 +54320,7 @@
         "en": "The chemical symbol of Berkelium is Bk (atomic number 97).",
         "es": "El símbolo químico de Berkelio es Bk (número atómico 97)."
       },
+      "difficulty": 3,
       "factKey": "element:Bk:symbol-from-name",
       "variants": [
         {
@@ -53109,6 +54364,7 @@
         "en": "Bern is the capital of Switzerland.",
         "es": "Berna es la capital de Suiza."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -53156,6 +54412,7 @@
         "en": "Victoria is the capital city of Seychelles.",
         "es": "Victoria es la capital de Seychelles."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -53203,6 +54460,7 @@
         "en": "Ernesto Teodoro Moneta received the Nobel Peace Prize in 1907.",
         "es": "Ernesto Teodoro Moneta recibió el Premio Nobel de la Paz en 1907."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q12086:1907:laureate-mc",
       "variants": [
         {
@@ -53246,6 +54504,7 @@
         "en": "The chemical symbol of Iodine is I (atomic number 53).",
         "es": "El símbolo químico de Yodo es I (número atómico 53)."
       },
+      "difficulty": 2,
       "factKey": "element:I:symbol-from-name",
       "variants": [
         {
@@ -53289,6 +54548,7 @@
         "en": "Paramaribo is the capital of Suriname.",
         "es": "Paramaribo es la capital de Surinam."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -53336,6 +54596,7 @@
         "en": "Augustusburg and Falkenlust Palaces is a UNESCO World Heritage Site in Germany.",
         "es": "Palacios de Augustusburg y Falkenlust es un sitio del Patrimonio Mundial de la UNESCO en Alemania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -53384,6 +54645,7 @@
         "en": "Jaroslav Seifert received the Nobel Prize in Literature in 1984.",
         "es": "Jaroslav Seifert recibió el Premio Nobel de Literatura en 1984."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q102483:1984:laureate-mc",
       "variants": [
         {
@@ -53427,6 +54689,7 @@
         "en": "The chemical symbol of Rhenium is Re (atomic number 75).",
         "es": "El símbolo químico de Renio es Re (número atómico 75)."
       },
+      "difficulty": 3,
       "factKey": "element:Re:symbol-from-name",
       "variants": [
         {
@@ -53470,6 +54733,7 @@
         "en": "Chișinău is the capital of Moldova.",
         "es": "Chisináu es la capital de Moldavia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -53517,6 +54781,7 @@
         "en": "The official language of Romania is Romanian.",
         "es": "El idioma oficial de Rumania es rumano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -53558,6 +54823,7 @@
         "en": "Elias Canetti won the Nobel Prize in Literature in 1981.",
         "es": "Elias Canetti ganó el Premio Nobel de Literatura en 1981."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q80064:1981:year-mc",
       "source": "https://www.wikidata.org/wiki/Q80064",
       "sourceTitle": {
@@ -53595,6 +54861,7 @@
         "en": "The chemical symbol of Bohrium is Bh (atomic number 107).",
         "es": "El símbolo químico de Bohrio es Bh (número atómico 107)."
       },
+      "difficulty": 3,
       "factKey": "element:Bh:symbol-from-name",
       "variants": [
         {
@@ -53638,6 +54905,7 @@
         "en": "Rocas Atoll is a UNESCO World Heritage Site in Brazil.",
         "es": "Atolón de las Rocas es un sitio del Patrimonio Mundial de la UNESCO en Brasil."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -53686,6 +54954,7 @@
         "en": "Amman is the capital city of Jordan.",
         "es": "Amán es la capital de Jordania."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -53733,6 +55002,7 @@
         "en": "Theodor Mommsen received the Nobel Prize in Literature in 1902.",
         "es": "Theodor Mommsen recibió el Premio Nobel de Literatura en 1902."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q25351:1902:laureate-mc",
       "variants": [
         {
@@ -53776,6 +55046,7 @@
         "en": "Neptunium has the symbol Np and atomic number 93.",
         "es": "Neptunio tiene el símbolo Np y el número atómico 93."
       },
+      "difficulty": 3,
       "factKey": "element:Np:name-from-symbol",
       "variants": [
         {
@@ -53819,6 +55090,7 @@
         "en": "Yaoundé is the capital of Cameroon.",
         "es": "Yaundé es la capital de Camerún."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -53866,6 +55138,7 @@
         "en": "The official language of Trinidad and Tobago is English.",
         "es": "El idioma oficial de Trinidad y Tobago es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -53907,6 +55180,7 @@
         "en": "Adolfo Pérez Esquivel received the Nobel Peace Prize in 1980.",
         "es": "Adolfo Pérez Esquivel recibió el Premio Nobel de la Paz en 1980."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q206505:1980:laureate-mc",
       "variants": [
         {
@@ -53950,6 +55224,7 @@
         "en": "The chemical symbol of Lithium is Li (atomic number 3).",
         "es": "El símbolo químico de Litio es Li (número atómico 3)."
       },
+      "difficulty": 1,
       "factKey": "element:Li:symbol-from-name",
       "variants": [
         {
@@ -53993,6 +55268,7 @@
         "en": "Helsinki is the capital of Finland.",
         "es": "Helsinki es la capital de Finlandia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -54040,6 +55316,7 @@
         "en": "Quito is the capital city of Ecuador.",
         "es": "Quito es la capital de Ecuador."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -54087,6 +55364,7 @@
         "en": "Muhammad Yunus won the Nobel Peace Prize in 2006.",
         "es": "Muhammad Yunus ganó el Premio Nobel de la Paz en 2006."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q43969:2006:year-mc",
       "source": "https://www.wikidata.org/wiki/Q43969",
       "sourceTitle": {
@@ -54124,6 +55402,7 @@
         "en": "The chemical symbol of Nickel is Ni (atomic number 28).",
         "es": "El símbolo químico de Níquel es Ni (número atómico 28)."
       },
+      "difficulty": 2,
       "factKey": "element:Ni:symbol-from-name",
       "variants": [
         {
@@ -54167,6 +55446,7 @@
         "en": "Bratislava is the capital of Slovakia.",
         "es": "Bratislava es la capital de República Eslovaca."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -54214,6 +55494,7 @@
         "en": "Tegucigalpa is the capital city of Honduras.",
         "es": "Tegucigalpa es la capital de Honduras."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -54261,6 +55542,7 @@
         "en": "Orhan Pamuk won the Nobel Prize in Literature in 2006.",
         "es": "Orhan Pamuk ganó el Premio Nobel de Literatura en 2006."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q241248:2006:year-mc",
       "source": "https://www.wikidata.org/wiki/Q241248",
       "sourceTitle": {
@@ -54298,6 +55580,7 @@
         "en": "The chemical symbol of Polonium is Po (atomic number 84).",
         "es": "El símbolo químico de Polonio es Po (número atómico 84)."
       },
+      "difficulty": 3,
       "factKey": "element:Po:symbol-from-name",
       "variants": [
         {
@@ -54341,6 +55624,7 @@
         "en": "Quito is the capital of Ecuador.",
         "es": "Quito es la capital de Ecuador."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -54388,6 +55672,7 @@
         "en": "The official language of Suriname is Dutch.",
         "es": "El idioma oficial de Surinam es neerlandés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -54429,6 +55714,7 @@
         "en": "Imre Kertész received the Nobel Prize in Literature in 2002.",
         "es": "Imre Kertész recibió el Premio Nobel de Literatura en 2002."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q47755:2002:laureate-mc",
       "variants": [
         {
@@ -54472,6 +55758,7 @@
         "en": "Germanium has the symbol Ge and atomic number 32.",
         "es": "Germanio tiene el símbolo Ge y el número atómico 32."
       },
+      "difficulty": 2,
       "factKey": "element:Ge:name-from-symbol",
       "variants": [
         {
@@ -54515,6 +55802,7 @@
         "en": "Port Louis is the capital of Mauritius.",
         "es": "Port Louis es la capital de Mauricio."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -54562,6 +55850,7 @@
         "en": "Bwindi Impenetrable National Park is a UNESCO World Heritage Site in Uganda.",
         "es": "Parque nacional de la Selva Impenetrable de Bwindi es un sitio del Patrimonio Mundial de la UNESCO en Uganda."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -54610,6 +55899,7 @@
         "en": "María Corina Machado won the Nobel Peace Prize in 2025.",
         "es": "María Corina Machado ganó el Premio Nobel de la Paz en 2025."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q439564:2025:year-mc",
       "source": "https://www.wikidata.org/wiki/Q439564",
       "sourceTitle": {
@@ -54647,6 +55937,7 @@
         "en": "Tennessine has the symbol Ts and atomic number 117.",
         "es": "Teneso tiene el símbolo Ts y el número atómico 117."
       },
+      "difficulty": 3,
       "factKey": "element:Ts:name-from-symbol",
       "variants": [
         {
@@ -54690,6 +55981,7 @@
         "en": "Basseterre is the capital of Saint Kitts and Nevis.",
         "es": "Basseterre es la capital de San Cristóbal y Nieves."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -54737,6 +56029,7 @@
         "en": "Lilongwe is the capital city of Malawi.",
         "es": "Lilongüe es la capital de Malawi."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -54784,6 +56077,7 @@
         "en": "Juan Manuel Santos won the Nobel Peace Prize in 2016.",
         "es": "Juan Manuel Santos ganó el Premio Nobel de la Paz en 2016."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q57311:2016:year-mc",
       "source": "https://www.wikidata.org/wiki/Q57311",
       "sourceTitle": {
@@ -54821,6 +56115,7 @@
         "en": "The chemical symbol of Hydrogen is H (atomic number 1).",
         "es": "El símbolo químico de Hidrógeno es H (número atómico 1)."
       },
+      "difficulty": 1,
       "factKey": "element:H:symbol-from-name",
       "variants": [
         {
@@ -54864,6 +56159,7 @@
         "en": "South Tarawa is the capital of Kiribati.",
         "es": "Tarawa Sur es la capital de Kiribati."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -54911,6 +56207,7 @@
         "en": "The official currency of Haiti is the Gourde.",
         "es": "La moneda oficial de Haití es: Gourde."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -54958,6 +56255,7 @@
         "en": "Le Duc Tho won the Nobel Peace Prize in 1973.",
         "es": "Lê Ðức Thọ ganó el Premio Nobel de la Paz en 1973."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q233969:1973:year-mc",
       "source": "https://www.wikidata.org/wiki/Q233969",
       "sourceTitle": {
@@ -54995,6 +56293,7 @@
         "en": "Rhodium has the symbol Rh and atomic number 45.",
         "es": "Rodio tiene el símbolo Rh y el número atómico 45."
       },
+      "difficulty": 2,
       "factKey": "element:Rh:name-from-symbol",
       "variants": [
         {
@@ -55038,6 +56337,7 @@
         "en": "Seoul is the capital of South Korea.",
         "es": "Seúl es la capital de Corea del Sur."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -55085,6 +56385,7 @@
         "en": "Megalithic Temples of Malta is a UNESCO World Heritage Site in Malta.",
         "es": "Templos megalíticos de Malta es un sitio del Patrimonio Mundial de la UNESCO en Malta."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -55133,6 +56434,7 @@
         "en": "Henry Dunant won the Nobel Peace Prize in 1901.",
         "es": "Henry Dunant ganó el Premio Nobel de la Paz en 1901."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q12091:1901:year-mc",
       "source": "https://www.wikidata.org/wiki/Q12091",
       "sourceTitle": {
@@ -55170,6 +56472,7 @@
         "en": "Vanadium has the symbol V and atomic number 23.",
         "es": "Vanadio tiene el símbolo V y el número atómico 23."
       },
+      "difficulty": 2,
       "factKey": "element:V:name-from-symbol",
       "variants": [
         {
@@ -55213,6 +56516,7 @@
         "en": "Ottawa is the capital of Canada.",
         "es": "Ottawa es la capital de Canadá."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -55260,6 +56564,7 @@
         "en": "Manila is the capital city of Philippines.",
         "es": "Manila es la capital de Filipinas."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -55307,6 +56612,7 @@
         "en": "Erik Axel Karlfeldt won the Nobel Prize in Literature in 1931.",
         "es": "Erik Axel Karlfeldt ganó el Premio Nobel de Literatura en 1931."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q134641:1931:year-mc",
       "source": "https://www.wikidata.org/wiki/Q134641",
       "sourceTitle": {
@@ -55344,6 +56650,7 @@
         "en": "The chemical symbol of Yttrium is Y (atomic number 39).",
         "es": "El símbolo químico de Itrio es Y (número atómico 39)."
       },
+      "difficulty": 2,
       "factKey": "element:Y:symbol-from-name",
       "variants": [
         {
@@ -55387,6 +56694,7 @@
         "en": "Washington, D.C. is the capital of United States.",
         "es": "Washington D. C. es la capital de Estados Unidos."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -55434,6 +56742,7 @@
         "en": "The official currency of Slovakia is the Euro.",
         "es": "La moneda oficial de República Eslovaca es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -55481,6 +56790,7 @@
         "en": "Frans Eemil Sillanpää received the Nobel Prize in Literature in 1939.",
         "es": "Frans Eemil Sillanpää recibió el Premio Nobel de Literatura en 1939."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q132723:1939:laureate-mc",
       "variants": [
         {
@@ -55524,6 +56834,7 @@
         "en": "Erbium has the symbol Er and atomic number 68.",
         "es": "Erbio tiene el símbolo Er y el número atómico 68."
       },
+      "difficulty": 3,
       "factKey": "element:Er:name-from-symbol",
       "variants": [
         {
@@ -55567,6 +56878,7 @@
         "en": "Kuwait City is the capital of Kuwait.",
         "es": "Ciudad de Kuwait es la capital de Kuwait."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -55614,6 +56926,7 @@
         "en": "Managua is the capital city of Nicaragua.",
         "es": "Managua es la capital de Nicaragua."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -55661,6 +56974,7 @@
         "en": "Eisaku Satō received the Nobel Peace Prize in 1974.",
         "es": "Satō Eisaku recibió el Premio Nobel de la Paz en 1974."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q179871:1974:laureate-mc",
       "variants": [
         {
@@ -55704,6 +57018,7 @@
         "en": "Zirconium has the symbol Zr and atomic number 40.",
         "es": "Circonio tiene el símbolo Zr y el número atómico 40."
       },
+      "difficulty": 2,
       "factKey": "element:Zr:name-from-symbol",
       "variants": [
         {
@@ -55747,6 +57062,7 @@
         "en": "Tunis is the capital of Tunisia.",
         "es": "Túnez es la capital de Túnez."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -55794,6 +57110,7 @@
         "en": "The official language of Maldives is Maldivian.",
         "es": "El idioma oficial de Maldivas es maldivo."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -55835,6 +57152,7 @@
         "en": "Saul Bellow won the Nobel Prize in Literature in 1976.",
         "es": "Saul Bellow ganó el Premio Nobel de Literatura en 1976."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q83059:1976:year-mc",
       "source": "https://www.wikidata.org/wiki/Q83059",
       "sourceTitle": {
@@ -55872,6 +57190,7 @@
         "en": "Radon has the symbol Rn and atomic number 86.",
         "es": "Radón tiene el símbolo Rn y el número atómico 86."
       },
+      "difficulty": 3,
       "factKey": "element:Rn:name-from-symbol",
       "variants": [
         {
@@ -55915,6 +57234,7 @@
         "en": "Kathmandu Valley is a UNESCO World Heritage Site in Nepal.",
         "es": "Valle de Katmandú es un sitio del Patrimonio Mundial de la UNESCO en Nepal."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -55963,6 +57283,7 @@
         "en": "The official currency of Nauru is the Australian dollar.",
         "es": "La moneda oficial de Nauru es: Dólar australiano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -56010,6 +57331,7 @@
         "en": "UNICEF received the Nobel Peace Prize in 1965.",
         "es": "Unicef recibió el Premio Nobel de la Paz en 1965."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q740308:1965:laureate-mc",
       "variants": [
         {
@@ -56053,6 +57375,7 @@
         "en": "The chemical symbol of Uranium is U (atomic number 92).",
         "es": "El símbolo químico de Uranio es U (número atómico 92)."
       },
+      "difficulty": 3,
       "factKey": "element:U:symbol-from-name",
       "variants": [
         {
@@ -56096,6 +57419,7 @@
         "en": "Hegra is a UNESCO World Heritage Site in Saudi Arabia.",
         "es": "Hegra es un sitio del Patrimonio Mundial de la UNESCO en Arabia Saudí."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -56144,6 +57468,7 @@
         "en": "The official currency of Serbia is the Serbian dinar.",
         "es": "La moneda oficial de Serbia es: Dinar serbio."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -56191,6 +57516,7 @@
         "en": "Harold Pinter won the Nobel Prize in Literature in 2005.",
         "es": "Harold Pinter ganó el Premio Nobel de Literatura en 2005."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q41042:2005:year-mc",
       "source": "https://www.wikidata.org/wiki/Q41042",
       "sourceTitle": {
@@ -56228,6 +57554,7 @@
         "en": "Krypton has the symbol Kr and atomic number 36.",
         "es": "Kriptón tiene el símbolo Kr y el número atómico 36."
       },
+      "difficulty": 2,
       "factKey": "element:Kr:name-from-symbol",
       "variants": [
         {
@@ -56271,6 +57598,7 @@
         "en": "Qal’at al Bahrain is a UNESCO World Heritage Site in Bahrain.",
         "es": "Qal'at al-Bahrain es un sitio del Patrimonio Mundial de la UNESCO en Baréin."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -56319,6 +57647,7 @@
         "en": "The official currency of Andorra is the Euro.",
         "es": "La moneda oficial de Andorra es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -56366,6 +57695,7 @@
         "en": "Quaker Peace and Social Witness received the Nobel Peace Prize in 1947.",
         "es": "Quaker Peace and Social Witness recibió el Premio Nobel de la Paz en 1947."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q677499:1947:laureate-mc",
       "variants": [
         {
@@ -56409,6 +57739,7 @@
         "en": "The chemical symbol of Fluorine is F (atomic number 9).",
         "es": "El símbolo químico de Flúor es F (número atómico 9)."
       },
+      "difficulty": 1,
       "factKey": "element:F:symbol-from-name",
       "variants": [
         {
@@ -56452,6 +57783,7 @@
         "en": "Harare is the capital of Zimbabwe.",
         "es": "Harare es la capital de Zimbabue."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -56499,6 +57831,7 @@
         "en": "Palace of Versailles is a UNESCO World Heritage Site in France.",
         "es": "Palacio de Versalles es un sitio del Patrimonio Mundial de la UNESCO en Francia."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -56547,6 +57880,7 @@
         "en": "François Mauriac received the Nobel Prize in Literature in 1952.",
         "es": "François Mauriac recibió el Premio Nobel de Literatura en 1952."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q81685:1952:laureate-mc",
       "variants": [
         {
@@ -56590,6 +57924,7 @@
         "en": "The chemical symbol of Sulfur is S (atomic number 16).",
         "es": "El símbolo químico de Azufre es S (número atómico 16)."
       },
+      "difficulty": 1,
       "factKey": "element:S:symbol-from-name",
       "variants": [
         {
@@ -56633,6 +57968,7 @@
         "en": "Stone Town is a UNESCO World Heritage Site in Tanzania.",
         "es": "Stone Town es un sitio del Patrimonio Mundial de la UNESCO en Tanzania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -56681,6 +58017,7 @@
         "en": "Garamba National Park is a UNESCO World Heritage Site in Democratic Republic of the Congo.",
         "es": "Parque Nacional de Garamba es un sitio del Patrimonio Mundial de la UNESCO en República Democrática del Congo."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -56729,6 +58066,7 @@
         "en": "V. S. Naipaul won the Nobel Prize in Literature in 2001.",
         "es": "V. S. Naipaul ganó el Premio Nobel de Literatura en 2001."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q44593:2001:year-mc",
       "source": "https://www.wikidata.org/wiki/Q44593",
       "sourceTitle": {
@@ -56766,6 +58104,7 @@
         "en": "The chemical symbol of Americium is Am (atomic number 95).",
         "es": "El símbolo químico de Americio es Am (número atómico 95)."
       },
+      "difficulty": 3,
       "factKey": "element:Am:symbol-from-name",
       "variants": [
         {
@@ -56809,6 +58148,7 @@
         "en": "Monrovia is the capital of Liberia.",
         "es": "Monrovia es la capital de Liberia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -56856,6 +58196,7 @@
         "en": "The official currency of Lithuania is the Euro.",
         "es": "La moneda oficial de Lituania es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -56903,6 +58244,7 @@
         "en": "Cordell Hull won the Nobel Peace Prize in 1945.",
         "es": "Cordell Hull ganó el Premio Nobel de la Paz en 1945."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q202979:1945:year-mc",
       "source": "https://www.wikidata.org/wiki/Q202979",
       "sourceTitle": {
@@ -56940,6 +58282,7 @@
         "en": "The chemical symbol of Erbium is Er (atomic number 68).",
         "es": "El símbolo químico de Erbio es Er (número atómico 68)."
       },
+      "difficulty": 3,
       "factKey": "element:Er:symbol-from-name",
       "variants": [
         {
@@ -56983,6 +58326,7 @@
         "en": "Plain of Jars is a UNESCO World Heritage Site in Laos.",
         "es": "Páramo de las tinajas es un sitio del Patrimonio Mundial de la UNESCO en Laos."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -57031,6 +58375,7 @@
         "en": "The official currency of Romania is the Romanian leu.",
         "es": "La moneda oficial de Rumania es: Leu rumano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -57078,6 +58423,7 @@
         "en": "Mairead Maguire won the Nobel Peace Prize in 1976.",
         "es": "Mairead Corrigan ganó el Premio Nobel de la Paz en 1976."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q157655:1976:year-mc",
       "source": "https://www.wikidata.org/wiki/Q157655",
       "sourceTitle": {
@@ -57115,6 +58461,7 @@
         "en": "The chemical symbol of Cesium is Cs (atomic number 55).",
         "es": "El símbolo químico de Cesio es Cs (número atómico 55)."
       },
+      "difficulty": 2,
       "factKey": "element:Cs:symbol-from-name",
       "variants": [
         {
@@ -57158,6 +58505,7 @@
         "en": "Kathmandu is the capital of Nepal.",
         "es": "Katmandú es la capital de Nepal."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -57205,6 +58553,7 @@
         "en": "Tbilisi is the capital city of Georgia.",
         "es": "Tiflis es la capital de Georgia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -57252,6 +58601,7 @@
         "en": "Harry Martinson won the Nobel Prize in Literature in 1974.",
         "es": "Harry Martinson ganó el Premio Nobel de Literatura en 1974."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q132695:1974:year-mc",
       "source": "https://www.wikidata.org/wiki/Q132695",
       "sourceTitle": {
@@ -57289,6 +58639,7 @@
         "en": "The chemical symbol of Gadolinium is Gd (atomic number 64).",
         "es": "El símbolo químico de Gadolinio es Gd (número atómico 64)."
       },
+      "difficulty": 3,
       "factKey": "element:Gd:symbol-from-name",
       "variants": [
         {
@@ -57332,6 +58683,7 @@
         "en": "Singapore is the capital of Singapore.",
         "es": "Singapur es la capital de Singapur."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -57379,6 +58731,7 @@
         "en": "The official currency of Guinea is the Guinean franc.",
         "es": "La moneda oficial de Guinea es: Franco guineano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -57426,6 +58779,7 @@
         "en": "Annie Ernaux won the Nobel Prize in Literature in 2022.",
         "es": "Annie Ernaux ganó el Premio Nobel de Literatura en 2022."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q1153825:2022:year-mc",
       "source": "https://www.wikidata.org/wiki/Q1153825",
       "sourceTitle": {
@@ -57463,6 +58817,7 @@
         "en": "The chemical symbol of Dubnium is Db (atomic number 105).",
         "es": "El símbolo químico de Dubnio es Db (número atómico 105)."
       },
+      "difficulty": 3,
       "factKey": "element:Db:symbol-from-name",
       "variants": [
         {
@@ -57506,6 +58861,7 @@
         "en": "Libreville is the capital of Gabon.",
         "es": "Libreville es la capital de Gabón."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -57553,6 +58909,7 @@
         "en": "The official currency of Somalia is the Somali shilling.",
         "es": "La moneda oficial de Somalia es: Chelín somalí."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -57600,6 +58957,7 @@
         "en": "Sinclair Lewis received the Nobel Prize in Literature in 1930.",
         "es": "Sinclair Lewis recibió el Premio Nobel de Literatura en 1930."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q123469:1930:laureate-mc",
       "variants": [
         {
@@ -57643,6 +59001,7 @@
         "en": "The chemical symbol of Curium is Cm (atomic number 96).",
         "es": "El símbolo químico de Curio es Cm (número atómico 96)."
       },
+      "difficulty": 3,
       "factKey": "element:Cm:symbol-from-name",
       "variants": [
         {
@@ -57686,6 +59045,7 @@
         "en": "Inca road system is a UNESCO World Heritage Site in Chile.",
         "es": "Qhapaq Ñan es un sitio del Patrimonio Mundial de la UNESCO en Chile."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -57734,6 +59094,7 @@
         "en": "South Tarawa is the capital city of Kiribati.",
         "es": "Tarawa Sur es la capital de Kiribati."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -57781,6 +59142,7 @@
         "en": "Olga Tokarczuk received the Nobel Prize in Literature in 2018.",
         "es": "Olga Tokarczuk recibió el Premio Nobel de Literatura en 2018."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q254032:2018:laureate-mc",
       "variants": [
         {
@@ -57824,6 +59186,7 @@
         "en": "The chemical symbol of Selenium is Se (atomic number 34).",
         "es": "El símbolo químico de Selenio es Se (número atómico 34)."
       },
+      "difficulty": 2,
       "factKey": "element:Se:symbol-from-name",
       "variants": [
         {
@@ -57867,6 +59230,7 @@
         "en": "Great Barrier Reef is a UNESCO World Heritage Site in Australia.",
         "es": "Gran barrera de coral es un sitio del Patrimonio Mundial de la UNESCO en Australia."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -57915,6 +59279,7 @@
         "en": "Río Plátano Biosphere Reserve is a UNESCO World Heritage Site in Honduras.",
         "es": "Reserva de la biosfera de Río Plátano es un sitio del Patrimonio Mundial de la UNESCO en Honduras."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -57963,6 +59328,7 @@
         "en": "Shimon Peres won the Nobel Peace Prize in 1994.",
         "es": "Shimon Peres ganó el Premio Nobel de la Paz en 1994."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q57410:1994:year-mc",
       "source": "https://www.wikidata.org/wiki/Q57410",
       "sourceTitle": {
@@ -58000,6 +59366,7 @@
         "en": "The chemical symbol of Lead is Pb (atomic number 82).",
         "es": "El símbolo químico de Plomo es Pb (número atómico 82)."
       },
+      "difficulty": 3,
       "factKey": "element:Pb:symbol-from-name",
       "variants": [
         {
@@ -58043,6 +59410,7 @@
         "en": "Chauvet Cave is a UNESCO World Heritage Site in France.",
         "es": "Cueva de Chauvet es un sitio del Patrimonio Mundial de la UNESCO en Francia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -58091,6 +59459,7 @@
         "en": "Port of Spain is the capital city of Trinidad and Tobago.",
         "es": "Puerto España es la capital de Trinidad y Tobago."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -58138,6 +59507,7 @@
         "en": "Luigi Pirandello won the Nobel Prize in Literature in 1934.",
         "es": "Luigi Pirandello ganó el Premio Nobel de Literatura en 1934."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q1403:1934:year-mc",
       "source": "https://www.wikidata.org/wiki/Q1403",
       "sourceTitle": {
@@ -58175,6 +59545,7 @@
         "en": "The chemical symbol of Astatine is At (atomic number 85).",
         "es": "El símbolo químico de Ástato es At (número atómico 85)."
       },
+      "difficulty": 3,
       "factKey": "element:At:symbol-from-name",
       "variants": [
         {
@@ -58218,6 +59589,7 @@
         "en": "Tomb of Askia is a UNESCO World Heritage Site in Mali.",
         "es": "Tumba de los Askia es un sitio del Patrimonio Mundial de la UNESCO en Mali."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -58266,6 +59638,7 @@
         "en": "Vilnius is the capital city of Lithuania.",
         "es": "Vilna es la capital de Lituania."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -58313,6 +59686,7 @@
         "en": "William Butler Yeats received the Nobel Prize in Literature in 1923.",
         "es": "William Butler Yeats recibió el Premio Nobel de Literatura en 1923."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q40213:1923:laureate-mc",
       "variants": [
         {
@@ -58356,6 +59730,7 @@
         "en": "Darmstadtium has the symbol Ds and atomic number 110.",
         "es": "Darmstatio tiene el símbolo Ds y el número atómico 110."
       },
+      "difficulty": 3,
       "factKey": "element:Ds:name-from-symbol",
       "variants": [
         {
@@ -58399,6 +59774,7 @@
         "en": "Ankara is the capital of Turkey.",
         "es": "Ankara es la capital de Turquía."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -58446,6 +59822,7 @@
         "en": "Port Vila is the capital city of Vanuatu.",
         "es": "Port Vila es la capital de Vanuatu."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -58493,6 +59870,7 @@
         "en": "Gao Xingjian received the Nobel Prize in Literature in 2000.",
         "es": "Gao Xingjian recibió el Premio Nobel de Literatura en 2000."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q18143:2000:laureate-mc",
       "variants": [
         {
@@ -58536,6 +59914,7 @@
         "en": "Chromium has the symbol Cr and atomic number 24.",
         "es": "Cromo tiene el símbolo Cr y el número atómico 24."
       },
+      "difficulty": 2,
       "factKey": "element:Cr:name-from-symbol",
       "variants": [
         {
@@ -58579,6 +59958,7 @@
         "en": "Bahla Fort is a UNESCO World Heritage Site in Oman.",
         "es": "Fuerte de Bahla es un sitio del Patrimonio Mundial de la UNESCO en Omán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -58627,6 +60007,7 @@
         "en": "Banc d'Arguin National Park is a UNESCO World Heritage Site in Mauritania.",
         "es": "Parque nacional del Banco de Arguin es un sitio del Patrimonio Mundial de la UNESCO en Mauritania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -58675,6 +60056,7 @@
         "en": "Sinclair Lewis won the Nobel Prize in Literature in 1930.",
         "es": "Sinclair Lewis ganó el Premio Nobel de Literatura en 1930."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q123469:1930:year-mc",
       "source": "https://www.wikidata.org/wiki/Q123469",
       "sourceTitle": {
@@ -58712,6 +60094,7 @@
         "en": "The chemical symbol of Fermium is Fm (atomic number 100).",
         "es": "El símbolo químico de Fermio es Fm (número atómico 100)."
       },
+      "difficulty": 3,
       "factKey": "element:Fm:symbol-from-name",
       "variants": [
         {
@@ -58755,6 +60138,7 @@
         "en": "Amsterdam is the capital of Netherlands.",
         "es": "Ámsterdam es la capital de Países Bajos."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -58802,6 +60186,7 @@
         "en": "The official language of Micronesia is English.",
         "es": "El idioma oficial de Micronesia es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -58843,6 +60228,7 @@
         "en": "Selma Lagerlöf received the Nobel Prize in Literature in 1909.",
         "es": "Selma Lagerlöf recibió el Premio Nobel de Literatura en 1909."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q44519:1909:laureate-mc",
       "variants": [
         {
@@ -58886,6 +60272,7 @@
         "en": "The chemical symbol of Oganesson is Og (atomic number 118).",
         "es": "El símbolo químico de Oganesón es Og (número atómico 118)."
       },
+      "difficulty": 3,
       "factKey": "element:Og:symbol-from-name",
       "variants": [
         {
@@ -58929,6 +60316,7 @@
         "en": "Lima is the capital of Peru.",
         "es": "Lima es la capital de Perú."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -58976,6 +60364,7 @@
         "en": "Hội An is a UNESCO World Heritage Site in Vietnam.",
         "es": "Hội An es un sitio del Patrimonio Mundial de la UNESCO en Vietnam."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -59024,6 +60413,7 @@
         "en": "Betty Williams won the Nobel Peace Prize in 1976.",
         "es": "Betty Williams ganó el Premio Nobel de la Paz en 1976."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q157690:1976:year-mc",
       "source": "https://www.wikidata.org/wiki/Q157690",
       "sourceTitle": {
@@ -59061,6 +60451,7 @@
         "en": "The chemical symbol of Boron is B (atomic number 5).",
         "es": "El símbolo químico de Boro es B (número atómico 5)."
       },
+      "difficulty": 1,
       "factKey": "element:B:symbol-from-name",
       "variants": [
         {
@@ -59104,6 +60495,7 @@
         "en": "Konark Sun Temple is a UNESCO World Heritage Site in India.",
         "es": "Templo de Suria es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -59152,6 +60544,7 @@
         "en": "Vlkolínec is a UNESCO World Heritage Site in Slovakia.",
         "es": "Vlkolínec es un sitio del Patrimonio Mundial de la UNESCO en Eslovaquia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -59200,6 +60593,7 @@
         "en": "Lech Wałęsa received the Nobel Peace Prize in 1983.",
         "es": "Lech Wałęsa recibió el Premio Nobel de la Paz en 1983."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q444:1983:laureate-mc",
       "variants": [
         {
@@ -59243,6 +60637,7 @@
         "en": "Curium has the symbol Cm and atomic number 96.",
         "es": "Curio tiene el símbolo Cm y el número atómico 96."
       },
+      "difficulty": 3,
       "factKey": "element:Cm:name-from-symbol",
       "variants": [
         {
@@ -59286,6 +60681,7 @@
         "en": "Tashkent is the capital of Uzbekistan.",
         "es": "Taskent es la capital de Uzbekistán."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -59333,6 +60729,7 @@
         "en": "The official currency of Sweden is the Swedish krona.",
         "es": "La moneda oficial de Suecia es: Corona sueca."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -59380,6 +60777,7 @@
         "en": "Miguel Ángel Asturias won the Nobel Prize in Literature in 1967.",
         "es": "Miguel Ángel Asturias ganó el Premio Nobel de Literatura en 1967."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q75603:1967:year-mc",
       "source": "https://www.wikidata.org/wiki/Q75603",
       "sourceTitle": {
@@ -59417,6 +60815,7 @@
         "en": "The chemical symbol of Titanium is Ti (atomic number 22).",
         "es": "El símbolo químico de Titanio es Ti (número atómico 22)."
       },
+      "difficulty": 2,
       "factKey": "element:Ti:symbol-from-name",
       "variants": [
         {
@@ -59460,6 +60859,7 @@
         "en": "Tbilisi is the capital of Georgia.",
         "es": "Tiflis es la capital de Georgia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -59507,6 +60907,7 @@
         "en": "The official currency of Spain is the Euro.",
         "es": "La moneda oficial de España es: Euro."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -59554,6 +60955,7 @@
         "en": "Carl Spitteler won the Nobel Prize in Literature in 1919.",
         "es": "Carl Spitteler ganó el Premio Nobel de Literatura en 1919."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q226525:1919:year-mc",
       "source": "https://www.wikidata.org/wiki/Q226525",
       "sourceTitle": {
@@ -59591,6 +60993,7 @@
         "en": "The chemical symbol of Radium is Ra (atomic number 88).",
         "es": "El símbolo químico de Radio es Ra (número atómico 88)."
       },
+      "difficulty": 3,
       "factKey": "element:Ra:symbol-from-name",
       "variants": [
         {
@@ -59634,6 +61037,7 @@
         "en": "Doha is the capital of Qatar.",
         "es": "Doha es la capital de Catar."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -59681,6 +61085,7 @@
         "en": "The official language of Sweden is Swedish.",
         "es": "El idioma oficial de Suecia es sueco."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -59722,6 +61127,7 @@
         "en": "Vicente Aleixandre won the Nobel Prize in Literature in 1977.",
         "es": "Vicente Aleixandre ganó el Premio Nobel de Literatura en 1977."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q134644:1977:year-mc",
       "source": "https://www.wikidata.org/wiki/Q134644",
       "sourceTitle": {
@@ -59759,6 +61165,7 @@
         "en": "Nickel has the symbol Ni and atomic number 28.",
         "es": "Níquel tiene el símbolo Ni y el número atómico 28."
       },
+      "difficulty": 2,
       "factKey": "element:Ni:name-from-symbol",
       "variants": [
         {
@@ -59802,6 +61209,7 @@
         "en": "Bandar Seri Begawan is the capital of Brunei.",
         "es": "Bandar Seri Begawan es la capital de Brunei."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -59849,6 +61257,7 @@
         "en": "Acre is a UNESCO World Heritage Site in Israel.",
         "es": "Acre es un sitio del Patrimonio Mundial de la UNESCO en Israel."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -59897,6 +61306,7 @@
         "en": "John Boyd Orr won the Nobel Peace Prize in 1949.",
         "es": "John Boyd Orr ganó el Premio Nobel de la Paz en 1949."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q315143:1949:year-mc",
       "source": "https://www.wikidata.org/wiki/Q315143",
       "sourceTitle": {
@@ -59934,6 +61344,7 @@
         "en": "The chemical symbol of Holmium is Ho (atomic number 67).",
         "es": "El símbolo químico de Holmio es Ho (número atómico 67)."
       },
+      "difficulty": 3,
       "factKey": "element:Ho:symbol-from-name",
       "variants": [
         {
@@ -59977,6 +61388,7 @@
         "en": "Nisa is a UNESCO World Heritage Site in Turkmenistan.",
         "es": "Nisa es un sitio del Patrimonio Mundial de la UNESCO en Turkmenistán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -60025,6 +61437,7 @@
         "en": "The official language of United Arab Emirates is Arabic.",
         "es": "El idioma oficial de Emiratos Árabes Unidos es árabe."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -60066,6 +61479,7 @@
         "en": "Randal Cremer received the Nobel Peace Prize in 1903.",
         "es": "William Randal Cremer recibió el Premio Nobel de la Paz en 1903."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q189841:1903:laureate-mc",
       "variants": [
         {
@@ -60109,6 +61523,7 @@
         "en": "The chemical symbol of Francium is Fr (atomic number 87).",
         "es": "El símbolo químico de Francio es Fr (número atómico 87)."
       },
+      "difficulty": 3,
       "factKey": "element:Fr:symbol-from-name",
       "variants": [
         {
@@ -60152,6 +61567,7 @@
         "en": "Calakmul is a UNESCO World Heritage Site in Mexico.",
         "es": "Calakmul es un sitio del Patrimonio Mundial de la UNESCO en México."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -60200,6 +61616,7 @@
         "en": "The official currency of Samoa is the Samoan tālā.",
         "es": "La moneda oficial de Samoa es: Tālā."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -60247,6 +61664,7 @@
         "en": "William Faulkner received the Nobel Prize in Literature in 1949.",
         "es": "William Faulkner recibió el Premio Nobel de Literatura en 1949."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q38392:1949:laureate-mc",
       "variants": [
         {
@@ -60290,6 +61708,7 @@
         "en": "Hafnium has the symbol Hf and atomic number 72.",
         "es": "Hafnio tiene el símbolo Hf y el número atómico 72."
       },
+      "difficulty": 3,
       "factKey": "element:Hf:name-from-symbol",
       "variants": [
         {
@@ -60333,6 +61752,7 @@
         "en": "Brazzaville is the capital of Republic of the Congo.",
         "es": "Brazzaville es la capital de Congo."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -60380,6 +61800,7 @@
         "en": "Phnom Penh is the capital city of Cambodia.",
         "es": "Nom Pen es la capital de Camboya."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -60427,6 +61848,7 @@
         "en": "Joseph Brodsky received the Nobel Prize in Literature in 1987.",
         "es": "Joseph Brodsky recibió el Premio Nobel de Literatura en 1987."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q862:1987:laureate-mc",
       "variants": [
         {
@@ -60470,6 +61892,7 @@
         "en": "The chemical symbol of Copernicium is Cn (atomic number 112).",
         "es": "El símbolo químico de Copernicio es Cn (número atómico 112)."
       },
+      "difficulty": 3,
       "factKey": "element:Cn:symbol-from-name",
       "variants": [
         {
@@ -60513,6 +61936,7 @@
         "en": "Antonine Wall is a UNESCO World Heritage Site in United Kingdom.",
         "es": "Muro de Antonino es un sitio del Patrimonio Mundial de la UNESCO en Reino Unido."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -60561,6 +61985,7 @@
         "en": "Harare is the capital city of Zimbabwe.",
         "es": "Harare es la capital de Zimbabue."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -60608,6 +62033,7 @@
         "en": "Paul Heyse won the Nobel Prize in Literature in 1910.",
         "es": "Paul von Heyse ganó el Premio Nobel de Literatura en 1910."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q76487:1910:year-mc",
       "source": "https://www.wikidata.org/wiki/Q76487",
       "sourceTitle": {
@@ -60645,6 +62071,7 @@
         "en": "Protactinium has the symbol Pa and atomic number 91.",
         "es": "Protactinio tiene el símbolo Pa y el número atómico 91."
       },
+      "difficulty": 3,
       "factKey": "element:Pa:name-from-symbol",
       "variants": [
         {
@@ -60688,6 +62115,7 @@
         "en": "Timbuktu is a UNESCO World Heritage Site in Mali.",
         "es": "Tombuctú es un sitio del Patrimonio Mundial de la UNESCO en Mali."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -60736,6 +62164,7 @@
         "en": "The official currency of Singapore is the Singapore dollar.",
         "es": "La moneda oficial de Singapur es: Dólar de Singapur."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -60783,6 +62212,7 @@
         "en": "Roger Martin du Gard received the Nobel Prize in Literature in 1937.",
         "es": "Roger Martin du Gard recibió el Premio Nobel de Literatura en 1937."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q129155:1937:laureate-mc",
       "variants": [
         {
@@ -60826,6 +62256,7 @@
         "en": "The chemical symbol of Iron is Fe (atomic number 26).",
         "es": "El símbolo químico de Hierro es Fe (número atómico 26)."
       },
+      "difficulty": 2,
       "factKey": "element:Fe:symbol-from-name",
       "variants": [
         {
@@ -60869,6 +62300,7 @@
         "en": "Astana is the capital of Kazakhstan.",
         "es": "Astaná es la capital de Kazajistán."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -60916,6 +62348,7 @@
         "en": "Madrid is the capital city of Spain.",
         "es": "Madrid es la capital de España."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -60963,6 +62396,7 @@
         "en": "Alfonso García Robles won the Nobel Peace Prize in 1982.",
         "es": "Alfonso García Robles ganó el Premio Nobel de la Paz en 1982."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q203843:1982:year-mc",
       "source": "https://www.wikidata.org/wiki/Q203843",
       "sourceTitle": {
@@ -61000,6 +62434,7 @@
         "en": "The chemical symbol of Niobium is Nb (atomic number 41).",
         "es": "El símbolo químico de Niobio es Nb (número atómico 41)."
       },
+      "difficulty": 2,
       "factKey": "element:Nb:symbol-from-name",
       "variants": [
         {
@@ -61043,6 +62478,7 @@
         "en": "Mount Nemrut is a UNESCO World Heritage Site in Turkey.",
         "es": "Monte Nemrut es un sitio del Patrimonio Mundial de la UNESCO en Turquía."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -61091,6 +62527,7 @@
         "en": "The official currency of Israel is the New shekel.",
         "es": "La moneda oficial de Israel es: Nuevo séquel."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -61138,6 +62575,7 @@
         "en": "Pablo Neruda won the Nobel Prize in Literature in 1971.",
         "es": "Pablo Neruda ganó el Premio Nobel de Literatura en 1971."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q34189:1971:year-mc",
       "source": "https://www.wikidata.org/wiki/Q34189",
       "sourceTitle": {
@@ -61175,6 +62613,7 @@
         "en": "Cerium has the symbol Ce and atomic number 58.",
         "es": "Cerio tiene el símbolo Ce y el número atómico 58."
       },
+      "difficulty": 2,
       "factKey": "element:Ce:name-from-symbol",
       "variants": [
         {
@@ -61218,6 +62657,7 @@
         "en": "Suomenlinna is a UNESCO World Heritage Site in Finland.",
         "es": "Suomenlinna es un sitio del Patrimonio Mundial de la UNESCO en Finlandia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -61266,6 +62706,7 @@
         "en": "The official language of Germany is German.",
         "es": "El idioma oficial de Alemania es alemán."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -61307,6 +62748,7 @@
         "en": "Japan Confederation of A- and H-Bomb Sufferers Organizations received the Nobel Peace Prize in 2024.",
         "es": "Nihon Hidankyō recibió el Premio Nobel de la Paz en 2024."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q1989908:2024:laureate-mc",
       "variants": [
         {
@@ -61350,6 +62792,7 @@
         "en": "The chemical symbol of Osmium is Os (atomic number 76).",
         "es": "El símbolo químico de Osmio es Os (número atómico 76)."
       },
+      "difficulty": 3,
       "factKey": "element:Os:symbol-from-name",
       "variants": [
         {
@@ -61393,6 +62836,7 @@
         "en": "Nuku'alofa is the capital of Tonga.",
         "es": "Nukualofa es la capital de Tonga."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -61440,6 +62884,7 @@
         "en": "Riyadh is the capital city of Saudi Arabia.",
         "es": "Riad es la capital de Arabia Saudí."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -61487,6 +62932,7 @@
         "en": "Patrick White won the Nobel Prize in Literature in 1973.",
         "es": "Patrick White ganó el Premio Nobel de Literatura en 1973."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q129187:1973:year-mc",
       "source": "https://www.wikidata.org/wiki/Q129187",
       "sourceTitle": {
@@ -61524,6 +62970,7 @@
         "en": "The chemical symbol of Tantalum is Ta (atomic number 73).",
         "es": "El símbolo químico de Tántalo es Ta (número atómico 73)."
       },
+      "difficulty": 3,
       "factKey": "element:Ta:symbol-from-name",
       "variants": [
         {
@@ -61567,6 +63014,7 @@
         "en": "Preah Vihear Temple is a UNESCO World Heritage Site in Cambodia.",
         "es": "Preah Vihear es un sitio del Patrimonio Mundial de la UNESCO en Camboya."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -61615,6 +63063,7 @@
         "en": "Georgetown is the capital city of Guyana.",
         "es": "Georgetown es la capital de Guyana."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -61662,6 +63111,7 @@
         "en": "Albert John Mvumbi Luthuli won the Nobel Peace Prize in 1960.",
         "es": "Albert John Lutuli ganó el Premio Nobel de la Paz en 1960."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q212955:1960:year-mc",
       "source": "https://www.wikidata.org/wiki/Q212955",
       "sourceTitle": {
@@ -61699,6 +63149,7 @@
         "en": "The chemical symbol of Germanium is Ge (atomic number 32).",
         "es": "El símbolo químico de Germanio es Ge (número atómico 32)."
       },
+      "difficulty": 2,
       "factKey": "element:Ge:symbol-from-name",
       "variants": [
         {
@@ -61742,6 +63193,7 @@
         "en": "Kasubi Tombs is a UNESCO World Heritage Site in Uganda.",
         "es": "Tumbas de los reyes de Buganda en Kasubi es un sitio del Patrimonio Mundial de la UNESCO en Uganda."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -61790,6 +63242,7 @@
         "en": "Bandiagara Escarpment is a UNESCO World Heritage Site in Mali.",
         "es": "Acantilados de Bandiagara es un sitio del Patrimonio Mundial de la UNESCO en Mali."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -61838,6 +63291,7 @@
         "en": "Herta Müller received the Nobel Prize in Literature in 2009.",
         "es": "Herta Müller recibió el Premio Nobel de Literatura en 2009."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q38049:2009:laureate-mc",
       "variants": [
         {
@@ -61881,6 +63335,7 @@
         "en": "Manganese has the symbol Mn and atomic number 25.",
         "es": "Manganeso tiene el símbolo Mn y el número atómico 25."
       },
+      "difficulty": 2,
       "factKey": "element:Mn:name-from-symbol",
       "variants": [
         {
@@ -61924,6 +63379,7 @@
         "en": "Çatalhöyük is a UNESCO World Heritage Site in Turkey.",
         "es": "Çatalhöyük es un sitio del Patrimonio Mundial de la UNESCO en Turquía."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -61972,6 +63428,7 @@
         "en": "Bern is the capital city of Switzerland.",
         "es": "Berna es la capital de Suiza."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -62019,6 +63476,7 @@
         "en": "Bjørnstjerne Bjørnson received the Nobel Prize in Literature in 1903.",
         "es": "Bjørnstjerne Bjørnson recibió el Premio Nobel de Literatura en 1903."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q46405:1903:laureate-mc",
       "variants": [
         {
@@ -62062,6 +63520,7 @@
         "en": "Iridium has the symbol Ir and atomic number 77.",
         "es": "Iridio tiene el símbolo Ir y el número atómico 77."
       },
+      "difficulty": 3,
       "factKey": "element:Ir:name-from-symbol",
       "variants": [
         {
@@ -62105,6 +63564,7 @@
         "en": "Jantar Mantar is a UNESCO World Heritage Site in India.",
         "es": "Jantar Mantar es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -62153,6 +63613,7 @@
         "en": "Luanda is the capital city of Angola.",
         "es": "Luanda es la capital de Angola."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -62200,6 +63661,7 @@
         "en": "Wangari Muta Maathai received the Nobel Peace Prize in 2004.",
         "es": "Wangari Maathai recibió el Premio Nobel de la Paz en 2004."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q46795:2004:laureate-mc",
       "variants": [
         {
@@ -62243,6 +63705,7 @@
         "en": "Osmium has the symbol Os and atomic number 76.",
         "es": "Osmio tiene el símbolo Os y el número atómico 76."
       },
+      "difficulty": 3,
       "factKey": "element:Os:name-from-symbol",
       "variants": [
         {
@@ -62286,6 +63749,7 @@
         "en": "Tower of Hercules is a UNESCO World Heritage Site in Spain.",
         "es": "Torre de Hércules es un sitio del Patrimonio Mundial de la UNESCO en España."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -62334,6 +63798,7 @@
         "en": "The official language of Saint Kitts and Nevis is English.",
         "es": "El idioma oficial de San Cristóbal y Nieves es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -62375,6 +63840,7 @@
         "en": "Jody Williams received the Nobel Peace Prize in 1997.",
         "es": "Jody Williams recibió el Premio Nobel de la Paz en 1997."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q211239:1997:laureate-mc",
       "variants": [
         {
@@ -62418,6 +63884,7 @@
         "en": "The chemical symbol of Zinc is Zn (atomic number 30).",
         "es": "El símbolo químico de Zinc es Zn (número atómico 30)."
       },
+      "difficulty": 2,
       "factKey": "element:Zn:symbol-from-name",
       "variants": [
         {
@@ -62461,6 +63928,7 @@
         "en": "Monaco is the capital of Monaco.",
         "es": "Mónaco es la capital de Mónaco."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -62508,6 +63976,7 @@
         "en": "The official currency of Honduras is the Honduran lempira.",
         "es": "La moneda oficial de Honduras es: Lempira."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -62555,6 +64024,7 @@
         "en": "Doris Lessing received the Nobel Prize in Literature in 2007.",
         "es": "Doris Lessing recibió el Premio Nobel de Literatura en 2007."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q40874:2007:laureate-mc",
       "variants": [
         {
@@ -62598,6 +64068,7 @@
         "en": "Neodymium has the symbol Nd and atomic number 60.",
         "es": "Neodimio tiene el símbolo Nd y el número atómico 60."
       },
+      "difficulty": 2,
       "factKey": "element:Nd:name-from-symbol",
       "variants": [
         {
@@ -62641,6 +64112,7 @@
         "en": "Ljubljana is the capital of Slovenia.",
         "es": "Liubliana es la capital de Eslovenia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -62688,6 +64160,7 @@
         "en": "The official language of Laos is Lao.",
         "es": "El idioma oficial de Laos es lao."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -62729,6 +64202,7 @@
         "en": "F. W. de Klerk won the Nobel Peace Prize in 1993.",
         "es": "Frederik de Klerk ganó el Premio Nobel de la Paz en 1993."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q151813:1993:year-mc",
       "source": "https://www.wikidata.org/wiki/Q151813",
       "sourceTitle": {
@@ -62766,6 +64240,7 @@
         "en": "The chemical symbol of Rhodium is Rh (atomic number 45).",
         "es": "El símbolo químico de Rodio es Rh (número atómico 45)."
       },
+      "difficulty": 2,
       "factKey": "element:Rh:symbol-from-name",
       "variants": [
         {
@@ -62809,6 +64284,7 @@
         "en": "Vienna is the capital of Austria.",
         "es": "Viena es la capital de Austria."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -62856,6 +64332,7 @@
         "en": "Dili is the capital city of Timor-Leste.",
         "es": "Dili es la capital de Timor Oriental."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -62903,6 +64380,7 @@
         "en": "Thomas Mann received the Nobel Prize in Literature in 1929.",
         "es": "Thomas Mann recibió el Premio Nobel de Literatura en 1929."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q37030:1929:laureate-mc",
       "variants": [
         {
@@ -62946,6 +64424,7 @@
         "en": "Bohrium has the symbol Bh and atomic number 107.",
         "es": "Bohrio tiene el símbolo Bh y el número atómico 107."
       },
+      "difficulty": 3,
       "factKey": "element:Bh:name-from-symbol",
       "variants": [
         {
@@ -62989,6 +64468,7 @@
         "en": "Tabriz Bazaar is a UNESCO World Heritage Site in Iran.",
         "es": "Bazar de Tabriz es un sitio del Patrimonio Mundial de la UNESCO en Irán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -63037,6 +64517,7 @@
         "en": "Astana is the capital city of Kazakhstan.",
         "es": "Astaná es la capital de Kazajistán."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -63084,6 +64565,7 @@
         "en": "Giosuè Carducci received the Nobel Prize in Literature in 1906.",
         "es": "Giosuè Carducci recibió el Premio Nobel de Literatura en 1906."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q43440:1906:laureate-mc",
       "variants": [
         {
@@ -63127,6 +64609,7 @@
         "en": "The chemical symbol of Thallium is Tl (atomic number 81).",
         "es": "El símbolo químico de Talio es Tl (número atómico 81)."
       },
+      "difficulty": 3,
       "factKey": "element:Tl:symbol-from-name",
       "variants": [
         {
@@ -63170,6 +64653,7 @@
         "en": "Jerusalem is the capital of Israel.",
         "es": "Jerusalén es la capital de Israel."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -63217,6 +64701,7 @@
         "en": "Tashkent is the capital city of Uzbekistan.",
         "es": "Taskent es la capital de Uzbekistán."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -63264,6 +64749,7 @@
         "en": "Jimmy Carter won the Nobel Peace Prize in 2002.",
         "es": "Jimmy Carter ganó el Premio Nobel de la Paz en 2002."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q23685:2002:year-mc",
       "source": "https://www.wikidata.org/wiki/Q23685",
       "sourceTitle": {
@@ -63301,6 +64787,7 @@
         "en": "Boron has the symbol B and atomic number 5.",
         "es": "Boro tiene el símbolo B y el número atómico 5."
       },
+      "difficulty": 1,
       "factKey": "element:B:name-from-symbol",
       "variants": [
         {
@@ -63344,6 +64831,7 @@
         "en": "Iguazú National Park is a UNESCO World Heritage Site in Argentina.",
         "es": "Parque Nacional Iguazú es un sitio del Patrimonio Mundial de la UNESCO en Argentina."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -63392,6 +64880,7 @@
         "en": "The official language of Slovenia is Slovene.",
         "es": "El idioma oficial de Eslovenia es esloveno."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -63433,6 +64922,7 @@
         "en": "Juan Ramón Jiménez won the Nobel Prize in Literature in 1956.",
         "es": "Juan Ramón Jiménez ganó el Premio Nobel de Literatura en 1956."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q131318:1956:year-mc",
       "source": "https://www.wikidata.org/wiki/Q131318",
       "sourceTitle": {
@@ -63470,6 +64960,7 @@
         "en": "The chemical symbol of Xenon is Xe (atomic number 54).",
         "es": "El símbolo químico de Xenón es Xe (número atómico 54)."
       },
+      "difficulty": 2,
       "factKey": "element:Xe:symbol-from-name",
       "variants": [
         {
@@ -63513,6 +65004,7 @@
         "en": "Cape Floristic Region is a UNESCO World Heritage Site in South Africa.",
         "es": "Áreas protegidas de la Región floral del Cabo es un sitio del Patrimonio Mundial de la UNESCO en Sudáfrica."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -63561,6 +65053,7 @@
         "en": "The official language of Bahrain is Arabic.",
         "es": "El idioma oficial de Bahrein es árabe."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -63602,6 +65095,7 @@
         "en": "Yasunari Kawabata won the Nobel Prize in Literature in 1968.",
         "es": "Yasunari Kawabata ganó el Premio Nobel de Literatura en 1968."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q43736:1968:year-mc",
       "source": "https://www.wikidata.org/wiki/Q43736",
       "sourceTitle": {
@@ -63639,6 +65133,7 @@
         "en": "The chemical symbol of Bismuth is Bi (atomic number 83).",
         "es": "El símbolo químico de Bismuto es Bi (número atómico 83)."
       },
+      "difficulty": 3,
       "factKey": "element:Bi:symbol-from-name",
       "variants": [
         {
@@ -63682,6 +65177,7 @@
         "en": "Ouagadougou is the capital of Burkina Faso.",
         "es": "Uagadugú es la capital de Burkina Faso."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -63729,6 +65225,7 @@
         "en": "Nairobi is the capital city of Kenya.",
         "es": "Nairobi es la capital de Kenia."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -63776,6 +65273,7 @@
         "en": "Mikhail Gorbachev received the Nobel Peace Prize in 1990.",
         "es": "Mijaíl Gorbachov recibió el Premio Nobel de la Paz en 1990."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q30487:1990:laureate-mc",
       "variants": [
         {
@@ -63819,6 +65317,7 @@
         "en": "Sodium has the symbol Na and atomic number 11.",
         "es": "Sodio tiene el símbolo Na y el número atómico 11."
       },
+      "difficulty": 1,
       "factKey": "element:Na:name-from-symbol",
       "variants": [
         {
@@ -63862,6 +65361,7 @@
         "en": "Skopje is the capital of North Macedonia.",
         "es": "Skopie es la capital de Macedonia del Norte."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -63909,6 +65409,7 @@
         "en": "The official language of Greece is Greek.",
         "es": "El idioma oficial de Grecia es griego."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -63950,6 +65451,7 @@
         "en": "Adolfo Pérez Esquivel won the Nobel Peace Prize in 1980.",
         "es": "Adolfo Pérez Esquivel ganó el Premio Nobel de la Paz en 1980."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q206505:1980:year-mc",
       "source": "https://www.wikidata.org/wiki/Q206505",
       "sourceTitle": {
@@ -63987,6 +65489,7 @@
         "en": "Livermorium has the symbol Lv and atomic number 116.",
         "es": "Livermorio tiene el símbolo Lv y el número atómico 116."
       },
+      "difficulty": 3,
       "factKey": "element:Lv:name-from-symbol",
       "variants": [
         {
@@ -64030,6 +65533,7 @@
         "en": "Minsk is the capital of Belarus.",
         "es": "Minsk es la capital de Bielorrusia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -64077,6 +65581,7 @@
         "en": "The official currency of Senegal is the West African CFA franc.",
         "es": "La moneda oficial de Senegal es: Franco CFA de África Occidental."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -64124,6 +65629,7 @@
         "en": "Salvatore Quasimodo received the Nobel Prize in Literature in 1959.",
         "es": "Salvatore Quasimodo recibió el Premio Nobel de Literatura en 1959."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q83038:1959:laureate-mc",
       "variants": [
         {
@@ -64167,6 +65673,7 @@
         "en": "The chemical symbol of Tellurium is Te (atomic number 52).",
         "es": "El símbolo químico de Telurio es Te (número atómico 52)."
       },
+      "difficulty": 2,
       "factKey": "element:Te:symbol-from-name",
       "variants": [
         {
@@ -64210,6 +65717,7 @@
         "en": "Lake Baikal is a UNESCO World Heritage Site in Russia.",
         "es": "Baikal es un sitio del Patrimonio Mundial de la UNESCO en Rusia."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -64258,6 +65766,7 @@
         "en": "Monrovia is the capital city of Liberia.",
         "es": "Monrovia es la capital de Liberia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -64305,6 +65814,7 @@
         "en": "Knut Hamsun received the Nobel Prize in Literature in 1920.",
         "es": "Knut Hamsun recibió el Premio Nobel de Literatura en 1920."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q40826:1920:laureate-mc",
       "variants": [
         {
@@ -64348,6 +65858,7 @@
         "en": "The chemical symbol of Magnesium is Mg (atomic number 12).",
         "es": "El símbolo químico de Magnesio es Mg (número atómico 12)."
       },
+      "difficulty": 1,
       "factKey": "element:Mg:symbol-from-name",
       "variants": [
         {
@@ -64391,6 +65902,7 @@
         "en": "Bogotá is the capital of Colombia.",
         "es": "Bogotá es la capital de Colombia."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -64438,6 +65950,7 @@
         "en": "The official currency of Cyprus is the Euro.",
         "es": "La moneda oficial de Chipre es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -64485,6 +65998,7 @@
         "en": "George Bernard Shaw received the Nobel Prize in Literature in 1925.",
         "es": "George Bernard Shaw recibió el Premio Nobel de Literatura en 1925."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q19185:1925:laureate-mc",
       "variants": [
         {
@@ -64528,6 +66042,7 @@
         "en": "The chemical symbol of Cerium is Ce (atomic number 58).",
         "es": "El símbolo químico de Cerio es Ce (número atómico 58)."
       },
+      "difficulty": 2,
       "factKey": "element:Ce:symbol-from-name",
       "variants": [
         {
@@ -64571,6 +66086,7 @@
         "en": "Lisbon is the capital of Portugal.",
         "es": "Lisboa es la capital de Portugal."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -64618,6 +66134,7 @@
         "en": "Brasília is the capital city of Brazil.",
         "es": "Brasilia es la capital de Brasil."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -64665,6 +66182,7 @@
         "en": "Quaker Peace and Social Witness won the Nobel Peace Prize in 1947.",
         "es": "Quaker Peace and Social Witness ganó el Premio Nobel de la Paz en 1947."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q677499:1947:year-mc",
       "source": "https://www.wikidata.org/wiki/Q677499",
       "sourceTitle": {
@@ -64702,6 +66220,7 @@
         "en": "The chemical symbol of Mercury is Hg (atomic number 80).",
         "es": "El símbolo químico de Mercurio es Hg (número atómico 80)."
       },
+      "difficulty": 3,
       "factKey": "element:Hg:symbol-from-name",
       "variants": [
         {
@@ -64745,6 +66264,7 @@
         "en": "Yerevan is the capital of Armenia.",
         "es": "Ereván es la capital de Armenia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -64792,6 +66312,7 @@
         "en": "The official currency of Argentina is the Argentine convertible peso.",
         "es": "La moneda oficial de Argentina es: Peso argentino convertible."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -64839,6 +66360,7 @@
         "en": "Henri La Fontaine received the Nobel Peace Prize in 1913.",
         "es": "Henri La Fontaine recibió el Premio Nobel de la Paz en 1913."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q190894:1913:laureate-mc",
       "variants": [
         {
@@ -64882,6 +66404,7 @@
         "en": "The chemical symbol of Chlorine is Cl (atomic number 17).",
         "es": "El símbolo químico de Cloro es Cl (número atómico 17)."
       },
+      "difficulty": 1,
       "factKey": "element:Cl:symbol-from-name",
       "variants": [
         {
@@ -64925,6 +66448,7 @@
         "en": "Tehran is the capital of Iran.",
         "es": "Teherán es la capital de Iran."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -64972,6 +66496,7 @@
         "en": "Damascus is the capital city of Syria.",
         "es": "Damasco es la capital de Siria."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -65019,6 +66544,7 @@
         "en": "Camilo José Cela received the Nobel Prize in Literature in 1989.",
         "es": "Camilo José Cela recibió el Premio Nobel de Literatura en 1989."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q132589:1989:laureate-mc",
       "variants": [
         {
@@ -65062,6 +66588,7 @@
         "en": "Valley of Flowers National Park is a UNESCO World Heritage Site in India.",
         "es": "Parque nacional del Valle de las Flores es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -65110,6 +66637,7 @@
         "en": "Tirana is the capital city of Albania.",
         "es": "Tirana es la capital de Albania."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -65157,6 +66685,7 @@
         "en": "Robert Cecil received the Nobel Peace Prize in 1937.",
         "es": "Robert Cecil recibió el Premio Nobel de la Paz en 1937."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q12702:1937:laureate-mc",
       "variants": [
         {
@@ -65200,6 +66729,7 @@
         "en": "Tassili n'Ajjer is a UNESCO World Heritage Site in Algeria.",
         "es": "Tassili n'Ajjer es un sitio del Patrimonio Mundial de la UNESCO en Argelia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -65248,6 +66778,7 @@
         "en": "Muscat is the capital city of Oman.",
         "es": "Mascate es la capital de Omán."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -65295,6 +66826,7 @@
         "en": "Władysław Reymont won the Nobel Prize in Literature in 1924.",
         "es": "Władysław Reymont ganó el Premio Nobel de Literatura en 1924."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q121180:1924:year-mc",
       "source": "https://www.wikidata.org/wiki/Q121180",
       "sourceTitle": {
@@ -65332,6 +66864,7 @@
         "en": "Zagreb is the capital of Croatia.",
         "es": "Zagreb es la capital de Croacia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -65379,6 +66912,7 @@
         "en": "The official language of Nepal is Nepali.",
         "es": "El idioma oficial de Nepal es nepalí."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -65420,6 +66954,7 @@
         "en": "Rudolf Christoph Eucken received the Nobel Prize in Literature in 1908.",
         "es": "Rudolf Christoph Eucken recibió el Premio Nobel de Literatura en 1908."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q47695:1908:laureate-mc",
       "variants": [
         {
@@ -65463,6 +66998,7 @@
         "en": "Bishkek is the capital of Kyrgyzstan.",
         "es": "Biskek es la capital de Kirguizistán."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -65510,6 +67046,7 @@
         "en": "The official currency of Republic of the Congo is the Central African CFA franc.",
         "es": "La moneda oficial de Congo es: Franco CFA de África Central."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -65557,6 +67094,7 @@
         "en": "Octavio Paz won the Nobel Prize in Literature in 1990.",
         "es": "Octavio Paz ganó el Premio Nobel de Literatura en 1990."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q46739:1990:year-mc",
       "source": "https://www.wikidata.org/wiki/Q46739",
       "sourceTitle": {
@@ -65594,6 +67132,7 @@
         "en": "Panama City is the capital of Panama.",
         "es": "Ciudad de Panamá es la capital de Panamá."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -65641,6 +67180,7 @@
         "en": "The official currency of Tanzania is the Tanzanian shilling.",
         "es": "La moneda oficial de Tanzania es: Chelín tanzano."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -65688,6 +67228,7 @@
         "en": "UNICEF won the Nobel Peace Prize in 1965.",
         "es": "Unicef ganó el Premio Nobel de la Paz en 1965."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q740308:1965:year-mc",
       "source": "https://www.wikidata.org/wiki/Q740308",
       "sourceTitle": {
@@ -65725,6 +67266,7 @@
         "en": "Prague is the capital of Czechia.",
         "es": "Praga es la capital de Chequia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -65772,6 +67314,7 @@
         "en": "The official currency of Bangladesh is the Bangladeshi taka.",
         "es": "La moneda oficial de Bangladesh es: Taka bangladesí."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -65819,6 +67362,7 @@
         "en": "Liu Xiaobo received the Nobel Peace Prize in 2010.",
         "es": "Liu Xiaobo recibió el Premio Nobel de la Paz en 2010."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q41617:2010:laureate-mc",
       "variants": [
         {
@@ -65862,6 +67406,7 @@
         "en": "Susa is a UNESCO World Heritage Site in Iran.",
         "es": "Susa es un sitio del Patrimonio Mundial de la UNESCO en Irán."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -65910,6 +67455,7 @@
         "en": "Kuwait City is the capital city of Kuwait.",
         "es": "Ciudad de Kuwait es la capital de Kuwait."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -65957,6 +67503,7 @@
         "en": "Henri Bergson won the Nobel Prize in Literature in 1927.",
         "es": "Henri Bergson ganó el Premio Nobel de Literatura en 1927."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q42156:1927:year-mc",
       "source": "https://www.wikidata.org/wiki/Q42156",
       "sourceTitle": {
@@ -65994,6 +67541,7 @@
         "en": "Belgrade is the capital of Serbia.",
         "es": "Belgrado es la capital de Serbia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -66041,6 +67589,7 @@
         "en": "Jaú National Park is a UNESCO World Heritage Site in Brazil.",
         "es": "Parque nacional del Jaú es un sitio del Patrimonio Mundial de la UNESCO en Brasil."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -66089,6 +67638,7 @@
         "en": "Dominique Pire won the Nobel Peace Prize in 1958.",
         "es": "Dominique Pire ganó el Premio Nobel de la Paz en 1958."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q158850:1958:year-mc",
       "source": "https://www.wikidata.org/wiki/Q158850",
       "sourceTitle": {
@@ -66126,6 +67676,7 @@
         "en": "Poblet Abbey is a UNESCO World Heritage Site in Spain.",
         "es": "Monasterio de Poblet es un sitio del Patrimonio Mundial de la UNESCO en España."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -66174,6 +67725,7 @@
         "en": "The official language of Gabon is French.",
         "es": "El idioma oficial de Gabón es francés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -66215,6 +67767,7 @@
         "en": "Henryk Sienkiewicz won the Nobel Prize in Literature in 1905.",
         "es": "Henryk Sienkiewicz ganó el Premio Nobel de Literatura en 1905."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q41502:1905:year-mc",
       "source": "https://www.wikidata.org/wiki/Q41502",
       "sourceTitle": {
@@ -66252,6 +67805,7 @@
         "en": "San Salvador is the capital of El Salvador.",
         "es": "San Salvador es la capital de El Salvador."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -66299,6 +67853,7 @@
         "en": "Gitega is the capital city of Burundi.",
         "es": "Guitega es la capital de Burundi."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -66346,6 +67901,7 @@
         "en": "Óscar Arias Sánchez received the Nobel Peace Prize in 1987.",
         "es": "Óscar Rafael de Jesús Arias Sánchez recibió el Premio Nobel de la Paz en 1987."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q49344:1987:laureate-mc",
       "variants": [
         {
@@ -66389,6 +67945,7 @@
         "en": "Islamabad is the capital of Pakistan.",
         "es": "Islamabad es la capital de Pakistán."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -66436,6 +67993,7 @@
         "en": "The official currency of Afghanistan is the Afghani.",
         "es": "La moneda oficial de Afganistán es: Afgani afgano."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -66483,6 +68041,7 @@
         "en": "Ferdinand Buisson received the Nobel Peace Prize in 1927.",
         "es": "Ferdinand Buisson recibió el Premio Nobel de la Paz en 1927."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q273607:1927:laureate-mc",
       "variants": [
         {
@@ -66526,6 +68085,7 @@
         "en": "Yamoussoukro is the capital of Ivory Coast.",
         "es": "Yamusukro es la capital de Costa de Marfil."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -66573,6 +68133,7 @@
         "en": "Sangay National Park is a UNESCO World Heritage Site in Ecuador.",
         "es": "Parque nacional Sangay es un sitio del Patrimonio Mundial de la UNESCO en Ecuador."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -66621,6 +68182,7 @@
         "en": "Hjalmar Branting won the Nobel Peace Prize in 1921.",
         "es": "Hjalmar Branting ganó el Premio Nobel de la Paz en 1921."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q53620:1921:year-mc",
       "source": "https://www.wikidata.org/wiki/Q53620",
       "sourceTitle": {
@@ -66658,6 +68220,7 @@
         "en": "Rabat is the capital of Morocco.",
         "es": "Rabat es la capital de Marruecos."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -66705,6 +68268,7 @@
         "en": "Pont du Gard is a UNESCO World Heritage Site in France.",
         "es": "puente del Gard es un sitio del Patrimonio Mundial de la UNESCO en Francia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -66753,6 +68317,7 @@
         "en": "Nadine Gordimer received the Nobel Prize in Literature in 1991.",
         "es": "Nadine Gordimer recibió el Premio Nobel de Literatura en 1991."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q47619:1991:laureate-mc",
       "variants": [
         {
@@ -66796,6 +68361,7 @@
         "en": "Tirana is the capital of Albania.",
         "es": "Tirana es la capital de Albania."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -66843,6 +68409,7 @@
         "en": "Mexico City is the capital city of Mexico.",
         "es": "Ciudad de México es la capital de México."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -66890,6 +68457,7 @@
         "en": "Herta Müller won the Nobel Prize in Literature in 2009.",
         "es": "Herta Müller ganó el Premio Nobel de Literatura en 2009."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q38049:2009:year-mc",
       "source": "https://www.wikidata.org/wiki/Q38049",
       "sourceTitle": {
@@ -66927,6 +68495,7 @@
         "en": "Sarnath is a UNESCO World Heritage Site in India.",
         "es": "Sarnath es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -66975,6 +68544,7 @@
         "en": "Bridgetown is the capital city of Barbados.",
         "es": "Bridgetown es la capital de Barbados."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -67022,6 +68592,7 @@
         "en": "Halldór Laxness received the Nobel Prize in Literature in 1955.",
         "es": "Halldór Laxness recibió el Premio Nobel de Literatura en 1955."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q80321:1955:laureate-mc",
       "variants": [
         {
@@ -67065,6 +68636,7 @@
         "en": "Rani ki Vav is a UNESCO World Heritage Site in India.",
         "es": "Rani ki vav es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -67113,6 +68685,7 @@
         "en": "Persepolis is a UNESCO World Heritage Site in Iran.",
         "es": "Persépolis es un sitio del Patrimonio Mundial de la UNESCO en Irán."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -67161,6 +68734,7 @@
         "en": "Tenzin Gyatso received the Nobel Peace Prize in 1989.",
         "es": "Tenzin Gyatso recibió el Premio Nobel de la Paz en 1989."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q17293:1989:laureate-mc",
       "variants": [
         {
@@ -67204,6 +68778,7 @@
         "en": "Riyadh is the capital of Saudi Arabia.",
         "es": "Riad es la capital de Arabia Saudí."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -67251,6 +68826,7 @@
         "en": "Elephanta Caves is a UNESCO World Heritage Site in India.",
         "es": "Grutas de Elefanta es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -67299,6 +68875,7 @@
         "en": "Bertha von Suttner received the Nobel Peace Prize in 1905.",
         "es": "Bertha von Suttner recibió el Premio Nobel de la Paz en 1905."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q18456:1905:laureate-mc",
       "variants": [
         {
@@ -67342,6 +68919,7 @@
         "en": "Yaren is the capital of Nauru.",
         "es": "Yaren es la capital de Nauru."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -67389,6 +68967,7 @@
         "en": "The official language of Brazil is Portuguese.",
         "es": "El idioma oficial de Brasil es portugués."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -67430,6 +69009,7 @@
         "en": "Andrei Sakharov won the Nobel Peace Prize in 1975.",
         "es": "Andréi Sájarov ganó el Premio Nobel de la Paz en 1975."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q997:1975:year-mc",
       "source": "https://www.wikidata.org/wiki/Q997",
       "sourceTitle": {
@@ -67467,6 +69047,7 @@
         "en": "Santa Maria delle Grazie is a UNESCO World Heritage Site in Italy.",
         "es": "Santa Maria delle Grazie es un sitio del Patrimonio Mundial de la UNESCO en Italia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -67515,6 +69096,7 @@
         "en": "Bangkok is the capital city of Thailand.",
         "es": "Bangkok es la capital de Tailandia."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -67562,6 +69144,7 @@
         "en": "Seamus Heaney won the Nobel Prize in Literature in 1995.",
         "es": "Seamus Heaney ganó el Premio Nobel de Literatura en 1995."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q93356:1995:year-mc",
       "source": "https://www.wikidata.org/wiki/Q93356",
       "sourceTitle": {
@@ -67599,6 +69182,7 @@
         "en": "Kyiv is the capital of Ukraine.",
         "es": "Kiev es la capital de Ucrania."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -67646,6 +69230,7 @@
         "en": "The official currency of Micronesia is the United States dollar.",
         "es": "La moneda oficial de Micronesia es: Dólar estadounidense."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -67693,6 +69278,7 @@
         "en": "Linus Pauling received the Nobel Peace Prize in 1962.",
         "es": "Linus Pauling recibió el Premio Nobel de la Paz en 1962."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q48983:1962:laureate-mc",
       "variants": [
         {
@@ -67736,6 +69322,7 @@
         "en": "Selous Game Reserve is a UNESCO World Heritage Site in Tanzania.",
         "es": "Reserva de caza Selous es un sitio del Patrimonio Mundial de la UNESCO en Tanzania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -67784,6 +69371,7 @@
         "en": "Moscow is the capital city of Russia.",
         "es": "Moscú es la capital de Rusia."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -67831,6 +69419,7 @@
         "en": "Shmuel Yosef Agnon won the Nobel Prize in Literature in 1966.",
         "es": "Shmuel Yosef Agnón ganó el Premio Nobel de Literatura en 1966."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q133042:1966:year-mc",
       "source": "https://www.wikidata.org/wiki/Q133042",
       "sourceTitle": {
@@ -67868,6 +69457,7 @@
         "en": "Shahr-e Sukhteh is a UNESCO World Heritage Site in Iran.",
         "es": "Shahr-i Sokhta es un sitio del Patrimonio Mundial de la UNESCO en Irán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -67916,6 +69506,7 @@
         "en": "The official currency of Uzbekistan is the Uzbek som.",
         "es": "La moneda oficial de Uzbekistán es: Som."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -67963,6 +69554,7 @@
         "en": "Gustav Stresemann won the Nobel Peace Prize in 1926.",
         "es": "Gustav Stresemann ganó el Premio Nobel de la Paz en 1926."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q103955:1926:year-mc",
       "source": "https://www.wikidata.org/wiki/Q103955",
       "sourceTitle": {
@@ -68000,6 +69592,7 @@
         "en": "Port-au-Prince is the capital of Haiti.",
         "es": "Puerto Príncipe es la capital de Haití."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -68047,6 +69640,7 @@
         "en": "The official language of Mozambique is Portuguese.",
         "es": "El idioma oficial de Mozambique es portugués."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -68088,6 +69682,7 @@
         "en": "Abdulrazak Gurnah received the Nobel Prize in Literature in 2021.",
         "es": "Abdulrazak Gurnah recibió el Premio Nobel de Literatura en 2021."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q317877:2021:laureate-mc",
       "variants": [
         {
@@ -68131,6 +69726,7 @@
         "en": "Robben Island is a UNESCO World Heritage Site in South Africa.",
         "es": "Isla Robben es un sitio del Patrimonio Mundial de la UNESCO en Sudáfrica."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -68179,6 +69775,7 @@
         "en": "The official language of Bhutan is Dzongkha.",
         "es": "El idioma oficial de Bután es idioma dzongkha."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -68220,6 +69817,7 @@
         "en": "Sully Prudhomme won the Nobel Prize in Literature in 1901.",
         "es": "Sully Prudhomme ganó el Premio Nobel de Literatura en 1901."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q42247:1901:year-mc",
       "source": "https://www.wikidata.org/wiki/Q42247",
       "sourceTitle": {
@@ -68257,6 +69855,7 @@
         "en": "Ellora Caves is a UNESCO World Heritage Site in India.",
         "es": "Ellora es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -68305,6 +69904,7 @@
         "en": "The official currency of Timor-Leste is the United States dollar.",
         "es": "La moneda oficial de Timor Oriental es: Dólar estadounidense."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -68352,6 +69952,7 @@
         "en": "Paul-Henri-Benjamin d'Estournelles de Constant won the Nobel Peace Prize in 1909.",
         "es": "Paul d'Estournelles ganó el Premio Nobel de la Paz en 1909."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q238731:1909:year-mc",
       "source": "https://www.wikidata.org/wiki/Q238731",
       "sourceTitle": {
@@ -68389,6 +69990,7 @@
         "en": "Luxembourg is the capital of Luxembourg.",
         "es": "Luxemburgo es la capital de Luxemburgo."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -68436,6 +70038,7 @@
         "en": "Manovo-Gounda St. Floris National Park is a UNESCO World Heritage Site in Central African Republic.",
         "es": "Parque nacional del Manovo-Gounda St. Floris es un sitio del Patrimonio Mundial de la UNESCO en República Centroafricana."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -68484,6 +70087,7 @@
         "en": "Ernest Hemingway received the Nobel Prize in Literature in 1954.",
         "es": "Ernest Hemingway recibió el Premio Nobel de Literatura en 1954."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q23434:1954:laureate-mc",
       "variants": [
         {
@@ -68527,6 +70131,7 @@
         "en": "Santo Domingo is the capital of Dominican Republic.",
         "es": "Santo Domingo es la capital de República Dominicana."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -68574,6 +70179,7 @@
         "en": "Yosemite National Park is a UNESCO World Heritage Site in United States.",
         "es": "Parque nacional de Yosemite es un sitio del Patrimonio Mundial de la UNESCO en Estados Unidos."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -68622,6 +70228,7 @@
         "en": "Institut de Droit International received the Nobel Peace Prize in 1904.",
         "es": "Instituto de Derecho Internacional recibió el Premio Nobel de la Paz en 1904."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q115095:1904:laureate-mc",
       "variants": [
         {
@@ -68665,6 +70272,7 @@
         "en": "Brasília is the capital of Brazil.",
         "es": "Brasilia es la capital de Brasil."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -68712,6 +70320,7 @@
         "en": "Madara Rider is a UNESCO World Heritage Site in Bulgaria.",
         "es": "Caballero de Madara es un sitio del Patrimonio Mundial de la UNESCO en Bulgaria."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -68760,6 +70369,7 @@
         "en": "Vicente Aleixandre received the Nobel Prize in Literature in 1977.",
         "es": "Vicente Aleixandre recibió el Premio Nobel de Literatura en 1977."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q134644:1977:laureate-mc",
       "variants": [
         {
@@ -68803,6 +70413,7 @@
         "en": "Jameh Mosque of Isfahan is a UNESCO World Heritage Site in Iran.",
         "es": "Gran Mezquita de Isfahán es un sitio del Patrimonio Mundial de la UNESCO en Irán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -68851,6 +70462,7 @@
         "en": "The official language of El Salvador is Spanish.",
         "es": "El idioma oficial de El Salvador es español."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -68892,6 +70504,7 @@
         "en": "Joseph Rotblat won the Nobel Peace Prize in 1995.",
         "es": "Józef Rotblat ganó el Premio Nobel de la Paz en 1995."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q219982:1995:year-mc",
       "source": "https://www.wikidata.org/wiki/Q219982",
       "sourceTitle": {
@@ -68929,6 +70542,7 @@
         "en": "Ajanta Caves is a UNESCO World Heritage Site in India.",
         "es": "Cuevas de Ajantā es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -68977,6 +70591,7 @@
         "en": "Paris is the capital city of France.",
         "es": "París es la capital de Francia."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -69024,6 +70639,7 @@
         "en": "Eyvind Johnson won the Nobel Prize in Literature in 1974.",
         "es": "Eyvind Johnson ganó el Premio Nobel de Literatura en 1974."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q131326:1974:year-mc",
       "source": "https://www.wikidata.org/wiki/Q131326",
       "sourceTitle": {
@@ -69061,6 +70677,7 @@
         "en": "Naqsh-e Jahan Square is a UNESCO World Heritage Site in Iran.",
         "es": "Plaza de Naqsh-e Yahán es un sitio del Patrimonio Mundial de la UNESCO en Irán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -69109,6 +70726,7 @@
         "en": "The official language of Yemen is Arabic.",
         "es": "El idioma oficial de Yemen es árabe."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -69150,6 +70768,7 @@
         "en": "Frank B. Kellogg received the Nobel Peace Prize in 1929.",
         "es": "Frank Billings Kellogg recibió el Premio Nobel de la Paz en 1929."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q193009:1929:laureate-mc",
       "variants": [
         {
@@ -69193,6 +70812,7 @@
         "en": "Bamako is the capital of Mali.",
         "es": "Bamako es la capital de Mali."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -69240,6 +70860,7 @@
         "en": "Porto-Novo is the capital city of Benin.",
         "es": "Porto Novo es la capital de Benín."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -69287,6 +70908,7 @@
         "en": "Imre Kertész won the Nobel Prize in Literature in 2002.",
         "es": "Imre Kertész ganó el Premio Nobel de Literatura en 2002."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q47755:2002:year-mc",
       "source": "https://www.wikidata.org/wiki/Q47755",
       "sourceTitle": {
@@ -69324,6 +70946,7 @@
         "en": "Giant's Causeway is a UNESCO World Heritage Site in United Kingdom.",
         "es": "Calzada del Gigante es un sitio del Patrimonio Mundial de la UNESCO en Reino Unido."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -69372,6 +70995,7 @@
         "en": "The official currency of Liberia is the Liberian dollar.",
         "es": "La moneda oficial de Liberia es: Dólar liberiano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -69419,6 +71043,7 @@
         "en": "William Golding received the Nobel Prize in Literature in 1983.",
         "es": "William Golding recibió el Premio Nobel de Literatura en 1983."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q44183:1983:laureate-mc",
       "variants": [
         {
@@ -69462,6 +71087,7 @@
         "en": "Cairo is the capital of Egypt.",
         "es": "El Cairo es la capital de Egipto."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -69509,6 +71135,7 @@
         "en": "Valletta is the capital city of Malta.",
         "es": "La Valeta es la capital de Malta."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -69556,6 +71183,7 @@
         "en": "Sigrid Undset won the Nobel Prize in Literature in 1928.",
         "es": "Sigrid Undset ganó el Premio Nobel de Literatura en 1928."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q80889:1928:year-mc",
       "source": "https://www.wikidata.org/wiki/Q80889",
       "sourceTitle": {
@@ -69593,6 +71221,7 @@
         "en": "Manu National Park is a UNESCO World Heritage Site in Peru.",
         "es": "Parque nacional del Manu es un sitio del Patrimonio Mundial de la UNESCO en Perú."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -69641,6 +71270,7 @@
         "en": "Phong Nha–Kẻ Bàng National Park is a UNESCO World Heritage Site in Vietnam.",
         "es": "Parque Nacional Phong Nha-Ke Bang es un sitio del Patrimonio Mundial de la UNESCO en Vietnam."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -69689,6 +71319,7 @@
         "en": "Bertrand Russell received the Nobel Prize in Literature in 1950.",
         "es": "Bertrand Russell recibió el Premio Nobel de Literatura en 1950."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q33760:1950:laureate-mc",
       "variants": [
         {
@@ -69732,6 +71363,7 @@
         "en": "Tiwanaku is a UNESCO World Heritage Site in Bolivia.",
         "es": "Tiwanaku es un sitio del Patrimonio Mundial de la UNESCO en Bolivia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -69780,6 +71412,7 @@
         "en": "The official currency of Kuwait is the Kuwaiti dinar.",
         "es": "La moneda oficial de Kuwait es: Dinar kuwaití."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -69827,6 +71460,7 @@
         "en": "Jimmy Carter received the Nobel Peace Prize in 2002.",
         "es": "Jimmy Carter recibió el Premio Nobel de la Paz en 2002."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q23685:2002:laureate-mc",
       "variants": [
         {
@@ -69870,6 +71504,7 @@
         "en": "Antananarivo is the capital of Madagascar.",
         "es": "Antananarivo es la capital de Madagascar."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -69917,6 +71552,7 @@
         "en": "Chișinău is the capital city of Moldova.",
         "es": "Chisináu es la capital de Moldavia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -69964,6 +71600,7 @@
         "en": "Lester B. Pearson received the Nobel Peace Prize in 1957.",
         "es": "Lester Bowles Pearson recibió el Premio Nobel de la Paz en 1957."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q128604:1957:laureate-mc",
       "variants": [
         {
@@ -70007,6 +71644,7 @@
         "en": "São Tomé is the capital of São Tomé and Príncipe.",
         "es": "Santo Tomé es la capital de Santo Tomé y Príncipe."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -70054,6 +71692,7 @@
         "en": "Mountain railways of India is a UNESCO World Heritage Site in India.",
         "es": "Ferrocarriles de montaña de la India es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -70102,6 +71741,7 @@
         "en": "José Ramos-Horta won the Nobel Peace Prize in 1996.",
         "es": "José Ramos-Horta ganó el Premio Nobel de la Paz en 1996."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q11665:1996:year-mc",
       "source": "https://www.wikidata.org/wiki/Q11665",
       "sourceTitle": {
@@ -70139,6 +71779,7 @@
         "en": "Asmara is the capital of Eritrea.",
         "es": "Asmara es la capital de Eritrea."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -70186,6 +71827,7 @@
         "en": "Selimiye Mosque is a UNESCO World Heritage Site in Turkey.",
         "es": "Mezquita de Selim es un sitio del Patrimonio Mundial de la UNESCO en Turquía."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -70234,6 +71876,7 @@
         "en": "Narges Mohammadi received the Nobel Peace Prize in 2023.",
         "es": "Narges Mohammadi recibió el Premio Nobel de la Paz en 2023."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q4967771:2023:laureate-mc",
       "variants": [
         {
@@ -70277,6 +71920,7 @@
         "en": "Kingston is the capital of Jamaica.",
         "es": "Kingston es la capital de Jamaica."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -70324,6 +71968,7 @@
         "en": "The official currency of São Tomé and Príncipe is the São Tomé and Príncipe dobra.",
         "es": "La moneda oficial de Santo Tomé y Príncipe es: Dobra santotomense."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -70371,6 +72016,7 @@
         "en": "Mario Vargas Llosa won the Nobel Prize in Literature in 2010.",
         "es": "Mario Vargas Llosa ganó el Premio Nobel de Literatura en 2010."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q39803:2010:year-mc",
       "source": "https://www.wikidata.org/wiki/Q39803",
       "sourceTitle": {
@@ -70408,6 +72054,7 @@
         "en": "Zabid is a UNESCO World Heritage Site in Yemen.",
         "es": "Zabid es un sitio del Patrimonio Mundial de la UNESCO en Yemen."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -70456,6 +72103,7 @@
         "en": "Helsinki is the capital city of Finland.",
         "es": "Helsinki es la capital de Finlandia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -70503,6 +72151,7 @@
         "en": "Ernesto Teodoro Moneta won the Nobel Peace Prize in 1907.",
         "es": "Ernesto Teodoro Moneta ganó el Premio Nobel de la Paz en 1907."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q12086:1907:year-mc",
       "source": "https://www.wikidata.org/wiki/Q12086",
       "sourceTitle": {
@@ -70540,6 +72189,7 @@
         "en": "Moscow is the capital of Russia.",
         "es": "Moscú es la capital de Rusia."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -70587,6 +72237,7 @@
         "en": "The official currency of Trinidad and Tobago is the Trinidad and Tobago dollar.",
         "es": "La moneda oficial de Trinidad y Tobago es: Dólar trinitense."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -70634,6 +72285,7 @@
         "en": "Heinrich Böll won the Nobel Prize in Literature in 1972.",
         "es": "Heinrich Böll ganó el Premio Nobel de Literatura en 1972."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q42747:1972:year-mc",
       "source": "https://www.wikidata.org/wiki/Q42747",
       "sourceTitle": {
@@ -70671,6 +72323,7 @@
         "en": "Maputo is the capital of Mozambique.",
         "es": "Maputo es la capital de Mozambique."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -70718,6 +72371,7 @@
         "en": "The official language of Cuba is Spanish.",
         "es": "El idioma oficial de Cuba es español."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -70759,6 +72413,7 @@
         "en": "John Galsworthy received the Nobel Prize in Literature in 1932.",
         "es": "John Galsworthy recibió el Premio Nobel de Literatura en 1932."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q82248:1932:laureate-mc",
       "variants": [
         {
@@ -70802,6 +72457,7 @@
         "en": "Dili is the capital of Timor-Leste.",
         "es": "Dili es la capital de Timor Oriental."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -70849,6 +72505,7 @@
         "en": "The official language of South Sudan is English.",
         "es": "El idioma oficial de Sudán del Sur es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -70890,6 +72547,7 @@
         "en": "Kim Dae-jung received the Nobel Peace Prize in 2000.",
         "es": "Kim Dae-Jung recibió el Premio Nobel de la Paz en 2000."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q45785:2000:laureate-mc",
       "variants": [
         {
@@ -70933,6 +72591,7 @@
         "en": "Gaborone is the capital of Botswana.",
         "es": "Gaborone es la capital de Botswana."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -70980,6 +72639,7 @@
         "en": "Prague is the capital city of Czechia.",
         "es": "Praga es la capital de Chequia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -71027,6 +72687,7 @@
         "en": "Winston Churchill won the Nobel Prize in Literature in 1953.",
         "es": "Winston Churchill ganó el Premio Nobel de Literatura en 1953."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q8016:1953:year-mc",
       "source": "https://www.wikidata.org/wiki/Q8016",
       "sourceTitle": {
@@ -71064,6 +72725,7 @@
         "en": "Fatehpur Sikri is a UNESCO World Heritage Site in India.",
         "es": "Fatehpur Sikri es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -71112,6 +72774,7 @@
         "en": "The official currency of Turkmenistan is the Turkmenistan new manat.",
         "es": "La moneda oficial de Turkmenistán es: Manat turkmeno."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -71159,6 +72822,7 @@
         "en": "François Mauriac won the Nobel Prize in Literature in 1952.",
         "es": "François Mauriac ganó el Premio Nobel de Literatura en 1952."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q81685:1952:year-mc",
       "source": "https://www.wikidata.org/wiki/Q81685",
       "sourceTitle": {
@@ -71196,6 +72860,7 @@
         "en": "Virunga National Park is a UNESCO World Heritage Site in Democratic Republic of the Congo.",
         "es": "Parque Nacional de Virunga es un sitio del Patrimonio Mundial de la UNESCO en República Democrática del Congo."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -71244,6 +72909,7 @@
         "en": "Pyongyang is the capital city of North Korea.",
         "es": "Pionyang es la capital de Corea del Norte."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -71291,6 +72957,7 @@
         "en": "Jean-Marie Gustave Le Clézio received the Nobel Prize in Literature in 2008.",
         "es": "Jean-Marie Gustave Le Clézio recibió el Premio Nobel de Literatura en 2008."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q42037:2008:laureate-mc",
       "variants": [
         {
@@ -71334,6 +73001,7 @@
         "en": "Hadrian's Wall is a UNESCO World Heritage Site in United Kingdom.",
         "es": "Muro de Adriano es un sitio del Patrimonio Mundial de la UNESCO en Reino Unido."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -71382,6 +73050,7 @@
         "en": "Amiens Cathedral is a UNESCO World Heritage Site in France.",
         "es": "Catedral de Amiens es un sitio del Patrimonio Mundial de la UNESCO en Francia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -71430,6 +73099,7 @@
         "en": "William Butler Yeats won the Nobel Prize in Literature in 1923.",
         "es": "William Butler Yeats ganó el Premio Nobel de Literatura en 1923."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q40213:1923:year-mc",
       "source": "https://www.wikidata.org/wiki/Q40213",
       "sourceTitle": {
@@ -71467,6 +73137,7 @@
         "en": "Algiers is the capital of Algeria.",
         "es": "Argel es la capital de Argelia."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -71514,6 +73185,7 @@
         "en": "The official currency of Papua New Guinea is the Kina.",
         "es": "La moneda oficial de Papúa Nueva Guinea es: Kina."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -71561,6 +73233,7 @@
         "en": "Tawakkol Karman won the Nobel Peace Prize in 2011.",
         "es": "Tawakkul Karman ganó el Premio Nobel de la Paz en 2011."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q104622:2011:year-mc",
       "source": "https://www.wikidata.org/wiki/Q104622",
       "sourceTitle": {
@@ -71598,6 +73271,7 @@
         "en": "Wellington is the capital of New Zealand.",
         "es": "Wellington es la capital de Nueva Zelanda."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -71645,6 +73319,7 @@
         "en": "The official language of Egypt is Arabic.",
         "es": "El idioma oficial de Egipto es árabe."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -71686,6 +73361,7 @@
         "en": "Ralph Bunche received the Nobel Peace Prize in 1950.",
         "es": "Ralph Bunche recibió el Premio Nobel de la Paz en 1950."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q213500:1950:laureate-mc",
       "variants": [
         {
@@ -71729,6 +73405,7 @@
         "en": "Mogadishu is the capital of Somalia.",
         "es": "Mogadiscio es la capital de Somalia."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -71776,6 +73453,7 @@
         "en": "The official currency of Hungary is the Forint.",
         "es": "La moneda oficial de Hungría es: Forinto húngaro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -71823,6 +73501,7 @@
         "en": "Austen Chamberlain received the Nobel Peace Prize in 1925.",
         "es": "Austen Chamberlain recibió el Premio Nobel de la Paz en 1925."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q188999:1925:laureate-mc",
       "variants": [
         {
@@ -71866,6 +73545,7 @@
         "en": "Yellowstone National Park is a UNESCO World Heritage Site in United States.",
         "es": "Parque Nacional Yellowstone es un sitio del Patrimonio Mundial de la UNESCO en Estados Unidos."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -71914,6 +73594,7 @@
         "en": "Baku is the capital city of Azerbaijan.",
         "es": "Bakú es la capital de Azerbaiyán."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -71961,6 +73642,7 @@
         "en": "Yitzhak Rabin won the Nobel Peace Prize in 1994.",
         "es": "Isaac Rabin ganó el Premio Nobel de la Paz en 1994."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q34060:1994:year-mc",
       "source": "https://www.wikidata.org/wiki/Q34060",
       "sourceTitle": {
@@ -71998,6 +73680,7 @@
         "en": "Ashgabat is the capital of Turkmenistan.",
         "es": "Asjabad es la capital de Turkmenistán."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -72045,6 +73728,7 @@
         "en": "Wellington is the capital city of New Zealand.",
         "es": "Wellington es la capital de Nueva Zelanda."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -72092,6 +73776,7 @@
         "en": "David Trimble won the Nobel Peace Prize in 1998.",
         "es": "David Trimble ganó el Premio Nobel de la Paz en 1998."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q192556:1998:year-mc",
       "source": "https://www.wikidata.org/wiki/Q192556",
       "sourceTitle": {
@@ -72129,6 +73814,7 @@
         "en": "Dhaka is the capital of Bangladesh.",
         "es": "Daca es la capital de Bangladesh."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -72176,6 +73862,7 @@
         "en": "The official currency of Colombia is the Colombian peso.",
         "es": "La moneda oficial de Colombia es: Peso."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -72223,6 +73910,7 @@
         "en": "Arthur Henderson won the Nobel Peace Prize in 1934.",
         "es": "Arthur Henderson ganó el Premio Nobel de la Paz en 1934."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q208665:1934:year-mc",
       "source": "https://www.wikidata.org/wiki/Q208665",
       "sourceTitle": {
@@ -72260,6 +73948,7 @@
         "en": "Mosque-Cathedral of Cordoba is a UNESCO World Heritage Site in Spain.",
         "es": "Mezquita-catedral de Córdoba es un sitio del Patrimonio Mundial de la UNESCO en España."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -72308,6 +73997,7 @@
         "en": "The official language of Ethiopia is Amharic.",
         "es": "El idioma oficial de Etiopía es amhárico."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -72349,6 +74039,7 @@
         "en": "Pär Lagerkvist won the Nobel Prize in Literature in 1951.",
         "es": "Pär Lagerkvist ganó el Premio Nobel de Literatura en 1951."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q93137:1951:year-mc",
       "source": "https://www.wikidata.org/wiki/Q93137",
       "sourceTitle": {
@@ -72386,6 +74077,7 @@
         "en": "Red Fort is a UNESCO World Heritage Site in India.",
         "es": "Fuerte Rojo de Delhi es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -72434,6 +74126,7 @@
         "en": "The official currency of Iceland is the Icelandic króna.",
         "es": "La moneda oficial de Islandia es: Corona islandesa."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -72481,6 +74174,7 @@
         "en": "Harold Pinter received the Nobel Prize in Literature in 2005.",
         "es": "Harold Pinter recibió el Premio Nobel de Literatura en 2005."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q41042:2005:laureate-mc",
       "variants": [
         {
@@ -72524,6 +74218,7 @@
         "en": "New Delhi is the capital of India.",
         "es": "Nueva Delhi es la capital de India."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -72571,6 +74266,7 @@
         "en": "Jakarta is the capital city of Indonesia.",
         "es": "Yakarta es la capital de Indonesia."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -72618,6 +74314,7 @@
         "en": "John Mott won the Nobel Peace Prize in 1946.",
         "es": "John Raleigh Mott ganó el Premio Nobel de la Paz en 1946."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q159726:1946:year-mc",
       "source": "https://www.wikidata.org/wiki/Q159726",
       "sourceTitle": {
@@ -72655,6 +74352,7 @@
         "en": "Tokyo is the capital of Japan.",
         "es": "Tokio es la capital de Japón."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -72702,6 +74400,7 @@
         "en": "The official currency of Madagascar is the Ariary.",
         "es": "La moneda oficial de Madagascar es: Ariary."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -72749,6 +74448,7 @@
         "en": "Grazia Deledda won the Nobel Prize in Literature in 1926.",
         "es": "Grazia Deledda ganó el Premio Nobel de Literatura en 1926."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q7728:1926:year-mc",
       "source": "https://www.wikidata.org/wiki/Q7728",
       "sourceTitle": {
@@ -72786,6 +74486,7 @@
         "en": "Conakry is the capital of Guinea.",
         "es": "Conakri es la capital de Guinea."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -72833,6 +74534,7 @@
         "en": "Tadrart Acacus is a UNESCO World Heritage Site in Libya.",
         "es": "Tadrart Acacus es un sitio del Patrimonio Mundial de la UNESCO en Libia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -72881,6 +74583,7 @@
         "en": "Odysseas Elytis received the Nobel Prize in Literature in 1979.",
         "es": "Odysséas Elýtis recibió el Premio Nobel de Literatura en 1979."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q160478:1979:laureate-mc",
       "variants": [
         {
@@ -72924,6 +74627,7 @@
         "en": "London is the capital of United Kingdom.",
         "es": "Londres es la capital de Reino Unido."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -72971,6 +74675,7 @@
         "en": "The official language of United Kingdom is English.",
         "es": "El idioma oficial de Reino Unido es inglés."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -73012,6 +74717,7 @@
         "en": "Martti Ahtisaari won the Nobel Peace Prize in 2008.",
         "es": "Martti Ahtisaari ganó el Premio Nobel de la Paz en 2008."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q29230:2008:year-mc",
       "source": "https://www.wikidata.org/wiki/Q29230",
       "sourceTitle": {
@@ -73049,6 +74755,7 @@
         "en": "Bikini Atoll is a UNESCO World Heritage Site in Marshall Islands.",
         "es": "Atolón Bikini es un sitio del Patrimonio Mundial de la UNESCO en Islas Marshall."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -73097,6 +74804,7 @@
         "en": "The official currency of Fiji is the Fijian dollar.",
         "es": "La moneda oficial de Fiyi es: Dólar fiyiano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -73144,6 +74852,7 @@
         "en": "Isaac Bashevis Singer received the Nobel Prize in Literature in 1978.",
         "es": "Isaac Bashevis Singer recibió el Premio Nobel de Literatura en 1978."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q75612:1978:laureate-mc",
       "variants": [
         {
@@ -73187,6 +74896,7 @@
         "en": "Mexico City is the capital of Mexico.",
         "es": "Ciudad de México es la capital de México."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -73234,6 +74944,7 @@
         "en": "The official currency of Russia is the Russian ruble.",
         "es": "La moneda oficial de Rusia es: Rublo ruso."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -73281,6 +74992,7 @@
         "en": "Médecins Sans Frontières received the Nobel Peace Prize in 1999.",
         "es": "Médicos Sin Fronteras recibió el Premio Nobel de la Paz en 1999."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q49330:1999:laureate-mc",
       "variants": [
         {
@@ -73324,6 +75036,7 @@
         "en": "Berlin is the capital of Germany.",
         "es": "Berlín es la capital de Alemania."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -73371,6 +75084,7 @@
         "en": "Bogotá is the capital city of Colombia.",
         "es": "Bogotá es la capital de Colombia."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -73418,6 +75132,7 @@
         "en": "Mikhail Sholokhov won the Nobel Prize in Literature in 1965.",
         "es": "Mijaíl Shólojov ganó el Premio Nobel de Literatura en 1965."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q42398:1965:year-mc",
       "source": "https://www.wikidata.org/wiki/Q42398",
       "sourceTitle": {
@@ -73455,6 +75170,7 @@
         "en": "Rome is the capital of Italy.",
         "es": "Roma es la capital de Italia."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -73502,6 +75218,7 @@
         "en": "Thimphu is the capital city of Bhutan.",
         "es": "Timbu es la capital de Bután."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -73549,6 +75266,7 @@
         "en": "Albert Camus won the Nobel Prize in Literature in 1957.",
         "es": "Albert Camus ganó el Premio Nobel de Literatura en 1957."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q34670:1957:year-mc",
       "source": "https://www.wikidata.org/wiki/Q34670",
       "sourceTitle": {
@@ -73586,6 +75304,7 @@
         "en": "Białowieża Forest is a UNESCO World Heritage Site in Poland.",
         "es": "Bosque de Białowieża es un sitio del Patrimonio Mundial de la UNESCO en Polonia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -73634,6 +75353,7 @@
         "en": "Serengeti National Park is a UNESCO World Heritage Site in Tanzania.",
         "es": "Parque nacional Serengueti es un sitio del Patrimonio Mundial de la UNESCO en Tanzania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -73682,6 +75402,7 @@
         "en": "Organisation for the Prohibition of Chemical Weapons won the Nobel Peace Prize in 2013.",
         "es": "Organización para la Prohibición de Armas Químicas ganó el Premio Nobel de la Paz en 2013."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q842490:2013:year-mc",
       "source": "https://www.wikidata.org/wiki/Q842490",
       "sourceTitle": {
@@ -73719,6 +75440,7 @@
         "en": "Suva is the capital of Fiji.",
         "es": "Suva es la capital de Fiyi."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -73766,6 +75488,7 @@
         "en": "Santa Cruz de Mompós is a UNESCO World Heritage Site in Colombia.",
         "es": "Santa Cruz de Mompós es un sitio del Patrimonio Mundial de la UNESCO en Colombia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -73814,6 +75537,7 @@
         "en": "Desmond Tutu received the Nobel Peace Prize in 1984.",
         "es": "Desmond Tutu recibió el Premio Nobel de la Paz en 1984."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q43033:1984:laureate-mc",
       "variants": [
         {
@@ -73857,6 +75581,7 @@
         "en": "Kigali is the capital of Rwanda.",
         "es": "Kigali es la capital de Ruanda."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -73904,6 +75629,7 @@
         "en": "Ani is a UNESCO World Heritage Site in Turkey.",
         "es": "Ani es un sitio del Patrimonio Mundial de la UNESCO en Turquía."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -73952,6 +75678,7 @@
         "en": "Czesław Miłosz won the Nobel Prize in Literature in 1980.",
         "es": "Czesław Miłosz ganó el Premio Nobel de Literatura en 1980."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q45970:1980:year-mc",
       "source": "https://www.wikidata.org/wiki/Q45970",
       "sourceTitle": {
@@ -73989,6 +75716,7 @@
         "en": "Montevideo is the capital of Uruguay.",
         "es": "Montevideo es la capital de Uruguay."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -74036,6 +75764,7 @@
         "en": "The official language of Vietnam is Vietnamese.",
         "es": "El idioma oficial de Vietnam es vietnamita."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -74077,6 +75806,7 @@
         "en": "Andrei Sakharov received the Nobel Peace Prize in 1975.",
         "es": "Andréi Sájarov recibió el Premio Nobel de la Paz en 1975."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q997:1975:laureate-mc",
       "variants": [
         {
@@ -74120,6 +75850,7 @@
         "en": "Pasargadae is a UNESCO World Heritage Site in Iran.",
         "es": "Pasargada es un sitio del Patrimonio Mundial de la UNESCO en Irán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -74168,6 +75899,7 @@
         "en": "The official currency of Liechtenstein is the Swiss franc.",
         "es": "La moneda oficial de Liechtenstein es: Franco suizo."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -74215,6 +75947,7 @@
         "en": "Kazuo Ishiguro received the Nobel Prize in Literature in 2017.",
         "es": "Kazuo Ishiguro recibió el Premio Nobel de Literatura en 2017."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q272855:2017:laureate-mc",
       "variants": [
         {
@@ -74258,6 +75991,7 @@
         "en": "Teotihuacan is a UNESCO World Heritage Site in Mexico.",
         "es": "Teotihuacan es un sitio del Patrimonio Mundial de la UNESCO en México."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -74306,6 +76040,7 @@
         "en": "The official currency of Japan is the Yen.",
         "es": "La moneda oficial de Japón es: Yen."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -74353,6 +76088,7 @@
         "en": "Gerhart Hauptmann received the Nobel Prize in Literature in 1912.",
         "es": "Gerhart Hauptmann recibió el Premio Nobel de Literatura en 1912."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q43523:1912:laureate-mc",
       "variants": [
         {
@@ -74396,6 +76132,7 @@
         "en": "Naypyidaw is the capital of Myanmar.",
         "es": "Naipyidó es la capital de Myanmar."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -74443,6 +76180,7 @@
         "en": "Nuku'alofa is the capital city of Tonga.",
         "es": "Nukualofa es la capital de Tonga."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -74490,6 +76228,7 @@
         "en": "Jacinto Benavente won the Nobel Prize in Literature in 1922.",
         "es": "Jacinto Benavente ganó el Premio Nobel de Literatura en 1922."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q83184:1922:year-mc",
       "source": "https://www.wikidata.org/wiki/Q83184",
       "sourceTitle": {
@@ -74527,6 +76266,7 @@
         "en": "Bangkok is the capital of Thailand.",
         "es": "Bangkok es la capital de Tailandia."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -74574,6 +76314,7 @@
         "en": "Tournai Cathedral is a UNESCO World Heritage Site in Belgium.",
         "es": "Catedral de Nuestra Señora de Tournai es un sitio del Patrimonio Mundial de la UNESCO en Bélgica."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -74622,6 +76363,7 @@
         "en": "Patrick White received the Nobel Prize in Literature in 1973.",
         "es": "Patrick White recibió el Premio Nobel de Literatura en 1973."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q129187:1973:laureate-mc",
       "variants": [
         {
@@ -74665,6 +76407,7 @@
         "en": "Honiara is the capital of Solomon Islands.",
         "es": "Honiara es la capital de Islas Salomón."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -74712,6 +76455,7 @@
         "en": "Nouakchott is the capital city of Mauritania.",
         "es": "Nuakchot es la capital de Mauritania."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -74759,6 +76503,7 @@
         "en": "Martin Luther King Jr. won the Nobel Peace Prize in 1964.",
         "es": "Martin Luther King ganó el Premio Nobel de la Paz en 1964."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q8027:1964:year-mc",
       "source": "https://www.wikidata.org/wiki/Q8027",
       "sourceTitle": {
@@ -74796,6 +76541,7 @@
         "en": "Majuro is the capital of Marshall Islands.",
         "es": "Majuro es la capital de Islas Marshall."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -74843,6 +76589,7 @@
         "en": "The official currency of Eritrea is the Nakfa.",
         "es": "La moneda oficial de Eritrea es: Nakfa."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -74890,6 +76637,7 @@
         "en": "Seamus Heaney received the Nobel Prize in Literature in 1995.",
         "es": "Seamus Heaney recibió el Premio Nobel de Literatura en 1995."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q93356:1995:laureate-mc",
       "variants": [
         {
@@ -74933,6 +76681,7 @@
         "en": "The official currency of Vanuatu is the Vanuatu vatus.",
         "es": "La moneda oficial de Vanuatu es: Vatu."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -74980,6 +76729,7 @@
         "en": "Claude Simon won the Nobel Prize in Literature in 1985.",
         "es": "Claude Simon ganó el Premio Nobel de Literatura en 1985."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q131549:1985:year-mc",
       "source": "https://www.wikidata.org/wiki/Q131549",
       "sourceTitle": {
@@ -75017,6 +76767,7 @@
         "en": "Banjul is the capital city of Gambia.",
         "es": "Banjul es la capital de Gambia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -75064,6 +76815,7 @@
         "en": "Dmitri Muratov won the Nobel Peace Prize in 2021.",
         "es": "Dmitri Murátov ganó el Premio Nobel de la Paz en 2021."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q1823418:2021:year-mc",
       "source": "https://www.wikidata.org/wiki/Q1823418",
       "sourceTitle": {
@@ -75101,6 +76853,7 @@
         "en": "Independence Hall is a UNESCO World Heritage Site in United States.",
         "es": "Independence Hall es un sitio del Patrimonio Mundial de la UNESCO en Estados Unidos."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -75149,6 +76902,7 @@
         "en": "Gabriela Mistral received the Nobel Prize in Literature in 1945.",
         "es": "Gabriela Mistral recibió el Premio Nobel de Literatura en 1945."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q80871:1945:laureate-mc",
       "variants": [
         {
@@ -75192,6 +76946,7 @@
         "en": "Wartburg is a UNESCO World Heritage Site in Germany.",
         "es": "Castillo de Wartburg es un sitio del Patrimonio Mundial de la UNESCO en Alemania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -75240,6 +76995,7 @@
         "en": "Pearl S. Buck won the Nobel Prize in Literature in 1938.",
         "es": "Pearl S. Buck ganó el Premio Nobel de Literatura en 1938."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q80900:1938:year-mc",
       "source": "https://www.wikidata.org/wiki/Q80900",
       "sourceTitle": {
@@ -75277,6 +77033,7 @@
         "en": "Buenos Aires is the capital city of Argentina.",
         "es": "Buenos Aires es la capital de Argentina."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -75324,6 +77081,7 @@
         "en": "Orhan Pamuk received the Nobel Prize in Literature in 2006.",
         "es": "Orhan Pamuk recibió el Premio Nobel de Literatura en 2006."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q241248:2006:laureate-mc",
       "variants": [
         {
@@ -75367,6 +77125,7 @@
         "en": "Mount Kenya National Park is a UNESCO World Heritage Site in Kenya.",
         "es": "Parque nacional del Monte Kenia es un sitio del Patrimonio Mundial de la UNESCO en Kenia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -75415,6 +77174,7 @@
         "en": "Giosuè Carducci won the Nobel Prize in Literature in 1906.",
         "es": "Giosuè Carducci ganó el Premio Nobel de Literatura en 1906."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q43440:1906:year-mc",
       "source": "https://www.wikidata.org/wiki/Q43440",
       "sourceTitle": {
@@ -75452,6 +77212,7 @@
         "en": "Castries is the capital city of Saint Lucia.",
         "es": "Castries es la capital de Santa Lucía."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -75499,6 +77260,7 @@
         "en": "Philip Noel-Baker, Baron Noel-Baker received the Nobel Peace Prize in 1959.",
         "es": "Philip J. Noel-Baker recibió el Premio Nobel de la Paz en 1959."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q211856:1959:laureate-mc",
       "variants": [
         {
@@ -75542,6 +77304,7 @@
         "en": "The official language of Serbia is Serbian.",
         "es": "El idioma oficial de Serbia es serbio."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -75583,6 +77346,7 @@
         "en": "Svetlana Alexievich received the Nobel Prize in Literature in 2015.",
         "es": "Svetlana Aleksiévich recibió el Premio Nobel de Literatura en 2015."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q274334:2015:laureate-mc",
       "variants": [
         {
@@ -75626,6 +77390,7 @@
         "en": "The official currency of Rwanda is the Rwandan franc.",
         "es": "La moneda oficial de Ruanda es: Franco ruandés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -75673,6 +77438,7 @@
         "en": "Toni Morrison received the Nobel Prize in Literature in 1993.",
         "es": "Toni Morrison recibió el Premio Nobel de Literatura en 1993."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q72334:1993:laureate-mc",
       "variants": [
         {
@@ -75716,6 +77482,7 @@
         "en": "The official currency of Thailand is the Baht.",
         "es": "La moneda oficial de Tailandia es: Baht tailandés."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -75763,6 +77530,7 @@
         "en": "Naguib Mahfouz won the Nobel Prize in Literature in 1988.",
         "es": "Naguib Mahfuz ganó el Premio Nobel de Literatura en 1988."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q7176:1988:year-mc",
       "source": "https://www.wikidata.org/wiki/Q7176",
       "sourceTitle": {
@@ -75800,6 +77568,7 @@
         "en": "Statue of Liberty is a UNESCO World Heritage Site in United States.",
         "es": "Estatua de la Libertad es un sitio del Patrimonio Mundial de la UNESCO en Estados Unidos."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -75848,6 +77617,7 @@
         "en": "Auguste Beernaert won the Nobel Peace Prize in 1909.",
         "es": "Auguste Beernaert ganó el Premio Nobel de la Paz en 1909."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q202049:1909:year-mc",
       "source": "https://www.wikidata.org/wiki/Q202049",
       "sourceTitle": {
@@ -75885,6 +77655,7 @@
         "en": "Dead Cities is a UNESCO World Heritage Site in Syria.",
         "es": "Aldeas antiguas del norte de Siria es un sitio del Patrimonio Mundial de la UNESCO en Siria."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -75933,6 +77704,7 @@
         "en": "Emily Greene Balch won the Nobel Peace Prize in 1946.",
         "es": "Emily Greene Balch ganó el Premio Nobel de la Paz en 1946."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q215139:1946:year-mc",
       "source": "https://www.wikidata.org/wiki/Q215139",
       "sourceTitle": {
@@ -75970,6 +77742,7 @@
         "en": "Tallinn is the capital city of Estonia.",
         "es": "Tallin es la capital de Estonia."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -76017,6 +77790,7 @@
         "en": "Gao Xingjian won the Nobel Prize in Literature in 2000.",
         "es": "Gao Xingjian ganó el Premio Nobel de Literatura en 2000."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q18143:2000:year-mc",
       "source": "https://www.wikidata.org/wiki/Q18143",
       "sourceTitle": {
@@ -76054,6 +77828,7 @@
         "en": "The official currency of Maldives is the Maldivian rufiyaa.",
         "es": "La moneda oficial de Maldivas es: Rupia maldiva."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -76101,6 +77876,7 @@
         "en": "Elihu Root won the Nobel Peace Prize in 1912.",
         "es": "Elihu Root ganó el Premio Nobel de la Paz en 1912."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q220619:1912:year-mc",
       "source": "https://www.wikidata.org/wiki/Q220619",
       "sourceTitle": {
@@ -76138,6 +77914,7 @@
         "en": "Reykjavik is the capital city of Iceland.",
         "es": "Reikiavik es la capital de Islandia."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -76185,6 +77962,7 @@
         "en": "María Corina Machado received the Nobel Peace Prize in 2025.",
         "es": "María Corina Machado recibió el Premio Nobel de la Paz en 2025."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q439564:2025:laureate-mc",
       "variants": [
         {
@@ -76228,6 +78006,7 @@
         "en": "Beijing is the capital city of China.",
         "es": "Pekín es la capital de China."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -76275,6 +78054,7 @@
         "en": "Annie Ernaux received the Nobel Prize in Literature in 2022.",
         "es": "Annie Ernaux recibió el Premio Nobel de Literatura en 2022."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q1153825:2022:laureate-mc",
       "variants": [
         {
@@ -76318,6 +78098,7 @@
         "en": "Hollókő is a UNESCO World Heritage Site in Hungary.",
         "es": "Hollókő es un sitio del Patrimonio Mundial de la UNESCO en Hungría."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -76366,6 +78147,7 @@
         "en": "Octavio Paz received the Nobel Prize in Literature in 1990.",
         "es": "Octavio Paz recibió el Premio Nobel de Literatura en 1990."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q46739:1990:laureate-mc",
       "variants": [
         {
@@ -76409,6 +78191,7 @@
         "en": "The official currency of Georgia is the Georgian lari.",
         "es": "La moneda oficial de Georgia es: Lari georgiano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -76456,6 +78239,7 @@
         "en": "Abiy Ahmed received the Nobel Peace Prize in 2019.",
         "es": "Abiy Ahmed Ali recibió el Premio Nobel de la Paz en 2019."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q50365049:2019:laureate-mc",
       "variants": [
         {
@@ -76499,6 +78283,7 @@
         "en": "The official currency of United Kingdom is the Pound sterling.",
         "es": "La moneda oficial de Reino Unido es: Libra esterlina."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -76546,6 +78331,7 @@
         "en": "Hjalmar Branting received the Nobel Peace Prize in 1921.",
         "es": "Hjalmar Branting recibió el Premio Nobel de la Paz en 1921."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q53620:1921:laureate-mc",
       "variants": [
         {
@@ -76589,6 +78375,7 @@
         "en": "The official language of Portugal is Portuguese.",
         "es": "El idioma oficial de Portugal es portugués."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -76630,6 +78417,7 @@
         "en": "Henri Bergson received the Nobel Prize in Literature in 1927.",
         "es": "Henri Bergson recibió el Premio Nobel de Literatura en 1927."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q42156:1927:laureate-mc",
       "variants": [
         {
@@ -76673,6 +78461,7 @@
         "en": "The official currency of Oman is the Omani rial.",
         "es": "La moneda oficial de Omán es: Rial omaní."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -76720,6 +78509,7 @@
         "en": "Médecins Sans Frontières won the Nobel Peace Prize in 1999.",
         "es": "Médicos Sin Fronteras ganó el Premio Nobel de la Paz en 1999."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q49330:1999:year-mc",
       "source": "https://www.wikidata.org/wiki/Q49330",
       "sourceTitle": {
@@ -76757,6 +78547,7 @@
         "en": "Carlsbad Caverns National Park is a UNESCO World Heritage Site in United States.",
         "es": "Parque nacional de las Cavernas de Carlsbad es un sitio del Patrimonio Mundial de la UNESCO en Estados Unidos."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -76805,6 +78596,7 @@
         "en": "Intergovernmental Panel on Climate Change won the Nobel Peace Prize in 2007.",
         "es": "Grupo Intergubernamental de Expertos sobre el Cambio Climático ganó el Premio Nobel de la Paz en 2007."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q171183:2007:year-mc",
       "source": "https://www.wikidata.org/wiki/Q171183",
       "sourceTitle": {
@@ -76842,6 +78634,7 @@
         "en": "The official language of Hungary is Hungarian.",
         "es": "El idioma oficial de Hungría es húngaro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -76883,6 +78676,7 @@
         "en": "Mo Yan received the Nobel Prize in Literature in 2012.",
         "es": "Mo Yan recibió el Premio Nobel de Literatura en 2012."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q8998:2012:laureate-mc",
       "variants": [
         {
@@ -76926,6 +78720,7 @@
         "en": "Castel del Monte is a UNESCO World Heritage Site in Italy.",
         "es": "Castel del Monte es un sitio del Patrimonio Mundial de la UNESCO en Italia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -76974,6 +78769,7 @@
         "en": "Elias Canetti received the Nobel Prize in Literature in 1981.",
         "es": "Elias Canetti recibió el Premio Nobel de Literatura en 1981."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q80064:1981:laureate-mc",
       "variants": [
         {
@@ -77017,6 +78813,7 @@
         "en": "The official language of Australia is English.",
         "es": "El idioma oficial de Australia es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -77058,6 +78855,7 @@
         "en": "Louise Glück received the Nobel Prize in Literature in 2020.",
         "es": "Louise Glück recibió el Premio Nobel de Literatura en 2020."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q2344210:2020:laureate-mc",
       "variants": [
         {
@@ -77101,6 +78899,7 @@
         "en": "Athens is the capital city of Greece.",
         "es": "Atenas es la capital de Grecia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -77148,6 +78947,7 @@
         "en": "Juan Ramón Jiménez received the Nobel Prize in Literature in 1956.",
         "es": "Juan Ramón Jiménez recibió el Premio Nobel de Literatura en 1956."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q131318:1956:laureate-mc",
       "variants": [
         {
@@ -77191,6 +78991,7 @@
         "en": "Dodoma is the capital city of Tanzania.",
         "es": "Dodoma es la capital de Tanzania."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -77238,6 +79039,7 @@
         "en": "Salvatore Quasimodo won the Nobel Prize in Literature in 1959.",
         "es": "Salvatore Quasimodo ganó el Premio Nobel de Literatura en 1959."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q83038:1959:year-mc",
       "source": "https://www.wikidata.org/wiki/Q83038",
       "sourceTitle": {
@@ -77275,6 +79077,7 @@
         "en": "The official language of Honduras is Spanish.",
         "es": "El idioma oficial de Honduras es español."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -77316,6 +79119,7 @@
         "en": "Alice Munro received the Nobel Prize in Literature in 2013.",
         "es": "Alice Munro recibió el Premio Nobel de Literatura en 2013."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q234819:2013:laureate-mc",
       "variants": [
         {
@@ -77359,6 +79163,7 @@
         "en": "The official currency of Marshall Islands is the United States dollar.",
         "es": "La moneda oficial de Islas Marshall es: Dólar estadounidense."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -77406,6 +79211,7 @@
         "en": "Thomas Mann won the Nobel Prize in Literature in 1929.",
         "es": "Thomas Mann ganó el Premio Nobel de Literatura en 1929."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q37030:1929:year-mc",
       "source": "https://www.wikidata.org/wiki/Q37030",
       "sourceTitle": {
@@ -77443,6 +79249,7 @@
         "en": "Ashgabat is the capital city of Turkmenistan.",
         "es": "Asjabad es la capital de Turkmenistán."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -77490,6 +79297,7 @@
         "en": "Aleksandr Solzhenitsyn won the Nobel Prize in Literature in 1970.",
         "es": "Aleksandr Solzhenitsyn ganó el Premio Nobel de Literatura en 1970."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q34474:1970:year-mc",
       "source": "https://www.wikidata.org/wiki/Q34474",
       "sourceTitle": {
@@ -77527,6 +79335,7 @@
         "en": "Caracas is the capital city of Venezuela.",
         "es": "Caracas es la capital de Venezuela."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -77574,6 +79383,7 @@
         "en": "Wisława Szymborska received the Nobel Prize in Literature in 1996.",
         "es": "Maria Wisława Anna Szymborska recibió el Premio Nobel de Literatura en 1996."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q42552:1996:laureate-mc",
       "variants": [
         {
@@ -77617,6 +79427,7 @@
         "en": "The official language of Ivory Coast is French.",
         "es": "El idioma oficial de Costa de Marfil es francés."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -77658,6 +79469,7 @@
         "en": "Frédéric Passy won the Nobel Peace Prize in 1901.",
         "es": "Frédéric Passy ganó el Premio Nobel de la Paz en 1901."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q180409:1901:year-mc",
       "source": "https://www.wikidata.org/wiki/Q180409",
       "sourceTitle": {
@@ -77695,6 +79507,7 @@
         "en": "The official currency of Turkey is the Turkish lira.",
         "es": "La moneda oficial de Turquía es: Lira turca."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -77742,6 +79555,7 @@
         "en": "Han Kang won the Nobel Prize in Literature in 2024.",
         "es": "Han Kang ganó el Premio Nobel de Literatura en 2024."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q5646626:2024:year-mc",
       "source": "https://www.wikidata.org/wiki/Q5646626",
       "sourceTitle": {
@@ -77779,6 +79593,7 @@
         "en": "The official currency of Burkina Faso is the West African CFA franc.",
         "es": "La moneda oficial de Burkina Faso es: Franco CFA de África Occidental."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -77826,6 +79641,7 @@
         "en": "Elihu Root received the Nobel Peace Prize in 1912.",
         "es": "Elihu Root recibió el Premio Nobel de la Paz en 1912."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q220619:1912:laureate-mc",
       "variants": [
         {
@@ -77869,6 +79685,7 @@
         "en": "Beemster is a UNESCO World Heritage Site in Netherlands.",
         "es": "Beemster es un sitio del Patrimonio Mundial de la UNESCO en Países Bajos."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -77917,6 +79734,7 @@
         "en": "Romain Rolland won the Nobel Prize in Literature in 1915.",
         "es": "Romain Rolland ganó el Premio Nobel de Literatura en 1915."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q47162:1915:year-mc",
       "source": "https://www.wikidata.org/wiki/Q47162",
       "sourceTitle": {
@@ -77954,6 +79772,7 @@
         "en": "The official currency of Mongolia is the Mongolian tögrög.",
         "es": "La moneda oficial de Mongolia es: Tugrik mongol."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -78001,6 +79820,7 @@
         "en": "Roger Martin du Gard won the Nobel Prize in Literature in 1937.",
         "es": "Roger Martin du Gard ganó el Premio Nobel de Literatura en 1937."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q129155:1937:year-mc",
       "source": "https://www.wikidata.org/wiki/Q129155",
       "sourceTitle": {
@@ -78038,6 +79858,7 @@
         "en": "The official currency of San Marino is the Euro.",
         "es": "La moneda oficial de San Marino es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -78085,6 +79906,7 @@
         "en": "Kailash Satyarthi won the Nobel Peace Prize in 2014.",
         "es": "Kailash Satyarthi ganó el Premio Nobel de la Paz en 2014."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q3442375:2014:year-mc",
       "source": "https://www.wikidata.org/wiki/Q3442375",
       "sourceTitle": {
@@ -78122,6 +79944,7 @@
         "en": "The official currency of Ethiopia is the Bir.",
         "es": "La moneda oficial de Etiopía es: Bir etíope."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -78169,6 +79992,7 @@
         "en": "André Gide received the Nobel Prize in Literature in 1947.",
         "es": "André Gide recibió el Premio Nobel de Literatura en 1947."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q47484:1947:laureate-mc",
       "variants": [
         {
@@ -78212,6 +80036,7 @@
         "en": "The official currency of Malta is the Euro.",
         "es": "La moneda oficial de Malta es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -78259,6 +80084,7 @@
         "en": "World Food Programme received the Nobel Peace Prize in 2020.",
         "es": "Programa Mundial de Alimentos recibió el Premio Nobel de la Paz en 2020."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q204344:2020:laureate-mc",
       "variants": [
         {
@@ -78302,6 +80128,7 @@
         "en": "Tsingy de Bemaraha Strict Nature Reserve is a UNESCO World Heritage Site in Madagascar.",
         "es": "Reserva natural integral de Tsingy de Bemaraha es un sitio del Patrimonio Mundial de la UNESCO en Madagascar."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -78350,6 +80177,7 @@
         "en": "Yasunari Kawabata received the Nobel Prize in Literature in 1968.",
         "es": "Yasunari Kawabata recibió el Premio Nobel de Literatura en 1968."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q43736:1968:laureate-mc",
       "variants": [
         {
@@ -78393,6 +80221,7 @@
         "en": "Sarajevo is the capital city of Bosnia and Herzegovina.",
         "es": "Sarajevo es la capital de Bosnia y Herzegovina."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -78440,6 +80269,7 @@
         "en": "Yasser Arafat won the Nobel Peace Prize in 1994.",
         "es": "Yasir Arafat ganó el Premio Nobel de la Paz en 1994."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q34211:1994:year-mc",
       "source": "https://www.wikidata.org/wiki/Q34211",
       "sourceTitle": {
@@ -78477,6 +80307,7 @@
         "en": "Dougga is a UNESCO World Heritage Site in Tunisia.",
         "es": "Dougga es un sitio del Patrimonio Mundial de la UNESCO en Túnez."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -78525,6 +80356,7 @@
         "en": "Nicholas Murray Butler won the Nobel Peace Prize in 1931.",
         "es": "Nicholas Murray Butler ganó el Premio Nobel de la Paz en 1931."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q271517:1931:year-mc",
       "source": "https://www.wikidata.org/wiki/Q271517",
       "sourceTitle": {
@@ -78562,6 +80394,7 @@
         "en": "Anjar is a UNESCO World Heritage Site in Lebanon.",
         "es": "Anjar es un sitio del Patrimonio Mundial de la UNESCO en Líbano."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -78610,6 +80443,7 @@
         "en": "Aung San Suu Kyi received the Nobel Peace Prize in 1991.",
         "es": "Aung San Suu Kyi recibió el Premio Nobel de la Paz en 1991."
       },
+      "difficulty": 3,
       "factKey": "history:peace:Q36740:1991:laureate-mc",
       "variants": [
         {
@@ -78653,6 +80487,7 @@
         "en": "The official currency of Saint Kitts and Nevis is the Eastern Caribbean dollar.",
         "es": "La moneda oficial de San Cristóbal y Nieves es: Dólar del Caribe Oriental."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -78700,6 +80535,7 @@
         "en": "Linus Pauling won the Nobel Peace Prize in 1962.",
         "es": "Linus Pauling ganó el Premio Nobel de la Paz en 1962."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q48983:1962:year-mc",
       "source": "https://www.wikidata.org/wiki/Q48983",
       "sourceTitle": {
@@ -78737,6 +80573,7 @@
         "en": "Jerusalem is the capital city of Israel.",
         "es": "Jerusalén es la capital de Israel."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -78784,6 +80621,7 @@
         "en": "José Saramago received the Nobel Prize in Literature in 1998.",
         "es": "José Saramago recibió el Premio Nobel de Literatura en 1998."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q37060:1998:laureate-mc",
       "variants": [
         {
@@ -78827,6 +80665,7 @@
         "en": "The official currency of Kazakhstan is the Kazakhstani tenge.",
         "es": "La moneda oficial de Kazajistán es: Tenge kazajo."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -78874,6 +80713,7 @@
         "en": "Albert Schweitzer received the Nobel Peace Prize in 1952.",
         "es": "Albert Schweitzer recibió el Premio Nobel de la Paz en 1952."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q49325:1952:laureate-mc",
       "variants": [
         {
@@ -78917,6 +80757,7 @@
         "en": "Budapest is the capital city of Hungary.",
         "es": "Budapest es la capital de Hungría."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -78964,6 +80805,7 @@
         "en": "Wangari Muta Maathai won the Nobel Peace Prize in 2004.",
         "es": "Wangari Maathai ganó el Premio Nobel de la Paz en 2004."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q46795:2004:year-mc",
       "source": "https://www.wikidata.org/wiki/Q46795",
       "sourceTitle": {
@@ -79001,6 +80843,7 @@
         "en": "The official currency of Costa Rica is the Costa Rican colón.",
         "es": "La moneda oficial de Costa Rica es: Colón costarricense."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -79048,6 +80891,7 @@
         "en": "Claude Simon received the Nobel Prize in Literature in 1985.",
         "es": "Claude Simon recibió el Premio Nobel de Literatura en 1985."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q131549:1985:laureate-mc",
       "variants": [
         {
@@ -79091,6 +80935,7 @@
         "en": "Kampala is the capital city of Uganda.",
         "es": "Kampala es la capital de Uganda."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -79138,6 +80983,7 @@
         "en": "George Bernard Shaw won the Nobel Prize in Literature in 1925.",
         "es": "George Bernard Shaw ganó el Premio Nobel de Literatura en 1925."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q19185:1925:year-mc",
       "source": "https://www.wikidata.org/wiki/Q19185",
       "sourceTitle": {
@@ -79175,6 +81021,7 @@
         "en": "Maputo is the capital city of Mozambique.",
         "es": "Maputo es la capital de Mozambique."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -79222,6 +81069,7 @@
         "en": "André Gide won the Nobel Prize in Literature in 1947.",
         "es": "André Gide ganó el Premio Nobel de Literatura en 1947."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q47484:1947:year-mc",
       "source": "https://www.wikidata.org/wiki/Q47484",
       "sourceTitle": {
@@ -79259,6 +81107,7 @@
         "en": "The official language of Qatar is Arabic.",
         "es": "El idioma oficial de Catar es árabe."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -79300,6 +81149,7 @@
         "en": "Patrick Modiano received the Nobel Prize in Literature in 2014.",
         "es": "Patrick Modiano recibió el Premio Nobel de Literatura en 2014."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q222944:2014:laureate-mc",
       "variants": [
         {
@@ -79343,6 +81193,7 @@
         "en": "Asunción is the capital city of Paraguay.",
         "es": "Asunción es la capital de Paraguay."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -79390,6 +81241,7 @@
         "en": "Eugene O'Neill won the Nobel Prize in Literature in 1936.",
         "es": "Eugene O'Neill ganó el Premio Nobel de Literatura en 1936."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q93157:1936:year-mc",
       "source": "https://www.wikidata.org/wiki/Q93157",
       "sourceTitle": {
@@ -79427,6 +81279,7 @@
         "en": "The official currency of Niger is the West African CFA franc.",
         "es": "La moneda oficial de Níger es: Franco CFA de África Occidental."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -79474,6 +81327,7 @@
         "en": "Ernest Hemingway won the Nobel Prize in Literature in 1954.",
         "es": "Ernest Hemingway ganó el Premio Nobel de Literatura en 1954."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q23434:1954:year-mc",
       "source": "https://www.wikidata.org/wiki/Q23434",
       "sourceTitle": {
@@ -79511,6 +81365,7 @@
         "en": "Funafuti is the capital city of Tuvalu.",
         "es": "Funafuti es la capital de Tuvalu."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -79558,6 +81413,7 @@
         "en": "Jaroslav Seifert won the Nobel Prize in Literature in 1984.",
         "es": "Jaroslav Seifert ganó el Premio Nobel de Literatura en 1984."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q102483:1984:year-mc",
       "source": "https://www.wikidata.org/wiki/Q102483",
       "sourceTitle": {
@@ -79595,6 +81451,7 @@
         "en": "Ljubljana is the capital city of Slovenia.",
         "es": "Liubliana es la capital de Eslovenia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -79642,6 +81499,7 @@
         "en": "Nelly Sachs won the Nobel Prize in Literature in 1966.",
         "es": "Nelly Sachs ganó el Premio Nobel de Literatura en 1966."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q57074:1966:year-mc",
       "source": "https://www.wikidata.org/wiki/Q57074",
       "sourceTitle": {
@@ -79679,6 +81537,7 @@
         "en": "The official currency of Tajikistan is the Tajikistani somoni.",
         "es": "La moneda oficial de Tayikistán es: Somoni tayiko."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -79726,6 +81585,7 @@
         "en": "Hermann Hesse won the Nobel Prize in Literature in 1946.",
         "es": "Hermann Hesse ganó el Premio Nobel de Literatura en 1946."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q25973:1946:year-mc",
       "source": "https://www.wikidata.org/wiki/Q25973",
       "sourceTitle": {
@@ -79763,6 +81623,7 @@
         "en": "Khartoum is the capital city of Sudan.",
         "es": "Jartum es la capital de Sudán."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -79810,6 +81671,7 @@
         "en": "Center for Civil Liberties won the Nobel Peace Prize in 2022.",
         "es": "Centro por las Libertades Civiles ganó el Premio Nobel de la Paz en 2022."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q114452906:2022:year-mc",
       "source": "https://www.wikidata.org/wiki/Q114452906",
       "sourceTitle": {
@@ -79847,6 +81709,7 @@
         "en": "Singapore Botanic Gardens is a UNESCO World Heritage Site in Singapore.",
         "es": "Jardín Botánico de Singapur es un sitio del Patrimonio Mundial de la UNESCO en Singapur."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -79895,6 +81758,7 @@
         "en": "Carlos Saavedra Lamas received the Nobel Peace Prize in 1936.",
         "es": "Carlos Saavedra Lamas recibió el Premio Nobel de la Paz en 1936."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q193672:1936:laureate-mc",
       "variants": [
         {
@@ -79938,6 +81802,7 @@
         "en": "The official currency of Morocco is the Moroccan dirham.",
         "es": "La moneda oficial de Marruecos es: Dírham marroquí."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -79985,6 +81850,7 @@
         "en": "Boris Pasternak received the Nobel Prize in Literature in 1958.",
         "es": "Borís Pasternak recibió el Premio Nobel de Literatura en 1958."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q41223:1958:laureate-mc",
       "variants": [
         {
@@ -80028,6 +81894,7 @@
         "en": "Ciudad de la Paz is the capital city of Equatorial Guinea.",
         "es": "Ciudad de la Paz es la capital de Guinea Ecuatorial."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -80075,6 +81942,7 @@
         "en": "Kazuo Ishiguro won the Nobel Prize in Literature in 2017.",
         "es": "Kazuo Ishiguro ganó el Premio Nobel de Literatura en 2017."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q272855:2017:year-mc",
       "source": "https://www.wikidata.org/wiki/Q272855",
       "sourceTitle": {
@@ -80112,6 +81980,7 @@
         "en": "Djemila is a UNESCO World Heritage Site in Algeria.",
         "es": "Djémila es un sitio del Patrimonio Mundial de la UNESCO en Argelia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -80160,6 +82029,7 @@
         "en": "United Nations won the Nobel Peace Prize in 2001.",
         "es": "Organización de las Naciones Unidas ganó el Premio Nobel de la Paz en 2001."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q1065:2001:year-mc",
       "source": "https://www.wikidata.org/wiki/Q1065",
       "sourceTitle": {
@@ -80197,6 +82067,7 @@
         "en": "The official currency of Italy is the Euro.",
         "es": "La moneda oficial de Italia es: Euro."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -80244,6 +82115,7 @@
         "en": "Nathan Söderblom won the Nobel Peace Prize in 1930.",
         "es": "Nathan Söderblom ganó el Premio Nobel de la Paz en 1930."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q159723:1930:year-mc",
       "source": "https://www.wikidata.org/wiki/Q159723",
       "sourceTitle": {
@@ -80281,6 +82153,7 @@
         "en": "Kairouan is a UNESCO World Heritage Site in Tunisia.",
         "es": "Keruán es un sitio del Patrimonio Mundial de la UNESCO en Túnez."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -80329,6 +82202,7 @@
         "en": "Leymah Gbowee won the Nobel Peace Prize in 2011.",
         "es": "Leymah Gbowee ganó el Premio Nobel de la Paz en 2011."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q107037:2011:year-mc",
       "source": "https://www.wikidata.org/wiki/Q107037",
       "sourceTitle": {
@@ -80366,6 +82240,7 @@
         "en": "Mogadishu is the capital city of Somalia.",
         "es": "Mogadiscio es la capital de Somalia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -80413,6 +82288,7 @@
         "en": "Eugene O'Neill received the Nobel Prize in Literature in 1936.",
         "es": "Eugene O'Neill recibió el Premio Nobel de Literatura en 1936."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q93157:1936:laureate-mc",
       "variants": [
         {
@@ -80456,6 +82332,7 @@
         "en": "The official currency of Suriname is the Surinamese dollar.",
         "es": "La moneda oficial de Surinam es: Dólar surinamés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -80503,6 +82380,7 @@
         "en": "Jon Fosse won the Nobel Prize in Literature in 2023.",
         "es": "Jon Fosse ganó el Premio Nobel de Literatura en 2023."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q443868:2023:year-mc",
       "source": "https://www.wikidata.org/wiki/Q443868",
       "sourceTitle": {
@@ -80540,6 +82418,7 @@
         "en": "The official currency of Switzerland is the Swiss franc.",
         "es": "La moneda oficial de Suiza es: Franco suizo."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -80587,6 +82466,7 @@
         "en": "Dominique Pire received the Nobel Peace Prize in 1958.",
         "es": "Dominique Pire recibió el Premio Nobel de la Paz en 1958."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q158850:1958:laureate-mc",
       "variants": [
         {
@@ -80630,6 +82510,7 @@
         "en": "The official currency of Jamaica is the Jamaican dollar.",
         "es": "La moneda oficial de Jamaica es: Dólar jamaiquino."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -80677,6 +82558,7 @@
         "en": "Martin Luther King Jr. received the Nobel Peace Prize in 1964.",
         "es": "Martin Luther King recibió el Premio Nobel de la Paz en 1964."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q8027:1964:laureate-mc",
       "variants": [
         {
@@ -80720,6 +82602,7 @@
         "en": "The official currency of Mozambique is the Mozambican metical.",
         "es": "La moneda oficial de Mozambique es: Metical mozambiqueño."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -80767,6 +82650,7 @@
         "en": "Karl Adolph Gjellerup won the Nobel Prize in Literature in 1917.",
         "es": "Karl Adolph Gjellerup ganó el Premio Nobel de Literatura en 1917."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q131487:1917:year-mc",
       "source": "https://www.wikidata.org/wiki/Q131487",
       "sourceTitle": {
@@ -80804,6 +82688,7 @@
         "en": "Abu Dhabi is the capital city of United Arab Emirates.",
         "es": "Abu Dhabi es la capital de Emiratos Árabes Unidos."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -80851,6 +82736,7 @@
         "en": "Ivo Andrić received the Nobel Prize in Literature in 1961.",
         "es": "Ivo Andrić recibió el Premio Nobel de Literatura en 1961."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q47561:1961:laureate-mc",
       "variants": [
         {
@@ -80894,6 +82780,7 @@
         "en": "The official language of Syria is Arabic.",
         "es": "El idioma oficial de Siria es árabe."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -80935,6 +82822,7 @@
         "en": "Toni Morrison won the Nobel Prize in Literature in 1993.",
         "es": "Toni Morrison ganó el Premio Nobel de Literatura en 1993."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q72334:1993:year-mc",
       "source": "https://www.wikidata.org/wiki/Q72334",
       "sourceTitle": {
@@ -80972,6 +82860,7 @@
         "en": "Port Louis is the capital city of Mauritius.",
         "es": "Port Louis es la capital de Mauricio."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -81019,6 +82908,7 @@
         "en": "Naguib Mahfouz received the Nobel Prize in Literature in 1988.",
         "es": "Naguib Mahfuz recibió el Premio Nobel de Literatura en 1988."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q7176:1988:laureate-mc",
       "variants": [
         {
@@ -81062,6 +82952,7 @@
         "en": "Yerevan is the capital city of Armenia.",
         "es": "Ereván es la capital de Armenia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -81109,6 +83000,7 @@
         "en": "Aleksandr Solzhenitsyn received the Nobel Prize in Literature in 1970.",
         "es": "Aleksandr Solzhenitsyn recibió el Premio Nobel de Literatura en 1970."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q34474:1970:laureate-mc",
       "variants": [
         {
@@ -81152,6 +83044,7 @@
         "en": "Verona is a UNESCO World Heritage Site in Italy.",
         "es": "Verona es un sitio del Patrimonio Mundial de la UNESCO en Italia."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -81200,6 +83093,7 @@
         "en": "Han Kang received the Nobel Prize in Literature in 2024.",
         "es": "Han Kang recibió el Premio Nobel de Literatura en 2024."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q5646626:2024:laureate-mc",
       "variants": [
         {
@@ -81243,6 +83137,7 @@
         "en": "The official currency of Chad is the Central African CFA franc.",
         "es": "La moneda oficial de Chad es: Franco CFA de África Central."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -81290,6 +83185,7 @@
         "en": "Desmond Tutu won the Nobel Peace Prize in 1984.",
         "es": "Desmond Tutu ganó el Premio Nobel de la Paz en 1984."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q43033:1984:year-mc",
       "source": "https://www.wikidata.org/wiki/Q43033",
       "sourceTitle": {
@@ -81327,6 +83223,7 @@
         "en": "Roseau is the capital city of Dominica.",
         "es": "Roseau es la capital de Dominica."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -81374,6 +83271,7 @@
         "en": "Alice Munro won the Nobel Prize in Literature in 2013.",
         "es": "Alice Munro ganó el Premio Nobel de Literatura en 2013."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q234819:2013:year-mc",
       "source": "https://www.wikidata.org/wiki/Q234819",
       "sourceTitle": {
@@ -81411,6 +83309,7 @@
         "en": "Bourges Cathedral is a UNESCO World Heritage Site in France.",
         "es": "Catedral de San Esteban es un sitio del Patrimonio Mundial de la UNESCO en Francia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -81459,6 +83358,7 @@
         "en": "Dario Fo received the Nobel Prize in Literature in 1997.",
         "es": "Darío Fo recibió el Premio Nobel de Literatura en 1997."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q765:1997:laureate-mc",
       "variants": [
         {
@@ -81502,6 +83402,7 @@
         "en": "Mausoleum of Khoja Ahmed Yasawi is a UNESCO World Heritage Site in Kazakhstan.",
         "es": "Mausoleo de Khoja Ahmad Yasavi es un sitio del Patrimonio Mundial de la UNESCO en Kazajistán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -81550,6 +83451,7 @@
         "en": "John Galsworthy won the Nobel Prize in Literature in 1932.",
         "es": "John Galsworthy ganó el Premio Nobel de Literatura en 1932."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q82248:1932:year-mc",
       "source": "https://www.wikidata.org/wiki/Q82248",
       "sourceTitle": {
@@ -81587,6 +83489,7 @@
         "en": "The official language of Dominica is English.",
         "es": "El idioma oficial de Dominica es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -81628,6 +83531,7 @@
         "en": "Grameen Bank won the Nobel Peace Prize in 2006.",
         "es": "Banco Grameen ganó el Premio Nobel de la Paz en 2006."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q188567:2006:year-mc",
       "source": "https://www.wikidata.org/wiki/Q188567",
       "sourceTitle": {
@@ -81665,6 +83569,7 @@
         "en": "Manama is the capital city of Bahrain.",
         "es": "Manama es la capital de Bahrein."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -81712,6 +83617,7 @@
         "en": "Albert Schweitzer won the Nobel Peace Prize in 1952.",
         "es": "Albert Schweitzer ganó el Premio Nobel de la Paz en 1952."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q49325:1952:year-mc",
       "source": "https://www.wikidata.org/wiki/Q49325",
       "sourceTitle": {
@@ -81749,6 +83655,7 @@
         "en": "The official currency of Nepal is the Nepalese rupee.",
         "es": "La moneda oficial de Nepal es: Rupia nepalí."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -81796,6 +83703,7 @@
         "en": "Derek Walcott received the Nobel Prize in Literature in 1992.",
         "es": "Derek Walcott recibió el Premio Nobel de Literatura en 1992."
       },
+      "difficulty": 3,
       "factKey": "history:literature:Q132701:1992:laureate-mc",
       "variants": [
         {
@@ -81839,6 +83747,7 @@
         "en": "Uluṟu-Kata Tjuṯa National Park is a UNESCO World Heritage Site in Australia.",
         "es": "Parque nacional Uluṟu-Kata Tjuṯa es un sitio del Patrimonio Mundial de la UNESCO en Australia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -81887,6 +83796,7 @@
         "en": "Henrik Pontoppidan won the Nobel Prize in Literature in 1917.",
         "es": "Henrik Pontoppidan ganó el Premio Nobel de Literatura en 1917."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q225554:1917:year-mc",
       "source": "https://www.wikidata.org/wiki/Q225554",
       "sourceTitle": {
@@ -81924,6 +83834,7 @@
         "en": "The official language of Moldova is Romanian.",
         "es": "El idioma oficial de Moldavia es rumano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -81965,6 +83876,7 @@
         "en": "Abiy Ahmed won the Nobel Peace Prize in 2019.",
         "es": "Abiy Ahmed Ali ganó el Premio Nobel de la Paz en 2019."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q50365049:2019:year-mc",
       "source": "https://www.wikidata.org/wiki/Q50365049",
       "sourceTitle": {
@@ -82002,6 +83914,7 @@
         "en": "Nicosia is the capital city of Cyprus.",
         "es": "Nicosia es la capital de Chipre."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -82049,6 +83962,7 @@
         "en": "Elfriede Jelinek won the Nobel Prize in Literature in 2004.",
         "es": "Elfriede Jelinek ganó el Premio Nobel de Literatura en 2004."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q47243:2004:year-mc",
       "source": "https://www.wikidata.org/wiki/Q47243",
       "sourceTitle": {
@@ -82086,6 +84000,7 @@
         "en": "The official currency of India is the Indian rupee.",
         "es": "La moneda oficial de India es: Rupia india."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -82133,6 +84048,7 @@
         "en": "Sigrid Undset received the Nobel Prize in Literature in 1928.",
         "es": "Sigrid Undset recibió el Premio Nobel de Literatura en 1928."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q80889:1928:laureate-mc",
       "variants": [
         {
@@ -82176,6 +84092,7 @@
         "en": "Amalfi Coast is a UNESCO World Heritage Site in Italy.",
         "es": "Costa Amalfitana es un sitio del Patrimonio Mundial de la UNESCO en Italia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -82224,6 +84141,7 @@
         "en": "Romain Rolland received the Nobel Prize in Literature in 1915.",
         "es": "Romain Rolland recibió el Premio Nobel de Literatura en 1915."
       },
+      "difficulty": 2,
       "factKey": "history:literature:Q47162:1915:laureate-mc",
       "variants": [
         {
@@ -82267,6 +84185,7 @@
         "en": "The official language of Benin is French.",
         "es": "El idioma oficial de Benín es francés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -82308,6 +84227,7 @@
         "en": "George Marshall won the Nobel Peace Prize in 1953.",
         "es": "George Marshall ganó el Premio Nobel de la Paz en 1953."
       },
+      "difficulty": 2,
       "factKey": "history:peace:Q151414:1953:year-mc",
       "source": "https://www.wikidata.org/wiki/Q151414",
       "sourceTitle": {
@@ -82345,6 +84265,7 @@
         "en": "Ottawa is the capital city of Canada.",
         "es": "Ottawa es la capital de Canadá."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -82392,6 +84313,7 @@
         "en": "The official currency of Ukraine is the Hryvnia.",
         "es": "La moneda oficial de Ucrania es: Grivna."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -82439,6 +84361,7 @@
         "en": "Wadi Rum is a UNESCO World Heritage Site in Jordan.",
         "es": "Uadi Rum es un sitio del Patrimonio Mundial de la UNESCO en Jordania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -82487,6 +84410,7 @@
         "en": "Dublin is the capital city of Ireland.",
         "es": "Dublín es la capital de Irlanda."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -82534,6 +84458,7 @@
         "en": "The official language of Bulgaria is Bulgarian.",
         "es": "El idioma oficial de Bulgaria es búlgaro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -82575,6 +84500,7 @@
         "en": "The official currency of Grenada is the Eastern Caribbean dollar.",
         "es": "La moneda oficial de Grenada es: Dólar del Caribe Oriental."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -82622,6 +84548,7 @@
         "en": "Canaima National Park is a UNESCO World Heritage Site in Venezuela.",
         "es": "Parque Nacional Canaima es un sitio del Patrimonio Mundial de la UNESCO en Venezuela."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -82670,6 +84597,7 @@
         "en": "The official currency of Nicaragua is the Nicaraguan córdoba.",
         "es": "La moneda oficial de Nicaragua es: Córdoba."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -82717,6 +84645,7 @@
         "en": "The official currency of Myanmar is the Kyat.",
         "es": "La moneda oficial de Myanmar es: Kyat birmano."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -82764,6 +84693,7 @@
         "en": "The official language of Algeria is Arabic.",
         "es": "El idioma oficial de Argelia es árabe."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -82805,6 +84735,7 @@
         "en": "Beirut is the capital city of Lebanon.",
         "es": "Beirut es la capital de Líbano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -82852,6 +84783,7 @@
         "en": "Belmopan is the capital city of Belize.",
         "es": "Belmopán es la capital de Belice."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -82899,6 +84831,7 @@
         "en": "Kyoto Prefecture is a UNESCO World Heritage Site in Japan.",
         "es": "prefectura de Kioto es un sitio del Patrimonio Mundial de la UNESCO en Japón."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -82947,6 +84880,7 @@
         "en": "The official language of Saint Lucia is English.",
         "es": "El idioma oficial de Santa Lucía es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -82988,6 +84922,7 @@
         "en": "Dushanbe is the capital city of Tajikistan.",
         "es": "Dusambé es la capital de Tayikistán."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83035,6 +84970,7 @@
         "en": "The official currency of Syria is the Syrian pound.",
         "es": "La moneda oficial de Siria es: Libra siria."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83082,6 +85018,7 @@
         "en": "The official currency of Comoros is the Comorian franc.",
         "es": "La moneda oficial de Comoras es: Franco comorense."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83129,6 +85066,7 @@
         "en": "The official language of Montenegro is Montenegrin.",
         "es": "El idioma oficial de Montenegro es montenegrino."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83170,6 +85108,7 @@
         "en": "The official currency of Portugal is the Euro.",
         "es": "La moneda oficial de Portugal es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83217,6 +85156,7 @@
         "en": "Tripoli is the capital city of Libya.",
         "es": "Trípoli es la capital de Libia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83264,6 +85204,7 @@
         "en": "Santo Domingo is the capital city of Dominican Republic.",
         "es": "Santo Domingo es la capital de República Dominicana."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83311,6 +85252,7 @@
         "en": "São Tomé is the capital city of São Tomé and Príncipe.",
         "es": "Santo Tomé es la capital de Santo Tomé y Príncipe."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -83358,6 +85300,7 @@
         "en": "Niamey is the capital city of Niger.",
         "es": "Niamey es la capital de Níger."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83405,6 +85348,7 @@
         "en": "Victoria Falls is a UNESCO World Heritage Site in Zambia.",
         "es": "cataratas Victoria es un sitio del Patrimonio Mundial de la UNESCO en Zambia."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -83453,6 +85397,7 @@
         "en": "N'Djamena is the capital city of Chad.",
         "es": "Yamena es la capital de Chad."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83500,6 +85445,7 @@
         "en": "The official currency of Saint Vincent and the Grenadines is the Eastern Caribbean dollar.",
         "es": "La moneda oficial de San Vicente y Granadinas es: Dólar del Caribe Oriental."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83547,6 +85493,7 @@
         "en": "The official currency of Togo is the West African CFA franc.",
         "es": "La moneda oficial de Togo es: Franco CFA de África Occidental."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83594,6 +85541,7 @@
         "en": "The official currency of Cameroon is the Central African CFA franc.",
         "es": "La moneda oficial de Camerún es: Franco CFA de África Central."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83641,6 +85589,7 @@
         "en": "The official currency of Tunisia is the Tunisian dinar.",
         "es": "La moneda oficial de Túnez es: Dinar tunecino."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83688,6 +85637,7 @@
         "en": "The official language of Lithuania is Lithuanian.",
         "es": "El idioma oficial de Lituania es lituano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83729,6 +85679,7 @@
         "en": "Teide National Park is a UNESCO World Heritage Site in Spain.",
         "es": "Parque Nacional del Teide es un sitio del Patrimonio Mundial de la UNESCO en España."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -83777,6 +85728,7 @@
         "en": "The official language of Angola is Portuguese.",
         "es": "El idioma oficial de Angola es portugués."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -83818,6 +85770,7 @@
         "en": "Kuala Lumpur is the capital city of Malaysia.",
         "es": "Kuala Lumpur es la capital de Malasia."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -83865,6 +85818,7 @@
         "en": "Vienna is the capital city of Austria.",
         "es": "Viena es la capital de Austria."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -83912,6 +85866,7 @@
         "en": "Wachau is a UNESCO World Heritage Site in Austria.",
         "es": "Wachau es un sitio del Patrimonio Mundial de la UNESCO en Austria."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -83960,6 +85915,7 @@
         "en": "Tokyo is the capital city of Japan.",
         "es": "Tokio es la capital de Japón."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -84007,6 +85963,7 @@
         "en": "The official currency of Cape Verde is the Cape Verdean escudo.",
         "es": "La moneda oficial de Cabo Verde es: Escudo caboverdiano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -84054,6 +86011,7 @@
         "en": "The official currency of Lebanon is the Lebanese pound.",
         "es": "La moneda oficial de Líbano es: Libra libanesa."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -84101,6 +86059,7 @@
         "en": "Meteora is a UNESCO World Heritage Site in Greece.",
         "es": "Meteora es un sitio del Patrimonio Mundial de la UNESCO en Grecia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -84149,6 +86108,7 @@
         "en": "The official currency of North Korea is the North Korean won.",
         "es": "La moneda oficial de Corea del Norte es: Wŏn norcoreano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -84196,6 +86156,7 @@
         "en": "Islamabad is the capital city of Pakistan.",
         "es": "Islamabad es la capital de Pakistán."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -84243,6 +86204,7 @@
         "en": "The official currency of Iran is the Iranian rial.",
         "es": "La moneda oficial de Iran es: Rial iraní."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -84290,6 +86252,7 @@
         "en": "The official language of Tunisia is Arabic.",
         "es": "El idioma oficial de Túnez es árabe."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -84331,6 +86294,7 @@
         "en": "Praia is the capital city of Cape Verde.",
         "es": "Praia es la capital de Cabo Verde."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -84378,6 +86342,7 @@
         "en": "Dakar is the capital city of Senegal.",
         "es": "Dakar es la capital de Senegal."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -84425,6 +86390,7 @@
         "en": "Monte San Giorgio is a UNESCO World Heritage Site in Switzerland.",
         "es": "Monte San Giorgio es un sitio del Patrimonio Mundial de la UNESCO en Suiza."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -84473,6 +86439,7 @@
         "en": "Baghdad is the capital city of Iraq.",
         "es": "Bagdad es la capital de Irak."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -84520,6 +86487,7 @@
         "en": "The official currency of Ivory Coast is the West African CFA franc.",
         "es": "La moneda oficial de Costa de Marfil es: Franco CFA de África Occidental."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -84567,6 +86535,7 @@
         "en": "Mount Nimba Strict Nature Reserve is a UNESCO World Heritage Site in Guinea.",
         "es": "Reserva natural integral del Monte Nimba es un sitio del Patrimonio Mundial de la UNESCO en Guinea."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -84615,6 +86584,7 @@
         "en": "The official language of Nigeria is English.",
         "es": "El idioma oficial de Nigeria es inglés."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -84656,6 +86626,7 @@
         "en": "Ngerulmud is the capital city of Palau.",
         "es": "Ngerulmud es la capital de Palau."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -84703,6 +86674,7 @@
         "en": "The official currency of Ecuador is the United States dollar.",
         "es": "La moneda oficial de Ecuador es: Dólar estadounidense."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -84750,6 +86722,7 @@
         "en": "Manas National Park is a UNESCO World Heritage Site in India.",
         "es": "Parque nacional de Manas es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -84798,6 +86771,7 @@
         "en": "Bishkek is the capital city of Kyrgyzstan.",
         "es": "Biskek es la capital de Kirguizistán."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -84845,6 +86819,7 @@
         "en": "The official currency of Qatar is the Qatari riyal.",
         "es": "La moneda oficial de Catar es: Riyal catarí."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -84892,6 +86867,7 @@
         "en": "The official currency of North Macedonia is the Macedonian denar.",
         "es": "La moneda oficial de Macedonia del Norte es: Denar macedonio."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -84939,6 +86915,7 @@
         "en": "The official language of Monaco is French.",
         "es": "El idioma oficial de Mónaco es francés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -84980,6 +86957,7 @@
         "en": "The official currency of Tonga is the Tongan paʻanga.",
         "es": "La moneda oficial de Tonga es: Pa'anga."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -85027,6 +87005,7 @@
         "en": "Stockholm is the capital city of Sweden.",
         "es": "Estocolmo es la capital de Suecia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -85074,6 +87053,7 @@
         "en": "Panama City is the capital city of Panama.",
         "es": "Ciudad de Panamá es la capital de Panamá."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -85121,6 +87101,7 @@
         "en": "The official language of Guatemala is Spanish.",
         "es": "El idioma oficial de Guatemala es español."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -85162,6 +87143,7 @@
         "en": "The official currency of Guyana is the Guyanese dollar.",
         "es": "La moneda oficial de Guyana es: Dólar guyanés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -85209,6 +87191,7 @@
         "en": "The official language of San Marino is Italian.",
         "es": "El idioma oficial de San Marino es italiano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -85250,6 +87233,7 @@
         "en": "Kinshasa is the capital city of DR Congo.",
         "es": "Kinsasa es la capital de Congo (Rep. Dem.)."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -85297,6 +87281,7 @@
         "en": "Nahanni National Park Reserve is a UNESCO World Heritage Site in Canada.",
         "es": "Parque nacional Nahanni es un sitio del Patrimonio Mundial de la UNESCO en Canadá."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -85345,6 +87330,7 @@
         "en": "The official language of Turkey is Turkish.",
         "es": "El idioma oficial de Turquía es turco."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -85386,6 +87372,7 @@
         "en": "The official currency of Barbados is the Barbadian dollar.",
         "es": "La moneda oficial de Barbados es: Dólar de Barbados."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -85433,6 +87420,7 @@
         "en": "Minsk is the capital city of Belarus.",
         "es": "Minsk es la capital de Bielorrusia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -85480,6 +87468,7 @@
         "en": "Old Town is a UNESCO World Heritage Site in Czech Republic.",
         "es": "Ciudad Vieja es un sitio del Patrimonio Mundial de la UNESCO en República Checa."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -85528,6 +87517,7 @@
         "en": "Mahabodhi Temple is a UNESCO World Heritage Site in India.",
         "es": "conjunto de templos de Mahabodhi es un sitio del Patrimonio Mundial de la UNESCO en India."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -85576,6 +87566,7 @@
         "en": "Byblos is a UNESCO World Heritage Site in Lebanon.",
         "es": "Biblos es un sitio del Patrimonio Mundial de la UNESCO en Líbano."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -85624,6 +87615,7 @@
         "en": "Basseterre is the capital city of Saint Kitts and Nevis.",
         "es": "Basseterre es la capital de San Cristóbal y Nieves."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -85671,6 +87663,7 @@
         "en": "Algiers is the capital city of Algeria.",
         "es": "Argel es la capital de Argelia."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -85718,6 +87711,7 @@
         "en": "The official currency of Finland is the Euro.",
         "es": "La moneda oficial de Finlandia es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -85765,6 +87759,7 @@
         "en": "The official currency of Belgium is the Euro.",
         "es": "La moneda oficial de Bélgica es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -85812,6 +87807,7 @@
         "en": "The official language of Myanmar is Burmese.",
         "es": "El idioma oficial de Myanmar es idioma birmano."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -85853,6 +87849,7 @@
         "en": "Copenhagen is the capital city of Denmark.",
         "es": "Copenhague es la capital de Dinamarca."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -85900,6 +87897,7 @@
         "en": "The official currency of Saint Lucia is the Eastern Caribbean dollar.",
         "es": "La moneda oficial de Santa Lucía es: Dólar del Caribe Oriental."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -85947,6 +87945,7 @@
         "en": "Bosra is a UNESCO World Heritage Site in Syria.",
         "es": "Bosra es un sitio del Patrimonio Mundial de la UNESCO en Siria."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -85995,6 +87994,7 @@
         "en": "The official language of Albania is Albanian.",
         "es": "El idioma oficial de Albania es albanés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -86036,6 +88036,7 @@
         "en": "The official currency of Zambia is the Zambian Kwacha.",
         "es": "La moneda oficial de Zambia es: Kuacha zambiano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -86083,6 +88084,7 @@
         "en": "Gaborone is the capital city of Botswana.",
         "es": "Gaborone es la capital de Botswana."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -86130,6 +88132,7 @@
         "en": "Sidi Bou Said is a UNESCO World Heritage Site in Tunisia.",
         "es": "Sidi Bou Said es un sitio del Patrimonio Mundial de la UNESCO en Túnez."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -86178,6 +88181,7 @@
         "en": "The official currency of Kyrgyzstan is the Kyrgyz som.",
         "es": "La moneda oficial de Kirguizistán es: Som kirguís."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -86225,6 +88229,7 @@
         "en": "The official currency of Mexico is the Peso.",
         "es": "La moneda oficial de México es: Peso."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -86272,6 +88277,7 @@
         "en": "The official language of Armenia is Armenian.",
         "es": "El idioma oficial de Armenia es armenio."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -86313,6 +88319,7 @@
         "en": "The official language of Iceland is Icelandic.",
         "es": "El idioma oficial de Islandia es islandés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -86354,6 +88361,7 @@
         "en": "Sofia is the capital city of Bulgaria.",
         "es": "Sofía es la capital de Bulgaria."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -86401,6 +88409,7 @@
         "en": "The official currency of Denmark is the Danish krone.",
         "es": "La moneda oficial de Dinamarca es: Corona danesa."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -86448,6 +88457,7 @@
         "en": "Lomé is the capital city of Togo.",
         "es": "Lomé es la capital de Togo."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -86495,6 +88505,7 @@
         "en": "Djerba is a UNESCO World Heritage Site in Tunisia.",
         "es": "Yerba es un sitio del Patrimonio Mundial de la UNESCO en Túnez."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -86543,6 +88554,7 @@
         "en": "The official currency of Armenia is the Armenian dram.",
         "es": "La moneda oficial de Armenia es: Dram armenio."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -86590,6 +88602,7 @@
         "en": "Köneürgenç is a UNESCO World Heritage Site in Turkmenistan.",
         "es": "Kunya-Urgench es un sitio del Patrimonio Mundial de la UNESCO en Turkmenistán."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -86638,6 +88651,7 @@
         "en": "Everglades National Park is a UNESCO World Heritage Site in United States.",
         "es": "Parque nacional de los Everglades es un sitio del Patrimonio Mundial de la UNESCO en Estados Unidos."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -86686,6 +88700,7 @@
         "en": "Museum Island is a UNESCO World Heritage Site in Germany.",
         "es": "Isla de los Museos es un sitio del Patrimonio Mundial de la UNESCO en Alemania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -86734,6 +88749,7 @@
         "en": "Rome is the capital city of Italy.",
         "es": "Roma es la capital de Italia."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -86781,6 +88797,7 @@
         "en": "The official currency of Belarus is the Belarusian ruble.",
         "es": "La moneda oficial de Bielorrusia es: Rublo bierlorruso."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -86828,6 +88845,7 @@
         "en": "The official currency of Bolivia is the Boliviano.",
         "es": "La moneda oficial de Bolivia es: Boliviano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -86875,6 +88893,7 @@
         "en": "The official language of France is French.",
         "es": "El idioma oficial de Francia es francés."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -86916,6 +88935,7 @@
         "en": "The official currency of New Zealand is the New Zealand dollar.",
         "es": "La moneda oficial de Nueva Zelanda es: Dólar neozelandés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -86963,6 +88983,7 @@
         "en": "Asmara is the capital city of Eritrea.",
         "es": "Asmara es la capital de Eritrea."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -87010,6 +89031,7 @@
         "en": "The official language of Georgia is Georgian.",
         "es": "El idioma oficial de Georgia es georgiano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -87051,6 +89073,7 @@
         "en": "The official currency of Sierra Leone is the Leone.",
         "es": "La moneda oficial de Sierra Leone es: Leone."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -87098,6 +89121,7 @@
         "en": "Ankara is the capital city of Turkey.",
         "es": "Ankara es la capital de Turquía."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -87145,6 +89169,7 @@
         "en": "Malé is the capital city of Maldives.",
         "es": "Malé es la capital de Maldivas."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -87192,6 +89217,7 @@
         "en": "The official currency of Montenegro is the Euro.",
         "es": "La moneda oficial de Montenegro es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -87239,6 +89265,7 @@
         "en": "Bagan is a UNESCO World Heritage Site in Myanmar.",
         "es": "Bagan es un sitio del Patrimonio Mundial de la UNESCO en Birmania."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -87287,6 +89314,7 @@
         "en": "St. George's is the capital city of Grenada.",
         "es": "Saint George es la capital de Grenada."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -87334,6 +89362,7 @@
         "en": "The official language of Panama is Spanish.",
         "es": "El idioma oficial de Panamá es español."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -87375,6 +89404,7 @@
         "en": "The official language of Latvia is Latvian.",
         "es": "El idioma oficial de Letonia es letón."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -87416,6 +89446,7 @@
         "en": "The official currency of Venezuela is the Sovereign bolivar.",
         "es": "La moneda oficial de Venezuela es: Bolívar soberano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -87463,6 +89494,7 @@
         "en": "Skopje is the capital city of North Macedonia.",
         "es": "Skopie es la capital de Macedonia del Norte."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -87510,6 +89542,7 @@
         "en": "Anuradhapura is a UNESCO World Heritage Site in Sri Lanka.",
         "es": "Anuradhapura es un sitio del Patrimonio Mundial de la UNESCO en Sri Lanka."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -87558,6 +89591,7 @@
         "en": "The official currency of Botswana is the Botswana pula.",
         "es": "La moneda oficial de Botswana es: Pula."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -87605,6 +89639,7 @@
         "en": "The official currency of Bahrain is the Bahraini dinar.",
         "es": "La moneda oficial de Bahrein es: Dinar bareiní."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -87652,6 +89687,7 @@
         "en": "The official currency of Malawi is the Malawian kwacha.",
         "es": "La moneda oficial de Malawi es: Kuacha malauí."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -87699,6 +89735,7 @@
         "en": "The official currency of El Salvador is the United States dollar.",
         "es": "La moneda oficial de El Salvador es: Dólar estadounidense."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -87746,6 +89783,7 @@
         "en": "Suva is the capital city of Fiji.",
         "es": "Suva es la capital de Fiyi."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -87793,6 +89831,7 @@
         "en": "The official currency of Chile is the Chilean peso.",
         "es": "La moneda oficial de Chile es: Peso."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -87840,6 +89879,7 @@
         "en": "The official language of Kuwait is Arabic.",
         "es": "El idioma oficial de Kuwait es árabe."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -87881,6 +89921,7 @@
         "en": "Hortobágy National Park is a UNESCO World Heritage Site in Hungary.",
         "es": "Parque Nacional del Hortobágy es un sitio del Patrimonio Mundial de la UNESCO en Hungría."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -87929,6 +89970,7 @@
         "en": "The official language of Guyana is English.",
         "es": "El idioma oficial de Guyana es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -87970,6 +90012,7 @@
         "en": "Lusaka is the capital city of Zambia.",
         "es": "Lusaka es la capital de Zambia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -88017,6 +90060,7 @@
         "en": "Naypyidaw is the capital city of Myanmar.",
         "es": "Naipyidó es la capital de Myanmar."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -88064,6 +90108,7 @@
         "en": "Comoé National Park is a UNESCO World Heritage Site in Ivory Coast.",
         "es": "Parque nacional del Comoé es un sitio del Patrimonio Mundial de la UNESCO en Costa de Marfil."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -88112,6 +90157,7 @@
         "en": "Canberra is the capital city of Australia.",
         "es": "Canberra es la capital de Australia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -88159,6 +90205,7 @@
         "en": "The official language of Bahamas is English.",
         "es": "El idioma oficial de Bahamas es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -88200,6 +90247,7 @@
         "en": "Kingston is the capital city of Jamaica.",
         "es": "Kingston es la capital de Jamaica."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -88247,6 +90295,7 @@
         "en": "The official currency of Australia is the Australian dollar.",
         "es": "La moneda oficial de Australia es: Dólar australiano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -88294,6 +90343,7 @@
         "en": "The official language of Solomon Islands is English.",
         "es": "El idioma oficial de Islas Salomón es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -88335,6 +90385,7 @@
         "en": "The official currency of Kenya is the Kenyan shilling.",
         "es": "La moneda oficial de Kenia es: Chelín keniano."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -88382,6 +90433,7 @@
         "en": "Lisbon is the capital city of Portugal.",
         "es": "Lisboa es la capital de Portugal."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -88429,6 +90481,7 @@
         "en": "The official language of Ukraine is Ukrainian.",
         "es": "El idioma oficial de Ucrania es ucraniano."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -88470,6 +90523,7 @@
         "en": "Piazza dei Miracoli is a UNESCO World Heritage Site in Italy.",
         "es": "Plaza de los Milagros es un sitio del Patrimonio Mundial de la UNESCO en Italia."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -88518,6 +90572,7 @@
         "en": "The official language of Gambia is English.",
         "es": "El idioma oficial de Gambia es inglés."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -88559,6 +90614,7 @@
         "en": "The official currency of Peru is the Nuevo sol.",
         "es": "La moneda oficial de Perú es: Sol."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -88606,6 +90662,7 @@
         "en": "The official currency of South Korea is the Won.",
         "es": "La moneda oficial de Corea del Sur es: Won surcoreano."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -88653,6 +90710,7 @@
         "en": "Kabul is the capital city of Afghanistan.",
         "es": "Kabul es la capital de Afganistán."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -88700,6 +90758,7 @@
         "en": "The official currency of Palau is the United States dollar.",
         "es": "La moneda oficial de Palau es: Dólar estadounidense."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -88747,6 +90806,7 @@
         "en": "Olympia is a UNESCO World Heritage Site in Greece.",
         "es": "Olimpia es un sitio del Patrimonio Mundial de la UNESCO en Grecia."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography",
@@ -88795,6 +90855,7 @@
         "en": "The official currency of Latvia is the Euro.",
         "es": "La moneda oficial de Letonia es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -88842,6 +90903,7 @@
         "en": "Kathmandu is the capital city of Nepal.",
         "es": "Katmandú es la capital de Nepal."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -88889,6 +90951,7 @@
         "en": "The official language of Japan is Japanese.",
         "es": "El idioma oficial de Japón es japonés."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -88930,6 +90993,7 @@
         "en": "Djoudj National Bird Sanctuary is a UNESCO World Heritage Site in Senegal.",
         "es": "Parque nacional de las Aves del Djoudj es un sitio del Patrimonio Mundial de la UNESCO en Senegal."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -88978,6 +91042,7 @@
         "en": "Salt is a UNESCO World Heritage Site in Jordan.",
         "es": "As Salt es un sitio del Patrimonio Mundial de la UNESCO en Jordania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -89026,6 +91091,7 @@
         "en": "The official currency of Philippines is the Philippine peso.",
         "es": "La moneda oficial de Filipinas es: Peso filipino."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -89073,6 +91139,7 @@
         "en": "Srebarna Nature Reserve is a UNESCO World Heritage Site in Bulgaria.",
         "es": "Reserva natural de Srébarna es un sitio del Patrimonio Mundial de la UNESCO en Bulgaria."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -89121,6 +91188,7 @@
         "en": "Zagreb is the capital city of Croatia.",
         "es": "Zagreb es la capital de Croacia."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -89168,6 +91236,7 @@
         "en": "The official language of Libya is Arabic.",
         "es": "El idioma oficial de Libia es árabe."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -89209,6 +91278,7 @@
         "en": "Seoul is the capital city of South Korea.",
         "es": "Seúl es la capital de Corea del Sur."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -89256,6 +91326,7 @@
         "en": "The official currency of Croatia is the Euro.",
         "es": "La moneda oficial de Croacia es: Euro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -89303,6 +91374,7 @@
         "en": "The official currency of China is the Renminbi.",
         "es": "La moneda oficial de China es: Yuan chino."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -89350,6 +91422,7 @@
         "en": "The official currency of Jordan is the Jordanian dinar.",
         "es": "La moneda oficial de Jordania es: Dinar jordano."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -89397,6 +91470,7 @@
         "en": "The official currency of Uganda is the Ugandan shilling.",
         "es": "La moneda oficial de Uganda es: Chelín ugandés."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -89444,6 +91518,7 @@
         "en": "The official currency of Solomon Islands is the Solomon Islands dollar.",
         "es": "La moneda oficial de Islas Salomón es: Dólar de las Islas Salomón."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -89491,6 +91566,7 @@
         "en": "Moroni is the capital city of Comoros.",
         "es": "Moroni es la capital de Comoras."
       },
+      "difficulty": 3,
       "categories": [
         "world",
         "geography"
@@ -89543,6 +91619,7 @@
         "en": "Bolivia and Paraguay are landlocked; Peru and Chile both have Pacific coastlines.",
         "es": "Bolivia y Paraguay no tienen salida al mar; Perú y Chile sí tienen costa en el Pacífico."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Landlocked_country"
     },
     {
@@ -89578,6 +91655,7 @@
         "en": "The Amazon and the Tagus flow into the Atlantic; the Danube reaches the Black Sea and the Nile the Mediterranean.",
         "es": "El Amazonas y el Tajo desembocan en el Atlántico; el Danubio va al mar Negro y el Nilo, al Mediterráneo."
       },
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Atlantic_Ocean"
     },
     {
@@ -89613,6 +91691,7 @@
         "en": "Spain and France are EU members; Norway and Switzerland stay outside the EU.",
         "es": "España y Francia son miembros de la UE; Noruega y Suiza se quedan fuera."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Member_state_of_the_European_Union"
     },
     {
@@ -89648,6 +91727,7 @@
         "en": "Spain and Italy have Mediterranean coasts; Portugal faces the Atlantic and Hungary is landlocked.",
         "es": "España e Italia tienen costa mediterránea; Portugal mira al Atlántico y Hungría no tiene salida al mar."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Mediterranean_Sea"
     },
     {
@@ -89683,6 +91763,7 @@
         "en": "Catalan and Basque are co-official in their regions alongside Spanish; Portuguese and French are not official in Spain.",
         "es": "El catalán y el euskera son cooficiales en sus territorios junto al castellano; el portugués y el francés no son oficiales en España."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Languages_of_Spain"
     },
     {
@@ -89718,6 +91799,7 @@
         "en": "Catalonia and Aragon share the Pyrenees border with France; Navarre and the Basque Country do too, while Castile and León and Galicia do not.",
         "es": "Cataluña y Aragón comparten la frontera pirenaica con Francia; Navarra y el País Vasco también, mientras que Castilla y León y Galicia no."
       },
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Autonomous_communities_of_Spain"
     },
     {
@@ -89753,6 +91835,7 @@
         "en": "Helium and neon sit in group 18 of the periodic table; nitrogen and oxygen are not noble gases.",
         "es": "El helio y el neón están en el grupo 18 de la tabla periódica; el nitrógeno y el oxígeno no son gases nobles."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Noble_gas"
     },
     {
@@ -89788,6 +91871,7 @@
         "en": "Bats and dolphins are mammals; penguins are birds and sharks are fish.",
         "es": "Los murciélagos y los delfines son mamíferos; los pingüinos son aves y los tiburones, peces."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Mammal"
     },
     {
@@ -89823,6 +91907,7 @@
         "en": "Jupiter and Saturn are gas giants; Mars and Venus are rocky planets.",
         "es": "Júpiter y Saturno son gigantes gaseosos; Marte y Venus son planetas rocosos."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Gas_giant"
     },
     {
@@ -89858,6 +91943,7 @@
         "en": "The United Kingdom and the Soviet Union fought with the Allies; Italy and Japan were Axis powers.",
         "es": "El Reino Unido y la Unión Soviética lucharon con los Aliados; Italia y Japón eran potencias del Eje."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Allies_of_World_War_II"
     },
     {
@@ -89893,6 +91979,7 @@
         "en": "The Giza pyramid and Sphinx are ancient Egyptian; the Colosseum is Roman and the Parthenon Greek.",
         "es": "La pirámide y la Esfinge de Guiza son del antiguo Egipto; el Coliseo es romano y el Partenón, griego."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Ancient_Egypt"
     },
     {
@@ -89928,6 +92015,7 @@
         "en": "Spielberg directed Jaws and Jurassic Park; Pulp Fiction is Tarantino’s and The Godfather is Coppola’s.",
         "es": "Spielberg dirigió Tiburón y Parque Jurásico; Pulp Fiction es de Tarantino y El padrino, de Coppola."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Steven_Spielberg_filmography"
     },
     {
@@ -89963,6 +92051,7 @@
         "en": "Toy Story and Finding Nemo are Pixar films; Shrek is DreamWorks and Ice Age is Blue Sky.",
         "es": "Toy Story y Buscando a Nemo son de Pixar; Shrek es de DreamWorks e Ice Age, de Blue Sky."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Pixar"
     },
     {
@@ -89998,6 +92087,7 @@
         "en": "The violin and cello are bowed string instruments; the flute and trumpet are wind instruments.",
         "es": "El violín y el violonchelo son instrumentos de cuerda frotada; la flauta y la trompeta son de viento."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/String_instrument"
     },
     {
@@ -90034,6 +92124,7 @@
         "en": "The Danube flows through Vienna, Bratislava, Budapest and Belgrade; Prague sits on the Vltava.",
         "es": "El Danubio pasa por Viena, Bratislava, Budapest y Belgrado; Praga está junto al río Moldava."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -90085,6 +92176,7 @@
         "en": "The Equator crosses Ecuador, Kenya and Indonesia (among 13 nations), but passes just north of Peru.",
         "es": "El ecuador atraviesa Ecuador, Kenia e Indonesia (entre 13 países), pero pasa justo al norte de Perú."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -90130,6 +92222,7 @@
         "en": "Spain borders Portugal, France, Andorra, Gibraltar and Morocco (at Ceuta, Melilla and Peñón de Vélez).",
         "es": "España comparte frontera terrestre con Portugal, Francia, Andorra, Gibraltar y Marruecos (en Ceuta y Melilla)."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "spain"
@@ -90175,6 +92268,7 @@
         "en": "Neon, argon and krypton sit in Group 18 (noble gases); nitrogen is in Group 15.",
         "es": "Neón, argón y kriptón pertenecen al grupo 18 (gases nobles); el nitrógeno es del grupo 15."
       },
+      "difficulty": 1,
       "categories": [
         "science",
         "everyday"
@@ -90220,6 +92314,7 @@
         "en": "Kelvin, ampere and mole are SI base units; the newton is a derived unit (kg·m/s²).",
         "es": "Kelvin, amperio y mol son unidades básicas del SI; el newton es una unidad derivada (kg·m/s²)."
       },
+      "difficulty": 2,
       "categories": [
         "science",
         "everyday"
@@ -90265,6 +92360,7 @@
         "en": "Curie (Physics/Chemistry), Pauling (Chemistry/Peace) and Bardeen (two in Physics) won twice; Einstein won once.",
         "es": "Curie (Física/Química), Pauling (Química/Paz) y Bardeen (dos en Física) ganaron dos veces; Einstein ganó uno."
       },
+      "difficulty": 2,
       "categories": [
         "science",
         "history"
@@ -90310,6 +92406,7 @@
         "en": "All four giant planets (Jupiter, Saturn, Uranus and Neptune) have rings; Venus has none.",
         "es": "Los cuatro planetas gigantes (Júpiter, Saturno, Urano y Neptuno) tienen anillos; Venus no tiene."
       },
+      "difficulty": 1,
       "categories": [
         "space",
         "science"
@@ -90355,6 +92452,7 @@
         "en": "Galileo discovered Io, Europa, Ganymede and Callisto around Jupiter; Titan orbits Saturn.",
         "es": "Galileo descubrió Ío, Europa, Ganimedes y Calisto alrededor de Júpiter; Titán orbita Saturno."
       },
+      "difficulty": 2,
       "categories": [
         "space",
         "science"
@@ -90400,6 +92498,7 @@
         "en": "Pluto, Ceres, Eris, Haumea and Makemake are the five IAU-recognised dwarf planets; Mercury is a full planet.",
         "es": "Plutón, Ceres, Eris, Haumea y Makemake son los cinco planetas enanos reconocidos por la UAI; Mercurio es un planeta."
       },
+      "difficulty": 2,
       "categories": [
         "space",
         "science"
@@ -90444,6 +92543,7 @@
         "en": "Armstrong and Aldrin landed on the Moon while Michael Collins orbited above in the command module.",
         "es": "Armstrong y Aldrin alunizaron mientras Michael Collins permanecía en órbita en el módulo de mando."
       },
+      "difficulty": 2,
       "categories": [
         "space",
         "history"
@@ -90488,6 +92588,7 @@
         "en": "Only monotremes — the platypus and four species of echidna — lay eggs among living mammals.",
         "es": "Solo los monotremas —el ornitorrinco y las especies de equidna— ponen huevos entre los mamíferos actuales."
       },
+      "difficulty": 1,
       "categories": [
         "biology",
         "science"
@@ -90533,6 +92634,7 @@
         "en": "The ABO system consists of four blood types: A, B, AB and O (there is no type C).",
         "es": "El sistema ABO consta de cuatro grupos: A, B, AB y O (no existe el grupo C)."
       },
+      "difficulty": 2,
       "categories": [
         "biology",
         "everyday"
@@ -90578,6 +92680,7 @@
         "en": "Emus, kiwis and cassowaries are flightless ratites; puffins are strong flyers as well as divers.",
         "es": "Emúes, kiwis y casuarios no vuelan; el frailecillo, en cambio, vuela y bucea con destreza."
       },
+      "difficulty": 2,
       "categories": [
         "biology",
         "science"
@@ -90623,6 +92726,7 @@
         "en": "Mallorca, Menorca, Ibiza and Formentera are the main Balearic Islands; Lanzarote is in the Canary Islands.",
         "es": "Mallorca, Menorca, Ibiza y Formentera son las principales Baleares; Lanzarote pertenece a Canarias."
       },
+      "difficulty": 1,
       "categories": [
         "spain",
         "geography"
@@ -90668,6 +92772,7 @@
         "en": "Basque, Galician, Catalan/Valencian and Aranese (Occitan) are co-official in their respective regions; Portuguese is not.",
         "es": "El euskera, el gallego, el catalán/valenciano y el aranés son cooficiales en sus territorios; el portugués no."
       },
+      "difficulty": 1,
       "categories": [
         "spain",
         "world"
@@ -90713,6 +92818,7 @@
         "en": "Gaudí designed Casa Batlló, Park Güell and La Pedrera; the Palau de la Música was designed by Lluís Domènech i Montaner.",
         "es": "Gaudí diseñó la Casa Batlló, el Park Güell y La Pedrera; el Palau de la Música es obra de Lluís Domènech i Montaner."
       },
+      "difficulty": 2,
       "categories": [
         "spain",
         "landmark"
@@ -90758,6 +92864,7 @@
         "en": "Giza, Rhodes and Alexandria were on the classical list; the Colosseum was built later (completed 80 CE).",
         "es": "Guiza, Rodas y Alejandría integraban la lista clásica; el Coliseo se terminó más tarde (año 80 d. C.)."
       },
+      "difficulty": 1,
       "categories": [
         "history",
         "world"
@@ -90803,6 +92910,7 @@
         "en": "Leonardo, Michelangelo and Raphael defined the Italian High Renaissance; Rembrandt was a 17th-century Dutch Baroque master.",
         "es": "Leonardo, Miguel Ángel y Rafael definieron el Alto Renacimiento italiano; Rembrandt fue un maestro barroco neerlandés del siglo XVII."
       },
+      "difficulty": 2,
       "categories": [
         "history",
         "world"
@@ -90848,6 +92956,7 @@
         "en": "Finland, Ireland and Croatia (since 2023) use the euro; Sweden uses the Swedish krona.",
         "es": "Finlandia, Irlanda y Croacia (desde 2023) usan el euro; Suecia mantiene la corona sueca."
       },
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -90893,6 +93002,7 @@
         "en": "The five permanent members are China, France, Russia, the United Kingdom and the United States.",
         "es": "Los cinco miembros permanentes son China, Francia, Rusia, Reino Unido y Estados Unidos."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "history"
@@ -90938,6 +93048,7 @@
         "en": "The six UN official languages are Arabic, Chinese, English, French, Russian and Spanish.",
         "es": "Los seis idiomas oficiales de la ONU son árabe, chino, español, francés, inglés y ruso."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -90983,6 +93094,7 @@
         "en": "Miyazaki directed Spirited Away, Totoro and Princess Mononoke; Grave of the Fireflies was directed by Isao Takahata.",
         "es": "Miyazaki dirigió El viaje de Chihiro, Totoro y Mononoke; La tumba de las luciérnagas fue dirigida por Isao Takahata."
       },
+      "difficulty": 1,
       "categories": [
         "film",
         "world"
@@ -91028,6 +93140,7 @@
         "en": "Only Ben-Hur, Titanic and The Lord of the Rings: The Return of the King have won 11 Oscars.",
         "es": "Solo Ben-Hur, Titanic y El Señor de los Anillos: El retorno del rey han ganado 11 premios Óscar."
       },
+      "difficulty": 2,
       "categories": [
         "film",
         "history"
@@ -91073,6 +93186,7 @@
         "en": "Violin, viola, cello and double bass form the orchestral string section; the oboe is a woodwind.",
         "es": "Violín, viola, violonchelo y contrabajo forman la cuerda frotada; el oboe es de viento madera."
       },
+      "difficulty": 1,
       "categories": [
         "music",
         "everyday"
@@ -91118,6 +93232,7 @@
         "en": "The Beatles were John Lennon, Paul McCartney, George Harrison and Ringo Starr; Keith Richards is in The Rolling Stones.",
         "es": "The Beatles eran John Lennon, Paul McCartney, George Harrison y Ringo Starr; Keith Richards es de The Rolling Stones."
       },
+      "difficulty": 1,
       "categories": [
         "music",
         "history"
@@ -91163,6 +93278,7 @@
         "en": "Bach (Eisenach), Beethoven (Bonn) and Brahms (Hamburg) were born in Germany; Chopin was born in Poland.",
         "es": "Bach (Eisenach), Beethoven (Bonn) y Brahms (Hamburgo) nacieron en Alemania; Chopin nació en Polonia."
       },
+      "difficulty": 2,
       "categories": [
         "music",
         "history"
@@ -91208,6 +93324,7 @@
         "en": "The four Grand Slams are Australian Open, Roland-Garros, Wimbledon and the US Open; Indian Wells is a Masters 1000.",
         "es": "Los cuatro Grand Slams son Australia, Roland Garros, Wimbledon y el US Open; Indian Wells es un Masters 1000."
       },
+      "difficulty": 1,
       "categories": [
         "sport",
         "world"
@@ -91253,6 +93370,7 @@
         "en": "Uruguay (2), Spain (1) and Argentina (3) have lifted the trophy; the Netherlands reached three finals without winning.",
         "es": "Uruguay (2), España (1) y Argentina (3) han ganado el Mundial; Países Bajos perdió tres finales."
       },
+      "difficulty": 1,
       "categories": [
         "sport",
         "world"
@@ -91298,6 +93416,7 @@
         "en": "The Tour, Giro and Vuelta are the three three-week Grand Tours; Paris–Roubaix is a one-day classic.",
         "es": "El Tour, el Giro y la Vuelta son las tres Grandes Vueltas de tres semanas; la París-Roubaix es una clásica de un día."
       },
+      "difficulty": 2,
       "categories": [
         "sport",
         "spain"
@@ -91343,6 +93462,7 @@
         "en": "Pisa, Rome's Trevi Fountain and Venice's St Mark's Basilica are in Italy; the Acropolis is in Greece.",
         "es": "La Torre de Pisa, la Fontana di Trevi (Roma) y San Marcos (Venecia) están en Italia; la Acrópolis está en Grecia."
       },
+      "difficulty": 1,
       "categories": [
         "landmark",
         "geography"
@@ -91388,6 +93508,7 @@
         "en": "Machu Picchu (Peru), Chichén Itzá (Mexico) and Christ the Redeemer (Brazil) are in the Americas; Petra is in Jordan.",
         "es": "Machu Picchu (Perú), Chichén Itzá (México) y el Cristo Redentor (Brasil) están en América; Petra está en Jordania."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "world"
@@ -91433,6 +93554,7 @@
         "en": "The Arc de Triomphe, Notre-Dame and Sacré-Cœur are in Paris; the Brandenburg Gate is in Berlin.",
         "es": "El Arco de Triunfo, Notre Dame y el Sacré-Cœur están en París; la Puerta de Brandeburgo está en Berlín."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography"
@@ -91478,6 +93600,7 @@
         "en": "April, June, September and November have 30 days; July has 31.",
         "es": "Abril, junio, septiembre y noviembre tienen 30 días; julio tiene 31."
       },
+      "difficulty": 1,
       "categories": [
         "time",
         "everyday"
@@ -91523,6 +93646,7 @@
         "en": "Century years must be divisible by 400 to be leap years, so 2000 was a leap year but 1900 was not.",
         "es": "Los años seculares solo son bisiestos si son divisibles por 400: el 2000 lo fue, pero 1900 no."
       },
+      "difficulty": 2,
       "categories": [
         "time",
         "history"
@@ -91568,6 +93692,7 @@
         "en": "The Mesozoic comprises the Triassic, Jurassic and Cretaceous periods; the Cambrian opened the Paleozoic.",
         "es": "El Mesozoico comprende el Triásico, el Jurásico y el Cretácico; el Cámbrico abrió el Paleozoico."
       },
+      "difficulty": 2,
       "categories": [
         "time",
         "history"
@@ -91613,6 +93738,7 @@
         "en": "Tomatoes, cucumbers and avocados are botanical fruits containing seeds; carrots are taproots.",
         "es": "Tomate, pepino y aguacate son frutos botánicos con semillas; la zanahoria es una raíz."
       },
+      "difficulty": 1,
       "categories": [
         "everyday",
         "biology"
@@ -91658,6 +93784,7 @@
         "en": "Screens mix red, green and blue light (RGB); yellow is formed by combining red and green light.",
         "es": "Las pantallas mezclan luz roja, verde y azul (RGB); el amarillo resulta de sumar rojo y verde."
       },
+      "difficulty": 1,
       "categories": [
         "everyday",
         "science"
@@ -91703,6 +93830,7 @@
         "en": "Traditional gazpacho blends ripe tomato, pepper, cucumber, garlic, olive oil, vinegar and salt — never potato.",
         "es": "El gazpacho tradicional lleva tomate maduro, pimiento, pepino, ajo, aceite de oliva, vinagre y sal; nunca patata."
       },
+      "difficulty": 1,
       "categories": [
         "everyday",
         "spain"
@@ -91748,6 +93876,7 @@
         "en": "Mercury, Venus, Earth and Mars are the four rocky inner planets; Neptune is an ice giant.",
         "es": "Mercurio, Venus, la Tierra y Marte son los cuatro planetas rocosos interiores; Neptuno es un gigante helado."
       },
+      "difficulty": 1,
       "categories": [
         "space",
         "science"
@@ -91793,6 +93922,7 @@
         "en": "Iron, nickel and cobalt are the three classic room-temperature ferromagnetic elements; copper is diamagnetic.",
         "es": "Hierro, níquel y cobalto son los tres elementos ferromagnéticos clásicos a temperatura ambiente; el cobre no lo es."
       },
+      "difficulty": 2,
       "categories": [
         "science",
         "everyday"
@@ -91838,6 +93968,7 @@
         "en": "Tunisia, Greece and Lebanon border the Mediterranean; Portugal's entire coast faces the Atlantic Ocean.",
         "es": "Túnez, Grecia y Líbano tienen costa mediterránea; todo el litoral de Portugal da al océano Atlántico."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -91883,6 +94014,7 @@
         "en": "The G7 comprises Canada, France, Germany, Italy, Japan, the UK and the US; Australia is not a member.",
         "es": "El G7 reúne a Alemania, Canadá, Estados Unidos, Francia, Italia, Japón y Reino Unido; Australia no es miembro."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -91928,6 +94060,7 @@
         "en": "The telegraph (1830s–40s), telephone (1876) and phonograph (1877) were 19th-century inventions; the transistor arrived in 1947.",
         "es": "El telégrafo, el teléfono (1876) y el fonógrafo (1877) son del siglo XIX; el transistor nació en 1947."
       },
+      "difficulty": 2,
       "categories": [
         "history",
         "science"
@@ -91972,6 +94105,7 @@
         "en": "Omar Sívori and Bobby Charlton won in the 1960s; the other two won in other decades.",
         "es": "Omar Sívori y Bobby Charlton ganaron en la década de 1960; los otros dos ganaron en otras décadas."
       },
+      "difficulty": 2,
       "factKey": "multi:sport:ballon:decade:1960",
       "source": "https://en.wikipedia.org/wiki/Omar_S%C3%ADvori",
       "sourceTitle": {
@@ -92012,6 +94146,7 @@
         "en": "Independence Hall and Grand Canyon National Park are in United States; the other sites are elsewhere.",
         "es": "Independence Hall y Parque nacional del Gran Cañón están en Estados Unidos; los otros sitios están en otros países."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -92057,6 +94192,7 @@
         "en": "Cimarron and The Life of Emile Zola won in the 1930s; The Bridge on the River Kwai and Michael Cimino won in other decades.",
         "es": "Cimarrón y The Life of Emile Zola ganaron en los 1930; El puente sobre el río Kwai y Michael Cimino ganaron en otras décadas."
       },
+      "difficulty": 2,
       "factKey": "multi:film:best-picture:1930",
       "source": "https://en.wikipedia.org/wiki/Cimarron_(1931_film)",
       "sourceTitle": {
@@ -92097,6 +94233,7 @@
         "en": "Andorra and Austria use the euro; Solomon Islands and Jamaica do not.",
         "es": "Andorra y Austria usan el euro; Islas Salomón y Jamaica no."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -92141,6 +94278,7 @@
         "en": "Vredefort impact structure and Cradle of Humankind are in South Africa; the other sites are elsewhere.",
         "es": "Cráter de Vredefort y Cuna de la Humanidad están en Sudáfrica; los otros sitios están en otros países."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -92186,6 +94324,7 @@
         "en": "European green toad and American bullfrog are amphibians; Western capercaillie and Little Tern are not.",
         "es": "Bufotes viridis y Aquarana catesbeiana son anfibios; Urogallo y Charrancito común no lo son."
       },
+      "difficulty": 1,
       "factKey": "multi:species:amphibian",
       "source": "https://www.wikidata.org/wiki/Q243242",
       "sourceTitle": {
@@ -92226,6 +94365,7 @@
         "en": "Die Walküre and Parsifal are by Richard Wagner; the other works have different composers.",
         "es": "La valquiria y Parsifal son de Richard Wagner; las otras obras tienen otros compositores."
       },
+      "difficulty": 2,
       "factKey": "multi:music:composer:Q1511",
       "source": "https://www.wikidata.org/wiki/Q324319",
       "sourceTitle": {
@@ -92266,6 +94406,7 @@
         "en": "Tungsten, Zinc and Cobalt are transition metals; the other options belong to other groups.",
         "es": "Wolframio, Zinc y Cobalto son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:W",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -92306,6 +94447,7 @@
         "en": "Lugo and A Coruña are in Galicia; the other provinces are in other communities.",
         "es": "Lugo y La Coruña están en Galicia; las otras provincias están en otras comunidades."
       },
+      "difficulty": 2,
       "factKey": "multi:spain:community:Q3908",
       "source": "https://www.wikidata.org/wiki/Q3908",
       "sourceTitle": {
@@ -92346,6 +94488,7 @@
         "en": "Salonga National Park and Virunga National Park are in Democratic Republic of the Congo; the other sites are elsewhere.",
         "es": "Parque nacional Salonga y Parque Nacional de Virunga están en República Democrática del Congo; los otros sitios están en otros países."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -92391,6 +94534,7 @@
         "en": "Purple Heron and Levant Sparrowhawk are birds; Canada lynx and American bullfrog are not.",
         "es": "Garza imperial y Gavilán griego son aves; Lince canadiense y Aquarana catesbeiana no lo son."
       },
+      "difficulty": 1,
       "factKey": "multi:species:bird",
       "source": "https://www.wikidata.org/wiki/Q160488",
       "sourceTitle": {
@@ -92431,6 +94575,7 @@
         "en": "Romain Rolland and Paul Heyse won in the 1910s; the other two won in other decades.",
         "es": "Romain Rolland y Paul von Heyse ganaron en la década de 1910; los otros dos ganaron en otras décadas."
       },
+      "difficulty": 2,
       "factKey": "multi:history:literature:decade:1910",
       "source": "https://en.wikipedia.org/wiki/Romain_Rolland",
       "sourceTitle": {
@@ -92471,6 +94616,7 @@
         "en": "Turandot and Madama Butterfly are by Giacomo Puccini; the other works have different composers.",
         "es": "Turandot y Madama Butterfly son de Giacomo Puccini; las otras obras tienen otros compositores."
       },
+      "difficulty": 2,
       "factKey": "multi:music:composer:Q7311",
       "source": "https://www.wikidata.org/wiki/Q207990",
       "sourceTitle": {
@@ -92511,6 +94657,7 @@
         "en": "Dubnium, Chromium and Manganese are transition metals; the other options belong to other groups.",
         "es": "Dubnio, Cromo y Manganeso son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Db",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -92551,6 +94698,7 @@
         "en": "Earth and Jupiter have global magnetic fields; Venus and Mars do not.",
         "es": "La Tierra y Júpiter tienen campo magnético global; Venus y Marte no."
       },
+      "difficulty": 2,
       "factKey": "multi:space:magnetic",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -92591,6 +94739,7 @@
         "en": "Albacete and Cuenca are in Castilla–La Mancha; the other provinces are in other communities.",
         "es": "Albacete y Cuenca están en Castilla-La Mancha; las otras provincias están en otras comunidades."
       },
+      "difficulty": 2,
       "factKey": "multi:spain:community:Q5748",
       "source": "https://www.wikidata.org/wiki/Q5748",
       "sourceTitle": {
@@ -92631,6 +94780,7 @@
         "en": "Sanchi Stupa and Jantar Mantar are in India; the other sites are elsewhere.",
         "es": "Sanchi y Jantar Mantar están en India; los otros sitios están en otros países."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -92676,6 +94826,7 @@
         "en": "Ernesto Teodoro Moneta and Paul-Henri-Benjamin d'Estournelles de Constant won in the 1900s; the other two won in other decades.",
         "es": "Ernesto Teodoro Moneta y Paul d'Estournelles ganaron en la década de 1900; los otros dos ganaron en otras décadas."
       },
+      "difficulty": 2,
       "factKey": "multi:history:peace:decade:1900",
       "source": "https://en.wikipedia.org/wiki/Ernesto_Teodoro_Moneta",
       "sourceTitle": {
@@ -92716,6 +94867,7 @@
         "en": "Bohemian Rhapsody and Somebody to Love are by Freddie Mercury; the other works have different composers.",
         "es": "Bohemian Rhapsody y Somebody to Love son de Freddie Mercury; las otras obras tienen otros compositores."
       },
+      "difficulty": 2,
       "factKey": "multi:music:composer:Q15869",
       "source": "https://www.wikidata.org/wiki/Q187745",
       "sourceTitle": {
@@ -92756,6 +94908,7 @@
         "en": "Platinum, Vanadium and Zinc are transition metals; the other options belong to other groups.",
         "es": "Platino, Vanadio y Zinc son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Pt",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -92796,6 +94949,7 @@
         "en": "Mercury and Venus orbit inside Earth's orbit.",
         "es": "Mercurio y Venus orbitan por dentro de la órbita terrestre."
       },
+      "difficulty": 2,
       "factKey": "multi:space:inner",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -92836,6 +94990,7 @@
         "en": "Extremadura and Valencian Community are autonomous communities; A Coruña and Ávila are provinces.",
         "es": "Extremadura y Comunidad Valenciana son comunidades autónomas; La Coruña y Ávila son provincias."
       },
+      "difficulty": 1,
       "factKey": "multi:spain:autonomous-communities",
       "source": "https://www.wikidata.org/wiki/Q10742",
       "sourceTitle": {
@@ -92876,6 +95031,7 @@
         "en": "Kandy and Sinharaja Forest Reserve are in Sri Lanka; the other sites are elsewhere.",
         "es": "Kandy y Reserva forestal de Sinharaja están en Sri Lanka; los otros sitios están en otros países."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography",
@@ -92921,6 +95077,7 @@
         "en": "The Nutcracker and Swan Lake are by Pyotr Ilyich Tchaikovsky; the other works have different composers.",
         "es": "El cascanueces y El lago de los cisnes son de Piotr Ilich Chaikovski; las otras obras tienen otros compositores."
       },
+      "difficulty": 2,
       "factKey": "multi:music:composer:Q7315",
       "source": "https://www.wikidata.org/wiki/Q193705",
       "sourceTitle": {
@@ -92961,6 +95118,7 @@
         "en": "Nitrogen and Selenium are nonmetals; Dysprosium and Indium belong to other groups.",
         "es": "Nitrógeno y Selenio son no metales; Disprosio y Indio pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group:nonmetal:0",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -93001,6 +95159,7 @@
         "en": "Earth and Mars are terrestrial rocky planets; Jupiter and Saturn are giants.",
         "es": "La Tierra y Marte son planetas rocosos; Júpiter y Saturno son gigantes."
       },
+      "difficulty": 2,
       "factKey": "multi:space:rocky",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -93041,6 +95200,7 @@
         "en": "Segovia and Salamanca are in Castile and León; the other provinces are in other communities.",
         "es": "Segovia y Salamanca están en Castilla y León; las otras provincias están en otras comunidades."
       },
+      "difficulty": 2,
       "factKey": "multi:spain:community:Q5739",
       "source": "https://www.wikidata.org/wiki/Q5739",
       "sourceTitle": {
@@ -93081,6 +95241,7 @@
         "en": "Ivory Coast shares a land border with Ghana and Burkina Faso.",
         "es": "Costa de Marfil comparte frontera terrestre con Ghana y Burkina Faso."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -93125,6 +95286,7 @@
         "en": "Judas and Bad Romance are by RedOne; the other works have different composers.",
         "es": "Judas y Bad Romance son de RedOne; las otras obras tienen otros compositores."
       },
+      "difficulty": 2,
       "factKey": "multi:music:composer:Q323470",
       "source": "https://www.wikidata.org/wiki/Q188766",
       "sourceTitle": {
@@ -93165,6 +95327,7 @@
         "en": "Palladium, Silver and Bohrium are transition metals; the other options belong to other groups.",
         "es": "Paladio, Plata y Bohrio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Pd",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -93205,6 +95368,7 @@
         "en": "Jupiter and Saturn both have rings; Earth and Venus do not.",
         "es": "Júpiter y Saturno tienen anillos; la Tierra y Venus no."
       },
+      "difficulty": 2,
       "factKey": "multi:space:rings",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -93245,6 +95409,7 @@
         "en": "Tarragona and Lleida are in Catalonia; the other provinces are in other communities.",
         "es": "Tarragona y Lérida están en Cataluña; las otras provincias están en otras comunidades."
       },
+      "difficulty": 2,
       "factKey": "multi:spain:community:Q5705",
       "source": "https://www.wikidata.org/wiki/Q5705",
       "sourceTitle": {
@@ -93285,6 +95450,7 @@
         "en": "Afghanistan shares a land border with Iran and Pakistan.",
         "es": "Afganistán comparte frontera terrestre con Iran y Pakistán."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -93329,6 +95495,7 @@
         "en": "Billie Jean and We Are the World are by Michael Jackson; the other works have different composers.",
         "es": "Billie Jean y We Are the World son de Michael Jackson; las otras obras tienen otros compositores."
       },
+      "difficulty": 2,
       "factKey": "multi:music:composer:Q2831",
       "source": "https://www.wikidata.org/wiki/Q193319",
       "sourceTitle": {
@@ -93369,6 +95536,7 @@
         "en": "Osmium, Bohrium and Zinc are transition metals; the other options belong to other groups.",
         "es": "Osmio, Bohrio y Zinc son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Os",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -93409,6 +95577,7 @@
         "en": "Granada and Seville are in Andalusia; the other provinces are in other communities.",
         "es": "Granada y Sevilla están en Andalucía; las otras provincias están en otras comunidades."
       },
+      "difficulty": 2,
       "factKey": "multi:spain:community:Q5783",
       "source": "https://www.wikidata.org/wiki/Q5783",
       "sourceTitle": {
@@ -93449,6 +95618,7 @@
         "en": "Bosnia and Herzegovina shares a land border with Croatia and Montenegro.",
         "es": "Bosnia y Herzegovina comparte frontera terrestre con Croacia y Montenegro."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -93493,6 +95663,7 @@
         "en": "Aida and Otello are by Giuseppe Verdi; the other works have different composers.",
         "es": "Aida y Otelo son de Giuseppe Verdi; las otras obras tienen otros compositores."
       },
+      "difficulty": 2,
       "factKey": "multi:music:composer:Q7317",
       "source": "https://www.wikidata.org/wiki/Q171277",
       "sourceTitle": {
@@ -93533,6 +95704,7 @@
         "en": "Rutherfordium, Scandium and Zinc are transition metals; the other options belong to other groups.",
         "es": "Rutherfordio, Escandio y Zinc son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Rf",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -93573,6 +95745,7 @@
         "en": "Central African Republic shares a land border with Cameroon and Chad.",
         "es": "República Centroafricana comparte frontera terrestre con Camerún y Chad."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -93617,6 +95790,7 @@
         "en": "State Anthem of the Soviet Union and State Anthem of the Russian Federation are by Alexander Alexandrov; the other works have different composers.",
         "es": "Himno nacional de la Unión Soviética y Himno nacional de Rusia son de Aleksandr Aleksándrov; las otras obras tienen otros compositores."
       },
+      "difficulty": 2,
       "factKey": "multi:music:composer:Q319708",
       "source": "https://www.wikidata.org/wiki/Q251918",
       "sourceTitle": {
@@ -93657,6 +95831,7 @@
         "en": "Lithium, Francium and Rubidium are alkali metals; the other options belong to other groups.",
         "es": "Litio, Francio y Rubidio son metales alcalinos; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Li",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -93697,6 +95872,7 @@
         "en": "United Arab Emirates shares a land border with Oman and Saudi Arabia.",
         "es": "Emiratos Árabes Unidos comparte frontera terrestre con Omán y Arabia Saudí."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -93741,6 +95917,7 @@
         "en": "Symphony No. 9 and Für Elise are by Ludwig van Beethoven; the other works have different composers.",
         "es": "Sinfonía n.º 9 y Para Elisa son de Ludwig van Beethoven; las otras obras tienen otros compositores."
       },
+      "difficulty": 2,
       "factKey": "multi:music:composer:Q255",
       "source": "https://www.wikidata.org/wiki/Q11989",
       "sourceTitle": {
@@ -93781,6 +95958,7 @@
         "en": "Rubidium, Sodium and Potassium are alkali metals; the other options belong to other groups.",
         "es": "Rubidio, Sodio y Potasio son metales alcalinos; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Rb",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -93821,6 +95999,7 @@
         "en": "Burkina Faso shares a land border with Ivory Coast and Benin.",
         "es": "Burkina Faso comparte frontera terrestre con Costa de Marfil y Benín."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -93865,6 +96044,7 @@
         "en": "Jesus Christ Superstar and The Phantom of the Opera are by Andrew Lloyd Webber; the other works have different composers.",
         "es": "Jesus Christ Superstar y The Phantom of the Opera son de Andrew Lloyd Webber; las otras obras tienen otros compositores."
       },
+      "difficulty": 2,
       "factKey": "multi:music:composer:Q180975",
       "source": "https://www.wikidata.org/wiki/Q242667",
       "sourceTitle": {
@@ -93905,6 +96085,7 @@
         "en": "Cesium, Rubidium and Francium are alkali metals; the other options belong to other groups.",
         "es": "Cesio, Rubidio y Francio son metales alcalinos; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Cs",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -93945,6 +96126,7 @@
         "en": "Bohrium, Roentgenium and Hafnium are transition metals; the other options belong to other groups.",
         "es": "Bohrio, Roentgenio y Hafnio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Bh",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -93985,6 +96167,7 @@
         "en": "Hafnium, Dubnium and Platinum are transition metals; the other options belong to other groups.",
         "es": "Hafnio, Dubnio y Platino son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Hf",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94025,6 +96208,7 @@
         "en": "Nickel, Ruthenium and Iridium are transition metals; the other options belong to other groups.",
         "es": "Níquel, Rutenio y Iridio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Ni",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94065,6 +96249,7 @@
         "en": "Cadmium, Seaborgium and Zirconium are transition metals; the other options belong to other groups.",
         "es": "Cadmio, Seaborgio y Circonio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Cd",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94105,6 +96290,7 @@
         "en": "Neon, Radon and Helium are noble gases; the other options belong to other groups.",
         "es": "Neón, Radón y Helio son gases nobles; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Ne",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94145,6 +96331,7 @@
         "en": "Zirconium, Hafnium and Ruthenium are transition metals; the other options belong to other groups.",
         "es": "Circonio, Hafnio y Rutenio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Zr",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94185,6 +96372,7 @@
         "en": "Argon, Oganesson and Helium are noble gases; the other options belong to other groups.",
         "es": "Argón, Oganesón y Helio son gases nobles; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Ar",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94225,6 +96413,7 @@
         "en": "Magnesium and Barium are alkaline earth metals; Cerium and Flerovium belong to other groups.",
         "es": "Magnesio y Bario son metales alcalinos térreos; Cerio y Flerovio pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group:alkaline-earth-metal:0",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94265,6 +96454,7 @@
         "en": "Tantalum, Iron and Gold are transition metals; the other options belong to other groups.",
         "es": "Tántalo, Hierro y Oro son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Ta",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94305,6 +96495,7 @@
         "en": "Gold, Meitnerium and Vanadium are transition metals; the other options belong to other groups.",
         "es": "Oro, Meitnerio y Vanadio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Au",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94345,6 +96536,7 @@
         "en": "Xenon, Argon and Radon are noble gases; the other options belong to other groups.",
         "es": "Xenón, Argón y Radón son gases nobles; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Xe",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94385,6 +96577,7 @@
         "en": "Rhodium, Dubnium and Chromium are transition metals; the other options belong to other groups.",
         "es": "Rodio, Dubnio y Cromo son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Rh",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94425,6 +96618,7 @@
         "en": "Helium, Oganesson and Krypton are noble gases; the other options belong to other groups.",
         "es": "Helio, Oganesón y Kriptón son gases nobles; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:He",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94465,6 +96659,7 @@
         "en": "Iron, Zinc and Scandium are transition metals; the other options belong to other groups.",
         "es": "Hierro, Zinc y Escandio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Fe",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94505,6 +96700,7 @@
         "en": "Copernicium, Tungsten and Niobium are transition metals; the other options belong to other groups.",
         "es": "Copernicio, Wolframio y Niobio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Cn",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94545,6 +96741,7 @@
         "en": "Potassium, Cesium and Sodium are alkali metals; the other options belong to other groups.",
         "es": "Potasio, Cesio y Sodio son metales alcalinos; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:K",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94585,6 +96782,7 @@
         "en": "Yttrium, Hassium and Copernicium are transition metals; the other options belong to other groups.",
         "es": "Itrio, Hasio y Copernicio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Y",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94625,6 +96823,7 @@
         "en": "Chromium, Iron and Darmstadtium are transition metals; the other options belong to other groups.",
         "es": "Cromo, Hierro y Darmstatio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Cr",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94665,6 +96864,7 @@
         "en": "Fluorine and Iodine are halogens; Aluminum and Magnesium belong to other groups.",
         "es": "Flúor y Yodo son halógenos; Aluminio y Magnesio pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group:halogen:0",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94705,6 +96905,7 @@
         "en": "Technetium, Iron and Osmium are transition metals; the other options belong to other groups.",
         "es": "Tecnecio, Hierro y Osmio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Tc",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94745,6 +96946,7 @@
         "en": "Scandium, Bohrium and Osmium are transition metals; the other options belong to other groups.",
         "es": "Escandio, Bohrio y Osmio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Sc",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94785,6 +96987,7 @@
         "en": "Zinc, Platinum and Rutherfordium are transition metals; the other options belong to other groups.",
         "es": "Zinc, Platino y Rutherfordio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Zn",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94825,6 +97028,7 @@
         "en": "Darmstadtium, Niobium and Molybdenum are transition metals; the other options belong to other groups.",
         "es": "Darmstatio, Niobio y Molibdeno son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Ds",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94865,6 +97069,7 @@
         "en": "Copper, Tantalum and Osmium are transition metals; the other options belong to other groups.",
         "es": "Cobre, Tántalo y Osmio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Cu",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94905,6 +97110,7 @@
         "en": "Seaborgium, Titanium and Zinc are transition metals; the other options belong to other groups.",
         "es": "Seaborgio, Titanio y Zinc son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Sg",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94945,6 +97151,7 @@
         "en": "Rhenium, Tantalum and Roentgenium are transition metals; the other options belong to other groups.",
         "es": "Renio, Tántalo y Roentgenio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Re",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -94985,6 +97192,7 @@
         "en": "Vanadium, Mercury and Chromium are transition metals; the other options belong to other groups.",
         "es": "Vanadio, Mercurio y Cromo son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:V",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -95025,6 +97233,7 @@
         "en": "Radon, Argon and Neon are noble gases; the other options belong to other groups.",
         "es": "Radón, Argón y Neón son gases nobles; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Rn",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -95065,6 +97274,7 @@
         "en": "Antimony and Tellurium are metalloids; Lawrencium and Lanthanum belong to other groups.",
         "es": "Antimonio y Telurio son metaloides; Lawrencio y Lantano pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group:metalloid:0",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -95105,6 +97315,7 @@
         "en": "Mercury, Silver and Nickel are transition metals; the other options belong to other groups.",
         "es": "Mercurio, Plata y Níquel son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Hg",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -95145,6 +97356,7 @@
         "en": "Titanium, Hafnium and Scandium are transition metals; the other options belong to other groups.",
         "es": "Titanio, Hafnio y Escandio son metales de transición; las otras opciones pertenecen a otros grupos."
       },
+      "difficulty": 2,
       "factKey": "multi:element:group-with:Ti",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -95174,6 +97386,7 @@
         "en": "About 203 million according to the 2022 census.",
         "es": "Unos 203 millones según el censo de 2022."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Demographics_of_Brazil"
     },
     {
@@ -95196,6 +97409,7 @@
         "en": "Around 26.6 million in 2023 — a bit more than the population of Madrid and Barcelona combined.",
         "es": "Unos 26,6 millones en 2023, algo más que la población de Madrid y Barcelona juntas."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Demographics_of_Australia"
     },
     {
@@ -95218,6 +97432,7 @@
         "en": "About 335 million in 2023.",
         "es": "Unos 335 millones en 2023."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Demographics_of_the_United_States"
     },
     {
@@ -95241,6 +97456,7 @@
         "en": "3,715 metres above sea level on Tenerife, according to Spain’s National Geographic Institute (IGN).",
         "es": "3.715 metros sobre el nivel del mar en Tenerife, según el Instituto Geográfico Nacional (IGN)."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Teide"
     },
     {
@@ -95263,6 +97479,7 @@
         "en": "Spain is divided into 50 provinces across 17 autonomous communities, plus Ceuta and Melilla.",
         "es": "España se divide en 50 provincias repartidas en 17 comunidades autónomas, más Ceuta y Melilla."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Provinces_of_Spain"
     },
     {
@@ -95286,6 +97503,7 @@
         "en": "About 88 Earth days — the shortest year in the Solar System.",
         "es": "Unos 88 días terrestres: el año más corto del sistema solar."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Mercury_(planet)"
     },
     {
@@ -95308,6 +97526,7 @@
         "en": "About 109 Earths would fit across the Sun’s diameter.",
         "es": "Unos 109 diámetros terrestres caben a lo ancho del Sol."
       },
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Sun"
     },
     {
@@ -95330,6 +97549,7 @@
         "en": "Adults have 206 bones; babies start with around 270, some of which fuse.",
         "es": "Los adultos tenemos 206 huesos; los bebés nacen con unos 270 que después se fusionan."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Human_skeleton"
     },
     {
@@ -95352,6 +97572,7 @@
         "en": "46 chromosomes organised in 23 pairs.",
         "es": "46 cromosomas organizados en 23 parejas."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Chromosome"
     },
     {
@@ -95374,6 +97595,7 @@
         "en": "147 points: potting all 15 reds with 15 blacks (120) followed by the six colours in order (27).",
         "es": "147 puntos: embocar las 15 bolas rojas siempre con la negra (120) y después las seis de color en orden (27)."
       },
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Maximum_break"
     },
     {
@@ -95396,6 +97618,7 @@
         "en": "There are 118 confirmed elements, from hydrogen (1) to oganesson (118).",
         "es": "Hay 118 elementos confirmados, desde el hidrógeno (1) hasta el oganesón (118)."
       },
+      "difficulty": 1,
       "categories": [
         "science",
         "everyday"
@@ -95433,6 +97656,7 @@
         "en": "Castile and Portugal signed the Treaty of Tordesillas on 7 June 1494.",
         "es": "Castilla y Portugal firmaron el Tratado de Tordesillas el 7 de junio de 1494."
       },
+      "difficulty": 2,
       "categories": [
         "history",
         "world"
@@ -95464,6 +97688,7 @@
         "en": "The 1st Academy Awards took place on 16 May 1929 at the Hollywood Roosevelt Hotel.",
         "es": "La 1.ª ceremonia de los Óscar se celebró el 16 de mayo de 1929 en el hotel Hollywood Roosevelt."
       },
+      "difficulty": 2,
       "categories": [
         "film",
         "history"
@@ -95495,6 +97720,7 @@
         "en": "A standard modern piano has 88 keys spanning just over seven octaves, from A0 to C8.",
         "es": "Un piano estándar tiene 88 teclas que abarcan algo más de siete octavas, desde La0 hasta Do8."
       },
+      "difficulty": 1,
       "categories": [
         "music",
         "everyday"
@@ -95533,6 +97759,7 @@
         "en": "Completed in 2010, the Burj Khalifa reaches 828 metres to its tip across 163 habitable floors.",
         "es": "Inaugurado en 2010, el Burj Khalifa alcanza 828 metros hasta su aguja y tiene 163 plantas habitables."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography"
@@ -95565,6 +97792,7 @@
         "en": "24 hours × 60 minutes × 60 seconds equals exactly 86,400 seconds.",
         "es": "24 horas × 60 minutos × 60 segundos son exactamente 86.400 segundos."
       },
+      "difficulty": 1,
       "categories": [
         "time",
         "everyday"
@@ -95596,6 +97824,7 @@
         "en": "A standard chessboard has 8 rows and 8 columns, making 64 alternating light and dark squares.",
         "es": "Un tablero de ajedrez tiene 8 filas y 8 columnas, lo que suma 64 casillas claras y oscuras."
       },
+      "difficulty": 1,
       "categories": [
         "everyday",
         "sport"
@@ -95627,6 +97856,7 @@
         "en": "The first modern Olympic Games opened in Athens on 6 April 1896.",
         "es": "Los primeros Juegos Olímpicos modernos se inauguraron en Atenas el 6 de abril de 1896."
       },
+      "difficulty": 1,
       "categories": [
         "sport",
         "history"
@@ -95658,6 +97888,7 @@
         "en": "Spanish voters approved the Constitution on 6 December 1978.",
         "es": "La ciudadanía española aprobó la Constitución el 6 de diciembre de 1978."
       },
+      "difficulty": 2,
       "categories": [
         "spain",
         "history"
@@ -95690,6 +97921,7 @@
         "en": "At 20 °C, sound travels at about 343 m/s (roughly 1,235 km/h).",
         "es": "A 20 °C el sonido viaja a unos 343 m/s (alrededor de 1.235 km/h)."
       },
+      "difficulty": 2,
       "categories": [
         "science",
         "everyday"
@@ -95722,6 +97954,7 @@
         "en": "Standardised in 1921 from the 1908 London Olympics course, a marathon is 42.195 km (26 miles 385 yards).",
         "es": "Estandarizado en 1921 a partir del recorrido olímpico de Londres 1908, un maratón mide 42,195 km."
       },
+      "difficulty": 1,
       "categories": [
         "sport",
         "everyday"
@@ -95753,6 +97986,7 @@
         "en": "Since the United Kingdom's departure in 2020, the European Union has 27 member states.",
         "es": "Desde la salida del Reino Unido en 2020, la Unión Europea cuenta con 27 Estados miembros."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -95784,6 +98018,7 @@
         "en": "Charles H. Joffe won Best Picture at the 1978 ceremony.",
         "es": "Charles H. Joffe ganó el Óscar a la mejor película en la ceremonia de 1978."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q376138:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Charles_H._Joffe",
       "sourceTitle": {
@@ -95812,6 +98047,7 @@
         "en": "One pound equals 0.453592 kilograms (international avoirdupois pound = 0.45359237 kg exactly).",
         "es": "La equivalencia es 0,453592 kilogramos según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:pound-kg",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -95840,6 +98076,7 @@
         "en": "In January, it is 3 hours behind UTC. (UTC-3).",
         "es": "En enero, está 3 horas por detrás de UTC. (UTC-3)."
       },
+      "difficulty": 2,
       "factKey": "numeric:time:America/Sao_Paulo:hours-from-utc-january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -95867,6 +98104,7 @@
         "en": "Grameen Bank received the Nobel Peace Prize in 2006.",
         "es": "Banco Grameen recibió el Premio Nobel de la Paz en 2006."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q188567:2006",
       "source": "https://es.wikipedia.org/wiki/Banco_Grameen",
       "sourceTitle": {
@@ -95894,6 +98132,7 @@
         "en": "Livermorium has atomic number 116, so each atom has 116 protons.",
         "es": "Livermorio tiene número atómico 116, así que cada átomo tiene 116 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Lv:protons",
       "source": "https://www.wikidata.org/wiki/Q1304",
       "sourceTitle": {
@@ -95921,6 +98160,7 @@
         "en": "Peter Jackson won Best Picture at the 2004 ceremony.",
         "es": "Peter Jackson ganó el Óscar a la mejor película en la ceremonia de 2004."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q4465:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Peter_Jackson",
       "sourceTitle": {
@@ -95949,6 +98189,7 @@
         "en": "One ounce equals 28.35 grams (1 oz = 0.45359237 kg / 16 = 28.349523125 g).",
         "es": "La equivalencia es 28,35 gramos según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:ounce-g",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -95977,6 +98218,7 @@
         "en": "In January, it is 10 hours behind UTC. (UTC-10).",
         "es": "En enero, está 10 horas por detrás de UTC. (UTC-10)."
       },
+      "difficulty": 2,
       "factKey": "numeric:time:Pacific/Honolulu:hours-from-utc-january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -96005,6 +98247,7 @@
         "en": "Pluto completes one orbit around the Sun in about 90,560 Earth days.",
         "es": "Plutón completa una órbita alrededor del Sol en unos 90.560 días terrestres."
       },
+      "difficulty": 3,
       "factKey": "space:pluto:orbital-period",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -96032,6 +98275,7 @@
         "en": "Auguste Beernaert received the Nobel Peace Prize in 1909.",
         "es": "Auguste Beernaert recibió el Premio Nobel de la Paz en 1909."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q202049:1909",
       "source": "https://es.wikipedia.org/wiki/Auguste_Beernaert",
       "sourceTitle": {
@@ -96059,6 +98303,7 @@
         "en": "Iridium has atomic number 77, so each atom has 77 protons.",
         "es": "Iridio tiene número atómico 77, así que cada átomo tiene 77 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Ir:protons",
       "source": "https://www.wikidata.org/wiki/Q877",
       "sourceTitle": {
@@ -96086,6 +98331,7 @@
         "en": "Billy Wilder won Best Picture at the 1961 ceremony.",
         "es": "Billy Wilder ganó el Óscar a la mejor película en la ceremonia de 1961."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q51547:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Billy_Wilder",
       "sourceTitle": {
@@ -96113,6 +98359,7 @@
         "en": "The World Bank estimates about 462,721 people in Brunei in 2024.",
         "es": "El Banco Mundial estima unos 462.721 habitantes en Brunei en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -96144,6 +98391,7 @@
         "en": "Zinedine Zidane won the Ballon d'Or in 1998.",
         "es": "Zinedine Zidane ganó el Balón de Oro en 1998."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q1835:1998:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Zinedine_Zidane",
       "sourceTitle": {
@@ -96171,6 +98419,7 @@
         "en": "One megabyte equals 1,000,000 bytes (SI decimal prefix mega- = 10⁶).",
         "es": "La equivalencia es 1.000.000 bytes según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:megabyte-bytes",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -96199,6 +98448,7 @@
         "en": "In January, it is 1 hours ahead of UTC. (UTC+1).",
         "es": "En enero, está 1 horas por delante de UTC. (UTC+1)."
       },
+      "difficulty": 2,
       "factKey": "numeric:time:Europe/Madrid:hours-from-utc-january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -96227,6 +98477,7 @@
         "en": "Mars completes one orbit around the Sun in about 687 Earth days.",
         "es": "Marte completa una órbita alrededor del Sol en unos 687 días terrestres."
       },
+      "difficulty": 2,
       "factKey": "space:mars:orbital-period",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -96254,6 +98505,7 @@
         "en": "International Campaign to Abolish Nuclear Weapons received the Nobel Peace Prize in 2017.",
         "es": "International Campaign to Abolish Nuclear Weapons recibió el Premio Nobel de la Paz en 2017."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q547940:2017",
       "source": "https://es.wikipedia.org/wiki/Campa%C3%B1a_Internacional_para_Abolir_las_Armas_Nucleares",
       "sourceTitle": {
@@ -96281,6 +98533,7 @@
         "en": "Germanium has atomic number 32, so each atom has 32 protons.",
         "es": "Germanio tiene número atómico 32, así que cada átomo tiene 32 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Ge:protons",
       "source": "https://www.wikidata.org/wiki/Q867",
       "sourceTitle": {
@@ -96308,6 +98561,7 @@
         "en": "Around the World in 80 Days won Best Picture at the 1957 ceremony.",
         "es": "La vuelta al mundo en ochenta días ganó el Óscar a la mejor película en la ceremonia de 1957."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q696057:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/La_vuelta_al_mundo_en_ochenta_d%C3%ADas_(pel%C3%ADcula_de_1956)",
       "sourceTitle": {
@@ -96335,6 +98589,7 @@
         "en": "The World Bank estimates about 21,655,286 people in Malawi in 2024.",
         "es": "El Banco Mundial estima unos 21.655.286 habitantes en Malawi en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -96366,6 +98621,7 @@
         "en": "Matthias Sammer won the Ballon d'Or in 1996.",
         "es": "Matthias Sammer ganó el Balón de Oro en 1996."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q57183:1996:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Matthias_Sammer",
       "sourceTitle": {
@@ -96393,6 +98649,7 @@
         "en": "One kilobyte equals 1,000 bytes (SI decimal prefix kilo- = 10³).",
         "es": "La equivalencia es 1.000 bytes según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:kilobyte-bytes",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -96421,6 +98678,7 @@
         "en": "In January, it is 6 hours behind UTC. (UTC-6).",
         "es": "En enero, está 6 horas por detrás de UTC. (UTC-6)."
       },
+      "difficulty": 2,
       "factKey": "numeric:time:America/Mexico_City:hours-from-utc-january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -96448,6 +98706,7 @@
         "en": "NASA lists the surface gravity of Neptune as 11 m/s².",
         "es": "La NASA indica una gravedad superficial de 11 m/s² para Neptuno."
       },
+      "difficulty": 3,
       "factKey": "space:neptune:surface-gravity",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -96475,6 +98734,7 @@
         "en": "Ellen Johnson Sirleaf received the Nobel Peace Prize in 2011.",
         "es": "Ellen Johnson-Sirleaf recibió el Premio Nobel de la Paz en 2011."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q43179:2011",
       "source": "https://es.wikipedia.org/wiki/Ellen_Johnson-Sirleaf",
       "sourceTitle": {
@@ -96502,6 +98762,7 @@
         "en": "Californium has atomic number 98, so each atom has 98 protons.",
         "es": "Californio tiene número atómico 98, así que cada átomo tiene 98 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Cf:protons",
       "source": "https://www.wikidata.org/wiki/Q1888",
       "sourceTitle": {
@@ -96529,6 +98790,7 @@
         "en": "Graham King won Best Picture at the 2007 ceremony.",
         "es": "Graham King ganó el Óscar a la mejor película en la ceremonia de 2007."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q653159:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Graham_King",
       "sourceTitle": {
@@ -96556,6 +98818,7 @@
         "en": "The World Bank estimates about 123,975,371 people in Japan in 2024.",
         "es": "El Banco Mundial estima unos 123.975.371 habitantes en Japón en 2024."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -96587,6 +98850,7 @@
         "en": "Ousmane Dembélé won the Ballon d'Or in 2025.",
         "es": "Ousmane Dembélé ganó el Balón de Oro en 2025."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q20851003:2025:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9",
       "sourceTitle": {
@@ -96615,6 +98879,7 @@
         "en": "One knot equals 1.8520 kilometres per hour (1 kn = 1 nautical mile per hour = 1.852 km/h).",
         "es": "La equivalencia es 1,8520 kilómetros por hora según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:knot-kmh",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -96643,6 +98908,7 @@
         "en": "In January, it is 5 hours behind UTC. (UTC-5).",
         "es": "En enero, está 5 horas por detrás de UTC. (UTC-5)."
       },
+      "difficulty": 2,
       "factKey": "numeric:time:America/New_York:hours-from-utc-january",
       "source": "https://www.iana.org/time-zones",
       "sourceTitle": {
@@ -96671,6 +98937,7 @@
         "en": "Jupiter completes one orbit around the Sun in about 4,331 Earth days.",
         "es": "Júpiter completa una órbita alrededor del Sol en unos 4.331 días terrestres."
       },
+      "difficulty": 3,
       "factKey": "space:jupiter:orbital-period",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -96698,6 +98965,7 @@
         "en": "Organisation for the Prohibition of Chemical Weapons received the Nobel Peace Prize in 2013.",
         "es": "Organización para la Prohibición de Armas Químicas recibió el Premio Nobel de la Paz en 2013."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q842490:2013",
       "source": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_para_la_Prohibici%C3%B3n_de_las_Armas_Qu%C3%ADmicas",
       "sourceTitle": {
@@ -96725,6 +98993,7 @@
         "en": "Lithium has atomic number 3, so each atom has 3 protons.",
         "es": "Litio tiene número atómico 3, así que cada átomo tiene 3 protones."
       },
+      "difficulty": 1,
       "factKey": "element:Li:protons",
       "source": "https://www.wikidata.org/wiki/Q568",
       "sourceTitle": {
@@ -96752,6 +99021,7 @@
         "en": "Jerome Hellman won Best Picture at the 1970 ceremony.",
         "es": "Jerome Hellman ganó el Óscar a la mejor película en la ceremonia de 1970."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q6182734:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Jerome_Hellman",
       "sourceTitle": {
@@ -96779,6 +99049,7 @@
         "en": "The World Bank estimates about 48,873,996 people in Spain in 2024.",
         "es": "El Banco Mundial estima unos 48.873.996 habitantes en España en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -96810,6 +99081,7 @@
         "en": "Andriy Shevchenko won the Ballon d'Or in 2004.",
         "es": "Andriy Shevchenko ganó el Balón de Oro en 2004."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q41244:2004:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Andriy_Shevchenko",
       "sourceTitle": {
@@ -96838,6 +99110,7 @@
         "en": "One hour equals 60 minutes (1 h = 60 min).",
         "es": "La equivalencia es 60 minutos según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:hour-minutes",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -96865,6 +99138,7 @@
         "en": "NASA lists the surface gravity of Uranus as 8.7 m/s².",
         "es": "La NASA indica una gravedad superficial de 8,7 m/s² para Urano."
       },
+      "difficulty": 3,
       "factKey": "space:uranus:surface-gravity",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -96892,6 +99166,7 @@
         "en": "Léon Jouhaux received the Nobel Peace Prize in 1951.",
         "es": "Léon Jouhaux recibió el Premio Nobel de la Paz en 1951."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q155415:1951",
       "source": "https://es.wikipedia.org/wiki/L%C3%A9on_Jouhaux",
       "sourceTitle": {
@@ -96919,6 +99194,7 @@
         "en": "Magnesium has atomic number 12, so each atom has 12 protons.",
         "es": "Magnesio tiene número atómico 12, así que cada átomo tiene 12 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Mg:protons",
       "source": "https://www.wikidata.org/wiki/Q660",
       "sourceTitle": {
@@ -96946,6 +99222,7 @@
         "en": "The Greatest Show on Earth won Best Picture at the 1953 ceremony.",
         "es": "El mayor espectáculo del mundo ganó el Óscar a la mejor película en la ceremonia de 1953."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q641061:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/The_Greatest_Show_on_Earth_(pel%C3%ADcula_de_1952)",
       "sourceTitle": {
@@ -96973,6 +99250,7 @@
         "en": "The World Bank estimates about 37,548 people in Marshall Islands in 2024.",
         "es": "El Banco Mundial estima unos 37.548 habitantes en Islas Marshall en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -97004,6 +99282,7 @@
         "en": "Omar Sívori won the Ballon d'Or in 1961.",
         "es": "Omar Sívori ganó el Balón de Oro en 1961."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q220700:1961:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Omar_S%C3%ADvori",
       "sourceTitle": {
@@ -97032,6 +99311,7 @@
         "en": "One US cup equals 236.59 millilitres (US cup = US gallon / 16 = 236.5882365 mL).",
         "es": "La equivalencia es 236,59 mililitros según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:us-cup-ml",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -97059,6 +99339,7 @@
         "en": "NASA lists the surface gravity of the Moon as 1.6 m/s².",
         "es": "La NASA indica una gravedad superficial de 1,6 m/s² para la Luna."
       },
+      "difficulty": 3,
       "factKey": "space:moon:surface-gravity",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -97086,6 +99367,7 @@
         "en": "María Corina Machado received the Nobel Peace Prize in 2025.",
         "es": "María Corina Machado recibió el Premio Nobel de la Paz en 2025."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q439564:2025",
       "source": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Corina_Machado",
       "sourceTitle": {
@@ -97113,6 +99395,7 @@
         "en": "Platinum has atomic number 78, so each atom has 78 protons.",
         "es": "Platino tiene número atómico 78, así que cada átomo tiene 78 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Pt:protons",
       "source": "https://www.wikidata.org/wiki/Q880",
       "sourceTitle": {
@@ -97140,6 +99423,7 @@
         "en": "Kevin Costner won Best Picture at the 1991 ceremony.",
         "es": "Kevin Costner ganó el Óscar a la mejor película en la ceremonia de 1991."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q11930:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Kevin_Costner",
       "sourceTitle": {
@@ -97167,6 +99451,7 @@
         "en": "The World Bank estimates about 1,368,333 people in Trinidad and Tobago in 2024.",
         "es": "El Banco Mundial estima unos 1.368.333 habitantes en Trinidad y Tobago en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -97198,6 +99483,7 @@
         "en": "Rivaldo won the Ballon d'Or in 1999.",
         "es": "Rivaldo ganó el Balón de Oro en 1999."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q483577:1999:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Rivaldo",
       "sourceTitle": {
@@ -97226,6 +99512,7 @@
         "en": "One stone equals 6.3503 kilograms (1 stone = 14 lb = 14 × 0.45359237 kg).",
         "es": "La equivalencia es 6,3503 kilogramos según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:stone-kg",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -97253,6 +99540,7 @@
         "en": "NASA lists the surface gravity of Venus as 8.9 m/s².",
         "es": "La NASA indica una gravedad superficial de 8,9 m/s² para Venus."
       },
+      "difficulty": 3,
       "factKey": "space:venus:surface-gravity",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -97280,6 +99568,7 @@
         "en": "Lech Wałęsa received the Nobel Peace Prize in 1983.",
         "es": "Lech Wałęsa recibió el Premio Nobel de la Paz en 1983."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q444:1983",
       "source": "https://es.wikipedia.org/wiki/Lech_Wa%C5%82%C4%99sa",
       "sourceTitle": {
@@ -97307,6 +99596,7 @@
         "en": "Osmium has atomic number 76, so each atom has 76 protons.",
         "es": "Osmio tiene número atómico 76, así que cada átomo tiene 76 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Os:protons",
       "source": "https://www.wikidata.org/wiki/Q751",
       "sourceTitle": {
@@ -97334,6 +99624,7 @@
         "en": "Julia Phillips won Best Picture at the 1974 ceremony.",
         "es": "Julia Phillips ganó el Óscar a la mejor película en la ceremonia de 1974."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q2613709:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Julia_Phillips",
       "sourceTitle": {
@@ -97361,6 +99652,7 @@
         "en": "The World Bank estimates about 3,386,588 people in Uruguay in 2024.",
         "es": "El Banco Mundial estima unos 3.386.588 habitantes en Uruguay en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -97392,6 +99684,7 @@
         "en": "Hristo Stoichkov won the Ballon d'Or in 1994.",
         "es": "Hristo Stoichkov ganó el Balón de Oro en 1994."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q187125:1994:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Hristo_Stoichkov",
       "sourceTitle": {
@@ -97420,6 +99713,7 @@
         "en": "One day equals 24 hours (1 day = 24 h).",
         "es": "La equivalencia es 24 horas según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:day-hours",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -97448,6 +99742,7 @@
         "en": "Saturn completes one orbit around the Sun in about 10,747 Earth days.",
         "es": "Saturno completa una órbita alrededor del Sol en unos 10.747 días terrestres."
       },
+      "difficulty": 3,
       "factKey": "space:saturn:orbital-period",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -97475,6 +99770,7 @@
         "en": "Jimmy Carter received the Nobel Peace Prize in 2002.",
         "es": "Jimmy Carter recibió el Premio Nobel de la Paz en 2002."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q23685:2002",
       "source": "https://es.wikipedia.org/wiki/Jimmy_Carter",
       "sourceTitle": {
@@ -97502,6 +99798,7 @@
         "en": "Beryllium has atomic number 4, so each atom has 4 protons.",
         "es": "Berilio tiene número atómico 4, así que cada átomo tiene 4 protones."
       },
+      "difficulty": 1,
       "factKey": "element:Be:protons",
       "source": "https://www.wikidata.org/wiki/Q569",
       "sourceTitle": {
@@ -97529,6 +99826,7 @@
         "en": "Steve McQueen won Best Picture at the 2014 ceremony.",
         "es": "Steve McQueen ganó el Óscar a la mejor película en la ceremonia de 2014."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q706475:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Steve_McQueen_(director)",
       "sourceTitle": {
@@ -97556,6 +99854,7 @@
         "en": "The World Bank estimates about 1,358,282 people in Cyprus in 2024.",
         "es": "El Banco Mundial estima unos 1.358.282 habitantes en Chipre en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -97587,6 +99886,7 @@
         "en": "Roberto Baggio won the Ballon d'Or in 1993.",
         "es": "Roberto Baggio ganó el Balón de Oro en 1993."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q67964:1993:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Roberto_Baggio",
       "sourceTitle": {
@@ -97615,6 +99915,7 @@
         "en": "One hectare equals 10,000 square metres (1 ha = 100 a = 10 000 m²).",
         "es": "La equivalencia es 10.000 metros cuadrados según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:hectare-m2",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -97642,6 +99943,7 @@
         "en": "NASA lists the surface gravity of Mercury as 3.7 m/s².",
         "es": "La NASA indica una gravedad superficial de 3,7 m/s² para Mercurio."
       },
+      "difficulty": 3,
       "factKey": "space:mercury:surface-gravity",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -97669,6 +99971,7 @@
         "en": "Theodore Roosevelt received the Nobel Peace Prize in 1906.",
         "es": "Theodore Roosevelt recibió el Premio Nobel de la Paz en 1906."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q33866:1906",
       "source": "https://es.wikipedia.org/wiki/Theodore_Roosevelt",
       "sourceTitle": {
@@ -97696,6 +99999,7 @@
         "en": "Fluorine has atomic number 9, so each atom has 9 protons.",
         "es": "Flúor tiene número atómico 9, así que cada átomo tiene 9 protones."
       },
+      "difficulty": 1,
       "factKey": "element:F:protons",
       "source": "https://www.wikidata.org/wiki/Q650",
       "sourceTitle": {
@@ -97723,6 +100027,7 @@
         "en": "Ron Howard won Best Picture at the 2002 ceremony.",
         "es": "Ron Howard ganó el Óscar a la mejor película en la ceremonia de 2002."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q103646:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Ron_Howard",
       "sourceTitle": {
@@ -97750,6 +100055,7 @@
         "en": "The World Bank estimates about 5,281,538 people in Oman in 2024.",
         "es": "El Banco Mundial estima unos 5.281.538 habitantes en Omán en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -97781,6 +100087,7 @@
         "en": "Ruud Gullit won the Ballon d'Or in 1987.",
         "es": "Ruud Gullit ganó el Balón de Oro en 1987."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q173972:1987:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Ruud_Gullit",
       "sourceTitle": {
@@ -97809,6 +100116,7 @@
         "en": "One metre per second equals 3.6000 kilometres per hour (1 m/s = 3600 m/h = 3.6 km/h).",
         "es": "La equivalencia es 3,6000 kilómetros por hora según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:ms-kmh",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -97837,6 +100145,7 @@
         "en": "Earth completes one orbit around the Sun in about 365.2 Earth days.",
         "es": "Tierra completa una órbita alrededor del Sol en unos 365,2 días terrestres."
       },
+      "difficulty": 2,
       "factKey": "space:earth:orbital-period",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -97864,6 +100173,7 @@
         "en": "George Marshall received the Nobel Peace Prize in 1953.",
         "es": "George Marshall recibió el Premio Nobel de la Paz en 1953."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q151414:1953",
       "source": "https://es.wikipedia.org/wiki/George_Marshall",
       "sourceTitle": {
@@ -97891,6 +100201,7 @@
         "en": "Argon has atomic number 18, so each atom has 18 protons.",
         "es": "Argón tiene número atómico 18, así que cada átomo tiene 18 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Ar:protons",
       "source": "https://www.wikidata.org/wiki/Q696",
       "sourceTitle": {
@@ -97918,6 +100229,7 @@
         "en": "All Quiet on the Western Front won Best Picture at the 1930 ceremony.",
         "es": "Sin novedad en el frente ganó el Óscar a la mejor película en la ceremonia de 1930."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q272599:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Sin_novedad_en_el_frente_(pel%C3%ADcula_de_1930)",
       "sourceTitle": {
@@ -97945,6 +100257,7 @@
         "en": "The World Bank estimates about 6,338,193 people in El Salvador in 2024.",
         "es": "El Banco Mundial estima unos 6.338.193 habitantes en El Salvador en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -97976,6 +100289,7 @@
         "en": "Michael Owen won the Ballon d'Or in 2001.",
         "es": "Michael Owen ganó el Balón de Oro en 2001."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q128829:2001:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Michael_Owen",
       "sourceTitle": {
@@ -98004,6 +100318,7 @@
         "en": "One cubic metre equals 1,000 litres (1 m³ = (10 dm)³ = 1000 L).",
         "es": "La equivalencia es 1.000 litros según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:cubic-metre-l",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -98031,6 +100346,7 @@
         "en": "NASA lists the surface gravity of Pluto as 0.6 m/s².",
         "es": "La NASA indica una gravedad superficial de 0,6 m/s² para Plutón."
       },
+      "difficulty": 3,
       "factKey": "space:pluto:surface-gravity",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -98058,6 +100374,7 @@
         "en": "Martin Luther King Jr. received the Nobel Peace Prize in 1964.",
         "es": "Martin Luther King recibió el Premio Nobel de la Paz en 1964."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q8027:1964",
       "source": "https://es.wikipedia.org/wiki/Martin_Luther_King",
       "sourceTitle": {
@@ -98085,6 +100402,7 @@
         "en": "Europium has atomic number 63, so each atom has 63 protons.",
         "es": "Europio tiene número atómico 63, así que cada átomo tiene 63 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Eu:protons",
       "source": "https://www.wikidata.org/wiki/Q1396",
       "sourceTitle": {
@@ -98112,6 +100430,7 @@
         "en": "The Great Ziegfeld won Best Picture at the 1937 ceremony.",
         "es": "El gran Ziegfeld ganó el Óscar a la mejor película en la ceremonia de 1937."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q470218:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/El_gran_Ziegfeld",
       "sourceTitle": {
@@ -98139,6 +100458,7 @@
         "en": "The World Bank estimates about 3,030,131 people in Namibia in 2024.",
         "es": "El Banco Mundial estima unos 3.030.131 habitantes en Namibia en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -98170,6 +100490,7 @@
         "en": "Pavel Nedvěd won the Ballon d'Or in 2003.",
         "es": "Pavel Nedvěd ganó el Balón de Oro en 2003."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q171295:2003:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Pavel_Nedv%C4%9Bd",
       "sourceTitle": {
@@ -98198,6 +100519,7 @@
         "en": "One litre equals 1,000 millilitres (SI prefix milli- = 10⁻³).",
         "es": "La equivalencia es 1.000 mililitros según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:litre-ml",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -98225,6 +100547,7 @@
         "en": "NASA lists the surface gravity of Saturn as 9 m/s².",
         "es": "La NASA indica una gravedad superficial de 9 m/s² para Saturno."
       },
+      "difficulty": 3,
       "factKey": "space:saturn:surface-gravity",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -98252,6 +100575,7 @@
         "en": "Carlos Saavedra Lamas received the Nobel Peace Prize in 1936.",
         "es": "Carlos Saavedra Lamas recibió el Premio Nobel de la Paz en 1936."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q193672:1936",
       "source": "https://es.wikipedia.org/wiki/Carlos_Saavedra_Lamas",
       "sourceTitle": {
@@ -98279,6 +100603,7 @@
         "en": "Gadolinium has atomic number 64, so each atom has 64 protons.",
         "es": "Gadolinio tiene número atómico 64, así que cada átomo tiene 64 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Gd:protons",
       "source": "https://www.wikidata.org/wiki/Q1832",
       "sourceTitle": {
@@ -98306,6 +100631,7 @@
         "en": "David Puttnam won Best Picture at the 1982 ceremony.",
         "es": "David Puttnam ganó el Óscar a la mejor película en la ceremonia de 1982."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q335507:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/David_Puttnam",
       "sourceTitle": {
@@ -98333,6 +100659,7 @@
         "en": "The World Bank estimates about 10,590,927 people in Tajikistan in 2024.",
         "es": "El Banco Mundial estima unos 10.590.927 habitantes en Tayikistán en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -98364,6 +100691,7 @@
         "en": "Raymond Kopa won the Ballon d'Or in 1958.",
         "es": "Raymond Kopa ganó el Balón de Oro en 1958."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q123118:1958:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Raymond_Kopa",
       "sourceTitle": {
@@ -98392,6 +100720,7 @@
         "en": "One US gallon equals 3.7854 litres (US gallon = 231 in³ = 231 × (2.54 cm)³ = 3.785411784 L).",
         "es": "La equivalencia es 3,7854 litros según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:us-gallon-l",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -98419,6 +100748,7 @@
         "en": "NASA lists the surface gravity of Earth as 9.8 m/s².",
         "es": "La NASA indica una gravedad superficial de 9,8 m/s² para Tierra."
       },
+      "difficulty": 3,
       "factKey": "space:earth:surface-gravity",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -98446,6 +100776,7 @@
         "en": "Cordell Hull received the Nobel Peace Prize in 1945.",
         "es": "Cordell Hull recibió el Premio Nobel de la Paz en 1945."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q202979:1945",
       "source": "https://es.wikipedia.org/wiki/Cordell_Hull",
       "sourceTitle": {
@@ -98473,6 +100804,7 @@
         "en": "Iron has atomic number 26, so each atom has 26 protons.",
         "es": "Hierro tiene número atómico 26, así que cada átomo tiene 26 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Fe:protons",
       "source": "https://www.wikidata.org/wiki/Q677",
       "sourceTitle": {
@@ -98500,6 +100832,7 @@
         "en": "Wings won Best Picture at the 1929 ceremony.",
         "es": "Alas ganó el Óscar a la mejor película en la ceremonia de 1929."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q272036:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Alas_(pel%C3%ADcula)",
       "sourceTitle": {
@@ -98527,6 +100860,7 @@
         "en": "The World Bank estimates about 45,696,159 people in Argentina in 2024.",
         "es": "El Banco Mundial estima unos 45.696.159 habitantes en Argentina en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -98558,6 +100892,7 @@
         "en": "Harry Kane won the Ballon d'Or in 2026.",
         "es": "Harry Kane ganó el Balón de Oro en 2026."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q969725:2026:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Harry_Kane",
       "sourceTitle": {
@@ -98585,6 +100920,7 @@
         "en": "One mechanical horsepower equals 745.70 watts (1 hp = 550 ft·lbf/s = 745.6998715822702 W).",
         "es": "La equivalencia es 745,70 vatios según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:horsepower-w",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -98613,6 +100949,7 @@
         "en": "Neptune completes one orbit around the Sun in about 59,800 Earth days.",
         "es": "Neptuno completa una órbita alrededor del Sol en unos 59.800 días terrestres."
       },
+      "difficulty": 3,
       "factKey": "space:neptune:orbital-period",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -98640,6 +100977,7 @@
         "en": "Kofi Annan received the Nobel Peace Prize in 2001.",
         "es": "Kofi Annan recibió el Premio Nobel de la Paz en 2001."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q1254:2001",
       "source": "https://es.wikipedia.org/wiki/Kofi_Annan",
       "sourceTitle": {
@@ -98667,6 +101005,7 @@
         "en": "Hydrogen has atomic number 1, so each atom has 1 protons.",
         "es": "Hidrógeno tiene número atómico 1, así que cada átomo tiene 1 protones."
       },
+      "difficulty": 1,
       "factKey": "element:H:protons",
       "source": "https://www.wikidata.org/wiki/Q556",
       "sourceTitle": {
@@ -98694,6 +101033,7 @@
         "en": "Bong Joon-ho won Best Picture at the 2020 ceremony.",
         "es": "Bong Joon-ho ganó el Óscar a la mejor película en la ceremonia de 2020."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q495980:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Bong_Joon-ho",
       "sourceTitle": {
@@ -98721,6 +101061,7 @@
         "en": "The World Bank estimates about 7,221,868 people in Kyrgyzstan in 2024.",
         "es": "El Banco Mundial estima unos 7.221.868 habitantes en Kirguizistán en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -98752,6 +101093,7 @@
         "en": "Oleh Blokhin won the Ballon d'Or in 1975.",
         "es": "Oleh Blojín ganó el Balón de Oro en 1975."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q186691:1975:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Oleh_Bloj%C3%ADn",
       "sourceTitle": {
@@ -98780,6 +101122,7 @@
         "en": "One nautical mile equals 1,852 metres (international nautical mile = 1852 m exactly).",
         "es": "La equivalencia es 1.852 metros según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:nautical-mile-m",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -98808,6 +101151,7 @@
         "en": "Venus completes one orbit around the Sun in about 224.7 Earth days.",
         "es": "Venus completa una órbita alrededor del Sol en unos 224,7 días terrestres."
       },
+      "difficulty": 2,
       "factKey": "space:venus:orbital-period",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -98835,6 +101179,7 @@
         "en": "Carlos Filipe Ximenes Belo received the Nobel Peace Prize in 1996.",
         "es": "Carlos Felipe Ximenes Belo recibió el Premio Nobel de la Paz en 1996."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q234001:1996",
       "source": "https://es.wikipedia.org/wiki/Carlos_Felipe_Ximenes_Belo",
       "sourceTitle": {
@@ -98862,6 +101207,7 @@
         "en": "Antimony has atomic number 51, so each atom has 51 protons.",
         "es": "Antimonio tiene número atómico 51, así que cada átomo tiene 51 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Sb:protons",
       "source": "https://www.wikidata.org/wiki/Q1099",
       "sourceTitle": {
@@ -98889,6 +101235,7 @@
         "en": "Sean Baker won Best Picture at the 2025 ceremony.",
         "es": "Sean Baker ganó el Óscar a la mejor película en la ceremonia de 2025."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q7441419:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Sean_Baker",
       "sourceTitle": {
@@ -98916,6 +101263,7 @@
         "en": "The World Bank estimates about 2,759,988 people in Gambia in 2024.",
         "es": "El Banco Mundial estima unos 2.759.988 habitantes en Gambia en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -98947,6 +101295,7 @@
         "en": "Jean-Pierre Papin won the Ballon d'Or in 1991.",
         "es": "Jean-Pierre Papin ganó el Balón de Oro en 1991."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q13494:1991:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Jean-Pierre_Papin",
       "sourceTitle": {
@@ -98974,6 +101323,7 @@
         "en": "One kilowatt-hour equals 3.6000 megajoules (1 kW·h = 1000 W × 3600 s = 3.6 MJ).",
         "es": "La equivalencia es 3,6000 megajulios según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:kwh-mj",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -99002,6 +101352,7 @@
         "en": "Uranus completes one orbit around the Sun in about 30,589 Earth days.",
         "es": "Urano completa una órbita alrededor del Sol en unos 30.589 días terrestres."
       },
+      "difficulty": 3,
       "factKey": "space:uranus:orbital-period",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -99029,6 +101380,7 @@
         "en": "David Trimble received the Nobel Peace Prize in 1998.",
         "es": "David Trimble recibió el Premio Nobel de la Paz en 1998."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q192556:1998",
       "source": "https://es.wikipedia.org/wiki/David_Trimble",
       "sourceTitle": {
@@ -99056,6 +101408,7 @@
         "en": "Nickel has atomic number 28, so each atom has 28 protons.",
         "es": "Níquel tiene número atómico 28, así que cada átomo tiene 28 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Ni:protons",
       "source": "https://www.wikidata.org/wiki/Q744",
       "sourceTitle": {
@@ -99083,6 +101436,7 @@
         "en": "It Happened One Night won Best Picture at the 1935 ceremony.",
         "es": "Sucedió una noche ganó el Óscar a la mejor película en la ceremonia de 1935."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q208632:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/It_Happened_One_Night",
       "sourceTitle": {
@@ -99110,6 +101464,7 @@
         "en": "The World Bank estimates about 1,245,779 people in Mauritius in 2024.",
         "es": "El Banco Mundial estima unos 1.245.779 habitantes en Mauricio en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -99141,6 +101496,7 @@
         "en": "Aitana Bonmatí won the Ballon d'Or in 2024.",
         "es": "Aitana Bonmatí ganó el Balón de Oro en 2024."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q27995553:2024:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Aitana_Bonmat%C3%AD",
       "sourceTitle": {
@@ -99168,6 +101524,7 @@
         "en": "One standard atmosphere equals 101,325 pascals (1 atm = 101 325 Pa exactly).",
         "es": "La equivalencia es 101.325 pascales según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:atm-pa",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -99195,6 +101552,7 @@
         "en": "NASA lists the surface gravity of Jupiter as 23.1 m/s².",
         "es": "La NASA indica una gravedad superficial de 23,1 m/s² para Júpiter."
       },
+      "difficulty": 3,
       "factKey": "space:jupiter:surface-gravity",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -99222,6 +101580,7 @@
         "en": "UNICEF received the Nobel Peace Prize in 1965.",
         "es": "Unicef recibió el Premio Nobel de la Paz en 1965."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q740308:1965",
       "source": "https://es.wikipedia.org/wiki/Unicef",
       "sourceTitle": {
@@ -99249,6 +101608,7 @@
         "en": "Thulium has atomic number 69, so each atom has 69 protons.",
         "es": "Tulio tiene número atómico 69, así que cada átomo tiene 69 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Tm:protons",
       "source": "https://www.wikidata.org/wiki/Q1853",
       "sourceTitle": {
@@ -99276,6 +101636,7 @@
         "en": "Everything Everywhere All at Once won Best Picture at the 2023 ceremony.",
         "es": "Everything Everywhere All at Once ganó el Óscar a la mejor película en la ceremonia de 2023."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q83808444:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Everything_Everywhere_All_at_Once",
       "sourceTitle": {
@@ -99303,6 +101664,7 @@
         "en": "The World Bank estimates about 3,033,700 people in Armenia in 2024.",
         "es": "El Banco Mundial estima unos 3.033.700 habitantes en Armenia en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -99334,6 +101696,7 @@
         "en": "Bobby Charlton won the Ballon d'Or in 1966.",
         "es": "Bobby Charlton ganó el Balón de Oro en 1966."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q171583:1966:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Bobby_Charlton",
       "sourceTitle": {
@@ -99362,6 +101725,7 @@
         "en": "One acre equals 4,047 square metres (1 acre = 4840 yd² = 4046.8564224 m²).",
         "es": "La equivalencia es 4.047 metros cuadrados según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:acre-m2",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -99389,6 +101753,7 @@
         "en": "Rigoberta Menchú received the Nobel Peace Prize in 1992.",
         "es": "Rigoberta Menchú recibió el Premio Nobel de la Paz en 1992."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q188620:1992",
       "source": "https://es.wikipedia.org/wiki/Rigoberta_Mench%C3%BA",
       "sourceTitle": {
@@ -99416,6 +101781,7 @@
         "en": "Astatine has atomic number 85, so each atom has 85 protons.",
         "es": "Ástato tiene número atómico 85, así que cada átomo tiene 85 protones."
       },
+      "difficulty": 3,
       "factKey": "element:At:protons",
       "source": "https://www.wikidata.org/wiki/Q999",
       "sourceTitle": {
@@ -99443,6 +101809,7 @@
         "en": "Saul Zaentz won Best Picture at the 1976 ceremony.",
         "es": "Saul Zaentz ganó el Óscar a la mejor película en la ceremonia de 1976."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q736466:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Saul_Zaentz",
       "sourceTitle": {
@@ -99470,6 +101837,7 @@
         "en": "The World Bank estimates about 40,583,164 people in Yemen in 2024.",
         "es": "El Banco Mundial estima unos 40.583.164 habitantes en Yemen en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -99501,6 +101869,7 @@
         "en": "Fabio Cannavaro won the Ballon d'Or in 2006.",
         "es": "Fabio Cannavaro ganó el Balón de Oro en 2006."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q102027:2006:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Fabio_Cannavaro",
       "sourceTitle": {
@@ -99529,6 +101898,7 @@
         "en": "One minute equals 60 seconds (1 min = 60 s).",
         "es": "La equivalencia es 60 segundos según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:minute-seconds",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -99556,6 +101926,7 @@
         "en": "Médecins Sans Frontières received the Nobel Peace Prize in 1999.",
         "es": "Médicos Sin Fronteras recibió el Premio Nobel de la Paz en 1999."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q49330:1999",
       "source": "https://es.wikipedia.org/wiki/M%C3%A9dicos_Sin_Fronteras",
       "sourceTitle": {
@@ -99583,6 +101954,7 @@
         "en": "Molybdenum has atomic number 42, so each atom has 42 protons.",
         "es": "Molibdeno tiene número atómico 42, así que cada átomo tiene 42 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Mo:protons",
       "source": "https://www.wikidata.org/wiki/Q1053",
       "sourceTitle": {
@@ -99610,6 +101982,7 @@
         "en": "Francis Ford Coppola won Best Picture at the 1975 ceremony.",
         "es": "Francis Ford Coppola ganó el Óscar a la mejor película en la ceremonia de 1975."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q56094:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Francis_Ford_Coppola",
       "sourceTitle": {
@@ -99637,6 +102010,7 @@
         "en": "The World Bank estimates about 19,764,771 people in Chile in 2024.",
         "es": "El Banco Mundial estima unos 19.764.771 habitantes en Chile en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -99668,6 +102042,7 @@
         "en": "Karim Benzema won the Ballon d'Or in 2022.",
         "es": "Karim Benzema ganó el Balón de Oro en 2022."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q1912:2022:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Karim_Benzema",
       "sourceTitle": {
@@ -99696,6 +102071,7 @@
         "en": "One yard equals 0.914400 metres (1 yard = 3 × 0.3048 m).",
         "es": "La equivalencia es 0,914400 metros según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:yard-m",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -99723,6 +102099,7 @@
         "en": "Frédéric Passy received the Nobel Peace Prize in 1901.",
         "es": "Frédéric Passy recibió el Premio Nobel de la Paz en 1901."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q180409:1901",
       "source": "https://es.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Passy",
       "sourceTitle": {
@@ -99750,6 +102127,7 @@
         "en": "Dubnium has atomic number 105, so each atom has 105 protons.",
         "es": "Dubnio tiene número atómico 105, así que cada átomo tiene 105 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Db:protons",
       "source": "https://www.wikidata.org/wiki/Q1232",
       "sourceTitle": {
@@ -99777,6 +102155,7 @@
         "en": "George Clooney won Best Picture at the 2013 ceremony.",
         "es": "George Clooney ganó el Óscar a la mejor película en la ceremonia de 2013."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q23844:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/George_Clooney",
       "sourceTitle": {
@@ -99804,6 +102183,7 @@
         "en": "The World Bank estimates about 282,467 people in Barbados in 2024.",
         "es": "El Banco Mundial estima unos 282.467 habitantes en Barbados en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -99835,6 +102215,7 @@
         "en": "Luís Figo won the Ballon d'Or in 2000.",
         "es": "Luís Figo ganó el Balón de Oro en 2000."
       },
+      "difficulty": 3,
       "factKey": "sport:ballon:Q483145:2000:year-numeric",
       "source": "https://es.wikipedia.org/wiki/Lu%C3%ADs_Figo",
       "sourceTitle": {
@@ -99862,6 +102243,7 @@
         "en": "One thermochemical calorie equals 4.1840 joules (1 cal_th = 4.184 J exactly).",
         "es": "La equivalencia es 4,1840 julios según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:calorie-j",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -99889,6 +102271,7 @@
         "en": "Albert John Mvumbi Luthuli received the Nobel Peace Prize in 1960.",
         "es": "Albert John Lutuli recibió el Premio Nobel de la Paz en 1960."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q212955:1960",
       "source": "https://es.wikipedia.org/wiki/Albert_John_Lutuli",
       "sourceTitle": {
@@ -99916,6 +102299,7 @@
         "en": "Seaborgium has atomic number 106, so each atom has 106 protons.",
         "es": "Seaborgio tiene número atómico 106, así que cada átomo tiene 106 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Sg:protons",
       "source": "https://www.wikidata.org/wiki/Q1234",
       "sourceTitle": {
@@ -99943,6 +102327,7 @@
         "en": "Mutiny on the Bounty won Best Picture at the 1936 ceremony.",
         "es": "Mutiny on the Bounty ganó el Óscar a la mejor película en la ceremonia de 1936."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q329709:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Mutiny_on_the_Bounty_(pel%C3%ADcula_de_1935)",
       "sourceTitle": {
@@ -99970,6 +102355,7 @@
         "en": "The World Bank estimates about 9,562,065 people in Hungary in 2024.",
         "es": "El Banco Mundial estima unos 9.562.065 habitantes en Hungría en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -100002,6 +102388,7 @@
         "en": "One imperial pint equals 568.26 millilitres (imperial pint = 4.54609 L / 8 = 568.26125 mL).",
         "es": "La equivalencia es 568,26 mililitros según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:imperial-pint-ml",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -100029,6 +102416,7 @@
         "en": "Bertha von Suttner received the Nobel Peace Prize in 1905.",
         "es": "Bertha von Suttner recibió el Premio Nobel de la Paz en 1905."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q18456:1905",
       "source": "https://es.wikipedia.org/wiki/Bertha_von_Suttner",
       "sourceTitle": {
@@ -100056,6 +102444,7 @@
         "en": "Darmstadtium has atomic number 110, so each atom has 110 protons.",
         "es": "Darmstatio tiene número atómico 110, así que cada átomo tiene 110 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Ds:protons",
       "source": "https://www.wikidata.org/wiki/Q1266",
       "sourceTitle": {
@@ -100083,6 +102472,7 @@
         "en": "Mrs. Miniver won Best Picture at the 1943 ceremony.",
         "es": "La señora Miniver ganó el Óscar a la mejor película en la ceremonia de 1943."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q478371:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/La_se%C3%B1ora_Miniver",
       "sourceTitle": {
@@ -100110,6 +102500,7 @@
         "en": "The World Bank estimates about 38,631 people in Monaco in 2024.",
         "es": "El Banco Mundial estima unos 38.631 habitantes en Mónaco en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -100142,6 +102533,7 @@
         "en": "One tonne equals 1,000 kilograms (SI prefix kilo- = 10³).",
         "es": "La equivalencia es 1.000 kilogramos según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:tonne-kg",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -100169,6 +102561,7 @@
         "en": "Aung San Suu Kyi received the Nobel Peace Prize in 1991.",
         "es": "Aung San Suu Kyi recibió el Premio Nobel de la Paz en 1991."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q36740:1991",
       "source": "https://es.wikipedia.org/wiki/Aung_San_Suu_Kyi",
       "sourceTitle": {
@@ -100196,6 +102589,7 @@
         "en": "Potassium has atomic number 19, so each atom has 19 protons.",
         "es": "Potasio tiene número atómico 19, así que cada átomo tiene 19 protones."
       },
+      "difficulty": 2,
       "factKey": "element:K:protons",
       "source": "https://www.wikidata.org/wiki/Q703",
       "sourceTitle": {
@@ -100223,6 +102617,7 @@
         "en": "Gentleman's Agreement won Best Picture at the 1948 ceremony.",
         "es": "Gentleman's Agreement ganó el Óscar a la mejor película en la ceremonia de 1948."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q898840:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Gentleman%27s_Agreement",
       "sourceTitle": {
@@ -100250,6 +102645,7 @@
         "en": "The World Bank estimates about 634,431 people in Suriname in 2024.",
         "es": "El Banco Mundial estima unos 634.431 habitantes en Surinam en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -100282,6 +102678,7 @@
         "en": "One mile equals 1.6093 kilometres (international mile = 1760 × 0.9144 m = 1609.344 m).",
         "es": "La equivalencia es 1,6093 kilómetros según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:mile-km",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -100309,6 +102706,7 @@
         "en": "Martti Ahtisaari received the Nobel Peace Prize in 2008.",
         "es": "Martti Ahtisaari recibió el Premio Nobel de la Paz en 2008."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q29230:2008",
       "source": "https://es.wikipedia.org/wiki/Martti_Ahtisaari",
       "sourceTitle": {
@@ -100336,6 +102734,7 @@
         "en": "Francium has atomic number 87, so each atom has 87 protons.",
         "es": "Francio tiene número atómico 87, así que cada átomo tiene 87 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Fr:protons",
       "source": "https://www.wikidata.org/wiki/Q671",
       "sourceTitle": {
@@ -100363,6 +102762,7 @@
         "en": "How Green Was My Valley won Best Picture at the 1942 ceremony.",
         "es": "¡Qué verde era mi valle! ganó el Óscar a la mejor película en la ceremonia de 1942."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q244448:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/%C2%A1Qu%C3%A9_verde_era_mi_valle!",
       "sourceTitle": {
@@ -100390,6 +102790,7 @@
         "en": "The World Bank estimates about 1,588,670 people in Bahrain in 2024.",
         "es": "El Banco Mundial estima unos 1.588.670 habitantes en Bahrein en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -100422,6 +102823,7 @@
         "en": "One square kilometre equals 100 hectares (1 km² = 100 ha).",
         "es": "La equivalencia es 100 hectáreas según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:sq-km-hectare",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -100449,6 +102851,7 @@
         "en": "Robert Cecil received the Nobel Peace Prize in 1937.",
         "es": "Robert Cecil recibió el Premio Nobel de la Paz en 1937."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q12702:1937",
       "source": "https://es.wikipedia.org/wiki/Robert_Cecil",
       "sourceTitle": {
@@ -100476,6 +102879,7 @@
         "en": "Cerium has atomic number 58, so each atom has 58 protons.",
         "es": "Cerio tiene número atómico 58, así que cada átomo tiene 58 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Ce:protons",
       "source": "https://www.wikidata.org/wiki/Q1385",
       "sourceTitle": {
@@ -100503,6 +102907,7 @@
         "en": "Richard Attenborough won Best Picture at the 1983 ceremony.",
         "es": "Richard Attenborough ganó el Óscar a la mejor película en la ceremonia de 1983."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q51506:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Richard_Attenborough",
       "sourceTitle": {
@@ -100530,6 +102935,7 @@
         "en": "The World Bank estimates about 29,123,744 people in Cameroon in 2024.",
         "es": "El Banco Mundial estima unos 29.123.744 habitantes en Camerún en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -100561,6 +102967,7 @@
         "en": "One bar equals 100,000 pascals (1 bar = 10⁵ Pa).",
         "es": "La equivalencia es 100.000 pascales según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:bar-pa",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -100588,6 +102995,7 @@
         "en": "Liu Xiaobo received the Nobel Peace Prize in 2010.",
         "es": "Liu Xiaobo recibió el Premio Nobel de la Paz en 2010."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q41617:2010",
       "source": "https://es.wikipedia.org/wiki/Liu_Xiaobo",
       "sourceTitle": {
@@ -100615,6 +103023,7 @@
         "en": "Ytterbium has atomic number 70, so each atom has 70 protons.",
         "es": "Iterbio tiene número atómico 70, así que cada átomo tiene 70 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Yb:protons",
       "source": "https://www.wikidata.org/wiki/Q1855",
       "sourceTitle": {
@@ -100642,6 +103051,7 @@
         "en": "The Life of Emile Zola won Best Picture at the 1938 ceremony.",
         "es": "The Life of Emile Zola ganó el Óscar a la mejor película en la ceremonia de 1938."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q738552:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/The_Life_of_Emile_Zola",
       "sourceTitle": {
@@ -100669,6 +103079,7 @@
         "en": "The World Bank estimates about 14,754,785 people in Guinea in 2024.",
         "es": "El Banco Mundial estima unos 14.754.785 habitantes en Guinea en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -100701,6 +103112,7 @@
         "en": "One inch equals 25.40 millimetres (1 inch = 2.54 cm = 25.4 mm exactly).",
         "es": "La equivalencia es 25,40 milímetros según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:inch-mm",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -100728,6 +103140,7 @@
         "en": "Fredrik Bajer received the Nobel Peace Prize in 1908.",
         "es": "Fredrik Bajer recibió el Premio Nobel de la Paz en 1908."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q191016:1908",
       "source": "https://es.wikipedia.org/wiki/Fredrik_Bajer",
       "sourceTitle": {
@@ -100755,6 +103168,7 @@
         "en": "Protactinium has atomic number 91, so each atom has 91 protons.",
         "es": "Protactinio tiene número atómico 91, así que cada átomo tiene 91 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Pa:protons",
       "source": "https://www.wikidata.org/wiki/Q1109",
       "sourceTitle": {
@@ -100782,6 +103196,7 @@
         "en": "Grand Hotel won Best Picture at the 1932 ceremony.",
         "es": "Grand Hotel ganó el Óscar a la mejor película en la ceremonia de 1932."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q246656:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Grand_Hotel_(pel%C3%ADcula_de_1932)",
       "sourceTitle": {
@@ -100809,6 +103224,7 @@
         "en": "The World Bank estimates about 401,283 people in Bahamas in 2024.",
         "es": "El Banco Mundial estima unos 401.283 habitantes en Bahamas en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -100841,6 +103257,7 @@
         "en": "One week equals 7 days (1 week = 7 days).",
         "es": "La equivalencia es 7 días según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 1,
       "factKey": "everyday:conversion:week-days",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -100868,6 +103285,7 @@
         "en": "Elie Wiesel received the Nobel Peace Prize in 1986.",
         "es": "Elie Wiesel recibió el Premio Nobel de la Paz en 1986."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q18391:1986",
       "source": "https://es.wikipedia.org/wiki/Elie_Wiesel",
       "sourceTitle": {
@@ -100895,6 +103313,7 @@
         "en": "Yttrium has atomic number 39, so each atom has 39 protons.",
         "es": "Itrio tiene número atómico 39, así que cada átomo tiene 39 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Y:protons",
       "source": "https://www.wikidata.org/wiki/Q941",
       "sourceTitle": {
@@ -100922,6 +103341,7 @@
         "en": "Walter Mirisch won Best Picture at the 1968 ceremony.",
         "es": "Walter Mirisch ganó el Óscar a la mejor película en la ceremonia de 1968."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q707064:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Walter_Mirisch",
       "sourceTitle": {
@@ -100949,6 +103369,7 @@
         "en": "The World Bank estimates about 18,501,984 people in Senegal in 2024.",
         "es": "El Banco Mundial estima unos 18.501.984 habitantes en Senegal en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -100981,6 +103402,7 @@
         "en": "One foot equals 30.48 centimetres (1 ft = 12 × 2.54 cm).",
         "es": "La equivalencia es 30,48 centímetros según el NIST SP 811 y el folleto del SI."
       },
+      "difficulty": 2,
       "factKey": "everyday:conversion:foot-cm",
       "source": "https://www.nist.gov/pml/special-publication-811",
       "sourceTitle": {
@@ -101008,6 +103430,7 @@
         "en": "Ralph Bunche received the Nobel Peace Prize in 1950.",
         "es": "Ralph Bunche recibió el Premio Nobel de la Paz en 1950."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q213500:1950",
       "source": "https://es.wikipedia.org/wiki/Ralph_Bunche",
       "sourceTitle": {
@@ -101035,6 +103458,7 @@
         "en": "Flerovium has atomic number 114, so each atom has 114 protons.",
         "es": "Flerovio tiene número atómico 114, así que cada átomo tiene 114 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Fl:protons",
       "source": "https://www.wikidata.org/wiki/Q1302",
       "sourceTitle": {
@@ -101062,6 +103486,7 @@
         "en": "Gone with the Wind won Best Picture at the 1940 ceremony.",
         "es": "Lo que el viento se llevó ganó el Óscar a la mejor película en la ceremonia de 1940."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q2875:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Lo_que_el_viento_se_llev%C3%B3_(pel%C3%ADcula)",
       "sourceTitle": {
@@ -101089,6 +103514,7 @@
         "en": "The World Bank estimates about 17,695 people in Palau in 2024.",
         "es": "El Banco Mundial estima unos 17.695 habitantes en Palau en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -101120,6 +103546,7 @@
         "en": "Narges Mohammadi received the Nobel Peace Prize in 2023.",
         "es": "Narges Mohammadi recibió el Premio Nobel de la Paz en 2023."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q4967771:2023",
       "source": "https://es.wikipedia.org/wiki/Narges_Mohammadi",
       "sourceTitle": {
@@ -101147,6 +103574,7 @@
         "en": "Selenium has atomic number 34, so each atom has 34 protons.",
         "es": "Selenio tiene número atómico 34, así que cada átomo tiene 34 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Se:protons",
       "source": "https://www.wikidata.org/wiki/Q876",
       "sourceTitle": {
@@ -101174,6 +103602,7 @@
         "en": "Scott Rudin won Best Picture at the 2008 ceremony.",
         "es": "Scott Rudin ganó el Óscar a la mejor película en la ceremonia de 2008."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q461529:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Scott_Rudin",
       "sourceTitle": {
@@ -101201,6 +103630,7 @@
         "en": "The World Bank estimates about 58,957,347 people in Italy in 2024.",
         "es": "El Banco Mundial estima unos 58.957.347 habitantes en Italia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -101232,6 +103662,7 @@
         "en": "John Boyd Orr received the Nobel Peace Prize in 1949.",
         "es": "John Boyd Orr recibió el Premio Nobel de la Paz en 1949."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q315143:1949",
       "source": "https://es.wikipedia.org/wiki/John_Boyd_Orr",
       "sourceTitle": {
@@ -101259,6 +103690,7 @@
         "en": "Moscovium has atomic number 115, so each atom has 115 protons.",
         "es": "Moscovio tiene número atómico 115, así que cada átomo tiene 115 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Mc:protons",
       "source": "https://www.wikidata.org/wiki/Q1303",
       "sourceTitle": {
@@ -101286,6 +103718,7 @@
         "en": "Arthur Freed won Best Picture at the 1952 ceremony.",
         "es": "Arthur Freed ganó el Óscar a la mejor película en la ceremonia de 1952."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q709413:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Arthur_Freed",
       "sourceTitle": {
@@ -101313,6 +103746,7 @@
         "en": "The World Bank estimates about 19,055,364 people in Romania in 2024.",
         "es": "El Banco Mundial estima unos 19.055.364 habitantes en Rumania en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -101344,6 +103778,7 @@
         "en": "Adolfo Pérez Esquivel received the Nobel Peace Prize in 1980.",
         "es": "Adolfo Pérez Esquivel recibió el Premio Nobel de la Paz en 1980."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q206505:1980",
       "source": "https://es.wikipedia.org/wiki/Adolfo_P%C3%A9rez_Esquivel",
       "sourceTitle": {
@@ -101371,6 +103806,7 @@
         "en": "Lanthanum has atomic number 57, so each atom has 57 protons.",
         "es": "Lantano tiene número atómico 57, así que cada átomo tiene 57 protones."
       },
+      "difficulty": 3,
       "factKey": "element:La:protons",
       "source": "https://www.wikidata.org/wiki/Q1801",
       "sourceTitle": {
@@ -101398,6 +103834,7 @@
         "en": "The Best Years of Our Lives won Best Picture at the 1947 ceremony.",
         "es": "Los mejores años de nuestra vida ganó el Óscar a la mejor película en la ceremonia de 1947."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q645094:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Los_mejores_a%C3%B1os_de_nuestra_vida",
       "sourceTitle": {
@@ -101425,6 +103862,7 @@
         "en": "The World Bank estimates about 19,009,151 people in Somalia in 2024.",
         "es": "El Banco Mundial estima unos 19.009.151 habitantes en Somalia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -101456,6 +103894,7 @@
         "en": "F. W. de Klerk received the Nobel Peace Prize in 1993.",
         "es": "Frederik de Klerk recibió el Premio Nobel de la Paz en 1993."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q151813:1993",
       "source": "https://es.wikipedia.org/wiki/Frederik_de_Klerk",
       "sourceTitle": {
@@ -101483,6 +103922,7 @@
         "en": "Curium has atomic number 96, so each atom has 96 protons.",
         "es": "Curio tiene número atómico 96, así que cada átomo tiene 96 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Cm:protons",
       "source": "https://www.wikidata.org/wiki/Q1876",
       "sourceTitle": {
@@ -101510,6 +103950,7 @@
         "en": "Clint Eastwood won Best Picture at the 1993 ceremony.",
         "es": "Clint Eastwood ganó el Óscar a la mejor película en la ceremonia de 1993."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q43203:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Clint_Eastwood",
       "sourceTitle": {
@@ -101537,6 +103978,7 @@
         "en": "The World Bank estimates about 10,979,783 people in Cuba in 2024.",
         "es": "El Banco Mundial estima unos 10.979.783 habitantes en Cuba en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -101568,6 +104010,7 @@
         "en": "Alfonso García Robles received the Nobel Peace Prize in 1982.",
         "es": "Alfonso García Robles recibió el Premio Nobel de la Paz en 1982."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q203843:1982",
       "source": "https://es.wikipedia.org/wiki/Alfonso_Garc%C3%ADa_Robles",
       "sourceTitle": {
@@ -101595,6 +104038,7 @@
         "en": "Nitrogen has atomic number 7, so each atom has 7 protons.",
         "es": "Nitrógeno tiene número atómico 7, así que cada átomo tiene 7 protones."
       },
+      "difficulty": 1,
       "factKey": "element:N:protons",
       "source": "https://www.wikidata.org/wiki/Q627",
       "sourceTitle": {
@@ -101622,6 +104066,7 @@
         "en": "Kramer vs. Kramer won Best Picture at the 1980 ceremony.",
         "es": "Kramer vs. Kramer ganó el Óscar a la mejor película en la ceremonia de 1980."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q193577:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Kramer_vs._Kramer",
       "sourceTitle": {
@@ -101649,6 +104094,7 @@
         "en": "The World Bank estimates about 16,634,373 people in Zimbabwe in 2024.",
         "es": "El Banco Mundial estima unos 16.634.373 habitantes en Zimbabue en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -101680,6 +104126,7 @@
         "en": "Menachem Begin received the Nobel Peace Prize in 1978.",
         "es": "Menájem Beguín recibió el Premio Nobel de la Paz en 1978."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q130873:1978",
       "source": "https://es.wikipedia.org/wiki/Men%C3%A1jem_Begu%C3%ADn",
       "sourceTitle": {
@@ -101707,6 +104154,7 @@
         "en": "Einsteinium has atomic number 99, so each atom has 99 protons.",
         "es": "Einstenio tiene número atómico 99, así que cada átomo tiene 99 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Es:protons",
       "source": "https://www.wikidata.org/wiki/Q1892",
       "sourceTitle": {
@@ -101734,6 +104182,7 @@
         "en": "Mark Boal won Best Picture at the 2010 ceremony.",
         "es": "Mark Boal ganó el Óscar a la mejor película en la ceremonia de 2010."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q370765:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Mark_Boal",
       "sourceTitle": {
@@ -101761,6 +104210,7 @@
         "en": "The World Bank estimates about 327,777 people in Vanuatu in 2024.",
         "es": "El Banco Mundial estima unos 327.777 habitantes en Vanuatu en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -101792,6 +104242,7 @@
         "en": "Japan Confederation of A- and H-Bomb Sufferers Organizations received the Nobel Peace Prize in 2024.",
         "es": "Nihon Hidankyō recibió el Premio Nobel de la Paz en 2024."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q1989908:2024",
       "source": "https://es.wikipedia.org/wiki/Nihon_Hidankyo",
       "sourceTitle": {
@@ -101819,6 +104270,7 @@
         "en": "Chromium has atomic number 24, so each atom has 24 protons.",
         "es": "Cromo tiene número atómico 24, así que cada átomo tiene 24 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Cr:protons",
       "source": "https://www.wikidata.org/wiki/Q725",
       "sourceTitle": {
@@ -101846,6 +104298,7 @@
         "en": "The Last Emperor won Best Picture at the 1988 ceremony.",
         "es": "El último emperador ganó el Óscar a la mejor película en la ceremonia de 1988."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q212775:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/El_%C3%BAltimo_emperador",
       "sourceTitle": {
@@ -101873,6 +104326,7 @@
         "en": "The World Bank estimates about 5,395,980 people in Ireland in 2024.",
         "es": "El Banco Mundial estima unos 5.395.980 habitantes en Irlanda en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -101904,6 +104358,7 @@
         "en": "Lester B. Pearson received the Nobel Peace Prize in 1957.",
         "es": "Lester Bowles Pearson recibió el Premio Nobel de la Paz en 1957."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q128604:1957",
       "source": "https://es.wikipedia.org/wiki/Lester_B._Pearson",
       "sourceTitle": {
@@ -101931,6 +104386,7 @@
         "en": "Ruthenium has atomic number 44, so each atom has 44 protons.",
         "es": "Rutenio tiene número atómico 44, así que cada átomo tiene 44 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Ru:protons",
       "source": "https://www.wikidata.org/wiki/Q1086",
       "sourceTitle": {
@@ -101958,6 +104414,7 @@
         "en": "The Lost Weekend won Best Picture at the 1946 ceremony.",
         "es": "Días sin huella ganó el Óscar a la mejor película en la ceremonia de 1946."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q237134:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/D%C3%ADas_sin_huella",
       "sourceTitle": {
@@ -101985,6 +104442,7 @@
         "en": "The World Bank estimates about 11,295,785 people in Portugal in 2024.",
         "es": "El Banco Mundial estima unos 11.295.785 habitantes en Portugal en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -102016,6 +104474,7 @@
         "en": "Ferdinand Buisson received the Nobel Peace Prize in 1927.",
         "es": "Ferdinand Buisson recibió el Premio Nobel de la Paz en 1927."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q273607:1927",
       "source": "https://es.wikipedia.org/wiki/Ferdinand_Buisson",
       "sourceTitle": {
@@ -102043,6 +104502,7 @@
         "en": "Scandium has atomic number 21, so each atom has 21 protons.",
         "es": "Escandio tiene número atómico 21, así que cada átomo tiene 21 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Sc:protons",
       "source": "https://www.wikidata.org/wiki/Q713",
       "sourceTitle": {
@@ -102070,6 +104530,7 @@
         "en": "The Sound of Music won Best Picture at the 1966 ceremony.",
         "es": "Sonrisas y Lágrimas ganó el Óscar a la mejor película en la ceremonia de 1966."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q60072:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/The_Sound_of_Music",
       "sourceTitle": {
@@ -102097,6 +104558,7 @@
         "en": "The World Bank estimates about 10,569,709 people in Sweden in 2024.",
         "es": "El Banco Mundial estima unos 10.569.709 habitantes en Suecia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -102128,6 +104590,7 @@
         "en": "Dominique Pire received the Nobel Peace Prize in 1958.",
         "es": "Dominique Pire recibió el Premio Nobel de la Paz en 1958."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q158850:1958",
       "source": "https://es.wikipedia.org/wiki/Dominique_Pire",
       "sourceTitle": {
@@ -102155,6 +104618,7 @@
         "en": "Iodine has atomic number 53, so each atom has 53 protons.",
         "es": "Yodo tiene número atómico 53, así que cada átomo tiene 53 protones."
       },
+      "difficulty": 2,
       "factKey": "element:I:protons",
       "source": "https://www.wikidata.org/wiki/Q1103",
       "sourceTitle": {
@@ -102182,6 +104646,7 @@
         "en": "Thomas Langmann won Best Picture at the 2012 ceremony.",
         "es": "Thomas Langmann ganó el Óscar a la mejor película en la ceremonia de 2012."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q117147:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Thomas_Langmann",
       "sourceTitle": {
@@ -102209,6 +104674,7 @@
         "en": "The World Bank estimates about 109,276,265 people in DR Congo in 2024.",
         "es": "El Banco Mundial estima unos 109.276.265 habitantes en Congo (Rep. Dem.) en 2024."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -102240,6 +104706,7 @@
         "en": "Quaker Peace and Social Witness received the Nobel Peace Prize in 1947.",
         "es": "Quaker Peace and Social Witness recibió el Premio Nobel de la Paz en 1947."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q677499:1947",
       "source": "https://es.wikipedia.org/wiki/Quaker_Peace_and_Social_Witness",
       "sourceTitle": {
@@ -102267,6 +104734,7 @@
         "en": "Niobium has atomic number 41, so each atom has 41 protons.",
         "es": "Niobio tiene número atómico 41, así que cada átomo tiene 41 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Nb:protons",
       "source": "https://www.wikidata.org/wiki/Q1046",
       "sourceTitle": {
@@ -102294,6 +104762,7 @@
         "en": "Albert S. Ruddy won Best Picture at the 1973 ceremony.",
         "es": "Albert S. Ruddy ganó el Óscar a la mejor película en la ceremonia de 1973."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q280490:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Albert_S._Ruddy",
       "sourceTitle": {
@@ -102321,6 +104790,7 @@
         "en": "The World Bank estimates about 14,256,567 people in Rwanda in 2024.",
         "es": "El Banco Mundial estima unos 14.256.567 habitantes en Ruanda en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -102352,6 +104822,7 @@
         "en": "Shirin Ebadi received the Nobel Peace Prize in 2003.",
         "es": "Shirin Ebadi recibió el Premio Nobel de la Paz en 2003."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q131152:2003",
       "source": "https://es.wikipedia.org/wiki/Shirin_Ebadi",
       "sourceTitle": {
@@ -102379,6 +104850,7 @@
         "en": "Fermium has atomic number 100, so each atom has 100 protons.",
         "es": "Fermio tiene número atómico 100, así que cada átomo tiene 100 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Fm:protons",
       "source": "https://www.wikidata.org/wiki/Q1896",
       "sourceTitle": {
@@ -102406,6 +104878,7 @@
         "en": "Michael Cimino won Best Picture at the 1979 ceremony.",
         "es": "Michael Cimino ganó el Óscar a la mejor película en la ceremonia de 1979."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q59129:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Michael_Cimino",
       "sourceTitle": {
@@ -102433,6 +104906,7 @@
         "en": "The World Bank estimates about 10,986,400 people in United Arab Emirates in 2024.",
         "es": "El Banco Mundial estima unos 10.986.400 habitantes en Emiratos Árabes Unidos en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -102464,6 +104938,7 @@
         "en": "Frank B. Kellogg received the Nobel Peace Prize in 1929.",
         "es": "Frank Billings Kellogg recibió el Premio Nobel de la Paz en 1929."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q193009:1929",
       "source": "https://es.wikipedia.org/wiki/Frank_Billings_Kellogg",
       "sourceTitle": {
@@ -102491,6 +104966,7 @@
         "en": "Zirconium has atomic number 40, so each atom has 40 protons.",
         "es": "Circonio tiene número atómico 40, así que cada átomo tiene 40 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Zr:protons",
       "source": "https://www.wikidata.org/wiki/Q1038",
       "sourceTitle": {
@@ -102518,6 +104994,7 @@
         "en": "My Fair Lady won Best Picture at the 1965 ceremony.",
         "es": "My Fair Lady ganó el Óscar a la mejor película en la ceremonia de 1965."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q201215:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/My_Fair_Lady_(pel%C3%ADcula_de_1964)",
       "sourceTitle": {
@@ -102545,6 +105022,7 @@
         "en": "The World Bank estimates about 9,132,629 people in Belarus in 2024.",
         "es": "El Banco Mundial estima unos 9.132.629 habitantes en Bielorrusia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -102576,6 +105054,7 @@
         "en": "Randal Cremer received the Nobel Peace Prize in 1903.",
         "es": "William Randal Cremer recibió el Premio Nobel de la Paz en 1903."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q189841:1903",
       "source": "https://es.wikipedia.org/wiki/William_Randal_Cremer",
       "sourceTitle": {
@@ -102603,6 +105082,7 @@
         "en": "Cadmium has atomic number 48, so each atom has 48 protons.",
         "es": "Cadmio tiene número atómico 48, así que cada átomo tiene 48 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Cd:protons",
       "source": "https://www.wikidata.org/wiki/Q1091",
       "sourceTitle": {
@@ -102630,6 +105110,7 @@
         "en": "Tony Richardson won Best Picture at the 1964 ceremony.",
         "es": "Tony Richardson ganó el Óscar a la mejor película en la ceremonia de 1964."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q52411:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Tony_Richardson",
       "sourceTitle": {
@@ -102657,6 +105138,7 @@
         "en": "The World Bank estimates about 18,135,478 people in Ecuador in 2024.",
         "es": "El Banco Mundial estima unos 18.135.478 habitantes en Ecuador en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -102688,6 +105170,7 @@
         "en": "Linus Pauling received the Nobel Peace Prize in 1962.",
         "es": "Linus Pauling recibió el Premio Nobel de la Paz en 1962."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q48983:1962",
       "source": "https://es.wikipedia.org/wiki/Linus_Pauling",
       "sourceTitle": {
@@ -102715,6 +105198,7 @@
         "en": "Polonium has atomic number 84, so each atom has 84 protons.",
         "es": "Polonio tiene número atómico 84, así que cada átomo tiene 84 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Po:protons",
       "source": "https://www.wikidata.org/wiki/Q979",
       "sourceTitle": {
@@ -102742,6 +105226,7 @@
         "en": "The Bridge on the River Kwai won Best Picture at the 1958 ceremony.",
         "es": "El puente sobre el río Kwai ganó el Óscar a la mejor película en la ceremonia de 1958."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q188718:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/El_puente_sobre_el_r%C3%ADo_Kwai",
       "sourceTitle": {
@@ -102769,6 +105254,7 @@
         "en": "The World Bank estimates about 10,905,028 people in Czechia in 2024.",
         "es": "El Banco Mundial estima unos 10.905.028 habitantes en Chequia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -102800,6 +105286,7 @@
         "en": "Henry Kissinger received the Nobel Peace Prize in 1973.",
         "es": "Henry Kissinger recibió el Premio Nobel de la Paz en 1973."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q66107:1973",
       "source": "https://es.wikipedia.org/wiki/Henry_Kissinger",
       "sourceTitle": {
@@ -102827,6 +105314,7 @@
         "en": "Oxygen has atomic number 8, so each atom has 8 protons.",
         "es": "Oxígeno tiene número atómico 8, así que cada átomo tiene 8 protones."
       },
+      "difficulty": 1,
       "factKey": "element:O:protons",
       "source": "https://www.wikidata.org/wiki/Q629",
       "sourceTitle": {
@@ -102854,6 +105342,7 @@
         "en": "Branko Lustig won Best Picture at the 2001 ceremony.",
         "es": "Branko Lustig ganó el Óscar a la mejor película en la ceremonia de 2001."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q703611:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Branko_Lustig",
       "sourceTitle": {
@@ -102881,6 +105370,7 @@
         "en": "The World Bank estimates about 20,299,123 people in Chad in 2024.",
         "es": "El Banco Mundial estima unos 20.299.123 habitantes en Chad en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -102912,6 +105402,7 @@
         "en": "Dag Hammarskjöld received the Nobel Peace Prize in 1961.",
         "es": "Dag Hammarskjöld recibió el Premio Nobel de la Paz en 1961."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q1267:1961",
       "source": "https://es.wikipedia.org/wiki/Dag_Hammarskj%C3%B6ld",
       "sourceTitle": {
@@ -102939,6 +105430,7 @@
         "en": "Xenon has atomic number 54, so each atom has 54 protons.",
         "es": "Xenón tiene número atómico 54, así que cada átomo tiene 54 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Xe:protons",
       "source": "https://www.wikidata.org/wiki/Q1106",
       "sourceTitle": {
@@ -102966,6 +105458,7 @@
         "en": "A Man for All Seasons won Best Picture at the 1967 ceremony.",
         "es": "A Man for All Seasons ganó el Óscar a la mejor película en la ceremonia de 1967."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q218999:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/A_Man_for_All_Seasons",
       "sourceTitle": {
@@ -102993,6 +105486,7 @@
         "en": "The World Bank estimates about 1,400,638 people in Timor-Leste in 2024.",
         "es": "El Banco Mundial estima unos 1.400.638 habitantes en Timor Oriental en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -103024,6 +105518,7 @@
         "en": "Norman Angell received the Nobel Peace Prize in 1933.",
         "es": "Norman Angell recibió el Premio Nobel de la Paz en 1933."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q272224:1933",
       "source": "https://es.wikipedia.org/wiki/Norman_Angell",
       "sourceTitle": {
@@ -103051,6 +105546,7 @@
         "en": "Copernicium has atomic number 112, so each atom has 112 protons.",
         "es": "Copernicio tiene número atómico 112, así que cada átomo tiene 112 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Cn:protons",
       "source": "https://www.wikidata.org/wiki/Q1278",
       "sourceTitle": {
@@ -103078,6 +105574,7 @@
         "en": "Jim Burke won Best Picture at the 2019 ceremony.",
         "es": "Jim Burke ganó el Óscar a la mejor película en la ceremonia de 2019."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q1689053:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Jim_Burke",
       "sourceTitle": {
@@ -103105,6 +105602,7 @@
         "en": "The World Bank estimates about 27,194,286 people in Australia in 2024.",
         "es": "El Banco Mundial estima unos 27.194.286 habitantes en Australia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -103136,6 +105634,7 @@
         "en": "Nathan Söderblom received the Nobel Peace Prize in 1930.",
         "es": "Nathan Söderblom recibió el Premio Nobel de la Paz en 1930."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q159723:1930",
       "source": "https://es.wikipedia.org/wiki/Nathan_S%C3%B6derblom",
       "sourceTitle": {
@@ -103163,6 +105662,7 @@
         "en": "Cobalt has atomic number 27, so each atom has 27 protons.",
         "es": "Cobalto tiene número atómico 27, así que cada átomo tiene 27 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Co:protons",
       "source": "https://www.wikidata.org/wiki/Q740",
       "sourceTitle": {
@@ -103190,6 +105690,7 @@
         "en": "West Side Story won Best Picture at the 1962 ceremony.",
         "es": "West Side Story ganó el Óscar a la mejor película en la ceremonia de 1962."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q273704:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/West_Side_Story_(pel%C3%ADcula_de_1961)",
       "sourceTitle": {
@@ -103217,6 +105718,7 @@
         "en": "The World Bank estimates about 38,081,173 people in Morocco in 2024.",
         "es": "El Banco Mundial estima unos 38.081.173 habitantes en Marruecos en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -103248,6 +105750,7 @@
         "en": "Kailash Satyarthi received the Nobel Peace Prize in 2014.",
         "es": "Kailash Satyarthi recibió el Premio Nobel de la Paz en 2014."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q3442375:2014",
       "source": "https://es.wikipedia.org/wiki/Kailash_Satyarthi",
       "sourceTitle": {
@@ -103275,6 +105778,7 @@
         "en": "Neptunium has atomic number 93, so each atom has 93 protons.",
         "es": "Neptunio tiene número atómico 93, así que cada átomo tiene 93 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Np:protons",
       "source": "https://www.wikidata.org/wiki/Q1105",
       "sourceTitle": {
@@ -103302,6 +105806,7 @@
         "en": "Frances McDormand won Best Picture at the 2021 ceremony.",
         "es": "Frances McDormand ganó el Óscar a la mejor película en la ceremonia de 2021."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q204299:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Frances_McDormand",
       "sourceTitle": {
@@ -103329,6 +105834,7 @@
         "en": "The World Bank estimates about 8,406,558 people in Togo in 2024.",
         "es": "El Banco Mundial estima unos 8.406.558 habitantes en Togo en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -103360,6 +105866,7 @@
         "en": "World Food Programme received the Nobel Peace Prize in 2020.",
         "es": "Programa Mundial de Alimentos recibió el Premio Nobel de la Paz en 2020."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q204344:2020",
       "source": "https://es.wikipedia.org/wiki/Programa_Mundial_de_Alimentos",
       "sourceTitle": {
@@ -103387,6 +105894,7 @@
         "en": "Rhodium has atomic number 45, so each atom has 45 protons.",
         "es": "Rodio tiene número atómico 45, así que cada átomo tiene 45 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Rh:protons",
       "source": "https://www.wikidata.org/wiki/Q1087",
       "sourceTitle": {
@@ -103414,6 +105922,7 @@
         "en": "Mel Gibson won Best Picture at the 1996 ceremony.",
         "es": "Mel Gibson ganó el Óscar a la mejor película en la ceremonia de 1996."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q42229:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Mel_Gibson",
       "sourceTitle": {
@@ -103441,6 +105950,7 @@
         "en": "The World Bank estimates about 5,330,690 people in Central African Republic in 2024.",
         "es": "El Banco Mundial estima unos 5.330.690 habitantes en República Centroafricana en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -103472,6 +105982,7 @@
         "en": "International Physicians for the Prevention of Nuclear War received the Nobel Peace Prize in 1985.",
         "es": "Asociación Internacional de Médicos para la Prevención de la Guerra Nuclear recibió el Premio Nobel de la Paz en 1985."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q245385:1985",
       "source": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Internacional_de_M%C3%A9dicos_para_la_Prevenci%C3%B3n_de_la_Guerra_Nuclear",
       "sourceTitle": {
@@ -103499,6 +106010,7 @@
         "en": "Manganese has atomic number 25, so each atom has 25 protons.",
         "es": "Manganeso tiene número atómico 25, así que cada átomo tiene 25 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Mn:protons",
       "source": "https://www.wikidata.org/wiki/Q731",
       "sourceTitle": {
@@ -103526,6 +106038,7 @@
         "en": "Gerald R. Molen won Best Picture at the 1994 ceremony.",
         "es": "Gerald R. Molen ganó el Óscar a la mejor película en la ceremonia de 1994."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q1385337:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Gerald_R._Molen",
       "sourceTitle": {
@@ -103553,6 +106066,7 @@
         "en": "The World Bank estimates about 42,647,492 people in Afghanistan in 2024.",
         "es": "El Banco Mundial estima unos 42.647.492 habitantes en Afganistán en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -103584,6 +106098,7 @@
         "en": "Eisaku Satō received the Nobel Peace Prize in 1974.",
         "es": "Satō Eisaku recibió el Premio Nobel de la Paz en 1974."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q179871:1974",
       "source": "https://es.wikipedia.org/wiki/Eisaku_Sat%C5%8D",
       "sourceTitle": {
@@ -103611,6 +106126,7 @@
         "en": "Strontium has atomic number 38, so each atom has 38 protons.",
         "es": "Estroncio tiene número atómico 38, así que cada átomo tiene 38 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Sr:protons",
       "source": "https://www.wikidata.org/wiki/Q938",
       "sourceTitle": {
@@ -103638,6 +106154,7 @@
         "en": "Sydney Pollack won Best Picture at the 1986 ceremony.",
         "es": "Sydney Pollack ganó el Óscar a la mejor película en la ceremonia de 1986."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q51522:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Sydney_Pollack",
       "sourceTitle": {
@@ -103665,6 +106182,7 @@
         "en": "The World Bank estimates about 31,934,230 people in Ivory Coast in 2024.",
         "es": "El Banco Mundial estima unos 31.934.230 habitantes en Costa de Marfil en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -103696,6 +106214,7 @@
         "en": "Tunisian National Dialogue Quartet received the Nobel Peace Prize in 2015.",
         "es": "Cuarteto para el Diálogo Nacional en Túnez recibió el Premio Nobel de la Paz en 2015."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q21078159:2015",
       "source": "https://es.wikipedia.org/wiki/Cuarteto_para_el_Di%C3%A1logo_Nacional_Tunecino",
       "sourceTitle": {
@@ -103723,6 +106242,7 @@
         "en": "Bromine has atomic number 35, so each atom has 35 protons.",
         "es": "Bromo tiene número atómico 35, así que cada átomo tiene 35 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Br:protons",
       "source": "https://www.wikidata.org/wiki/Q879",
       "sourceTitle": {
@@ -103750,6 +106270,7 @@
         "en": "Christian Colson won Best Picture at the 2009 ceremony.",
         "es": "Christian Colson ganó el Óscar a la mejor película en la ceremonia de 2009."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q144896:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Christian_Colson",
       "sourceTitle": {
@@ -103777,6 +106298,7 @@
         "en": "The World Bank estimates about 52,886,363 people in Colombia in 2024.",
         "es": "El Banco Mundial estima unos 52.886.363 habitantes en Colombia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -103808,6 +106330,7 @@
         "en": "Betty Williams received the Nobel Peace Prize in 1976.",
         "es": "Betty Williams recibió el Premio Nobel de la Paz en 1976."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q157690:1976",
       "source": "https://es.wikipedia.org/wiki/Betty_Williams",
       "sourceTitle": {
@@ -103835,6 +106358,7 @@
         "en": "Rutherfordium has atomic number 104, so each atom has 104 protons.",
         "es": "Rutherfordio tiene número atómico 104, así que cada átomo tiene 104 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Rf:protons",
       "source": "https://www.wikidata.org/wiki/Q1226",
       "sourceTitle": {
@@ -103862,6 +106386,7 @@
         "en": "Irwin Winkler won Best Picture at the 1977 ceremony.",
         "es": "Irwin Winkler ganó el Óscar a la mejor película en la ceremonia de 1977."
       },
+      "difficulty": 3,
       "factKey": "numeric:film:Q950428:best-picture-year",
       "source": "https://es.wikipedia.org/wiki/Irwin_Winkler",
       "sourceTitle": {
@@ -103889,6 +106414,7 @@
         "en": "The World Bank estimates about 3,866,233 people in Croatia in 2024.",
         "es": "El Banco Mundial estima unos 3.866.233 habitantes en Croacia en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -103920,6 +106446,7 @@
         "en": "Mikhail Gorbachev received the Nobel Peace Prize in 1990.",
         "es": "Mijaíl Gorbachov recibió el Premio Nobel de la Paz en 1990."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q30487:1990",
       "source": "https://es.wikipedia.org/wiki/Mija%C3%ADl_Gorbachov",
       "sourceTitle": {
@@ -103947,6 +106474,7 @@
         "en": "Tantalum has atomic number 73, so each atom has 73 protons.",
         "es": "Tántalo tiene número atómico 73, así que cada átomo tiene 73 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Ta:protons",
       "source": "https://www.wikidata.org/wiki/Q1123",
       "sourceTitle": {
@@ -103974,6 +106502,7 @@
         "en": "The World Bank estimates about 6,441,421 people in Bulgaria in 2024.",
         "es": "El Banco Mundial estima unos 6.441.421 habitantes en Bulgaria en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -104005,6 +106534,7 @@
         "en": "Philip Noel-Baker, Baron Noel-Baker received the Nobel Peace Prize in 1959.",
         "es": "Philip J. Noel-Baker recibió el Premio Nobel de la Paz en 1959."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q211856:1959",
       "source": "https://es.wikipedia.org/wiki/Philip_J._Noel-Baker",
       "sourceTitle": {
@@ -104032,6 +106562,7 @@
         "en": "Samarium has atomic number 62, so each atom has 62 protons.",
         "es": "Samario tiene número atómico 62, así que cada átomo tiene 62 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Sm:protons",
       "source": "https://www.wikidata.org/wiki/Q1819",
       "sourceTitle": {
@@ -104059,6 +106590,7 @@
         "en": "The World Bank estimates about 11,850,296 people in Belgium in 2024.",
         "es": "El Banco Mundial estima unos 11.850.296 habitantes en Bélgica en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -104090,6 +106622,7 @@
         "en": "Center for Civil Liberties received the Nobel Peace Prize in 2022.",
         "es": "Centro por las Libertades Civiles recibió el Premio Nobel de la Paz en 2022."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q114452906:2022",
       "source": "https://es.wikipedia.org/wiki/Centro_para_las_Libertades_Civiles",
       "sourceTitle": {
@@ -104117,6 +106650,7 @@
         "en": "Phosphorus has atomic number 15, so each atom has 15 protons.",
         "es": "Fósforo tiene número atómico 15, así que cada átomo tiene 15 protones."
       },
+      "difficulty": 2,
       "factKey": "element:P:protons",
       "source": "https://www.wikidata.org/wiki/Q674",
       "sourceTitle": {
@@ -104144,6 +106678,7 @@
         "en": "The World Bank estimates about 179,744 people in Saint Lucia in 2024.",
         "es": "El Banco Mundial estima unos 179.744 habitantes en Santa Lucía en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -104175,6 +106710,7 @@
         "en": "Henri La Fontaine received the Nobel Peace Prize in 1913.",
         "es": "Henri La Fontaine recibió el Premio Nobel de la Paz en 1913."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q190894:1913",
       "source": "https://es.wikipedia.org/wiki/Henri_La_Fontaine",
       "sourceTitle": {
@@ -104202,6 +106738,7 @@
         "en": "Thallium has atomic number 81, so each atom has 81 protons.",
         "es": "Talio tiene número atómico 81, así que cada átomo tiene 81 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Tl:protons",
       "source": "https://www.wikidata.org/wiki/Q932",
       "sourceTitle": {
@@ -104229,6 +106766,7 @@
         "en": "The World Bank estimates about 386,506 people in Iceland in 2024.",
         "es": "El Banco Mundial estima unos 386.506 habitantes en Islandia en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -104260,6 +106798,7 @@
         "en": "Arthur Henderson received the Nobel Peace Prize in 1934.",
         "es": "Arthur Henderson recibió el Premio Nobel de la Paz en 1934."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q208665:1934",
       "source": "https://es.wikipedia.org/wiki/Arthur_Henderson",
       "sourceTitle": {
@@ -104287,6 +106826,7 @@
         "en": "Hassium has atomic number 108, so each atom has 108 protons.",
         "es": "Hasio tiene número atómico 108, así que cada átomo tiene 108 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Hs:protons",
       "source": "https://www.wikidata.org/wiki/Q1252",
       "sourceTitle": {
@@ -104314,6 +106854,7 @@
         "en": "The World Bank estimates about 928,784 people in Fiji in 2024.",
         "es": "El Banco Mundial estima unos 928.784 habitantes en Fiyi en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -104345,6 +106886,7 @@
         "en": "Elihu Root received the Nobel Peace Prize in 1912.",
         "es": "Elihu Root recibió el Premio Nobel de la Paz en 1912."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q220619:1912",
       "source": "https://es.wikipedia.org/wiki/Elihu_Root",
       "sourceTitle": {
@@ -104372,6 +106914,7 @@
         "en": "Indium has atomic number 49, so each atom has 49 protons.",
         "es": "Indio tiene número atómico 49, así que cada átomo tiene 49 protones."
       },
+      "difficulty": 2,
       "factKey": "element:In:protons",
       "source": "https://www.wikidata.org/wiki/Q1094",
       "sourceTitle": {
@@ -104399,6 +106942,7 @@
         "en": "The World Bank estimates about 4,897,263 people in Kuwait in 2024.",
         "es": "El Banco Mundial estima unos 4.897.263 habitantes en Kuwait en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -104430,6 +106974,7 @@
         "en": "Nansen International Office for Refugees received the Nobel Peace Prize in 1938.",
         "es": "Oficina Internacional Nansen para los Refugiados recibió el Premio Nobel de la Paz en 1938."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q743558:1938",
       "source": "https://es.wikipedia.org/wiki/Oficina_Internacional_Nansen_para_los_Refugiados",
       "sourceTitle": {
@@ -104457,6 +107002,7 @@
         "en": "Radon has atomic number 86, so each atom has 86 protons.",
         "es": "Radón tiene número atómico 86, así que cada átomo tiene 86 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Rn:protons",
       "source": "https://www.wikidata.org/wiki/Q1133",
       "sourceTitle": {
@@ -104484,6 +107030,7 @@
         "en": "The World Bank estimates about 4,515,577 people in Panama in 2024.",
         "es": "El Banco Mundial estima unos 4.515.577 habitantes en Panamá en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -104515,6 +107062,7 @@
         "en": "Desmond Tutu received the Nobel Peace Prize in 1984.",
         "es": "Desmond Tutu recibió el Premio Nobel de la Paz en 1984."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q43033:1984",
       "source": "https://es.wikipedia.org/wiki/Desmond_Tutu",
       "sourceTitle": {
@@ -104542,6 +107090,7 @@
         "en": "Plutonium has atomic number 94, so each atom has 94 protons.",
         "es": "Plutonio tiene número atómico 94, así que cada átomo tiene 94 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Pu:protons",
       "source": "https://www.wikidata.org/wiki/Q1102",
       "sourceTitle": {
@@ -104569,6 +107118,7 @@
         "en": "The World Bank estimates about 677,012 people in Luxembourg in 2024.",
         "es": "El Banco Mundial estima unos 677.012 habitantes en Luxemburgo en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -104600,6 +107150,7 @@
         "en": "Fridtjof Nansen received the Nobel Peace Prize in 1922.",
         "es": "Fridtjof Nansen recibió el Premio Nobel de la Paz en 1922."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q72292:1922",
       "source": "https://es.wikipedia.org/wiki/Fridtjof_Nansen",
       "sourceTitle": {
@@ -104627,6 +107178,7 @@
         "en": "Copper has atomic number 29, so each atom has 29 protons.",
         "es": "Cobre tiene número atómico 29, así que cada átomo tiene 29 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Cu:protons",
       "source": "https://www.wikidata.org/wiki/Q753",
       "sourceTitle": {
@@ -104654,6 +107206,7 @@
         "en": "The World Bank estimates about 1,372,341 people in Estonia in 2024.",
         "es": "El Banco Mundial estima unos 1.372.341 habitantes en Estonia en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -104685,6 +107238,7 @@
         "en": "Jane Addams received the Nobel Peace Prize in 1931.",
         "es": "Jane Addams recibió el Premio Nobel de la Paz en 1931."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q180989:1931",
       "source": "https://es.wikipedia.org/wiki/Jane_Addams",
       "sourceTitle": {
@@ -104712,6 +107266,7 @@
         "en": "Vanadium has atomic number 23, so each atom has 23 protons.",
         "es": "Vanadio tiene número atómico 23, así que cada átomo tiene 23 protones."
       },
+      "difficulty": 2,
       "factKey": "element:V:protons",
       "source": "https://www.wikidata.org/wiki/Q722",
       "sourceTitle": {
@@ -104739,6 +107294,7 @@
         "en": "The World Bank estimates about 10,374,050 people in Greece in 2024.",
         "es": "El Banco Mundial estima unos 10.374.050 habitantes en Grecia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -104770,6 +107326,7 @@
         "en": "Intergovernmental Panel on Climate Change received the Nobel Peace Prize in 2007.",
         "es": "Grupo Intergubernamental de Expertos sobre el Cambio Climático recibió el Premio Nobel de la Paz en 2007."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q171183:2007",
       "source": "https://es.wikipedia.org/wiki/Grupo_Intergubernamental_de_Expertos_sobre_el_Cambio_Clim%C3%A1tico",
       "sourceTitle": {
@@ -104797,6 +107354,7 @@
         "en": "Erbium has atomic number 68, so each atom has 68 protons.",
         "es": "Erbio tiene número atómico 68, así que cada átomo tiene 68 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Er:protons",
       "source": "https://www.wikidata.org/wiki/Q1849",
       "sourceTitle": {
@@ -104824,6 +107382,7 @@
         "en": "The World Bank estimates about 218,019 people in Samoa in 2024.",
         "es": "El Banco Mundial estima unos 218.019 habitantes en Samoa en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -104855,6 +107414,7 @@
         "en": "Abiy Ahmed received the Nobel Peace Prize in 2019.",
         "es": "Abiy Ahmed Ali recibió el Premio Nobel de la Paz en 2019."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q50365049:2019",
       "source": "https://es.wikipedia.org/wiki/Abiy_Ahmed_Ali",
       "sourceTitle": {
@@ -104882,6 +107442,7 @@
         "en": "Barium has atomic number 56, so each atom has 56 protons.",
         "es": "Bario tiene número atómico 56, así que cada átomo tiene 56 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Ba:protons",
       "source": "https://www.wikidata.org/wiki/Q1112",
       "sourceTitle": {
@@ -104909,6 +107470,7 @@
         "en": "The World Bank estimates about 27,032,412 people in Niger in 2024.",
         "es": "El Banco Mundial estima unos 27.032.412 habitantes en Níger en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -104940,6 +107502,7 @@
         "en": "Kim Dae-jung received the Nobel Peace Prize in 2000.",
         "es": "Kim Dae-Jung recibió el Premio Nobel de la Paz en 2000."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q45785:2000",
       "source": "https://es.wikipedia.org/wiki/Kim_Dae-jung",
       "sourceTitle": {
@@ -104967,6 +107530,7 @@
         "en": "Mercury has atomic number 80, so each atom has 80 protons.",
         "es": "Mercurio tiene número atómico 80, así que cada átomo tiene 80 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Hg:protons",
       "source": "https://www.wikidata.org/wiki/Q925",
       "sourceTitle": {
@@ -104994,6 +107558,7 @@
         "en": "The World Bank estimates about 1,408,975,000 people in China in 2024.",
         "es": "El Banco Mundial estima unos 1.408.975.000 habitantes en China en 2024."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -105025,6 +107590,7 @@
         "en": "Charles Albert Gobat received the Nobel Peace Prize in 1902.",
         "es": "Charles Albert Gobat recibió el Premio Nobel de la Paz en 1902."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q179458:1902",
       "source": "https://es.wikipedia.org/wiki/Charles_Albert_Gobat",
       "sourceTitle": {
@@ -105052,6 +107618,7 @@
         "en": "Tungsten has atomic number 74, so each atom has 74 protons.",
         "es": "Wolframio tiene número atómico 74, así que cada átomo tiene 74 protones."
       },
+      "difficulty": 3,
       "factKey": "element:W:protons",
       "source": "https://www.wikidata.org/wiki/Q743",
       "sourceTitle": {
@@ -105079,6 +107646,7 @@
         "en": "The World Bank estimates about 56,432,944 people in Kenya in 2024.",
         "es": "El Banco Mundial estima unos 56.432.944 habitantes en Kenia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -105110,6 +107678,7 @@
         "en": "Joseph Rotblat received the Nobel Peace Prize in 1995.",
         "es": "Józef Rotblat recibió el Premio Nobel de la Paz en 1995."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q219982:1995",
       "source": "https://es.wikipedia.org/wiki/J%C3%B3zef_Rotblat",
       "sourceTitle": {
@@ -105137,6 +107706,7 @@
         "en": "Thorium has atomic number 90, so each atom has 90 protons.",
         "es": "Torio tiene número atómico 90, así que cada átomo tiene 90 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Th:protons",
       "source": "https://www.wikidata.org/wiki/Q1115",
       "sourceTitle": {
@@ -105164,6 +107734,7 @@
         "en": "The World Bank estimates about 11,772,557 people in Haiti in 2024.",
         "es": "El Banco Mundial estima unos 11.772.557 habitantes en Haití en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -105195,6 +107766,7 @@
         "en": "Denis Mukwege received the Nobel Peace Prize in 2018.",
         "es": "Denis Mukwege recibió el Premio Nobel de la Paz en 2018."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q1187542:2018",
       "source": "https://es.wikipedia.org/wiki/Denis_Mukwege",
       "sourceTitle": {
@@ -105222,6 +107794,7 @@
         "en": "Oganesson has atomic number 118, so each atom has 118 protons.",
         "es": "Oganesón tiene número atómico 118, así que cada átomo tiene 118 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Og:protons",
       "source": "https://www.wikidata.org/wiki/Q1307",
       "sourceTitle": {
@@ -105249,6 +107822,7 @@
         "en": "The World Bank estimates about 21,916,000 people in Sri Lanka in 2024.",
         "es": "El Banco Mundial estima unos 21.916.000 habitantes en Sri Lanka en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -105280,6 +107854,7 @@
         "en": "Wangari Muta Maathai received the Nobel Peace Prize in 2004.",
         "es": "Wangari Maathai recibió el Premio Nobel de la Paz en 2004."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q46795:2004",
       "source": "https://es.wikipedia.org/wiki/Wangari_Maathai",
       "sourceTitle": {
@@ -105307,6 +107882,7 @@
         "en": "Carbon has atomic number 6, so each atom has 6 protons.",
         "es": "Carbono tiene número atómico 6, así que cada átomo tiene 6 protones."
       },
+      "difficulty": 1,
       "factKey": "element:C:protons",
       "source": "https://www.wikidata.org/wiki/Q623",
       "sourceTitle": {
@@ -105334,6 +107910,7 @@
         "en": "The World Bank estimates about 791,524 people in Bhutan in 2024.",
         "es": "El Banco Mundial estima unos 791.524 habitantes en Bután en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -105365,6 +107942,7 @@
         "en": "Shimon Peres received the Nobel Peace Prize in 1994.",
         "es": "Shimon Peres recibió el Premio Nobel de la Paz en 1994."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q57410:1994",
       "source": "https://es.wikipedia.org/wiki/Shimon_Peres",
       "sourceTitle": {
@@ -105392,6 +107970,7 @@
         "en": "Radium has atomic number 88, so each atom has 88 protons.",
         "es": "Radio tiene número atómico 88, así que cada átomo tiene 88 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Ra:protons",
       "source": "https://www.wikidata.org/wiki/Q1128",
       "sourceTitle": {
@@ -105419,6 +107998,7 @@
         "en": "The World Bank estimates about 6,586,476 people in Serbia in 2024.",
         "es": "El Banco Mundial estima unos 6.586.476 habitantes en Serbia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -105450,6 +108030,7 @@
         "en": "Institut de Droit International received the Nobel Peace Prize in 1904.",
         "es": "Instituto de Derecho Internacional recibió el Premio Nobel de la Paz en 1904."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q115095:1904",
       "source": "https://es.wikipedia.org/wiki/Instituto_de_Derecho_Internacional",
       "sourceTitle": {
@@ -105477,6 +108058,7 @@
         "en": "Hafnium has atomic number 72, so each atom has 72 protons.",
         "es": "Hafnio tiene número atómico 72, así que cada átomo tiene 72 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Hf:protons",
       "source": "https://www.wikidata.org/wiki/Q1119",
       "sourceTitle": {
@@ -105504,6 +108086,7 @@
         "en": "The World Bank estimates about 104,175 people in Tonga in 2024.",
         "es": "El Banco Mundial estima unos 104.175 habitantes en Tonga en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -105535,6 +108118,7 @@
         "en": "Mother Teresa received the Nobel Peace Prize in 1979.",
         "es": "Teresa de Calcuta recibió el Premio Nobel de la Paz en 1979."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q30547:1979",
       "source": "https://es.wikipedia.org/wiki/Teresa_de_Calcuta",
       "sourceTitle": {
@@ -105562,6 +108146,7 @@
         "en": "Technetium has atomic number 43, so each atom has 43 protons.",
         "es": "Tecnecio tiene número atómico 43, así que cada átomo tiene 43 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Tc:protons",
       "source": "https://www.wikidata.org/wiki/Q1054",
       "sourceTitle": {
@@ -105589,6 +108174,7 @@
         "en": "The World Bank estimates about 1,168,722 people in Djibouti in 2024.",
         "es": "El Banco Mundial estima unos 1.168.722 habitantes en Djibouti en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -105620,6 +108206,7 @@
         "en": "Ernesto Teodoro Moneta received the Nobel Peace Prize in 1907.",
         "es": "Ernesto Teodoro Moneta recibió el Premio Nobel de la Paz en 1907."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q12086:1907",
       "source": "https://es.wikipedia.org/wiki/Ernesto_Teodoro_Moneta",
       "sourceTitle": {
@@ -105647,6 +108234,7 @@
         "en": "Gold has atomic number 79, so each atom has 79 protons.",
         "es": "Oro tiene número atómico 79, así que cada átomo tiene 79 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Au:protons",
       "source": "https://www.wikidata.org/wiki/Q897",
       "sourceTitle": {
@@ -105674,6 +108262,7 @@
         "en": "The World Bank estimates about 66,205 people in Dominica in 2024.",
         "es": "El Banco Mundial estima unos 66.205 habitantes en Dominica en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -105705,6 +108294,7 @@
         "en": "Óscar Arias Sánchez received the Nobel Peace Prize in 1987.",
         "es": "Óscar Rafael de Jesús Arias Sánchez recibió el Premio Nobel de la Paz en 1987."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q49344:1987",
       "source": "https://es.wikipedia.org/wiki/%C3%93scar_Arias_S%C3%A1nchez",
       "sourceTitle": {
@@ -105732,6 +108322,7 @@
         "en": "Uranium has atomic number 92, so each atom has 92 protons.",
         "es": "Uranio tiene número atómico 92, así que cada átomo tiene 92 protones."
       },
+      "difficulty": 3,
       "factKey": "element:U:protons",
       "source": "https://www.wikidata.org/wiki/Q1098",
       "sourceTitle": {
@@ -105759,6 +108350,7 @@
         "en": "The World Bank estimates about 2,337,423 people in Lesotho in 2024.",
         "es": "El Banco Mundial estima unos 2.337.423 habitantes en Lesotho en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -105790,6 +108382,7 @@
         "en": "Andrei Sakharov received the Nobel Peace Prize in 1975.",
         "es": "Andréi Sájarov recibió el Premio Nobel de la Paz en 1975."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q997:1975",
       "source": "https://es.wikipedia.org/wiki/Andr%C3%A9i_S%C3%A1jarov",
       "sourceTitle": {
@@ -105817,6 +108410,7 @@
         "en": "Sulfur has atomic number 16, so each atom has 16 protons.",
         "es": "Azufre tiene número atómico 16, así que cada átomo tiene 16 protones."
       },
+      "difficulty": 2,
       "factKey": "element:S:protons",
       "source": "https://www.wikidata.org/wiki/Q682",
       "sourceTitle": {
@@ -105844,6 +108438,7 @@
         "en": "The World Bank estimates about 34,427,414 people in Ghana in 2024.",
         "es": "El Banco Mundial estima unos 34.427.414 habitantes en Ghana en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -105875,6 +108470,7 @@
         "en": "Hjalmar Branting received the Nobel Peace Prize in 1921.",
         "es": "Hjalmar Branting recibió el Premio Nobel de la Paz en 1921."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q53620:1921",
       "source": "https://es.wikipedia.org/wiki/Hjalmar_Branting",
       "sourceTitle": {
@@ -105902,6 +108498,7 @@
         "en": "Silicon has atomic number 14, so each atom has 14 protons.",
         "es": "Silicio tiene número atómico 14, así que cada átomo tiene 14 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Si:protons",
       "source": "https://www.wikidata.org/wiki/Q670",
       "sourceTitle": {
@@ -105929,6 +108526,7 @@
         "en": "The World Bank estimates about 34,631,766 people in Mozambique in 2024.",
         "es": "El Banco Mundial estima unos 34.631.766 habitantes en Mozambique en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -105960,6 +108558,7 @@
         "en": "Tenzin Gyatso received the Nobel Peace Prize in 1989.",
         "es": "Tenzin Gyatso recibió el Premio Nobel de la Paz en 1989."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q17293:1989",
       "source": "https://es.wikipedia.org/wiki/Tenzin_Gyatso",
       "sourceTitle": {
@@ -105987,6 +108586,7 @@
         "en": "Rubidium has atomic number 37, so each atom has 37 protons.",
         "es": "Rubidio tiene número atómico 37, así que cada átomo tiene 37 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Rb:protons",
       "source": "https://www.wikidata.org/wiki/Q895",
       "sourceTitle": {
@@ -106014,6 +108614,7 @@
         "en": "The World Bank estimates about 2,839,175 people in Jamaica in 2024.",
         "es": "El Banco Mundial estima unos 2.839.175 habitantes en Jamaica en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -106045,6 +108646,7 @@
         "en": "Dmitri Muratov received the Nobel Peace Prize in 2021.",
         "es": "Dmitri Murátov recibió el Premio Nobel de la Paz en 2021."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q1823418:2021",
       "source": "https://es.wikipedia.org/wiki/Dmitri_Mur%C3%A1tov",
       "sourceTitle": {
@@ -106072,6 +108674,7 @@
         "en": "Lutetium has atomic number 71, so each atom has 71 protons.",
         "es": "Lutecio tiene número atómico 71, así que cada átomo tiene 71 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Lu:protons",
       "source": "https://www.wikidata.org/wiki/Q1857",
       "sourceTitle": {
@@ -106099,6 +108702,7 @@
         "en": "The World Bank estimates about 7,381,023 people in Libya in 2024.",
         "es": "El Banco Mundial estima unos 7.381.023 habitantes en Libia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -106130,6 +108734,7 @@
         "en": "Juan Manuel Santos received the Nobel Peace Prize in 2016.",
         "es": "Juan Manuel Santos recibió el Premio Nobel de la Paz en 2016."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q57311:2016",
       "source": "https://es.wikipedia.org/wiki/Juan_Manuel_Santos",
       "sourceTitle": {
@@ -106157,6 +108762,7 @@
         "en": "Tennessine has atomic number 117, so each atom has 117 protons.",
         "es": "Teneso tiene número atómico 117, así que cada átomo tiene 117 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Ts:protons",
       "source": "https://www.wikidata.org/wiki/Q1306",
       "sourceTitle": {
@@ -106184,6 +108790,7 @@
         "en": "The World Bank estimates about 29,651,054 people in Nepal in 2024.",
         "es": "El Banco Mundial estima unos 29.651.054 habitantes en Nepal en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -106215,6 +108822,7 @@
         "en": "Aristide Briand received the Nobel Peace Prize in 1926.",
         "es": "Aristide Briand recibió el Premio Nobel de la Paz en 1926."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q179888:1926",
       "source": "https://es.wikipedia.org/wiki/Aristide_Briand",
       "sourceTitle": {
@@ -106242,6 +108850,7 @@
         "en": "Gallium has atomic number 31, so each atom has 31 protons.",
         "es": "Galio tiene número atómico 31, así que cada átomo tiene 31 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Ga:protons",
       "source": "https://www.wikidata.org/wiki/Q861",
       "sourceTitle": {
@@ -106269,6 +108878,7 @@
         "en": "The World Bank estimates about 85,518,661 people in Turkey in 2024.",
         "es": "El Banco Mundial estima unos 85.518.661 habitantes en Turquía en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -106300,6 +108910,7 @@
         "en": "Emily Greene Balch received the Nobel Peace Prize in 1946.",
         "es": "Emily Greene Balch recibió el Premio Nobel de la Paz en 1946."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q215139:1946",
       "source": "https://es.wikipedia.org/wiki/Emily_Greene_Balch",
       "sourceTitle": {
@@ -106327,6 +108938,7 @@
         "en": "Rhenium has atomic number 75, so each atom has 75 protons.",
         "es": "Renio tiene número atómico 75, así que cada átomo tiene 75 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Re:protons",
       "source": "https://www.wikidata.org/wiki/Q737",
       "sourceTitle": {
@@ -106354,6 +108966,7 @@
         "en": "The World Bank estimates about 524,877 people in Cape Verde in 2024.",
         "es": "El Banco Mundial estima unos 524.877 habitantes en Cabo Verde en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -106385,6 +108998,7 @@
         "en": "Austen Chamberlain received the Nobel Peace Prize in 1925.",
         "es": "Austen Chamberlain recibió el Premio Nobel de la Paz en 1925."
       },
+      "difficulty": 3,
       "factKey": "numeric:history:peace:Q188999:1925",
       "source": "https://es.wikipedia.org/wiki/Austen_Chamberlain",
       "sourceTitle": {
@@ -106412,6 +109026,7 @@
         "en": "Helium has atomic number 2, so each atom has 2 protons.",
         "es": "Helio tiene número atómico 2, así que cada átomo tiene 2 protones."
       },
+      "difficulty": 1,
       "factKey": "element:He:protons",
       "source": "https://www.wikidata.org/wiki/Q560",
       "sourceTitle": {
@@ -106439,6 +109054,7 @@
         "en": "The World Bank estimates about 7,769,819 people in Laos in 2024.",
         "es": "El Banco Mundial estima unos 7.769.819 habitantes en Laos en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -106470,6 +109086,7 @@
         "en": "Cesium has atomic number 55, so each atom has 55 protons.",
         "es": "Cesio tiene número atómico 55, así que cada átomo tiene 55 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Cs:protons",
       "source": "https://www.wikidata.org/wiki/Q1108",
       "sourceTitle": {
@@ -106497,6 +109114,7 @@
         "en": "The World Bank estimates about 41,262,329 people in Canada in 2024.",
         "es": "El Banco Mundial estima unos 41.262.329 habitantes en Canadá en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -106528,6 +109146,7 @@
         "en": "Palladium has atomic number 46, so each atom has 46 protons.",
         "es": "Paladio tiene número atómico 46, así que cada átomo tiene 46 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Pd:protons",
       "source": "https://www.wikidata.org/wiki/Q1089",
       "sourceTitle": {
@@ -106555,6 +109174,7 @@
         "en": "The World Bank estimates about 35,557,673 people in Malaysia in 2024.",
         "es": "El Banco Mundial estima unos 35.557.673 habitantes en Malasia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -106586,6 +109206,7 @@
         "en": "Americium has atomic number 95, so each atom has 95 protons.",
         "es": "Americio tiene número atómico 95, así que cada átomo tiene 95 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Am:protons",
       "source": "https://www.wikidata.org/wiki/Q1872",
       "sourceTitle": {
@@ -106613,6 +109234,7 @@
         "en": "The World Bank estimates about 2,521,139 people in Botswana in 2024.",
         "es": "El Banco Mundial estima unos 2.521.139 habitantes en Botswana en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -106644,6 +109266,7 @@
         "en": "Arsenic has atomic number 33, so each atom has 33 protons.",
         "es": "Arsénico tiene número atómico 33, así que cada átomo tiene 33 protones."
       },
+      "difficulty": 2,
       "factKey": "element:As:protons",
       "source": "https://www.wikidata.org/wiki/Q871",
       "sourceTitle": {
@@ -106671,6 +109294,7 @@
         "en": "The World Bank estimates about 11,947 people in Nauru in 2024.",
         "es": "El Banco Mundial estima unos 11.947 habitantes en Nauru en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -106702,6 +109326,7 @@
         "en": "Krypton has atomic number 36, so each atom has 36 protons.",
         "es": "Kriptón tiene número atómico 36, así que cada átomo tiene 36 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Kr:protons",
       "source": "https://www.wikidata.org/wiki/Q888",
       "sourceTitle": {
@@ -106729,6 +109354,7 @@
         "en": "The World Bank estimates about 36,559,233 people in Poland in 2024.",
         "es": "El Banco Mundial estima unos 36.559.233 habitantes en Polonia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -106760,6 +109386,7 @@
         "en": "Holmium has atomic number 67, so each atom has 67 protons.",
         "es": "Holmio tiene número atómico 67, así que cada átomo tiene 67 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Ho:protons",
       "source": "https://www.wikidata.org/wiki/Q1846",
       "sourceTitle": {
@@ -106787,6 +109414,7 @@
         "en": "The World Bank estimates about 132,059,767 people in Ethiopia in 2024.",
         "es": "El Banco Mundial estima unos 132.059.767 habitantes en Etiopía en 2024."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -106818,6 +109446,7 @@
         "en": "Praseodymium has atomic number 59, so each atom has 59 protons.",
         "es": "Praseodimio tiene número atómico 59, así que cada átomo tiene 59 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Pr:protons",
       "source": "https://www.wikidata.org/wiki/Q1386",
       "sourceTitle": {
@@ -106845,6 +109474,7 @@
         "en": "The World Bank estimates about 17,638,801 people in Cambodia in 2024.",
         "es": "El Banco Mundial estima unos 17.638.801 habitantes en Camboya en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -106876,6 +109506,7 @@
         "en": "Neon has atomic number 10, so each atom has 10 protons.",
         "es": "Neón tiene número atómico 10, así que cada átomo tiene 10 protones."
       },
+      "difficulty": 1,
       "factKey": "element:Ne:protons",
       "source": "https://www.wikidata.org/wiki/Q654",
       "sourceTitle": {
@@ -106903,6 +109534,7 @@
         "en": "The World Bank estimates about 1,824,359 people in North Macedonia in 2024.",
         "es": "El Banco Mundial estima unos 1.824.359 habitantes en Macedonia del Norte en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -106934,6 +109566,7 @@
         "en": "Calcium has atomic number 20, so each atom has 20 protons.",
         "es": "Calcio tiene número atómico 20, así que cada átomo tiene 20 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Ca:protons",
       "source": "https://www.wikidata.org/wiki/Q706",
       "sourceTitle": {
@@ -106961,6 +109594,7 @@
         "en": "The World Bank estimates about 37,860,221 people in Ukraine in 2024.",
         "es": "El Banco Mundial estima unos 37.860.221 habitantes en Ucrania en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -106992,6 +109626,7 @@
         "en": "Zinc has atomic number 30, so each atom has 30 protons.",
         "es": "Zinc tiene número atómico 30, así que cada átomo tiene 30 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Zn:protons",
       "source": "https://www.wikidata.org/wiki/Q758",
       "sourceTitle": {
@@ -107019,6 +109654,7 @@
         "en": "The World Bank estimates about 2,538,952 people in Gabon in 2024.",
         "es": "El Banco Mundial estima unos 2.538.952 habitantes en Gabón en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -107050,6 +109686,7 @@
         "en": "Terbium has atomic number 65, so each atom has 65 protons.",
         "es": "Terbio tiene número atómico 65, así que cada átomo tiene 65 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Tb:protons",
       "source": "https://www.wikidata.org/wiki/Q1838",
       "sourceTitle": {
@@ -107077,6 +109714,7 @@
         "en": "The World Bank estimates about 866,628 people in Comoros in 2024.",
         "es": "El Banco Mundial estima unos 866.628 habitantes en Comoras en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -107108,6 +109746,7 @@
         "en": "Boron has atomic number 5, so each atom has 5 protons.",
         "es": "Boro tiene número atómico 5, así que cada átomo tiene 5 protones."
       },
+      "difficulty": 1,
       "factKey": "element:B:protons",
       "source": "https://www.wikidata.org/wiki/Q618",
       "sourceTitle": {
@@ -107135,6 +109774,7 @@
         "en": "The World Bank estimates about 100,987,686 people in Vietnam in 2024.",
         "es": "El Banco Mundial estima unos 100.987.686 habitantes en Vietnam en 2024."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -107166,6 +109806,7 @@
         "en": "Lawrencium has atomic number 103, so each atom has 103 protons.",
         "es": "Lawrencio tiene número atómico 103, así que cada átomo tiene 103 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Lr:protons",
       "source": "https://www.wikidata.org/wiki/Q1905",
       "sourceTitle": {
@@ -107193,6 +109834,7 @@
         "en": "The World Bank estimates about 417,072 people in Belize in 2024.",
         "es": "El Banco Mundial estima unos 417.072 habitantes en Belice en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -107224,6 +109866,7 @@
         "en": "Berkelium has atomic number 97, so each atom has 97 protons.",
         "es": "Berkelio tiene número atómico 97, así que cada átomo tiene 97 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Bk:protons",
       "source": "https://www.wikidata.org/wiki/Q1882",
       "sourceTitle": {
@@ -107251,6 +109894,7 @@
         "en": "The World Bank estimates about 623,525 people in Montenegro in 2024.",
         "es": "El Banco Mundial estima unos 623.525 habitantes en Montenegro en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -107282,6 +109926,7 @@
         "en": "Silver has atomic number 47, so each atom has 47 protons.",
         "es": "Plata tiene número atómico 47, así que cada átomo tiene 47 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Ag:protons",
       "source": "https://www.wikidata.org/wiki/Q1090",
       "sourceTitle": {
@@ -107309,6 +109954,7 @@
         "en": "The World Bank estimates about 10,002,200 people in Israel in 2024.",
         "es": "El Banco Mundial estima unos 10.002.200 habitantes en Israel en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -107340,6 +109986,7 @@
         "en": "Meitnerium has atomic number 109, so each atom has 109 protons.",
         "es": "Meitnerio tiene número atómico 109, así que cada átomo tiene 109 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Mt:protons",
       "source": "https://www.wikidata.org/wiki/Q1258",
       "sourceTitle": {
@@ -107367,6 +110014,7 @@
         "en": "The World Bank estimates about 5,619,911 people in Finland in 2024.",
         "es": "El Banco Mundial estima unos 5.619.911 habitantes en Finlandia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -107398,6 +110046,7 @@
         "en": "Tin has atomic number 50, so each atom has 50 protons.",
         "es": "Estaño tiene número atómico 50, así que cada átomo tiene 50 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Sn:protons",
       "source": "https://www.wikidata.org/wiki/Q1096",
       "sourceTitle": {
@@ -107425,6 +110074,7 @@
         "en": "The World Bank estimates about 2,888,278 people in Lithuania in 2024.",
         "es": "El Banco Mundial estima unos 2.888.278 habitantes en Lituania en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -107456,6 +110106,7 @@
         "en": "Sodium has atomic number 11, so each atom has 11 protons.",
         "es": "Sodio tiene número atómico 11, así que cada átomo tiene 11 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Na:protons",
       "source": "https://www.wikidata.org/wiki/Q658",
       "sourceTitle": {
@@ -107483,6 +110134,7 @@
         "en": "The World Bank estimates about 232,679,478 people in Nigeria in 2024.",
         "es": "El Banco Mundial estima unos 232.679.478 habitantes en Nigeria en 2024."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -107514,6 +110166,7 @@
         "en": "Bismuth has atomic number 83, so each atom has 83 protons.",
         "es": "Bismuto tiene número atómico 83, así que cada átomo tiene 83 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Bi:protons",
       "source": "https://www.wikidata.org/wiki/Q942",
       "sourceTitle": {
@@ -107541,6 +110194,7 @@
         "en": "The World Bank estimates about 115,843,670 people in Philippines in 2024.",
         "es": "El Banco Mundial estima unos 115.843.670 habitantes en Filipinas en 2024."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -107572,6 +110226,7 @@
         "en": "Tellurium has atomic number 52, so each atom has 52 protons.",
         "es": "Telurio tiene número atómico 52, así que cada átomo tiene 52 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Te:protons",
       "source": "https://www.wikidata.org/wiki/Q1100",
       "sourceTitle": {
@@ -107599,6 +110254,7 @@
         "en": "The World Bank estimates about 116,538,258 people in Egypt in 2024.",
         "es": "El Banco Mundial estima unos 116.538.258 habitantes en Egipto en 2024."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -107630,6 +110286,7 @@
         "en": "Neodymium has atomic number 60, so each atom has 60 protons.",
         "es": "Neodimio tiene número atómico 60, así que cada átomo tiene 60 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Nd:protons",
       "source": "https://www.wikidata.org/wiki/Q1388",
       "sourceTitle": {
@@ -107657,6 +110314,7 @@
         "en": "The World Bank estimates about 143,669,648 people in Russia in 2024.",
         "es": "El Banco Mundial estima unos 143.669.648 habitantes en Rusia en 2024."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -107688,6 +110346,7 @@
         "en": "Lead has atomic number 82, so each atom has 82 protons.",
         "es": "Plomo tiene número atómico 82, así que cada átomo tiene 82 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Pb:protons",
       "source": "https://www.wikidata.org/wiki/Q708",
       "sourceTitle": {
@@ -107715,6 +110374,7 @@
         "en": "The World Bank estimates about 36,361,859 people in Uzbekistan in 2024.",
         "es": "El Banco Mundial estima unos 36.361.859 habitantes en Uzbekistán en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -107746,6 +110406,7 @@
         "en": "Nobelium has atomic number 102, so each atom has 102 protons.",
         "es": "Nobelio tiene número atómico 102, así que cada átomo tiene 102 protones."
       },
+      "difficulty": 3,
       "factKey": "element:No:protons",
       "source": "https://www.wikidata.org/wiki/Q1901",
       "sourceTitle": {
@@ -107773,6 +110434,7 @@
         "en": "The World Bank estimates about 1,242,822 people in Eswatini in 2024.",
         "es": "El Banco Mundial estima unos 1.242.822 habitantes en Suazilandia en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -107804,6 +110466,7 @@
         "en": "Promethium has atomic number 61, so each atom has 61 protons.",
         "es": "Prometio tiene número atómico 61, así que cada átomo tiene 61 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Pm:protons",
       "source": "https://www.wikidata.org/wiki/Q1809",
       "sourceTitle": {
@@ -107831,6 +110494,7 @@
         "en": "The World Bank estimates about 6,916,140 people in Nicaragua in 2024.",
         "es": "El Banco Mundial estima unos 6.916.140 habitantes en Nicaragua en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -107862,6 +110526,7 @@
         "en": "Dysprosium has atomic number 66, so each atom has 66 protons.",
         "es": "Disprosio tiene número atómico 66, así que cada átomo tiene 66 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Dy:protons",
       "source": "https://www.wikidata.org/wiki/Q1843",
       "sourceTitle": {
@@ -107889,6 +110554,7 @@
         "en": "The World Bank estimates about 51,751,065 people in South Korea in 2024.",
         "es": "El Banco Mundial estima unos 51.751.065 habitantes en Corea del Sur en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -107920,6 +110586,7 @@
         "en": "Roentgenium has atomic number 111, so each atom has 111 protons.",
         "es": "Roentgenio tiene número atómico 111, así que cada átomo tiene 111 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Rg:protons",
       "source": "https://www.wikidata.org/wiki/Q1272",
       "sourceTitle": {
@@ -107947,6 +110614,7 @@
         "en": "The World Bank estimates about 81,938 people in Andorra in 2024.",
         "es": "El Banco Mundial estima unos 81.938 habitantes en Andorra en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -107978,6 +110646,7 @@
         "en": "Aluminum has atomic number 13, so each atom has 13 protons.",
         "es": "Aluminio tiene número atómico 13, así que cada átomo tiene 13 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Al:protons",
       "source": "https://www.wikidata.org/wiki/Q663",
       "sourceTitle": {
@@ -108005,6 +110674,7 @@
         "en": "The World Bank estimates about 46,843 people in Saint Kitts and Nevis in 2024.",
         "es": "El Banco Mundial estima unos 46.843 habitantes en San Cristóbal y Nieves en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -108036,6 +110706,7 @@
         "en": "Nihonium has atomic number 113, so each atom has 113 protons.",
         "es": "Nihonio tiene número atómico 113, así que cada átomo tiene 113 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Nh:protons",
       "source": "https://www.wikidata.org/wiki/Q1301",
       "sourceTitle": {
@@ -108063,6 +110734,7 @@
         "en": "The World Bank estimates about 24,637,063 people in Syria in 2024.",
         "es": "El Banco Mundial estima unos 24.637.063 habitantes en Siria en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108094,6 +110766,7 @@
         "en": "Actinium has atomic number 89, so each atom has 89 protons.",
         "es": "Actinio tiene número atómico 89, así que cada átomo tiene 89 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Ac:protons",
       "source": "https://www.wikidata.org/wiki/Q1121",
       "sourceTitle": {
@@ -108121,6 +110794,7 @@
         "en": "The World Bank estimates about 28,405,543 people in Venezuela in 2024.",
         "es": "El Banco Mundial estima unos 28.405.543 habitantes en Venezuela en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108152,6 +110826,7 @@
         "en": "Bohrium has atomic number 107, so each atom has 107 protons.",
         "es": "Bohrio tiene número atómico 107, así que cada átomo tiene 107 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Bh:protons",
       "source": "https://www.wikidata.org/wiki/Q1249",
       "sourceTitle": {
@@ -108179,6 +110854,7 @@
         "en": "The World Bank estimates about 34,217,848 people in Peru in 2024.",
         "es": "El Banco Mundial estima unos 34.217.848 habitantes en Perú en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108210,6 +110886,7 @@
         "en": "Titanium has atomic number 22, so each atom has 22 protons.",
         "es": "Titanio tiene número atómico 22, así que cada átomo tiene 22 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Ti:protons",
       "source": "https://www.wikidata.org/wiki/Q716",
       "sourceTitle": {
@@ -108237,6 +110914,7 @@
         "en": "The World Bank estimates about 71,668,011 people in Thailand in 2024.",
         "es": "El Banco Mundial estima unos 71.668.011 habitantes en Tailandia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108268,6 +110946,7 @@
         "en": "Chlorine has atomic number 17, so each atom has 17 protons.",
         "es": "Cloro tiene número atómico 17, así que cada átomo tiene 17 protones."
       },
+      "difficulty": 2,
       "factKey": "element:Cl:protons",
       "source": "https://www.wikidata.org/wiki/Q688",
       "sourceTitle": {
@@ -108295,6 +110974,7 @@
         "en": "The World Bank estimates about 37,885,849 people in Angola in 2024.",
         "es": "El Banco Mundial estima unos 37.885.849 habitantes en Angola en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108326,6 +111006,7 @@
         "en": "Mendelevium has atomic number 101, so each atom has 101 protons.",
         "es": "Mendelevio tiene número atómico 101, así que cada átomo tiene 101 protones."
       },
+      "difficulty": 3,
       "factKey": "element:Md:protons",
       "source": "https://www.wikidata.org/wiki/Q1898",
       "sourceTitle": {
@@ -108353,6 +111034,7 @@
         "en": "The World Bank estimates about 2,127,400 people in Slovenia in 2024.",
         "es": "El Banco Mundial estima unos 2.127.400 habitantes en Eslovenia en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -108384,6 +111066,7 @@
         "en": "The World Bank estimates about 5,290,000 people in New Zealand in 2024.",
         "es": "El Banco Mundial estima unos 5.290.000 habitantes en Nueva Zelanda en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108415,6 +111098,7 @@
         "en": "The World Bank estimates about 1,869,570 people in Latvia in 2024.",
         "es": "El Banco Mundial estima unos 1.869.570 habitantes en Letonia en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -108446,6 +111130,7 @@
         "en": "The World Bank estimates about 3,164,253 people in Bosnia and Herzegovina in 2024.",
         "es": "El Banco Mundial estima unos 3.164.253 habitantes en Bosnia y Herzegovina en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -108477,6 +111162,7 @@
         "en": "The World Bank estimates about 527,799 people in Maldives in 2024.",
         "es": "El Banco Mundial estima unos 527.799 habitantes en Maldivas en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -108508,6 +111194,7 @@
         "en": "The World Bank estimates about 5,612,817 people in Liberia in 2024.",
         "es": "El Banco Mundial estima unos 5.612.817 habitantes en Liberia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108539,6 +111226,7 @@
         "en": "The World Bank estimates about 831,087 people in Guyana in 2024.",
         "es": "El Banco Mundial estima unos 831.087 habitantes en Guyana en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -108570,6 +111258,7 @@
         "en": "The World Bank estimates about 2,402,060 people in Moldova in 2024.",
         "es": "El Banco Mundial estima unos 2.402.060 habitantes en Moldavia en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -108601,6 +111290,7 @@
         "en": "The World Bank estimates about 17,993,485 people in Netherlands in 2024.",
         "es": "El Banco Mundial estima unos 17.993.485 habitantes en Países Bajos en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108632,6 +111322,7 @@
         "en": "The World Bank estimates about 11,552,876 people in Jordan in 2024.",
         "es": "El Banco Mundial estima unos 11.552.876 habitantes en Jordania en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108663,6 +111354,7 @@
         "en": "The World Bank estimates about 251,269,164 people in Pakistan in 2024.",
         "es": "El Banco Mundial estima unos 251.269.164 habitantes en Pakistán en 2024."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -108694,6 +111386,7 @@
         "en": "The World Bank estimates about 14,047,786 people in Burundi in 2024.",
         "es": "El Banco Mundial estima unos 14.047.786 habitantes en Burundi en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108725,6 +111418,7 @@
         "en": "The World Bank estimates about 7,494,498 people in Turkmenistan in 2024.",
         "es": "El Banco Mundial estima unos 7.494.498 habitantes en Turkmenistán en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108756,6 +111450,7 @@
         "en": "The World Bank estimates about 130,861,007 people in Mexico in 2024.",
         "es": "El Banco Mundial estima unos 130.861.007 habitantes en México en 2024."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -108787,6 +111482,7 @@
         "en": "The World Bank estimates about 23,548,781 people in Burkina Faso in 2024.",
         "es": "El Banco Mundial estima unos 23.548.781 habitantes en Burkina Faso en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108818,6 +111514,7 @@
         "en": "The World Bank estimates about 21,314,956 people in Zambia in 2024.",
         "es": "El Banco Mundial estima unos 21.314.956 habitantes en Zambia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108849,6 +111546,7 @@
         "en": "The World Bank estimates about 5,976,992 people in Denmark in 2024.",
         "es": "El Banco Mundial estima unos 5.976.992 habitantes en Dinamarca en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108880,6 +111578,7 @@
         "en": "The World Bank estimates about 69,281,000 people in United Kingdom in 2024.",
         "es": "El Banco Mundial estima unos 69.281.000 habitantes en Reino Unido en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108911,6 +111610,7 @@
         "en": "The World Bank estimates about 24,478,595 people in Mali in 2024.",
         "es": "El Banco Mundial estima unos 24.478.595 habitantes en Mali en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108942,6 +111642,7 @@
         "en": "The World Bank estimates about 50,015,092 people in Uganda in 2024.",
         "es": "El Banco Mundial estima unos 50.015.092 habitantes en Uganda en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -108973,6 +111674,7 @@
         "en": "The World Bank estimates about 6,036,860 people in Singapore in 2024.",
         "es": "El Banco Mundial estima unos 6.036.860 habitantes en Singapur en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109004,6 +111706,7 @@
         "en": "The World Bank estimates about 9,646 people in Tuvalu in 2024.",
         "es": "El Banco Mundial estima unos 9.646 habitantes en Tuvalu en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -109035,6 +111738,7 @@
         "en": "The World Bank estimates about 10,202,830 people in Azerbaijan in 2024.",
         "es": "El Banco Mundial estima unos 10.202.830 habitantes en Azerbaiyán en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109066,6 +111770,7 @@
         "en": "The World Bank estimates about 33,977 people in San Marino in 2024.",
         "es": "El Banco Mundial estima unos 33.977 habitantes en San Marino en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -109097,6 +111802,7 @@
         "en": "The World Bank estimates about 12,413,315 people in Bolivia in 2024.",
         "es": "El Banco Mundial estima unos 12.413.315 habitantes en Bolivia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109128,6 +111834,7 @@
         "en": "The World Bank estimates about 14,462,724 people in Benin in 2024.",
         "es": "El Banco Mundial estima unos 14.462.724 habitantes en Benín en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109159,6 +111866,7 @@
         "en": "The World Bank estimates about 12,277,109 people in Tunisia in 2024.",
         "es": "El Banco Mundial estima unos 12.277.109 habitantes en Túnez en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109190,6 +111898,7 @@
         "en": "The World Bank estimates about 20,592,571 people in Kazakhstan in 2024.",
         "es": "El Banco Mundial estima unos 20.592.571 habitantes en Kazajistán en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109221,6 +111930,7 @@
         "en": "The World Bank estimates about 121,354 people in Seychelles in 2024.",
         "es": "El Banco Mundial estima unos 121.354 habitantes en Seychelles en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -109252,6 +111962,7 @@
         "en": "The World Bank estimates about 35,300,280 people in Saudi Arabia in 2024.",
         "es": "El Banco Mundial estima unos 35.300.280 habitantes en Arabia Saudí en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109283,6 +111994,7 @@
         "en": "The World Bank estimates about 9,177,982 people in Austria in 2024.",
         "es": "El Banco Mundial estima unos 9.177.982 habitantes en Austria en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109314,6 +112026,7 @@
         "en": "The World Bank estimates about 3,534,503 people in Mongolia in 2024.",
         "es": "El Banco Mundial estima unos 3.534.503 habitantes en Mongolia en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -109345,6 +112058,7 @@
         "en": "The World Bank estimates about 68,560,157 people in Tanzania in 2024.",
         "es": "El Banco Mundial estima unos 68.560.157 habitantes en Tanzania en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109376,6 +112090,7 @@
         "en": "The World Bank estimates about 10,825,703 people in Honduras in 2024.",
         "es": "El Banco Mundial estima unos 10.825.703 habitantes en Honduras en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109407,6 +112122,7 @@
         "en": "The World Bank estimates about 117,207 people in Grenada in 2024.",
         "es": "El Banco Mundial estima unos 117.207 habitantes en Grenada en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -109438,6 +112154,7 @@
         "en": "The World Bank estimates about 46,814,308 people in Algeria in 2024.",
         "es": "El Banco Mundial estima unos 46.814.308 habitantes en Argelia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109469,6 +112186,7 @@
         "en": "The World Bank estimates about 40,451 people in Liechtenstein in 2024.",
         "es": "El Banco Mundial estima unos 40.451 habitantes en Liechtenstein en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -109500,6 +112218,7 @@
         "en": "The World Bank estimates about 5,169,395 people in Mauritania in 2024.",
         "es": "El Banco Mundial estima unos 5.169.395 habitantes en Mauritania en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109531,6 +112250,7 @@
         "en": "The World Bank estimates about 568,847 people in Malta in 2024.",
         "es": "El Banco Mundial estima unos 568.847 habitantes en Malta en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -109562,6 +112282,7 @@
         "en": "The World Bank estimates about 50,448,963 people in Sudan in 2024.",
         "es": "El Banco Mundial estima unos 50.448.963 habitantes en Sudán en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109593,6 +112314,7 @@
         "en": "The World Bank estimates about 113,160 people in Micronesia in 2024.",
         "es": "El Banco Mundial estima unos 113.160 habitantes en Micronesia en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -109624,6 +112346,7 @@
         "en": "The World Bank estimates about 3,143,491 people in Qatar in 2024.",
         "es": "El Banco Mundial estima unos 3.143.491 habitantes en Catar en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -109655,6 +112378,7 @@
         "en": "The World Bank estimates about 173,562,364 people in Bangladesh in 2024.",
         "es": "El Banco Mundial estima unos 173.562.364 habitantes en Bangladesh en 2024."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -109686,6 +112410,7 @@
         "en": "The World Bank estimates about 6,929,153 people in Paraguay in 2024.",
         "es": "El Banco Mundial estima unos 6.929.153 habitantes en Paraguay en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109717,6 +112442,7 @@
         "en": "The World Bank estimates about 3,912,672 people in Georgia in 2024.",
         "es": "El Banco Mundial estima unos 3.912.672 habitantes en Georgia en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -109748,6 +112474,7 @@
         "en": "The World Bank estimates about 46,042,015 people in Iraq in 2024.",
         "es": "El Banco Mundial estima unos 46.042.015 habitantes en Irak en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109779,6 +112506,7 @@
         "en": "The World Bank estimates about 2,377,128 people in Albania in 2024.",
         "es": "El Banco Mundial estima unos 2.377.128 habitantes en Albania en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -109810,6 +112538,7 @@
         "en": "The World Bank estimates about 54,500,091 people in Myanmar in 2024.",
         "es": "El Banco Mundial estima unos 54.500.091 habitantes en Myanmar en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109841,6 +112570,7 @@
         "en": "The World Bank estimates about 18,406,359 people in Guatemala in 2024.",
         "es": "El Banco Mundial estima unos 18.406.359 habitantes en Guatemala en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109872,6 +112602,7 @@
         "en": "The World Bank estimates about 9,006,644 people in Switzerland in 2024.",
         "es": "El Banco Mundial estima unos 9.006.644 habitantes en Suiza en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109903,6 +112634,7 @@
         "en": "The World Bank estimates about 31,964,956 people in Madagascar in 2024.",
         "es": "El Banco Mundial estima unos 31.964.956 habitantes en Madagascar en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109934,6 +112666,7 @@
         "en": "The World Bank estimates about 8,642,022 people in Sierra Leone in 2024.",
         "es": "El Banco Mundial estima unos 8.642.022 habitantes en Sierra Leone en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -109965,6 +112698,7 @@
         "en": "The World Bank estimates about 3,535,603 people in Eritrea in 2024.",
         "es": "El Banco Mundial estima unos 3.535.603 habitantes en Eritrea en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -109996,6 +112730,7 @@
         "en": "The World Bank estimates about 68,775,952 people in France in 2024.",
         "es": "El Banco Mundial estima unos 68.775.952 habitantes en Francia en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -110027,6 +112762,7 @@
         "en": "The World Bank estimates about 134,518 people in Kiribati in 2024.",
         "es": "El Banco Mundial estima unos 134.518 habitantes en Kiribati en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -110058,6 +112794,7 @@
         "en": "The World Bank estimates about 1,450,935,791 people in India in 2024.",
         "es": "El Banco Mundial estima unos 1.450.935.791 habitantes en India en 2024."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -110089,6 +112826,7 @@
         "en": "The World Bank estimates about 91,567,738 people in Iran in 2024.",
         "es": "El Banco Mundial estima unos 91.567.738 habitantes en Iran en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -110120,6 +112858,7 @@
         "en": "The World Bank estimates about 100,616 people in Saint Vincent and the Grenadines in 2024.",
         "es": "El Banco Mundial estima unos 100.616 habitantes en San Vicente y Granadinas en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -110151,6 +112890,7 @@
         "en": "The World Bank estimates about 283,487,931 people in Indonesia in 2024.",
         "es": "El Banco Mundial estima unos 283.487.931 habitantes en Indonesia en 2024."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -110182,6 +112922,7 @@
         "en": "The World Bank estimates about 93,772 people in Antigua and Barbuda in 2024.",
         "es": "El Banco Mundial estima unos 93.772 habitantes en Antigua y Barbuda en 2024."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -110213,6 +112954,7 @@
         "en": "The World Bank estimates about 5,805,962 people in Lebanon in 2024.",
         "es": "El Banco Mundial estima unos 5.805.962 habitantes en Líbano en 2024."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -110247,6 +112989,7 @@
         "en": "384,400 km on average — and reflected sunlight takes about 1.3 seconds to travel back to your eyes.",
         "es": "384.400 km de media; la luz reflejada tarda unos 1,3 segundos en llegar a tus ojos."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Moon"
     },
     {
@@ -110269,6 +113012,7 @@
         "en": "At around 70 beats per minute, that adds up to roughly 100,000 beats a day.",
         "es": "A unas 70 pulsaciones por minuto, la cifra ronda los 100.000 latidos diarios."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Heart_rate"
     },
     {
@@ -110292,6 +113036,7 @@
         "en": "About 4.5–5.5 litres — roughly 7–8% of body weight.",
         "es": "Entre 4,5 y 5,5 litros, en torno al 7–8 % del peso corporal."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Blood_volume"
     },
     {
@@ -110315,6 +113060,7 @@
         "en": "8,849 m, according to the joint China–Nepal survey in 2020.",
         "es": "8.849 m, según la medición conjunta de China y Nepal de 2020."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Mount_Everest"
     },
     {
@@ -110337,6 +113083,7 @@
         "en": "Around 49 million residents (INE estimate for 2025).",
         "es": "Unos 49 millones de habitantes (estimación del INE para 2025)."
       },
+      "difficulty": 1,
       "source": "https://www.ine.es/"
     },
     {
@@ -110360,6 +113107,7 @@
         "en": "About 505 km as the crow flies; closer to 620 km by road.",
         "es": "Unos 505 km en línea recta; por carretera son cerca de 620 km."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Barcelona"
     },
     {
@@ -110383,6 +113131,7 @@
         "en": "365 × 24 × 60 × 60 = 31,536,000 seconds.",
         "es": "365 × 24 × 60 × 60 = 31.536.000 segundos."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Year"
     },
     {
@@ -110405,6 +113154,7 @@
         "en": "About 86 billion neurons, per the Azevedo et al. (2009) estimate.",
         "es": "Unos 86.000 millones de neuronas, según Azevedo et al. (2009)."
       },
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/List_of_animals_by_number_of_neurons"
     },
     {
@@ -110428,6 +113178,7 @@
         "en": "Roughly 28,000 km/h (≈7.7 km/s) — one full orbit about every 90 minutes.",
         "es": "Unos 28.000 km/h (≈7,7 km/s): una órbita completa cada ~90 minutos."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/International_Space_Station"
     },
     {
@@ -110451,6 +113202,7 @@
         "en": "50 m × 25 m × 2 m = 2,500 m³ = 2,500,000 litres.",
         "es": "50 m × 25 m × 2 m = 2.500 m³ = 2.500.000 litros."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Olympic-size_swimming_pool"
     },
     {
@@ -110473,6 +113225,7 @@
         "en": "About 333,000 Earth masses — the Sun is the heavyweight of the family.",
         "es": "Unas 333.000 masas terrestres: el Sol es el peso pesado de la familia."
       },
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Sun"
     },
     {
@@ -110496,6 +113249,7 @@
         "en": "330 m with the antennas; when it opened in 1889 it measured 312 m.",
         "es": "330 m con antenas; cuando se inauguró en 1889 medía 312 m."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Eiffel_Tower"
     },
     {
@@ -110519,6 +113273,7 @@
         "en": "40,075 km around the equator (40,008 km pole to pole) — the metre was roughly one ten-millionth of the pole-to-equator distance.",
         "es": "40.075 km en el ecuador (40.008 km de polo a polo); el metro se definió como una diezmillonésima de esa distancia."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Earth"
     },
     {
@@ -110542,6 +113297,7 @@
         "en": "Exactly 299,792,458 m/s by definition — about 1.08 billion km/h, or 7.5 laps around Earth every second.",
         "es": "Exactamente 299.792.458 m/s por definición: unos 1.080 millones de km/h, o 7,5 vueltas a la Tierra por segundo."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Speed_of_light"
     },
     {
@@ -110565,6 +113321,7 @@
         "en": "About 180 kg — roughly the weight of two adults, and the largest known heart of any animal.",
         "es": "Unos 180 kg: más o menos el peso de dos personas adultas y el mayor corazón conocido de cualquier animal."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Blue_whale"
     },
     {
@@ -110588,6 +113345,7 @@
         "en": "506,030 km², including the Balearic and Canary Islands and the autonomous cities of Ceuta and Melilla.",
         "es": "506.030 km², incluidas las islas Baleares y Canarias y las ciudades autónomas de Ceuta y Melilla."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Spain"
     },
     {
@@ -110611,6 +113369,7 @@
         "en": "About 500 s — 8 minutes 20 seconds for light to cover the 150 million km between Sun and Earth.",
         "es": "Unos 500 s: 8 minutos y 20 segundos para recorrer los 150 millones de km que separan el Sol de la Tierra."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Sunlight"
     },
     {
@@ -110634,6 +113393,7 @@
         "en": "21,196 km in China’s 2012 heritage survey — slightly more than half of Earth’s equatorial circumference.",
         "es": "21.196 km según el inventario patrimonial chino de 2012, algo más de la mitad de la circunferencia terrestre."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Great_Wall_of_China"
     },
     {
@@ -110656,6 +113416,7 @@
         "en": "193 member states since South Sudan joined in 2011; the Holy See and Palestine are non-member observers.",
         "es": "193 Estados miembros desde que Sudán del Sur se incorporó en 2011; la Santa Sede y Palestina son observadores no miembros."
       },
+      "difficulty": 1,
       "source": "https://www.un.org/en/about-us/member-states"
     },
     {
@@ -110679,6 +113440,7 @@
         "en": "About 155 km around West Berlin: 43 km cut through the city centre and the rest separated it from East Germany.",
         "es": "Unos 155 km alrededor de Berlín Occidental: 43 km atravesaban el centro y el resto lo separaban de la RDA."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Berlin_Wall"
     },
     {
@@ -110702,6 +113464,7 @@
         "en": "226.3 km in total: a 3.86 km swim, a 180.25 km bike ride and a 42.2 km marathon.",
         "es": "226,3 km en total: 3,86 km de natación, 180,25 km de ciclismo y un maratón de 42,2 km."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Ironman_Triathlon"
     },
     {
@@ -110725,6 +113488,7 @@
         "en": "175 minutes — just under three hours, and the theatrical runtime listed by the British Board of Film Classification.",
         "es": "175 minutos, casi tres horas: la duración oficial en cines según la BBFC británica."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/The_Godfather"
     },
     {
@@ -110748,6 +113512,7 @@
         "en": "Almost exactly 1,000 g: the kilogram was originally defined as the mass of one cubic decimetre (1 litre) of water.",
         "es": "Casi exactamente 1.000 g: el kilogramo se definió originalmente como la masa de un decímetro cúbico (1 litro) de agua."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Litre"
     },
     {
@@ -110771,6 +113536,7 @@
         "en": "22.4 L (22.414 more precisely) at 0 °C and 1 atm; at 25 °C the same mole fills about 24.5 L.",
         "es": "22,4 L (22,414 con más precisión) a 0 °C y 1 atm; a 25 °C ese mismo mol ocupa unos 24,5 L."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Molar_volume"
     },
     {
@@ -110793,6 +113559,7 @@
         "en": "A modern full symphony orchestra typically has 80 to 100 musicians, with around 90 as a common benchmark.",
         "es": "Una orquesta sinfónica completa suele tener entre 80 y 100 músicos, con unos 90 como referencia habitual."
       },
+      "difficulty": 2,
       "categories": [
         "music",
         "everyday"
@@ -110830,6 +113597,7 @@
         "en": "The Köchel catalogue lists 626 works by Mozart, composed before his death at age 35.",
         "es": "El catálogo Köchel recoge 626 obras de Mozart, compuestas antes de morir a los 35 años."
       },
+      "difficulty": 3,
       "categories": [
         "music",
         "history"
@@ -110862,6 +113630,7 @@
         "en": "Challenger Deep descends nearly 11,000 metres below sea level (about 10,984 m).",
         "es": "El abismo Challenger desciende casi 11.000 metros bajo el nivel del mar (unos 10.984 m)."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -110893,6 +113662,7 @@
         "en": "The Sun's photosphere sits at roughly 5,500 °C (about 5,778 K).",
         "es": "La fotosfera solar ronda los 5.500 °C (unos 5.778 K)."
       },
+      "difficulty": 2,
       "categories": [
         "science",
         "space"
@@ -110925,6 +113695,7 @@
         "en": "China's 2012 archaeological survey measured 21,196 km of walls, trenches and natural barriers across all dynasties.",
         "es": "El estudio arqueológico chino de 2012 midió 21.196 km sumando murallas, fosos y barreras de todas las dinastías."
       },
+      "difficulty": 2,
       "categories": [
         "history",
         "landmark"
@@ -110957,6 +113728,7 @@
         "en": "Spain's official IGN coastline totals about 7,905 km (roughly 4,900 km peninsular plus ~3,000 km on islands).",
         "es": "El litoral oficial de España suma unos 7.905 km (cerca de 4.900 km peninsulares y unos 3.000 km insulares)."
       },
+      "difficulty": 2,
       "categories": [
         "spain",
         "geography"
@@ -110988,6 +113760,7 @@
         "en": "Linguistic catalogues such as Ethnologue count roughly 7,100 living languages worldwide.",
         "es": "Catálogos lingüísticos como Ethnologue contabilizan alrededor de 7.100 lenguas vivas en todo el mundo."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "everyday"
@@ -111019,6 +113792,7 @@
         "en": "At 24 fps, two hours (7,200 seconds) requires 172,800 individual frames.",
         "es": "A 24 fotogramas por segundo, dos horas (7.200 segundos) equivalen a 172.800 fotogramas."
       },
+      "difficulty": 2,
       "categories": [
         "film",
         "everyday"
@@ -111050,6 +113824,7 @@
         "en": "The IOC capped Paris 2024 at roughly 10,500 athletes across 329 medal events.",
         "es": "El COI fijó la participación de París 2024 en unos 10.500 deportistas en 329 pruebas."
       },
+      "difficulty": 2,
       "categories": [
         "sport",
         "world"
@@ -111082,6 +113857,7 @@
         "en": "Fossils from Jebel Irhoud in Morocco date early Homo sapiens to roughly 300,000 years ago.",
         "es": "Los fósiles de Jebel Irhoud en Marruecos sitúan los primeros Homo sapiens hace unos 300.000 años."
       },
+      "difficulty": 3,
       "categories": [
         "time",
         "history"
@@ -111113,6 +113889,7 @@
         "en": "At ~14 breaths per minute, an adult takes roughly 20,000 breaths every 24 hours.",
         "es": "A unas 14 respiraciones por minuto, una persona adulta realiza alrededor de 20.000 respiraciones al día."
       },
+      "difficulty": 1,
       "categories": [
         "everyday",
         "biology"
@@ -111145,6 +113922,7 @@
         "en": "The World Bank gives Afghanistan a surface area of about 653,000 km² (2024).",
         "es": "El Banco Mundial atribuye a Afganistán una superficie de unos 653.000 km² (2024)."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -111176,6 +113954,7 @@
         "en": "Titanium has a standard atomic weight of about 47.867 u (PubChem/Wikidata).",
         "es": "Titanio tiene un peso atómico estándar de unos 47,867 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Ti:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -111204,6 +113983,7 @@
         "en": "The World Bank gives Sierra Leone a surface area of about 72,300 km² (2024).",
         "es": "El Banco Mundial atribuye a Sierra Leone una superficie de unos 72.300 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -111236,6 +114016,7 @@
         "en": "Neptune has a diameter of about 49,528 km.",
         "es": "Neptuno tiene un diámetro de unos 49.528 km."
       },
+      "difficulty": 3,
       "factKey": "space:neptune:diameter",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -111263,6 +114044,7 @@
         "en": "Cerium has a standard atomic weight of about 140.116 u (PubChem/Wikidata).",
         "es": "Cerio tiene un peso atómico estándar de unos 140,116 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Ce:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -111291,6 +114073,7 @@
         "en": "The World Bank gives Burkina Faso a surface area of about 274,000 km² (2024).",
         "es": "El Banco Mundial atribuye a Burkina Faso una superficie de unos 274.000 km² (2024)."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -111323,6 +114106,7 @@
         "en": "Mercury has a diameter of about 4,879 km.",
         "es": "Mercurio tiene un diámetro de unos 4.879 km."
       },
+      "difficulty": 3,
       "factKey": "space:mercury:diameter",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -111350,6 +114134,7 @@
         "en": "Samarium has a standard atomic weight of about 150.400 u (PubChem/Wikidata).",
         "es": "Samario tiene un peso atómico estándar de unos 150,400 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Sm:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -111378,6 +114163,7 @@
         "en": "The World Bank gives Timor-Leste a surface area of about 14,900 km² (2024).",
         "es": "El Banco Mundial atribuye a Timor Oriental una superficie de unos 14.900 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -111410,6 +114196,7 @@
         "en": "Earth has a diameter of about 12,756 km.",
         "es": "Tierra tiene un diámetro de unos 12.756 km."
       },
+      "difficulty": 3,
       "factKey": "space:earth:diameter",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -111437,6 +114224,7 @@
         "en": "Platinum has a standard atomic weight of about 195.080 u (PubChem/Wikidata).",
         "es": "Platino tiene un peso atómico estándar de unos 195,080 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Pt:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -111465,6 +114253,7 @@
         "en": "The World Bank gives Central African Republic a surface area of about 623,000 km² (2024).",
         "es": "El Banco Mundial atribuye a República Centroafricana una superficie de unos 623.000 km² (2024)."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -111497,6 +114286,7 @@
         "en": "Uranus has a diameter of about 51,118 km.",
         "es": "Urano tiene un diámetro de unos 51.118 km."
       },
+      "difficulty": 3,
       "factKey": "space:uranus:diameter",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -111524,6 +114314,7 @@
         "en": "Boron has a standard atomic weight of about 10.810 u (PubChem/Wikidata).",
         "es": "Boro tiene un peso atómico estándar de unos 10,810 u (PubChem/Wikidata)."
       },
+      "difficulty": 2,
       "factKey": "element:B:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -111552,6 +114343,7 @@
         "en": "The World Bank gives North Macedonia a surface area of about 25,700 km² (2024).",
         "es": "El Banco Mundial atribuye a Macedonia del Norte una superficie de unos 25.700 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -111584,6 +114376,7 @@
         "en": "Pluto has a diameter of about 2,376 km.",
         "es": "Plutón tiene un diámetro de unos 2.376 km."
       },
+      "difficulty": 3,
       "factKey": "space:pluto:diameter",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -111611,6 +114404,7 @@
         "en": "Yttrium has a standard atomic weight of about 88.906 u (PubChem/Wikidata).",
         "es": "Itrio tiene un peso atómico estándar de unos 88,906 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Y:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -111639,6 +114433,7 @@
         "en": "The World Bank gives Cape Verde a surface area of about 4,030 km² (2024).",
         "es": "El Banco Mundial atribuye a Cabo Verde una superficie de unos 4.030 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -111671,6 +114466,7 @@
         "en": "Saturn has a diameter of about 120,536 km.",
         "es": "Saturno tiene un diámetro de unos 120.536 km."
       },
+      "difficulty": 2,
       "factKey": "space:saturn:diameter",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -111698,6 +114494,7 @@
         "en": "Radium has a standard atomic weight of about 226.025 u (PubChem/Wikidata).",
         "es": "Radio tiene un peso atómico estándar de unos 226,025 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Ra:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -111726,6 +114523,7 @@
         "en": "The World Bank gives San Marino a surface area of about 61 km² (2024).",
         "es": "El Banco Mundial atribuye a San Marino una superficie de unos 61 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -111758,6 +114556,7 @@
         "en": "the Moon has a diameter of about 3,475 km.",
         "es": "la Luna tiene un diámetro de unos 3.475 km."
       },
+      "difficulty": 3,
       "factKey": "space:moon:diameter",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -111785,6 +114584,7 @@
         "en": "Selenium has a standard atomic weight of about 78.970 u (PubChem/Wikidata).",
         "es": "Selenio tiene un peso atómico estándar de unos 78,970 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Se:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -111813,6 +114613,7 @@
         "en": "The World Bank gives Saint Kitts and Nevis a surface area of about 261 km² (2024).",
         "es": "El Banco Mundial atribuye a San Cristóbal y Nieves una superficie de unos 261 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -111845,6 +114646,7 @@
         "en": "Jupiter has a diameter of about 142,984 km.",
         "es": "Júpiter tiene un diámetro de unos 142.984 km."
       },
+      "difficulty": 2,
       "factKey": "space:jupiter:diameter",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -111872,6 +114674,7 @@
         "en": "Meitnerium has a standard atomic weight of about 278.157 u (PubChem/Wikidata).",
         "es": "Meitnerio tiene un peso atómico estándar de unos 278,157 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Mt:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -111900,6 +114703,7 @@
         "en": "The World Bank gives United Kingdom a surface area of about 244,000 km² (2024).",
         "es": "El Banco Mundial atribuye a Reino Unido una superficie de unos 244.000 km² (2024)."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -111932,6 +114736,7 @@
         "en": "Venus has a diameter of about 12,104 km.",
         "es": "Venus tiene un diámetro de unos 12.104 km."
       },
+      "difficulty": 3,
       "factKey": "space:venus:diameter",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -111959,6 +114764,7 @@
         "en": "Promethium has a standard atomic weight of about 144.913 u (PubChem/Wikidata).",
         "es": "Prometio tiene un peso atómico estándar de unos 144,913 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Pm:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -111987,6 +114793,7 @@
         "en": "The World Bank gives Saint Lucia a surface area of about 616 km² (2024).",
         "es": "El Banco Mundial atribuye a Santa Lucía una superficie de unos 616 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -112019,6 +114826,7 @@
         "en": "Mars has a diameter of about 6,792 km.",
         "es": "Marte tiene un diámetro de unos 6.792 km."
       },
+      "difficulty": 3,
       "factKey": "space:mars:diameter",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -112046,6 +114854,7 @@
         "en": "Holmium has a standard atomic weight of about 164.930 u (PubChem/Wikidata).",
         "es": "Holmio tiene un peso atómico estándar de unos 164,930 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Ho:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112074,6 +114883,7 @@
         "en": "The World Bank gives Trinidad and Tobago a surface area of about 5,130 km² (2024).",
         "es": "El Banco Mundial atribuye a Trinidad y Tobago una superficie de unos 5.130 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -112105,6 +114915,7 @@
         "en": "Radon has a standard atomic weight of about 222.018 u (PubChem/Wikidata).",
         "es": "Radón tiene un peso atómico estándar de unos 222,018 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Rn:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112133,6 +114944,7 @@
         "en": "The World Bank gives Marshall Islands a surface area of about 181 km² (2024).",
         "es": "El Banco Mundial atribuye a Islas Marshall una superficie de unos 181 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -112164,6 +114976,7 @@
         "en": "Francium has a standard atomic weight of about 223.020 u (PubChem/Wikidata).",
         "es": "Francio tiene un peso atómico estándar de unos 223,020 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Fr:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112192,6 +115005,7 @@
         "en": "The World Bank gives DR Congo a surface area of about 2,350,000 km² (2024).",
         "es": "El Banco Mundial atribuye a Congo (Rep. Dem.) una superficie de unos 2.350.000 km² (2024)."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -112223,6 +115037,7 @@
         "en": "Barium has a standard atomic weight of about 137.330 u (PubChem/Wikidata).",
         "es": "Bario tiene un peso atómico estándar de unos 137,330 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Ba:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112251,6 +115066,7 @@
         "en": "The World Bank gives South Korea a surface area of about 100,000 km² (2024).",
         "es": "El Banco Mundial atribuye a Corea del Sur una superficie de unos 100.000 km² (2024)."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -112282,6 +115098,7 @@
         "en": "Krypton has a standard atomic weight of about 83.800 u (PubChem/Wikidata).",
         "es": "Kriptón tiene un peso atómico estándar de unos 83,800 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Kr:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112310,6 +115127,7 @@
         "en": "The World Bank gives Papua New Guinea a surface area of about 463,000 km² (2024).",
         "es": "El Banco Mundial atribuye a Papúa Nueva Guinea una superficie de unos 463.000 km² (2024)."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -112341,6 +115159,7 @@
         "en": "Sulfur has a standard atomic weight of about 32.070 u (PubChem/Wikidata).",
         "es": "Azufre tiene un peso atómico estándar de unos 32,070 u (PubChem/Wikidata)."
       },
+      "difficulty": 2,
       "factKey": "element:S:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112369,6 +115188,7 @@
         "en": "The World Bank gives New Zealand a surface area of about 268,000 km² (2024).",
         "es": "El Banco Mundial atribuye a Nueva Zelanda una superficie de unos 268.000 km² (2024)."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -112400,6 +115220,7 @@
         "en": "Uranium has a standard atomic weight of about 238.029 u (PubChem/Wikidata).",
         "es": "Uranio tiene un peso atómico estándar de unos 238,029 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:U:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112428,6 +115249,7 @@
         "en": "The World Bank gives Antigua and Barbuda a surface area of about 440 km² (2024).",
         "es": "El Banco Mundial atribuye a Antigua y Barbuda una superficie de unos 440 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -112459,6 +115281,7 @@
         "en": "Darmstadtium has a standard atomic weight of about 282.166 u (PubChem/Wikidata).",
         "es": "Darmstatio tiene un peso atómico estándar de unos 282,166 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Ds:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112487,6 +115310,7 @@
         "en": "The World Bank gives Sri Lanka a surface area of about 65,600 km² (2024).",
         "es": "El Banco Mundial atribuye a Sri Lanka una superficie de unos 65.600 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -112518,6 +115342,7 @@
         "en": "Mendelevium has a standard atomic weight of about 258.098 u (PubChem/Wikidata).",
         "es": "Mendelevio tiene un peso atómico estándar de unos 258,098 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Md:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112546,6 +115371,7 @@
         "en": "The World Bank gives Costa Rica a surface area of about 51,100 km² (2024).",
         "es": "El Banco Mundial atribuye a Costa Rica una superficie de unos 51.100 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -112577,6 +115403,7 @@
         "en": "Iridium has a standard atomic weight of about 192.220 u (PubChem/Wikidata).",
         "es": "Iridio tiene un peso atómico estándar de unos 192,220 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Ir:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112605,6 +115432,7 @@
         "en": "The World Bank gives Ivory Coast a surface area of about 322,000 km² (2024).",
         "es": "El Banco Mundial atribuye a Costa de Marfil una superficie de unos 322.000 km² (2024)."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -112636,6 +115464,7 @@
         "en": "Ruthenium has a standard atomic weight of about 101.100 u (PubChem/Wikidata).",
         "es": "Rutenio tiene un peso atómico estándar de unos 101,100 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Ru:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112664,6 +115493,7 @@
         "en": "The World Bank gives Saint Vincent and the Grenadines a surface area of about 389 km² (2024).",
         "es": "El Banco Mundial atribuye a San Vicente y Granadinas una superficie de unos 389 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -112695,6 +115525,7 @@
         "en": "Thorium has a standard atomic weight of about 232.038 u (PubChem/Wikidata).",
         "es": "Torio tiene un peso atómico estándar de unos 232,038 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Th:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112723,6 +115554,7 @@
         "en": "The World Bank gives Saudi Arabia a surface area of about 2,150,000 km² (2024).",
         "es": "El Banco Mundial atribuye a Arabia Saudí una superficie de unos 2.150.000 km² (2024)."
       },
+      "difficulty": 1,
       "categories": [
         "geography",
         "world"
@@ -112754,6 +115586,7 @@
         "en": "Ytterbium has a standard atomic weight of about 173.050 u (PubChem/Wikidata).",
         "es": "Iterbio tiene un peso atómico estándar de unos 173,050 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Yb:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112782,6 +115615,7 @@
         "en": "The World Bank gives São Tomé and Príncipe a surface area of about 960 km² (2024).",
         "es": "El Banco Mundial atribuye a Santo Tomé y Príncipe una superficie de unos 960 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -112813,6 +115647,7 @@
         "en": "Lithium has a standard atomic weight of about 7.000 u (PubChem/Wikidata).",
         "es": "Litio tiene un peso atómico estándar de unos 7,000 u (PubChem/Wikidata)."
       },
+      "difficulty": 2,
       "factKey": "element:Li:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112841,6 +115676,7 @@
         "en": "The World Bank gives Equatorial Guinea a surface area of about 28,100 km² (2024).",
         "es": "El Banco Mundial atribuye a Guinea Ecuatorial una superficie de unos 28.100 km² (2024)."
       },
+      "difficulty": 3,
       "categories": [
         "geography",
         "world"
@@ -112872,6 +115708,7 @@
         "en": "Helium has a standard atomic weight of about 4.003 u (PubChem/Wikidata).",
         "es": "Helio tiene un peso atómico estándar de unos 4,003 u (PubChem/Wikidata)."
       },
+      "difficulty": 2,
       "factKey": "element:He:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112899,6 +115736,7 @@
         "en": "Oganesson has a standard atomic weight of about 295.216 u (PubChem/Wikidata).",
         "es": "Oganesón tiene un peso atómico estándar de unos 295,216 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Og:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112926,6 +115764,7 @@
         "en": "Bromine has a standard atomic weight of about 79.900 u (PubChem/Wikidata).",
         "es": "Bromo tiene un peso atómico estándar de unos 79,900 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Br:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112953,6 +115792,7 @@
         "en": "Gadolinium has a standard atomic weight of about 157.250 u (PubChem/Wikidata).",
         "es": "Gadolinio tiene un peso atómico estándar de unos 157,250 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Gd:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -112980,6 +115820,7 @@
         "en": "Aluminum has a standard atomic weight of about 26.982 u (PubChem/Wikidata).",
         "es": "Aluminio tiene un peso atómico estándar de unos 26,982 u (PubChem/Wikidata)."
       },
+      "difficulty": 2,
       "factKey": "element:Al:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -113007,6 +115848,7 @@
         "en": "Thulium has a standard atomic weight of about 168.934 u (PubChem/Wikidata).",
         "es": "Tulio tiene un peso atómico estándar de unos 168,934 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Tm:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -113034,6 +115876,7 @@
         "en": "Rhenium has a standard atomic weight of about 186.207 u (PubChem/Wikidata).",
         "es": "Renio tiene un peso atómico estándar de unos 186,207 u (PubChem/Wikidata)."
       },
+      "difficulty": 3,
       "factKey": "element:Re:atomic-mass",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -113065,6 +115908,7 @@
         "en": "A football pitch is about 105 m long and a tennis court 23.77 m, so roughly 4.4 times.",
         "es": "Un campo de fútbol mide unos 105 m y una pista de tenis 23,77 m: unas 4,4 veces."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Association_football_pitch"
     },
     {
@@ -113089,6 +115933,7 @@
         "en": "330 m compared with 93 m including the pedestal gives about 3.55×.",
         "es": "330 m frente a 93 m con pedestal dan unas 3,55 veces."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Eiffel_Tower"
     },
     {
@@ -113113,6 +115958,7 @@
         "en": "172.5 divided by 104 is about 1.66.",
         "es": "172,5 entre 104 da unas 1,66 veces."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia"
     },
     {
@@ -113137,6 +115983,7 @@
         "en": "About 150 tonnes versus 6 tonnes — roughly 25 times.",
         "es": "Unas 150 toneladas frente a 6: alrededor de 25 veces."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Blue_whale"
     },
     {
@@ -113161,6 +116008,7 @@
         "en": "About 282,000 km across versus 12,742 km — roughly 22 times.",
         "es": "Unos 282.000 km de diámetro frente a 12.742 km: aproximadamente 22 veces."
       },
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Rings_of_Saturn"
     },
     {
@@ -113185,6 +116033,7 @@
         "en": "297 mm divided by 210 mm is about 1.41, the square root of 2.",
         "es": "297 mm entre 210 mm son unas 1,41 veces, la raíz de 2."
       },
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/ISO_216"
     },
     {
@@ -113209,6 +116058,7 @@
         "en": "About 146.6 m tall versus roughly 1.7 m — around 86 times.",
         "es": "Unos 146,6 m frente a 1,70 m: alrededor de 86 veces."
       },
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza"
     },
     {
@@ -113233,6 +116083,7 @@
         "en": "10.44 m/s versus 1.39 m/s — about 7.5 times faster.",
         "es": "10,44 m/s frente a 1,39 m/s: unas 7,5 veces más rápido."
       },
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Usain_Bolt"
     },
     {
@@ -113257,6 +116108,7 @@
         "en": "Jupiter's equatorial diameter is ~142,984 km versus Earth's ~12,742 km — about 11.2 times wider.",
         "es": "El diámetro ecuatorial de Júpiter es de ~142.984 km frente a los ~12.742 km de la Tierra: unas 11,2 veces más ancho."
       },
+      "difficulty": 2,
       "categories": [
         "science",
         "space"
@@ -113296,6 +116148,7 @@
         "en": "The Western Roman Empire spanned about 503 years, roughly twice the ~250 years since 1776.",
         "es": "El Imperio romano de Occidente abarcó unos 503 años, aproximadamente el doble de los ~250 años transcurridos desde 1776."
       },
+      "difficulty": 2,
       "categories": [
         "history",
         "time"
@@ -113329,6 +116182,7 @@
         "en": "Russia covers ~17.1 million km² versus Spain's ~506,000 km² — about 33.8 times larger.",
         "es": "Rusia ocupa ~17,1 millones de km² frente a los ~506.000 km² de España: unas 33,8 veces más grande."
       },
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -113362,6 +116216,7 @@
         "en": "The extended trilogy runs 683 minutes (~11 h 23 min), about 6.2 times a 110-minute film.",
         "es": "La trilogía extendida dura 683 minutos (11 h 23 min), unas 6,2 veces una película de 110 minutos."
       },
+      "difficulty": 1,
       "categories": [
         "film",
         "time"
@@ -113395,6 +116250,7 @@
         "en": "C8 vibrates at 4,186 Hz while A0 is 27.5 Hz — a ratio of about 152×.",
         "es": "Do8 vibra a 4.186 Hz frente a los 27,5 Hz de La0: una relación de unas 152 veces."
       },
+      "difficulty": 2,
       "categories": [
         "music",
         "science"
@@ -113428,6 +116284,7 @@
         "en": "A year (365.24 days) divided by a synodic month (29.53 days) is about 12.4 lunar cycles.",
         "es": "Un año (365,24 días) dividido por un mes sinódico (29,53 días) da unos 12,4 ciclos lunares."
       },
+      "difficulty": 1,
       "categories": [
         "time",
         "space"
@@ -113461,6 +116318,7 @@
         "en": "At 1,235 km/h, sound travels about 10.3 times faster than a car at 120 km/h.",
         "es": "A 1.235 km/h, el sonido viaja unas 10,3 veces más rápido que un coche a 120 km/h."
       },
+      "difficulty": 1,
       "categories": [
         "everyday",
         "science"
@@ -113494,6 +116352,7 @@
         "en": "At 828 m versus 330 m, the Burj Khalifa is roughly 2.5 times taller than the Eiffel Tower.",
         "es": "Con 828 m frente a 330 m, el Burj Khalifa es aproximadamente 2,5 veces más alto que la Torre Eiffel."
       },
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography"
@@ -113527,6 +116386,7 @@
         "en": "A cheetah's top burst (~120 km/h) is roughly 2.7 times Usain Bolt's peak of 44.7 km/h.",
         "es": "La velocidad punta de un guepardo (~120 km/h) es unas 2,7 veces la marca máxima de Bolt (44,7 km/h)."
       },
+      "difficulty": 2,
       "categories": [
         "biology",
         "science"
@@ -113560,6 +116420,7 @@
         "en": "A 105 × 68 m pitch (7,140 m²) is about 27.4 times a 23.77 × 10.97 m doubles court (260.8 m²).",
         "es": "Un campo de 105 × 68 m (7.140 m²) es unas 27,4 veces una pista de dobles de 260,8 m²."
       },
+      "difficulty": 1,
       "categories": [
         "sport",
         "everyday"
@@ -113593,6 +116454,7 @@
         "en": "Madrid (~3.42 million) has roughly 4.9 times the municipal population of Seville (~690,000).",
         "es": "Madrid (~3,42 millones) tiene casi 4,9 veces la población municipal de Sevilla (~690.000)."
       },
+      "difficulty": 2,
       "categories": [
         "spain",
         "geography"
@@ -113626,6 +116488,7 @@
         "en": "The Pacific (~165 million km²) is roughly 1.9 times the area of the Atlantic (~85 million km²).",
         "es": "El Pacífico (~165 millones de km²) tiene casi 1,9 veces la superficie del Atlántico (~85 millones de km²)."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -113659,6 +116522,7 @@
         "en": "Neptune orbits at an average distance of 30.1 astronomical units — about 30 times Earth's distance from the Sun.",
         "es": "Neptuno orbita a una media de 30,1 unidades astronómicas, unas 30 veces la distancia de la Tierra al Sol."
       },
+      "difficulty": 3,
       "categories": [
         "space",
         "science"
@@ -113692,6 +116556,7 @@
         "en": "At roughly 6,000 kg, a large bull African elephant weighs about 80 times a 75 kg person.",
         "es": "Con unos 6.000 kg, un gran elefante africano macho pesa unas 80 veces una persona de 75 kg."
       },
+      "difficulty": 1,
       "categories": [
         "biology",
         "everyday"
@@ -113725,6 +116590,7 @@
         "en": "Protactinium has an atomic mass of about 231.04 u and Palladium about 106.42 u, so roughly 2.17 times heavier.",
         "es": "Protactinio tiene una masa atómica de unos 231,04 u y Paladio unos 106,42 u: unas 2,17 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Pa-Pd",
       "source": "https://www.wikidata.org/wiki/Q1109",
       "sourceTitle": {
@@ -113754,6 +116620,7 @@
         "en": "Uranus has about 8,680 × 10²² kg versus Mercury at 33.0 × 10²² kg, about 263 times.",
         "es": "Urano tiene unos 8.680 × 10²² kg frente a Mercurio con 33,0 × 10²² kg: unas 263 veces."
       },
+      "difficulty": 2,
       "factKey": "sizing:space:mass:uranus-mercury",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -113783,6 +116650,7 @@
         "en": "Tin has an atomic mass of about 118.71 u and Carbon about 12.01 u, so roughly 9.88 times heavier.",
         "es": "Estaño tiene una masa atómica de unos 118,71 u y Carbono unos 12,01 u: unas 9,88 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Sn-C",
       "source": "https://www.wikidata.org/wiki/Q1096",
       "sourceTitle": {
@@ -113812,6 +116680,7 @@
         "en": "Earth has about 597 × 10²² kg versus Mars at 64.2 × 10²² kg, about 9.3 times.",
         "es": "Tierra tiene unos 597 × 10²² kg frente a Marte con 64,2 × 10²² kg: unas 9,3 veces."
       },
+      "difficulty": 2,
       "factKey": "sizing:space:mass:earth-mars",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -113841,6 +116710,7 @@
         "en": "Radium has an atomic mass of about 226.03 u and Argon about 39.90 u, so roughly 5.66 times heavier.",
         "es": "Radio tiene una masa atómica de unos 226,03 u y Argón unos 39,90 u: unas 5,66 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Ra-Ar",
       "source": "https://www.wikidata.org/wiki/Q1128",
       "sourceTitle": {
@@ -113870,6 +116740,7 @@
         "en": "Vanuatu covers about 12,189 km² versus Samoa at 2,840 km², roughly 4,3 times.",
         "es": "Vanuatu mide unos 12.189 km² frente a Samoa con 2.840 km²: unas 4,3 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -113903,6 +116774,7 @@
         "en": "Jupiter has about 189,800 × 10²² kg versus Neptune at 10,200.0 × 10²² kg, about 18.6 times.",
         "es": "Júpiter tiene unos 189.800 × 10²² kg frente a Neptuno con 10.200,0 × 10²² kg: unas 18,6 veces."
       },
+      "difficulty": 2,
       "factKey": "sizing:space:mass:jupiter-neptune",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -113932,6 +116804,7 @@
         "en": "Mendelevium has an atomic mass of about 258.10 u and Carbon about 12.01 u, so roughly 21.49 times heavier.",
         "es": "Mendelevio tiene una masa atómica de unos 258,10 u y Carbono unos 12,01 u: unas 21,49 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Md-C",
       "source": "https://www.wikidata.org/wiki/Q1898",
       "sourceTitle": {
@@ -113961,6 +116834,7 @@
         "en": "Jamaica covers about 10,991 km² versus Trinidad and Tobago at 5,128 km², roughly 2,1 times.",
         "es": "Jamaica mide unos 10.991 km² frente a Trinidad y Tobago con 5.128 km²: unas 2,1 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -113994,6 +116868,7 @@
         "en": "Saturn has about 56,800 × 10²² kg versus Mars at 64.2 × 10²² kg, about 884.7 times.",
         "es": "Saturno tiene unos 56.800 × 10²² kg frente a Marte con 64,2 × 10²² kg: unas 884,7 veces."
       },
+      "difficulty": 2,
       "factKey": "sizing:space:mass:saturn-mars",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -114023,6 +116898,7 @@
         "en": "Rubidium has an atomic mass of about 85.47 u and Argon about 39.90 u, so roughly 2.14 times heavier.",
         "es": "Rubidio tiene una masa atómica de unos 85,47 u y Argón unos 39,90 u: unas 2,14 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Rb-Ar",
       "source": "https://www.wikidata.org/wiki/Q895",
       "sourceTitle": {
@@ -114052,6 +116928,7 @@
         "en": "Chile covers about 756,556 km² versus Paraguay at 406,752 km², roughly 1,9 times.",
         "es": "Chile mide unos 756.556 km² frente a Paraguay con 406.752 km²: unas 1,9 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -114085,6 +116962,7 @@
         "en": "Mars has about 64 × 10²² kg versus Pluto at 1.3 × 10²² kg, about 49.4 times.",
         "es": "Marte tiene unos 64 × 10²² kg frente a Plutón con 1,3 × 10²² kg: unas 49,4 veces."
       },
+      "difficulty": 2,
       "factKey": "sizing:space:mass:mars-pluto",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -114114,6 +116992,7 @@
         "en": "Hassium has an atomic mass of about 271.14 u and Boron about 10.81 u, so roughly 25.08 times heavier.",
         "es": "Hasio tiene una masa atómica de unos 271,14 u y Boro unos 10,81 u: unas 25,08 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Hs-B",
       "source": "https://www.wikidata.org/wiki/Q1252",
       "sourceTitle": {
@@ -114143,6 +117022,7 @@
         "en": "Australia covers about 7,741,220 km² versus Papua New Guinea at 462,840 km², roughly 16,7 times.",
         "es": "Australia mide unos 7.741.220 km² frente a Papúa Nueva Guinea con 462.840 km²: unas 16,7 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -114176,6 +117056,7 @@
         "en": "Venus has about 487 × 10²² kg versus the Moon at 7.3 × 10²² kg, about 66.7 times.",
         "es": "Venus tiene unos 487 × 10²² kg frente a la Luna con 7,3 × 10²² kg: unas 66,7 veces."
       },
+      "difficulty": 2,
       "factKey": "sizing:space:mass:venus-moon",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -114205,6 +117086,7 @@
         "en": "Livermorium has an atomic mass of about 293.20 u and Potassium about 39.10 u, so roughly 7.50 times heavier.",
         "es": "Livermorio tiene una masa atómica de unos 293,20 u y Potasio unos 39,10 u: unas 7,50 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Lv-K",
       "source": "https://www.wikidata.org/wiki/Q1304",
       "sourceTitle": {
@@ -114234,6 +117116,7 @@
         "en": "Russia covers about 17,125,190 km² versus Ukraine at 603,550 km², roughly 28,4 times.",
         "es": "Rusia mide unos 17.125.190 km² frente a Ucrania con 603.550 km²: unas 28,4 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -114267,6 +117150,7 @@
         "en": "Mercury has about 33 × 10²² kg versus the Moon at 7.3 × 10²² kg, about 4.5 times.",
         "es": "Mercurio tiene unos 33 × 10²² kg frente a la Luna con 7,3 × 10²² kg: unas 4,5 veces."
       },
+      "difficulty": 2,
       "factKey": "sizing:space:mass:mercury-moon",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -114296,6 +117180,7 @@
         "en": "Dysprosium has an atomic mass of about 162.50 u and Phosphorus about 30.97 u, so roughly 5.25 times heavier.",
         "es": "Disprosio tiene una masa atómica de unos 162,50 u y Fósforo unos 30,97 u: unas 5,25 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Dy-P",
       "source": "https://www.wikidata.org/wiki/Q1843",
       "sourceTitle": {
@@ -114325,6 +117210,7 @@
         "en": "Eswatini covers about 17,364 km² versus Cape Verde at 4,030 km², roughly 4,3 times.",
         "es": "Suazilandia mide unos 17.364 km² frente a Cabo Verde con 4.030 km²: unas 4,3 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -114358,6 +117244,7 @@
         "en": "Neptune has about 10,200 × 10²² kg versus Mars at 64.2 × 10²² kg, about 158.9 times.",
         "es": "Neptuno tiene unos 10.200 × 10²² kg frente a Marte con 64,2 × 10²² kg: unas 158,9 veces."
       },
+      "difficulty": 2,
       "factKey": "sizing:space:mass:neptune-mars",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -114387,6 +117274,7 @@
         "en": "Thorium has an atomic mass of about 232.04 u and Potassium about 39.10 u, so roughly 5.93 times heavier.",
         "es": "Torio tiene una masa atómica de unos 232,04 u y Potasio unos 39,10 u: unas 5,93 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Th-K",
       "source": "https://www.wikidata.org/wiki/Q1115",
       "sourceTitle": {
@@ -114416,6 +117304,7 @@
         "en": "New Zealand covers about 267,710 km² versus Solomon Islands at 28,446 km², roughly 9,4 times.",
         "es": "Nueva Zelanda mide unos 267.710 km² frente a Islas Salomón con 28.446 km²: unas 9,4 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -114449,6 +117338,7 @@
         "en": "Niobium has an atomic mass of about 92.91 u and Potassium about 39.10 u, so roughly 2.38 times heavier.",
         "es": "Niobio tiene una masa atómica de unos 92,91 u y Potasio unos 39,10 u: unas 2,38 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Nb-K",
       "source": "https://www.wikidata.org/wiki/Q1046",
       "sourceTitle": {
@@ -114478,6 +117368,7 @@
         "en": "Lebanon covers about 10,452 km² versus Brunei at 5,770 km², roughly 1,8 times.",
         "es": "Líbano mide unos 10.452 km² frente a Brunei con 5.770 km²: unas 1,8 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -114511,6 +117402,7 @@
         "en": "Xenon has an atomic mass of about 131.29 u and Cobalt about 58.93 u, so roughly 2.23 times heavier.",
         "es": "Xenón tiene una masa atómica de unos 131,29 u y Cobalto unos 58,93 u: unas 2,23 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Xe-Co",
       "source": "https://www.wikidata.org/wiki/Q1106",
       "sourceTitle": {
@@ -114540,6 +117432,7 @@
         "en": "Togo covers about 56,785 km² versus Lesotho at 30,360 km², roughly 1,9 times.",
         "es": "Togo mide unos 56.785 km² frente a Lesotho con 30.360 km²: unas 1,9 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -114573,6 +117466,7 @@
         "en": "Seaborgium has an atomic mass of about 269.13 u and Magnesium about 24.30 u, so roughly 11.07 times heavier.",
         "es": "Seaborgio tiene una masa atómica de unos 269,13 u y Magnesio unos 24,30 u: unas 11,07 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Sg-Mg",
       "source": "https://www.wikidata.org/wiki/Q1234",
       "sourceTitle": {
@@ -114602,6 +117496,7 @@
         "en": "Costa Rica covers about 51,100 km² versus Haiti at 27,750 km², roughly 1,8 times.",
         "es": "Costa Rica mide unos 51.100 km² frente a Haití con 27.750 km²: unas 1,8 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -114635,6 +117530,7 @@
         "en": "Curium has an atomic mass of about 247.07 u and Iron about 55.84 u, so roughly 4.42 times heavier.",
         "es": "Curio tiene una masa atómica de unos 247,07 u y Hierro unos 55,84 u: unas 4,42 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Cm-Fe",
       "source": "https://www.wikidata.org/wiki/Q1876",
       "sourceTitle": {
@@ -114664,6 +117560,7 @@
         "en": "Brazil covers about 8,510,420 km² versus Argentina at 2,780,400 km², roughly 3,1 times.",
         "es": "Brasil mide unos 8.510.420 km² frente a Argentina con 2.780.400 km²: unas 3,1 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -114697,6 +117594,7 @@
         "en": "Darmstadtium has an atomic mass of about 282.17 u and Manganese about 54.94 u, so roughly 5.14 times heavier.",
         "es": "Darmstatio tiene una masa atómica de unos 282,17 u y Manganeso unos 54,94 u: unas 5,14 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Ds-Mn",
       "source": "https://www.wikidata.org/wiki/Q1266",
       "sourceTitle": {
@@ -114726,6 +117624,7 @@
         "en": "Sri Lanka covers about 65,610 km² versus Bhutan at 38,390 km², roughly 1,7 times.",
         "es": "Sri Lanka mide unos 65.610 km² frente a Bután con 38.390 km²: unas 1,7 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -114759,6 +117658,7 @@
         "en": "Iridium has an atomic mass of about 192.22 u and Sodium about 22.99 u, so roughly 8.36 times heavier.",
         "es": "Iridio tiene una masa atómica de unos 192,22 u y Sodio unos 22,99 u: unas 8,36 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Ir-Na",
       "source": "https://www.wikidata.org/wiki/Q877",
       "sourceTitle": {
@@ -114788,6 +117688,7 @@
         "en": "China covers about 9,562,910 km² versus India at 3,287,263 km², roughly 2,9 times.",
         "es": "China mide unos 9.562.910 km² frente a India con 3.287.263 km²: unas 2,9 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -114821,6 +117722,7 @@
         "en": "Einsteinium has an atomic mass of about 252.08 u and Palladium about 106.42 u, so roughly 2.37 times heavier.",
         "es": "Einstenio tiene una masa atómica de unos 252,08 u y Paladio unos 106,42 u: unas 2,37 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Es-Pd",
       "source": "https://www.wikidata.org/wiki/Q1892",
       "sourceTitle": {
@@ -114850,6 +117752,7 @@
         "en": "Cyprus covers about 9,250 km² versus Luxembourg at 2,590 km², roughly 3,6 times.",
         "es": "Chipre mide unos 9.250 km² frente a Luxemburgo con 2.590 km²: unas 3,6 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -114883,6 +117786,7 @@
         "en": "Berkelium has an atomic mass of about 247.07 u and Strontium about 87.62 u, so roughly 2.82 times heavier.",
         "es": "Berkelio tiene una masa atómica de unos 247,07 u y Estroncio unos 87,62 u: unas 2,82 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Bk-Sr",
       "source": "https://www.wikidata.org/wiki/Q1882",
       "sourceTitle": {
@@ -114912,6 +117816,7 @@
         "en": "Mongolia covers about 1,564,116 km² versus Pakistan at 796,100 km², roughly 2 times.",
         "es": "Mongolia mide unos 1.564.116 km² frente a Pakistán con 796.100 km²: unas 2 veces."
       },
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -114945,6 +117850,7 @@
         "en": "Osmium has an atomic mass of about 190.20 u and Niobium about 92.91 u, so roughly 2.05 times heavier.",
         "es": "Osmio tiene una masa atómica de unos 190,20 u y Niobio unos 92,91 u: unas 2,05 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Os-Nb",
       "source": "https://www.wikidata.org/wiki/Q751",
       "sourceTitle": {
@@ -114974,6 +117880,7 @@
         "en": "Lead has an atomic mass of about 207.00 u and Cobalt about 58.93 u, so roughly 3.51 times heavier.",
         "es": "Plomo tiene una masa atómica de unos 207,00 u y Cobalto unos 58,93 u: unas 3,51 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Pb-Co",
       "source": "https://www.wikidata.org/wiki/Q708",
       "sourceTitle": {
@@ -115003,6 +117910,7 @@
         "en": "Barium has an atomic mass of about 137.33 u and Cobalt about 58.93 u, so roughly 2.33 times heavier.",
         "es": "Bario tiene una masa atómica de unos 137,33 u y Cobalto unos 58,93 u: unas 2,33 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Ba-Co",
       "source": "https://www.wikidata.org/wiki/Q1112",
       "sourceTitle": {
@@ -115032,6 +117940,7 @@
         "en": "Platinum has an atomic mass of about 195.08 u and Neon about 20.18 u, so roughly 9.67 times heavier.",
         "es": "Platino tiene una masa atómica de unos 195,08 u y Neón unos 20,18 u: unas 9,67 veces más pesado."
       },
+      "difficulty": 3,
       "factKey": "sizing:element:mass:Pt-Ne",
       "source": "https://www.wikidata.org/wiki/Q880",
       "sourceTitle": {
@@ -115123,6 +118032,7 @@
           ]
         }
       ],
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/South_America"
     },
     {
@@ -115265,6 +118175,7 @@
           ]
         }
       ],
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Autonomous_communities_of_Spain"
     },
     {
@@ -115336,6 +118247,7 @@
           ]
         }
       ],
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Noble_gas"
     },
     {
@@ -115516,6 +118428,7 @@
           ]
         }
       ],
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Steven_Spielberg_filmography"
     },
     {
@@ -115734,6 +118647,7 @@
           ]
         }
       ],
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Musical_instrument"
     },
     {
@@ -115854,6 +118768,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Spanish_language"
     },
     {
@@ -115940,6 +118855,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Solar_System"
     },
     {
@@ -116070,6 +118986,7 @@
           ]
         }
       ],
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/List_of_chemical_elements"
     },
     {
@@ -116129,6 +119046,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Austria"
     },
     {
@@ -116193,6 +119111,7 @@
           ]
         }
       ],
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/United_Nations_Security_Council"
     },
     {
@@ -116255,6 +119174,7 @@
           "tier": 4
         }
       ],
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/FIFA_World_Cup"
     },
     {
@@ -116314,6 +119234,7 @@
           ]
         }
       ],
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Canary_Islands"
     },
     {
@@ -116405,6 +119326,7 @@
           ]
         }
       ],
+      "difficulty": 3,
       "source": "https://en.wikipedia.org/wiki/Seven_Wonders_of_the_Ancient_World"
     },
     {
@@ -116457,6 +119379,7 @@
           "tier": 3
         }
       ],
+      "difficulty": 2,
       "source": "https://en.wikipedia.org/wiki/Official_languages_of_the_United_Nations"
     },
     {
@@ -116507,6 +119430,7 @@
           "tier": 3
         }
       ],
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Month"
     },
     {
@@ -116562,6 +119486,7 @@
           "tier": 3
         }
       ],
+      "difficulty": 1,
       "source": "https://en.wikipedia.org/wiki/Chess_piece"
     },
     {
@@ -116656,6 +119581,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -116746,6 +119672,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -116841,6 +119768,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -116902,6 +119830,7 @@
           "tier": 4
         }
       ],
+      "difficulty": 1,
       "categories": [
         "world",
         "geography"
@@ -117041,6 +119970,7 @@
           ]
         }
       ],
+      "difficulty": 1,
       "categories": [
         "world",
         "everyday"
@@ -117135,6 +120065,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "world",
         "geography"
@@ -117199,6 +120130,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 1,
       "categories": [
         "spain",
         "geography"
@@ -117278,6 +120210,7 @@
           ]
         }
       ],
+      "difficulty": 1,
       "categories": [
         "spain",
         "geography"
@@ -117394,6 +120327,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "spain",
         "everyday"
@@ -117509,6 +120443,7 @@
           ]
         }
       ],
+      "difficulty": 2,
       "categories": [
         "spain",
         "history"
@@ -117612,6 +120547,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 1,
       "categories": [
         "science",
         "everyday"
@@ -117709,6 +120645,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "science",
         "everyday"
@@ -117846,6 +120783,7 @@
           ]
         }
       ],
+      "difficulty": 2,
       "categories": [
         "science",
         "history"
@@ -117943,6 +120881,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 1,
       "categories": [
         "biology",
         "science"
@@ -118049,6 +120988,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 1,
       "categories": [
         "biology",
         "everyday"
@@ -118139,6 +121079,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "biology",
         "science"
@@ -118239,6 +121180,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 1,
       "categories": [
         "biology",
         "everyday"
@@ -118323,6 +121265,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "space",
         "science"
@@ -118423,6 +121366,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "space",
         "science"
@@ -118522,6 +121466,7 @@
           ]
         }
       ],
+      "difficulty": 3,
       "categories": [
         "space",
         "history"
@@ -118632,6 +121577,7 @@
           "tier": 4
         }
       ],
+      "difficulty": 1,
       "categories": [
         "history",
         "world"
@@ -118721,6 +121667,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "history",
         "world"
@@ -118828,6 +121775,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "history",
         "science"
@@ -118917,6 +121865,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "history",
         "world"
@@ -119016,6 +121965,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 1,
       "categories": [
         "landmark",
         "world"
@@ -119115,6 +122065,7 @@
           ]
         }
       ],
+      "difficulty": 2,
       "categories": [
         "landmark",
         "geography"
@@ -119211,6 +122162,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "landmark",
         "spain"
@@ -119305,6 +122257,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 1,
       "categories": [
         "film",
         "world"
@@ -119411,6 +122364,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 1,
       "categories": [
         "film",
         "world"
@@ -119540,6 +122494,7 @@
           ]
         }
       ],
+      "difficulty": 2,
       "categories": [
         "film",
         "world"
@@ -119635,6 +122590,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 1,
       "categories": [
         "music",
         "everyday"
@@ -119753,6 +122709,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "music",
         "history"
@@ -119845,6 +122802,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 1,
       "categories": [
         "music",
         "world"
@@ -119945,6 +122903,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 1,
       "categories": [
         "sport",
         "world"
@@ -120038,6 +122997,7 @@
           ]
         }
       ],
+      "difficulty": 2,
       "categories": [
         "sport",
         "spain"
@@ -120122,6 +123082,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "time",
         "science"
@@ -120216,6 +123177,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 1,
       "categories": [
         "time",
         "everyday"
@@ -120319,6 +123281,7 @@
           ]
         }
       ],
+      "difficulty": 2,
       "categories": [
         "time",
         "history"
@@ -120416,6 +123379,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 1,
       "categories": [
         "everyday",
         "biology"
@@ -120522,6 +123486,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 1,
       "categories": [
         "everyday",
         "sport"
@@ -120587,6 +123552,7 @@
           "tier": 4
         }
       ],
+      "difficulty": 2,
       "factKey": "everyday:si-base-units",
       "source": "https://www.bipm.org/en/publications/si-brochure",
       "sourceTitle": {
@@ -120632,6 +123598,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:sport:ballon:2020",
       "source": "https://www.wikidata.org/wiki/Q166177",
       "sourceTitle": {
@@ -120692,6 +123659,7 @@
           "tier": 3
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:space:planets",
       "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
       "sourceTitle": {
@@ -120762,6 +123730,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:film:best-picture:1960",
       "source": "https://www.wikidata.org/wiki/Q102427",
       "sourceTitle": {
@@ -120822,6 +123791,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:sport:ballon:2000",
       "source": "https://www.wikidata.org/wiki/Q166177",
       "sourceTitle": {
@@ -120887,6 +123857,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 3,
       "factKey": "rarity:music:composer:Q7317",
       "source": "https://www.wikidata.org/wiki/Q7317",
       "sourceTitle": {
@@ -120952,6 +123923,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:film:best-picture:2000",
       "source": "https://www.wikidata.org/wiki/Q102427",
       "sourceTitle": {
@@ -121012,6 +123984,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:sport:ballon:1990",
       "source": "https://www.wikidata.org/wiki/Q166177",
       "sourceTitle": {
@@ -121072,6 +124045,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:peace:1980",
       "source": "https://www.wikidata.org/wiki/Q35637",
       "sourceTitle": {
@@ -121365,6 +124339,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -121489,6 +124464,7 @@
           "tier": 4
         }
       ],
+      "difficulty": 1,
       "factKey": "rarity:element:first-20",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -121554,6 +124530,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:spain:provinces:Q5739",
       "source": "https://www.wikidata.org/wiki/Q5739",
       "sourceTitle": {
@@ -121614,6 +124591,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:film:best-picture:1990",
       "source": "https://www.wikidata.org/wiki/Q102427",
       "sourceTitle": {
@@ -121674,6 +124652,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:peace:2020",
       "source": "https://www.wikidata.org/wiki/Q35637",
       "sourceTitle": {
@@ -121804,6 +124783,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -121913,6 +124893,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -122047,6 +125028,7 @@
           "tier": 3
         }
       ],
+      "difficulty": 3,
       "factKey": "rarity:element:discovered-before-1800",
       "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
       "sourceTitle": {
@@ -122102,6 +125084,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:spain:provinces:Q5783",
       "source": "https://www.wikidata.org/wiki/Q5783",
       "sourceTitle": {
@@ -122152,6 +125135,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:film:best-picture:2010",
       "source": "https://www.wikidata.org/wiki/Q102427",
       "sourceTitle": {
@@ -122222,6 +125206,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:literature:2000",
       "source": "https://www.wikidata.org/wiki/Q37922",
       "sourceTitle": {
@@ -122457,6 +125442,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -122661,6 +125647,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -122720,6 +125707,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:film:best-picture:2020",
       "source": "https://www.wikidata.org/wiki/Q102427",
       "sourceTitle": {
@@ -122805,6 +125793,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:peace:1900",
       "source": "https://www.wikidata.org/wiki/Q35637",
       "sourceTitle": {
@@ -122890,6 +125879,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -122959,6 +125949,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:film:best-picture:1940",
       "source": "https://www.wikidata.org/wiki/Q102427",
       "sourceTitle": {
@@ -123019,6 +126010,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:peace:1930",
       "source": "https://www.wikidata.org/wiki/Q35637",
       "sourceTitle": {
@@ -123258,6 +126250,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -123312,6 +126305,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:film:best-picture:1980",
       "source": "https://www.wikidata.org/wiki/Q102427",
       "sourceTitle": {
@@ -123397,6 +126391,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:peace:2010",
       "source": "https://www.wikidata.org/wiki/Q35637",
       "sourceTitle": {
@@ -123517,6 +126512,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -123591,6 +126587,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:film:best-picture:1930",
       "source": "https://www.wikidata.org/wiki/Q102427",
       "sourceTitle": {
@@ -124171,6 +127168,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:literature-laureates",
       "source": "https://www.wikidata.org/wiki/Q37922",
       "sourceTitle": {
@@ -124424,6 +127422,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -124498,6 +127497,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:film:best-picture:1950",
       "source": "https://www.wikidata.org/wiki/Q102427",
       "sourceTitle": {
@@ -124563,6 +127563,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:literature:1990",
       "source": "https://www.wikidata.org/wiki/Q37922",
       "sourceTitle": {
@@ -124653,6 +127654,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -124732,6 +127734,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:film:best-picture:1970",
       "source": "https://www.wikidata.org/wiki/Q102427",
       "sourceTitle": {
@@ -124797,6 +127800,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:peace:1970",
       "source": "https://www.wikidata.org/wiki/Q35637",
       "sourceTitle": {
@@ -124887,6 +127891,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -124956,6 +127961,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:literature:1980",
       "source": "https://www.wikidata.org/wiki/Q37922",
       "sourceTitle": {
@@ -125061,6 +128067,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "categories": [
         "geography",
         "world"
@@ -125125,6 +128132,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:literature:1900",
       "source": "https://www.wikidata.org/wiki/Q37922",
       "sourceTitle": {
@@ -125170,6 +128178,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:literature:2020",
       "source": "https://www.wikidata.org/wiki/Q37922",
       "sourceTitle": {
@@ -125230,6 +128239,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:literature:1960",
       "source": "https://www.wikidata.org/wiki/Q37922",
       "sourceTitle": {
@@ -125285,6 +128295,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:peace:1950",
       "source": "https://www.wikidata.org/wiki/Q35637",
       "sourceTitle": {
@@ -125355,6 +128366,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:peace:2000",
       "source": "https://www.wikidata.org/wiki/Q35637",
       "sourceTitle": {
@@ -125935,6 +128947,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:peace-laureates",
       "source": "https://www.wikidata.org/wiki/Q35637",
       "sourceTitle": {
@@ -126005,6 +129018,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:literature:1950",
       "source": "https://www.wikidata.org/wiki/Q37922",
       "sourceTitle": {
@@ -126050,6 +129064,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:peace:1940",
       "source": "https://www.wikidata.org/wiki/Q35637",
       "sourceTitle": {
@@ -126120,6 +129135,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:literature:1920",
       "source": "https://www.wikidata.org/wiki/Q37922",
       "sourceTitle": {
@@ -126195,6 +129211,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:literature:1970",
       "source": "https://www.wikidata.org/wiki/Q37922",
       "sourceTitle": {
@@ -126250,6 +129267,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:peace:1920",
       "source": "https://www.wikidata.org/wiki/Q35637",
       "sourceTitle": {
@@ -126300,6 +129318,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:literature:1940",
       "source": "https://www.wikidata.org/wiki/Q37922",
       "sourceTitle": {
@@ -126360,6 +129379,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:literature:1910",
       "source": "https://www.wikidata.org/wiki/Q37922",
       "sourceTitle": {
@@ -126405,6 +129425,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:peace:1960",
       "source": "https://www.wikidata.org/wiki/Q35637",
       "sourceTitle": {
@@ -126470,6 +129491,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:literature:2010",
       "source": "https://www.wikidata.org/wiki/Q37922",
       "sourceTitle": {
@@ -126570,6 +129592,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:peace:1990",
       "source": "https://www.wikidata.org/wiki/Q35637",
       "sourceTitle": {
@@ -126635,6 +129658,7 @@
           "tier": 5
         }
       ],
+      "difficulty": 2,
       "factKey": "rarity:history:literature:1930",
       "source": "https://www.wikidata.org/wiki/Q37922",
       "sourceTitle": {

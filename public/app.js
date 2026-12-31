@@ -1893,16 +1893,25 @@
     var dv = diveView;
     if (!dv) { view = 'result'; renderResult(); return; }
     var mix = dv.answers.map(function (a) { return { kind: a.kind, item: findItem(a.kind, a.id) }; });
-    var seed = dv.date + ':' + dv.preset + ':' + (dv.blitz ? 'b' : 'n');
-    var sim = L.simulateDive(mix, seed, 1500);
-    var pct = L.percentileOf(dv.score, sim.scores);
-    var hist = L.scoreHistogram(sim.scores, dv.max, 5);
+    var seed = dv.date + ':' + dv.preset + ':' + (dv.category || 'all') + ':' + (dv.blitz ? 'b' : 'n');
+    /* Live aggregate snapshots can be passed in once enough real players exist;
+       until then resolveCrowd() returns the deterministic simulated crowd. */
+    var crowd = L.resolveCrowd(mix, seed);
+    var live = crowd.source === 'live';
+    var sim = { perIndex: crowd.prompts, players: crowd.players };
+    var playersLabel = L.formatNumber(crowd.players, S.lang);
+    var pct = L.percentileFromCounts(dv.score, crowd.scoreCounts);
+    var hist = L.histogramFromCounts(crowd.scoreCounts, dv.max, 5);
     var maxCount = Math.max.apply(null, hist.map(function (b) { return b.count; })) || 1;
+    var kMc = live ? 'crowdMcLive' : 'crowdMc';
+    var kMag = live ? 'crowdMagLive' : 'crowdMag';
+    var kRar = live ? 'crowdRarLive' : 'crowdRar';
+    var kTop = live ? 'crowdTopLive' : 'crowdTop';
 
     var html = topbar();
     html += '<section class="card hero result-hero"><div class="eyebrow">' + esc(t('diveTitle')) + ' · ' + esc(resultEyebrow(dv)) + '</div>' +
       '<div class="score-ring dive" style="--p:' + pct + '"><div class="score-ring-in"><div class="result-score">' + pct + '<small>%</small></div></div></div>' +
-      '<div class="result-sub dive-outscored">' + esc(tpl('outscored', { p: pct })) + '</div>' +
+      '<div class="result-sub dive-outscored">' + esc(tpl(live ? 'outscoredLive' : 'outscored', { p: pct, n: playersLabel })) + '</div>' +
       '<div class="result-sub" style="margin-top:8px">' + dv.score + '/' + dv.max + ' · ' + esc(rankFor(dv.score, dv.max)) + '</div>' +
       '</section>';
     // histogram
@@ -1913,7 +1922,7 @@
       html += '<div class="hist-col' + (active ? ' active' : '') + '"><div class="hist-n">' + b.count + '</div>' +
         '<div class="hist-bar" style="height:' + h + '%"></div><div class="hist-lbl">' + (b.lo === b.hi ? b.lo : b.lo + '–' + b.hi) + '</div></div>';
     });
-    html += '</div><div class="fineprint" style="padding:6px 0 0">' + esc(t('diveSub')) + '</div></section>';
+    html += '</div><div class="fineprint" style="padding:6px 0 0">' + esc(tpl(live ? 'diveSubLive' : 'diveSub', { n: playersLabel })) + '</div></section>';
 
     // per-prompt
     dv.answers.forEach(function (a, i) {
@@ -1925,36 +1934,50 @@
         '<span class="bd-pts" style="margin-left:auto">+' + a.pts + '/5</span></div>' +
         '<div class="dl-title">' + esc(itemTitle(a.kind, item)) + '</div>';
       if (a.kind === 'mc') {
-        html += '<div class="dl-stat">' + esc(tpl('crowdMc', { p: stat.correctPct })) + '</div>' +
+        html += '<div class="dl-stat">' + esc(tpl(kMc, { p: stat.correctPct })) + '</div>' +
           '<div class="dl-you">' + esc(t('fbYourAnswer')) + ': ' + esc(a.timeout || a.chosen < 0 ? t('fbNoAnswer') : pick(item.options[a.chosen])) +
           (a.pts ? ' <span class="dl-mark good">' + icon('check') + '</span>' : ' <span class="dl-mark bad">' + icon('x') + ' ' + esc(pick(item.options[item.correct])) + '</span>') + '</div>';
       } else if (a.kind === 'multi') {
         var yourSet = (a.selected || []).slice().sort(function (x, y) { return x - y; }).map(function (x) { return pick(item.options[x]); }).join(' · ');
-        html += '<div class="dl-stat">' + esc(tpl('crowdMc', { p: stat.correctPct })) + '</div>' +
+        html += '<div class="dl-stat">' + esc(tpl(kMc, { p: stat.correctPct })) + '</div>' +
           '<div class="dl-you">' + esc(t('fbYourAnswer')) + ': ' + esc(yourSet || t('fbNoAnswer')) +
           (a.pts ? ' <span class="dl-mark good">' + icon('check') + '</span>' : ' <span class="dl-mark bad">' + icon('x') + ' ' + esc(correctLetters(item) + ' · ' + item.correct.slice().sort(function (x, y) { return x - y; }).map(function (x) { return pick(item.options[x]); }).join(' / ')) + '</span>') + '</div>';
       } else if (a.kind === 'mag' || a.kind === 'numeric' || a.kind === 'sizing') {
-        html += '<div class="dl-stat">' + esc(tpl('crowdMag', { p: stat.within2xPct })) + '</div>' +
+        html += '<div class="dl-stat">' + esc(tpl(kMag, { p: stat.within2xPct })) + '</div>' +
           '<div class="dl-you">' + esc(t('fbActual')) + ': ' + esc(L.formatNumber(item.answer, S.lang) + ' ' + pick(item.unit)) +
           (a.guess != null ? ' · ' + esc(t(a.kind === 'mag' ? 'fbYourGuess' : a.kind === 'sizing' ? 'fbSizingValue' : 'fbYourAnswer').toLowerCase()) + ': ' +
             esc(a.kind === 'sizing' ? L.formatNumber(a.guess, S.lang) + ' ' + pick(item.unit) : magGuessDisplay(a, item, true)) : '') + '</div>';
       } else {
-        var shares = L.rarityShares(item);
+        var answerShares = Array.isArray(stat.answerShares) ? stat.answerShares : null;
+        var shares = (item.answers || []).map(function (ans, idx) {
+          var share = answerShares ? (answerShares[idx] || 0) : L.rarityShareFor(item, ans);
+          return { answer: ans, share: share };
+        }).filter(function (s) { return s.share > 0; });
+        shares.sort(function (x, y) { return y.share - x.share || x.answer.en.localeCompare(y.answer.en); });
         var top = shares.slice(0, 6);
+        var matchedIdx = -1;
         if (a.matched) {
-          html += '<div class="dl-stat">' + esc(tpl('crowdRar', { p: L.formatShare(L.rarityShareFor(item, a.matched), S.lang) })) + '</div>';
+          for (var mi = 0; mi < (item.answers || []).length; mi++) {
+            if (L.sameRarityAnswer(item.answers[mi], a.matched)) { matchedIdx = mi; break; }
+          }
+        }
+        var myShare = matchedIdx >= 0
+          ? (answerShares ? (answerShares[matchedIdx] || 0) : L.rarityShareFor(item, a.matched))
+          : (a.matched ? L.rarityShareFor(item, a.matched) : 0);
+        if (a.matched) {
+          html += '<div class="dl-stat">' + esc(tpl(kRar, { p: L.formatShare(myShare, S.lang) })) + '</div>';
         } else {
           html += '<div class="dl-stat">' + esc(t('fbYourAnswer')) + ': ' + esc(a.text || t('fbNoAnswer')) + ' (+0)</div>';
         }
         // put the player's answer in the visible top list if it isn't there yet
         if (a.matched && !top.some(function (s) { return L.sameRarityAnswer(a.matched, s.answer); })) {
-          var sh = L.rarityShareFor(item, a.matched);
-          top = top.slice(0, 5).concat([{ answer: a.matched, share: sh }]);
+          top = top.slice(0, 5).concat([{ answer: a.matched, share: myShare }]);
         }
-        html += '<div class="eyebrow" style="margin:8px 0 4px">' + esc(t('crowdTop')) + '</div><div class="shares">';
+        var maxShare = top.length ? Math.max(1, top[0].share) : 1;
+        html += '<div class="eyebrow" style="margin:8px 0 4px">' + esc(t(kTop)) + '</div><div class="shares">';
         top.forEach(function (s) {
           var isYou = L.sameRarityAnswer(a.matched, s.answer);
-          var w = Math.max(4, Math.round(s.share / Math.max(1, top[0].share) * 100));
+          var w = Math.max(4, Math.round(s.share / maxShare * 100));
           html += '<div class="share-row' + (isYou ? ' you' : '') + '"><div class="share-name">' + esc(pick(s.answer)) +
             (isYou ? ' <small>(' + esc(t('crowdYou')) + ')</small>' : '') + '</div>' +
             '<div class="share-bar"><i style="width:' + w + '%"></i></div><div class="share-pct">' + L.formatShare(s.share, S.lang) + '</div></div>';

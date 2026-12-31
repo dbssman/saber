@@ -1,21 +1,27 @@
 # Saber — real crowd percentiles and answer distributions (PostgreSQL plan)
 
-Status: **investigation + design plan**, 2026-12-31. No backend or UI changes
-made. Complements [`BACKEND.md`](BACKEND.md), [`DAILY_ROTATION.md`](DAILY_ROTATION.md)
-and [`LEGAL_PRIVACY.md`](LEGAL_PRIVACY.md).
+Status: **investigation + design plan**, 2026-12-31. Launch simulation updated
+2026-12-31 (see §1); no real crowd backend/API/tables yet. Complements
+[`BACKEND.md`](BACKEND.md), [`DAILY_ROTATION.md`](DAILY_ROTATION.md) and
+[`LEGAL_PRIVACY.md`](LEGAL_PRIVACY.md).
 
 ---
 
 ## 1. Current state (verified in code)
 
-- **Dive Log is 100% simulated client-side.** `renderDiveLog()` in
-  `public/app.js` calls `L.simulateDive(mix, seed, 1500)`; `public/logic.js`
-  generates 1,500 fake players with fixed assumptions (55% trivia correct, 85%
-  estimate answered with log-normal error σ=0.65, 12% name-one skipped/weighted
-  by tier) seeded from `date:preset:blitz`. `percentileOf`, `scoreHistogram`
-  and `rarityShares` (fixed tier weights 26/11/4/1) produce the "crowd". Copy
-  in `public/i18n.js` correctly says simulated ("Simulated crowd for now…").
-  This is honest today but not a real feature.
+- **Dive Log is 100% simulated client-side (launch simulation).**
+  `renderDiveLog()` in `public/app.js` calls `L.resolveCrowd(mix, seed)`.
+  `public/logic.js` deterministically draws a daily player count around 1,000
+  (850–1,150) from the `date:preset:category:blitz` seed and simulates answers
+  from each prompt's curated difficulty (1–3) and rarity tiers (weights
+  26/11/4/1), producing realistic score curves, percentiles, per-prompt answer
+  frequencies and "you outscored X% of N simulated players" copy. Runtime items
+  now carry `difficulty` for this. `resolveCrowd()` is the threshold seam: it
+  accepts a live aggregate snapshot (`players`, `scoreCounts`, `prompts`) and
+  switches to `source:"live"` only at `CROWD_LIVE_MIN_PLAYERS = 50`; below that
+  or on an incomplete snapshot it falls back to the clearly labelled simulated
+  crowd and never blends simulated players into live percentages. No real
+  backend/API/tables exist yet, and the simulation never affects user scoring.
 - **What exists in PostgreSQL that could be aggregated:**
   - `daily_results` — one row per **signed-in** user/date with score, max,
     marks, items, `answers_json` (includes raw typed rarity text and numeric

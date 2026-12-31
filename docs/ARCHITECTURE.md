@@ -709,7 +709,7 @@ flowchart LR
 | **Observability** | Structured JSON request logs (pathname only), request ids, `/api/health` with version/uptime/features/groups count, Railway healthcheck; no metrics/tracing/error tracking yet (action B9). |
 | **Performance & footprint** | Runtime bank ~326 KB JS (63 KB gz), `app.js` 157 KB (38 KB gz), `logic.js` 76 KB (22 KB gz), `styles.css` 85 KB (17 KB gz), self-hosted fonts; gzip level 6 >1 KB; SW precache 24 files; no third-party requests. |
 | **Accessibility** | Focus-visible outlines, reduced-motion CSS, native range slider with `aria-valuetext`, aria-pressed toggles, live conversion hint. Gaps: no dialog semantics/focus trap/Escape, whole `#app` `aria-live="polite"`, no skip link, outdated focus shadow colour, no statement/audit (action B6). |
-| **Simulated vs real** | Dive Log percentiles/distributions are client-side simulated (1,500 fake players, fixed assumptions, tier weights 26/11/4/1); demo shop is demo-only; hints/repair currently show simulated rewarded-ad countdowns (actions A5/C2). |
+| **Simulated vs real** | Dive Log percentiles/distributions are client-side simulated (~1,000 virtual players/day, deterministic per day, curated difficulty + tier weights, ready to switch to live aggregates at the threshold); demo shop is demo-only; hints/repair currently show simulated rewarded-ad countdowns (actions A5/C2). |
 
 ---
 

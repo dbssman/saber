@@ -112,7 +112,7 @@ Create a named room, share the **6-character code** or invite link (`?group=CODE
 ## Existing features (kept working)
 
 - **Daily mix** — 8 deterministic prompts from the local date; same for everyone; **Practice** random mix; **Blitz** 25 s/prompt timed practice; **Archive** replays the last 7 classic dailies without touching streak.
-- **Dive Log** — simulated crowd percentile, score histogram, per-prompt stats and name-one answer distributions; labelled simulated.
+- **Dive Log** — deterministic launch simulation (~1,000 virtual players/day) weighted by curated difficulty and rarity tiers: percentile, score histogram, per-prompt stats and name-one answer frequencies; labelled simulated, with a threshold seam for live aggregates later.
 - **Mix Lab** — Classic 4·2·2 vs Naming 2·2·4; streak counts once per day either way; stats per mix.
 - **Challenge a friend** — `?ch=28&chdate=…&chmix=…&chitems=…&chn=…` links; same exact mix for daily, archive, practice and Blitz; win/lose/tie banner.
 - **Streaks / repair / stats** — streak, best, days; streak repair via simulated rewarded ad; fun votes; local experiment stats + JSON export; simulated fair-monetisation shop and rewarded-ad hint flow.

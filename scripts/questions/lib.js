@@ -229,6 +229,9 @@ function runtimeAnswer(a) {
 /** Strip editorial metadata to the exact runtime item shape the app expects. */
 function toRuntimeItem(kind, item) {
   function attachShared(out) {
+    if (Number.isInteger(item.difficulty) && item.difficulty >= 1 && item.difficulty <= 3) {
+      out.difficulty = item.difficulty;
+    }
     if (Array.isArray(item.categories) && item.categories.length) {
       out.categories = item.categories.slice();
     }

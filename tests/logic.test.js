@@ -320,6 +320,120 @@ assert.strictEqual(L.percentileOf(99, popFloor), 99);
 assert.strictEqual(L.percentileOf(40, [40, 40, 35, 20]), 50);
 console.log('ok simulated dive log: shares, deterministic simulation, percentile, histogram');
 
+/* ---------- launch simulated crowd: ~1,000/day, difficulty + tier weights, live switch ---------- */
+const autoCrowd = L.simulateDive(simMix, '2026-12-30:classic:all:n');
+const autoCrowdB = L.simulateDive(simMix, '2026-12-30:classic:all:n');
+assert.strictEqual(autoCrowd.source, 'simulated');
+assert.strictEqual(L.CROWD_SIM_TARGET_PLAYERS, 1000);
+assert.strictEqual(autoCrowd.players, autoCrowdB.players, 'daily player count deterministic');
+assert.ok(autoCrowd.players >= L.CROWD_SIM_MIN_PLAYERS && autoCrowd.players <= L.CROWD_SIM_MAX_PLAYERS, 'player count around 1,000: ' + autoCrowd.players);
+assert.ok(autoCrowd.players >= 850 && autoCrowd.players <= 1150);
+assert.strictEqual(autoCrowd.scores.length, autoCrowd.players);
+assert.deepStrictEqual(autoCrowd.scores, autoCrowdB.scores, 'daily crowd stable through the day');
+assert.strictEqual(autoCrowd.scoreCounts.reduce((s, r) => s + r.count, 0), autoCrowd.players, 'score counts cover all simulated players');
+const dayCounts = ['2026-12-28', '2026-12-29', '2026-12-30', '2026-12-31', '2027-01-01']
+  .map((d) => L.simulateDive(simMix, d + ':classic:all:n').players);
+assert.ok(new Set(dayCounts).size > 1, 'virtual player count varies by day around 1,000: ' + dayCounts.join(','));
+assert.ok(dayCounts.every((n) => n >= 850 && n <= 1150));
+
+// answer frequencies sum to 100 (including skip/unmatched) and are shaped by item difficulty
+autoCrowd.perIndex.forEach((st, idx) => {
+  const item = simMix[idx].item;
+  const total = (st.optionShares || st.answerShares || st.bandShares || []).reduce((s, x) => s + x, 0) + (st.skipPct || 0) + (st.unmatchedPct || 0);
+  assert.ok(Math.abs(total - 100) < 0.7, 'frequencies cover 100% (±rounding): ' + total);
+  if (st.kind === 'mc' || st.kind === 'multi') assert.strictEqual(st.optionShares.length, item.options.length);
+  if (st.kind === 'rarity') assert.strictEqual(st.answerShares.length, item.answers.length);
+  if (st.kind === 'mag' || st.kind === 'numeric' || st.kind === 'sizing') assert.strictEqual(st.bandShares.length, 6);
+});
+
+function mcFixture(id, difficulty) {
+  return { kind: 'mc', item: { id: id, difficulty: difficulty, correct: 1, options: [0, 1, 2, 3] } };
+}
+const diffCrowd = L.simulateDive([mcFixture('easy', 1), mcFixture('hard', 3)], 'difficulty-mc', 3000);
+assert.ok(diffCrowd.perIndex[0].correctPct > diffCrowd.perIndex[1].correctPct + 15,
+  'easier trivia is answered correctly more often: ' + diffCrowd.perIndex[0].correctPct + ' vs ' + diffCrowd.perIndex[1].correctPct);
+assert.ok(diffCrowd.perIndex[0].answeredPct >= diffCrowd.perIndex[1].answeredPct, 'harder prompt has more skips/timeouts');
+const estCrowd = L.simulateDive([
+  { kind: 'mag', item: { id: 'easy-est', difficulty: 1, answer: 100 } },
+  { kind: 'mag', item: { id: 'hard-est', difficulty: 3, answer: 100 } }
+], 'difficulty-est', 3000);
+assert.ok(estCrowd.perIndex[0].within2xPct > estCrowd.perIndex[1].within2xPct, 'easier estimate lands within 2× more often');
+assert.ok(estCrowd.perIndex[0].answeredPct > estCrowd.perIndex[1].answeredPct, 'harder estimate skipped more often');
+const rarPrompt = D.rarity.find((x) => x.id === 'rar-01');
+const rarCrowd = L.simulateDive([
+  { kind: 'rarity', item: Object.assign({}, rarPrompt, { difficulty: 1 }) },
+  { kind: 'rarity', item: Object.assign({}, rarPrompt, { difficulty: 3 }) }
+], 'difficulty-rar', 4000);
+assert.ok(rarCrowd.perIndex[0].answeredPct > rarCrowd.perIndex[1].answeredPct, 'easier name-one prompt answered more often');
+assert.ok(rarCrowd.perIndex[0].skipPct < rarCrowd.perIndex[1].skipPct);
+const rarFreq = L.simulateDive([{ kind: 'rarity', item: rarPrompt }], 'rarity-freq', 6000);
+const tierShares = { 2: [], 3: [], 4: [], 5: [] };
+rarPrompt.answers.forEach((ans, idx) => { tierShares[ans.tier].push(rarFreq.perIndex[0].answerShares[idx]); });
+const avg = (arr) => arr.reduce((s, x) => s + x, 0) / arr.length;
+assert.ok(avg(tierShares[2]) > avg(tierShares[3]) && avg(tierShares[3]) > avg(tierShares[4]) && avg(tierShares[4]) > avg(tierShares[5]),
+  'simulated answer frequencies follow curated rarity tiers');
+
+// aggregated counts agree with population helpers + realistic score curve
+const curveMix = L.dailyMix(D, '2026-12-31', 'classic');
+const curve = L.resolveCrowd(curveMix, '2026-12-31:classic:all:n');
+assert.strictEqual(curve.source, 'simulated');
+assert.deepStrictEqual(L.histogramFromCounts(curve.scoreCounts, 40, 5), L.scoreHistogram(curve.scores, 40, 5), 'counts histogram matches scores histogram');
+for (const s of [0, 10, 20, 30, 40]) {
+  assert.strictEqual(L.percentileFromCounts(s, curve.scoreCounts), L.percentileOf(s, curve.scores), 'percentile from counts matches scores @' + s);
+}
+const meanScore = curve.scores.reduce((s, x) => s + x, 0) / curve.players;
+assert.ok(meanScore > 10 && meanScore < 28, 'realistic daily mean score: ' + meanScore.toFixed(1));
+assert.ok(L.percentileFromCounts(0, curve.scoreCounts) === 0);
+assert.ok(L.percentileFromCounts(40, curve.scoreCounts) >= 90, 'perfect score beats almost everyone');
+assert.ok(L.percentileFromCounts(Math.round(meanScore), curve.scoreCounts) > 15 && L.percentileFromCounts(Math.round(meanScore), curve.scoreCounts) < 85);
+assert.ok(new Set(curve.scores).size >= 8, 'score curve has a realistic spread');
+assert.strictEqual(L.percentileFromCounts(10, [{ score: 10, count: 5 }, { score: 20, count: 5 }]), 0, 'ties are not counted as outscored');
+
+// threshold-based live aggregate switch: below threshold -> deterministic simulation, at threshold -> live
+function liveSnapshot(players) {
+  return {
+    state: 'live', players: players,
+    scoreCounts: [{ score: 10, count: Math.floor(players / 2) }, { score: 30, count: players - Math.floor(players / 2) }],
+    prompts: curveMix.map((c) => ({
+      id: c.item.id, kind: c.kind, answered: players, answeredPct: 100, correctPct: 50, within2xPct: 40,
+      distribution: c.kind === 'rarity' ? [{ key: 'ans:0', share: 60 }, { key: 'unmatched', share: 5 }, { key: 'skip', share: 10 }]
+        : (c.kind === 'mc' || c.kind === 'multi') ? [{ key: 'opt:0', share: 50 }, { key: 'skip', share: 5 }]
+          : [{ key: 'band:5', share: 20 }, { key: 'skip', share: 5 }]
+    }))
+  };
+}
+assert.strictEqual(L.CROWD_LIVE_MIN_PLAYERS, 50);
+const belowLive = L.resolveCrowd(curveMix, '2026-12-31:classic:all:n', { live: liveSnapshot(L.CROWD_LIVE_MIN_PLAYERS - 1) });
+assert.strictEqual(belowLive.source, 'simulated', 'below threshold falls back to simulated crowd');
+assert.ok(belowLive.players >= L.CROWD_SIM_MIN_PLAYERS && belowLive.players <= L.CROWD_SIM_MAX_PLAYERS);
+assert.strictEqual(L.resolveCrowd(curveMix, 'seed', { live: liveSnapshot(200), minLivePlayers: 300 }).source, 'simulated');
+const atLive = L.resolveCrowd(curveMix, 'seed', { live: liveSnapshot(L.CROWD_LIVE_MIN_PLAYERS) });
+assert.strictEqual(atLive.source, 'live', 'threshold switches to real aggregate');
+assert.strictEqual(atLive.players, L.CROWD_LIVE_MIN_PLAYERS);
+assert.strictEqual(atLive.minLivePlayers, L.CROWD_LIVE_MIN_PLAYERS);
+assert.strictEqual(atLive.prompts.length, curveMix.length);
+assert.strictEqual(L.percentileFromCounts(30, atLive.scoreCounts), 50, 'live percentile from aggregate counts');
+const liveMc = atLive.prompts.find((p) => p.kind === 'mc');
+assert.strictEqual(liveMc.correctPct, 50);
+assert.strictEqual(liveMc.optionShares[0], 50);
+assert.strictEqual(liveMc.skipPct, 5);
+const liveRar = atLive.prompts.find((p) => p.kind === 'rarity');
+assert.strictEqual(liveRar.answerShares[0], 60);
+assert.strictEqual(liveRar.unmatchedPct, 5);
+assert.strictEqual(liveRar.skipPct, 10);
+const liveEst = atLive.prompts.find((p) => p.kind === 'mag' || p.kind === 'numeric' || p.kind === 'sizing');
+assert.strictEqual(liveEst.within2xPct, 40);
+assert.strictEqual(liveEst.bandShares[5], 20);
+assert.strictEqual(L.resolveCrowd(curveMix, 'seed', { live: { players: 100, scoreCounts: [], prompts: [] } }).source, 'simulated', 'incomplete live snapshot falls back');
+assert.strictEqual(L.resolveCrowd(curveMix, 'seed', { live: liveSnapshot(100) }).source, 'live');
+
+// zero impact on prompts/scoring data: simulation/resolution never mutates the mix or items
+const beforeMix = JSON.stringify(curveMix);
+L.resolveCrowd(curveMix, 'mutation-check');
+L.resolveCrowd(curveMix, 'mutation-check', { live: liveSnapshot(L.CROWD_LIVE_MIN_PLAYERS) });
+assert.strictEqual(JSON.stringify(curveMix), beforeMix, 'crowd resolution leaves mix/items untouched');
+console.log('ok launch simulated crowd: ~1,000/day deterministic, difficulty/tier-weighted frequencies, live threshold switch');
+
 /* ---------- matcher v2: accents, word order, articles, abbreviations,
    plurals/stems, typos, aliases/synonyms, suggestions, nonsense ---------- */
 const R = (id) => D.rarity.find((x) => x.id === id);

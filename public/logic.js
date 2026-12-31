@@ -1996,11 +1996,36 @@
   }
 
   /* ---------------- simulated distributions ("Dive Log") ----------------
-     No backend yet: answer shares come from the curated rarity tiers and
-     simulated players are generated with a seeded RNG so every device shows
-     the same "crowd" for a given day + mix. Replace with live counts later. */
+     No real crowd API yet: generated virtual players answer the day's mix
+     using the curated difficulty + rarity tiers, seeded from the daily seed so
+     every device sees the same crowd all day (~1,000 players). resolveCrowd()
+     is the single seam for future real aggregates: pass a live snapshot and it
+     switches once live players reach CROWD_LIVE_MIN_PLAYERS; otherwise the
+     simulated crowd is used (never blended into live percentages). */
 
+  var CROWD_SIM_TARGET_PLAYERS = 1000;
+  var CROWD_SIM_MIN_PLAYERS = 850;
+  var CROWD_SIM_MAX_PLAYERS = 1150;
+  var CROWD_LIVE_MIN_PLAYERS = 50;
   var TIER_WEIGHTS = { 2: 26, 3: 11, 4: 4, 5: 1 };
+
+  /* Curated item difficulty is 1 (easy) .. 3 (hard). Profiles set accuracy,
+     estimate spread/skip rates and rarity skip/unmatched rates. */
+  var CROWD_PROFILES = {
+    1: { mc: 0.66, multi: 0.42, mcSkip: 0.04, multiSkip: 0.05, estimateSkip: 0.08, estimateSigma: 0.55, raritySkip: 0.07, rarityUnmatched: 0.04 },
+    2: { mc: 0.52, multi: 0.28, mcSkip: 0.06, multiSkip: 0.07, estimateSkip: 0.14, estimateSigma: 0.70, raritySkip: 0.11, rarityUnmatched: 0.06 },
+    3: { mc: 0.38, multi: 0.15, mcSkip: 0.08, multiSkip: 0.09, estimateSkip: 0.20, estimateSigma: 0.85, raritySkip: 0.16, rarityUnmatched: 0.08 }
+  };
+
+  function difficultyOf(item) {
+    var d = item && Number(item.difficulty);
+    if (!isFinite(d)) return 2;
+    return Math.max(1, Math.min(3, Math.round(d)));
+  }
+
+  function profileFor(item) { return CROWD_PROFILES[difficultyOf(item)] || CROWD_PROFILES[2]; }
+  function crowdPct(count, n) { return n > 0 ? Math.round(100 * count / n) : 0; }
+  function crowdShare(count, n) { return n > 0 ? Math.round(1000 * count / n) / 10 : 0; }
 
   /** Simulated answer share for every valid answer of a name-one prompt (sorted desc, sums to 100). */
   function rarityShares(prompt) {
@@ -2036,57 +2061,292 @@
   }
 
   /**
-   * Simulate `n` players on a mix. Returns total scores + per-prompt crowd stats.
-   * Assumptions (clearly simulated): 55% get a trivia question right; 15% skip an
-   * estimate, the rest land within a log-normal factor (sigma 0.65); 12% skip a
-   * name-one prompt, the rest pick answers with probability proportional to tier weight.
+   * Simulate players on a mix. When `n` is omitted the deterministic daily
+   * count is drawn around 1,000 (850–1,150) from the seed. Returns total
+   * scores, score counts and per-prompt crowd stats/frequency shares.
+   * Assumptions (clearly simulated): per item difficulty sets mc/multi
+   * accuracy, estimate log-normal spread (and within-2× rate) and rarity
+   * skip/unmatched rates; valid rarity answers follow curated tier weights.
    */
   function simulateDive(mix, seed, n) {
-    n = n || 2000;
     var rng = mulberry32(hashString('dive:' + seed));
+    var auto = n == null || !isFinite(n) || Number(n) <= 0;
+    if (auto) {
+      n = CROWD_SIM_MIN_PLAYERS + Math.floor(rng() * (CROWD_SIM_MAX_PLAYERS - CROWD_SIM_MIN_PLAYERS + 1));
+    } else {
+      n = Math.max(1, Math.floor(Number(n)));
+    }
+    var maxScore = mix.length * POINTS_PER_PROMPT;
     var scores = [];
-    var perIndex = mix.map(function (c) { return { kind: c.kind, correct: 0, within2x: 0, answered: 0 }; });
+    var scoreTotals = [];
+    for (var sc = 0; sc <= maxScore; sc++) scoreTotals.push(0);
+    var perIndex = mix.map(function (c) {
+      var item = c.item || {};
+      var d = { kind: c.kind, difficulty: difficultyOf(item), correct: 0, within2x: 0, answered: 0 };
+      if (c.kind === 'mc' || c.kind === 'multi') {
+        var optCount = Array.isArray(item.options) && item.options.length ? item.options.length : 4;
+        d._options = [];
+        for (var oi = 0; oi < optCount; oi++) d._options.push(0);
+        d._skip = 0;
+      } else if (c.kind === 'rarity') {
+        var ansCount = Array.isArray(item.answers) ? item.answers.length : 0;
+        d._answers = [];
+        for (var ai = 0; ai < ansCount; ai++) d._answers.push(0);
+        d._unmatched = 0;
+        d._skip = 0;
+      } else {
+        d._bands = [0, 0, 0, 0, 0, 0];
+        d._skip = 0;
+      }
+      return d;
+    });
+
     for (var p = 0; p < n; p++) {
       var total = 0;
       for (var i = 0; i < mix.length; i++) {
-        var cur = mix[i], item = cur.item, pts = 0;
-        if (cur.kind === 'mc' || cur.kind === 'multi') {
-          if (rng() < 0.55) { pts = 5; perIndex[i].correct++; }
-        } else if (cur.kind === 'mag' || cur.kind === 'numeric' || cur.kind === 'sizing') {
-          if (rng() >= 0.15) {
-            var f = Math.exp(gaussian(rng) * 0.65);
-            var guess = f >= 1 ? item.answer * f : item.answer / f;
-            pts = cur.kind === 'numeric' ? numericPoints(guess, item.answer) : magPoints(guess, item.answer);
-            if (f <= 2) perIndex[i].within2x++;
+        var cur = mix[i], item = cur.item || {}, kind = cur.kind, pts = 0;
+        var stat = perIndex[i], prof = profileFor(item);
+        if (kind === 'mc') {
+          if (rng() < prof.mcSkip) { stat._skip++; }
+          else {
+            stat.answered++;
+            var optLen = stat._options.length;
+            var correctIdx = Number.isInteger(item.correct) && item.correct >= 0 && item.correct < optLen ? item.correct : 0;
+            var chosen;
+            if (rng() < prof.mc) {
+              chosen = correctIdx;
+              pts = 5;
+              stat.correct++;
+            } else {
+              var wrong = optLen > 1 ? 1 + Math.floor(rng() * (optLen - 1)) : 0;
+              chosen = (correctIdx + wrong) % optLen;
+            }
+            stat._options[chosen]++;
+          }
+        } else if (kind === 'multi') {
+          if (rng() < prof.multiSkip) { stat._skip++; }
+          else {
+            stat.answered++;
+            var mOpts = stat._options.length;
+            var correctSet = Array.isArray(item.correct) ? item.correct : [];
+            if (rng() < prof.multi) {
+              pts = 5;
+              stat.correct++;
+              for (var ci = 0; ci < correctSet.length; ci++) {
+                if (stat._options[correctSet[ci]] != null) stat._options[correctSet[ci]]++;
+              }
+            } else {
+              /* Below-par attempt: misses/adds at least one option. */
+              var picked = [], exact = true;
+              for (var mo = 0; mo < mOpts; mo++) {
+                var inSet = correctSet.indexOf(mo) !== -1;
+                var take = rng() < (inSet ? 0.62 : 0.28);
+                if (take) picked.push(mo);
+                if (take !== inSet) exact = false;
+              }
+              if (exact) {
+                var flip = Math.floor(rng() * mOpts);
+                if (picked.indexOf(flip) === -1) picked.push(flip);
+                else picked = picked.filter(function (x) { return x !== flip; });
+              }
+              for (var pi = 0; pi < picked.length; pi++) stat._options[picked[pi]]++;
+            }
+          }
+        } else if (kind === 'mag' || kind === 'numeric' || kind === 'sizing') {
+          if (rng() < prof.estimateSkip) { stat._skip++; }
+          else {
+            stat.answered++;
+            var answer = Number(item.answer);
+            if (isFinite(answer) && answer > 0) {
+              var f = Math.exp(gaussian(rng) * prof.estimateSigma);
+              var guess = answer * f;
+              if (kind === 'sizing') {
+                var bounds = sizingBounds(item);
+                guess = Math.max(bounds.min, Math.min(bounds.max, guess));
+              }
+              pts = kind === 'numeric' ? numericPoints(guess, answer) : magPoints(guess, answer);
+              var factor = magFactor(guess, answer);
+              if (factor <= 2) stat.within2x++;
+            }
+            stat._bands[pts]++;
           }
         } else {
-          if (rng() < 0.88) {
-            perIndex[i].answered++;
-            var shares = rarityShares(item), r = rng() * 100, acc = 0;
-            for (var j = 0; j < shares.length; j++) {
-              acc += shares[j].share;
-              if (r <= acc) { pts = rarityPoints(shares[j].answer.tier); break; }
+          if (rng() < prof.raritySkip) { stat._skip++; }
+          else {
+            stat.answered++;
+            if (rng() < prof.rarityUnmatched || !stat._answers.length) {
+              stat._unmatched++;
+            } else {
+              var shares = rarityShares(item), r = rng() * 100, acc = 0;
+              for (var j = 0; j < shares.length; j++) {
+                acc += shares[j].share;
+                if (r <= acc || j === shares.length - 1) {
+                  var pickedAns = shares[j].answer;
+                  pts = rarityPoints(pickedAns.tier);
+                  stat.correct++;
+                  for (var k = 0; k < item.answers.length; k++) {
+                    if (sameRarityAnswer(item.answers[k], pickedAns)) { stat._answers[k]++; break; }
+                  }
+                  break;
+                }
+              }
             }
           }
         }
         total += pts;
       }
       scores.push(total);
+      if (total < 0) total = 0;
+      if (total > maxScore) total = maxScore;
+      scoreTotals[total]++;
     }
+    var scoreCounts = scoreTotals.map(function (count, score) { return { score: score, count: count }; });
     perIndex.forEach(function (d) {
-      d.correctPct = Math.round(100 * d.correct / n);
-      d.within2xPct = Math.round(100 * d.within2x / n);
-      d.answeredPct = Math.round(100 * d.answered / n);
+      d.correctPct = crowdPct(d.correct, n);
+      d.within2xPct = crowdPct(d.within2x, n);
+      d.answeredPct = crowdPct(d.answered, n);
+      if (d._options) {
+        d.optionShares = d._options.map(function (c) { return crowdShare(c, n); });
+        d.skipPct = crowdShare(d._skip, n);
+        delete d._options; delete d._skip;
+      } else if (d._answers) {
+        d.answerShares = d._answers.map(function (c) { return crowdShare(c, n); });
+        d.unmatchedPct = crowdShare(d._unmatched, n);
+        d.skipPct = crowdShare(d._skip, n);
+        delete d._answers; delete d._unmatched; delete d._skip;
+      } else {
+        d.bandShares = d._bands.map(function (c) { return crowdShare(c, n); });
+        d.skipPct = crowdShare(d._skip, n);
+        delete d._bands; delete d._skip;
+      }
     });
-    return { scores: scores, perIndex: perIndex };
+    return { source: 'simulated', players: n, scores: scores, scoreCounts: scoreCounts, perIndex: perIndex };
   }
 
-  /** Percentage of the simulated population that scored strictly lower than `score`. */
+  /** Percentage of the population that scored strictly lower than `score`. */
   function percentileOf(score, population) {
     if (!population || !population.length) return 0;
     var lower = 0;
     for (var i = 0; i < population.length; i++) if (population[i] < score) lower++;
     return Math.floor(100 * lower / population.length);
+  }
+
+  /** Percentile from aggregated score counts: [{ score, count }] (ties not lower). */
+  function percentileFromCounts(score, scoreCounts) {
+    var total = 0, lower = 0;
+    (scoreCounts || []).forEach(function (row) {
+      var s = Number(row && row.score), c = Number(row && row.count);
+      if (!isFinite(s) || !(c > 0)) return;
+      total += c;
+      if (s < score) lower += c;
+    });
+    if (!(total > 0)) return 0;
+    return Math.floor(100 * lower / total);
+  }
+
+  /** Score histogram from aggregated counts: [{ score, count }] -> [{ lo, hi, count }]. */
+  function histogramFromCounts(scoreCounts, max, bucket) {
+    bucket = bucket || 5;
+    var n = Math.ceil((max + 1) / bucket);
+    var out = [];
+    for (var i = 0; i < n; i++) out.push({ lo: i * bucket, hi: Math.min(max, i * bucket + bucket - 1), count: 0 });
+    (scoreCounts || []).forEach(function (row) {
+      var s = Number(row && row.score), c = Number(row && row.count);
+      if (!isFinite(s) || !(c > 0)) return;
+      var idx = Math.min(n - 1, Math.floor(s / bucket));
+      if (idx < 0) idx = 0;
+      out[idx].count += c;
+    });
+    return out;
+  }
+
+  function liveShare(distribution, key) {
+    if (!Array.isArray(distribution)) return 0;
+    for (var i = 0; i < distribution.length; i++) {
+      var row = distribution[i];
+      if (row && row.key === key) {
+        var v = Number(row.share);
+        return isFinite(v) ? Math.max(0, Math.min(100, v)) : 0;
+      }
+    }
+    return 0;
+  }
+
+  function usableLiveCrowd(live, mix, minPlayers) {
+    if (!live || typeof live !== 'object') return false;
+    if (!(Number(live.players) >= minPlayers)) return false;
+    if (!Array.isArray(live.scoreCounts) || !live.scoreCounts.length) return false;
+    if (!Array.isArray(live.prompts) || live.prompts.length !== mix.length) return false;
+    var total = 0;
+    for (var i = 0; i < live.scoreCounts.length; i++) {
+      var c = Number(live.scoreCounts[i] && live.scoreCounts[i].count);
+      if (c > 0) total += c;
+    }
+    return total > 0;
+  }
+
+  function normalizeLiveCrowd(live, mix, minLivePlayers) {
+    var maxScore = mix.length * POINTS_PER_PROMPT;
+    var totals = [];
+    for (var s = 0; s <= maxScore; s++) totals.push(0);
+    live.scoreCounts.forEach(function (row) {
+      var score = Number(row && row.score), count = Number(row && row.count);
+      if (Number.isInteger(score) && score >= 0 && score <= maxScore && isFinite(count) && count > 0) totals[score] += count;
+    });
+    var prompts = mix.map(function (c, i) {
+      var item = c.item || {}, lp = live.prompts[i] || {}, dist = lp.distribution;
+      var out = {
+        kind: c.kind, difficulty: difficultyOf(item),
+        correct: Number(lp.correct) || 0, within2x: Number(lp.within2x) || 0, answered: Number(lp.answered) || 0,
+        correctPct: Math.round(Number(lp.correctPct) || 0),
+        within2xPct: Math.round(Number(lp.within2xPct) || 0),
+        answeredPct: Math.round(Number(lp.answeredPct) || 0)
+      };
+      if (c.kind === 'mc' || c.kind === 'multi') {
+        var optCount = Array.isArray(item.options) && item.options.length ? item.options.length : 4;
+        out.optionShares = [];
+        for (var oi = 0; oi < optCount; oi++) out.optionShares.push(liveShare(dist, 'opt:' + oi));
+        out.skipPct = liveShare(dist, 'skip');
+      } else if (c.kind === 'rarity') {
+        var ansCount = Array.isArray(item.answers) ? item.answers.length : 0;
+        out.answerShares = [];
+        for (var ai = 0; ai < ansCount; ai++) out.answerShares.push(liveShare(dist, 'ans:' + ai));
+        out.unmatchedPct = liveShare(dist, 'unmatched');
+        out.skipPct = liveShare(dist, 'skip');
+      } else {
+        out.bandShares = [];
+        for (var bi = 0; bi <= 5; bi++) out.bandShares.push(liveShare(dist, 'band:' + bi));
+        out.skipPct = liveShare(dist, 'skip');
+      }
+      return out;
+    });
+    return {
+      source: 'live',
+      players: Math.round(Number(live.players)),
+      minLivePlayers: minLivePlayers,
+      scoreCounts: totals.map(function (count, score) { return { score: score, count: count }; }),
+      prompts: prompts,
+      perIndex: prompts
+    };
+  }
+
+  /**
+   * Resolve the Dive Log crowd for a mix: optional live aggregated snapshot
+   * ({ players, scoreCounts, prompts } shaped like GET /api/crowd/daily) wins
+   * only when players >= minLivePlayers (default 50); otherwise deterministic
+   * simulated crowd. Simulated players are never mixed into live percentages.
+   */
+  function resolveCrowd(mix, seed, options) {
+    options = options || {};
+    var minLive = options.minLivePlayers != null && isFinite(options.minLivePlayers)
+      ? Math.max(0, Number(options.minLivePlayers)) : CROWD_LIVE_MIN_PLAYERS;
+    if (usableLiveCrowd(options.live, mix, minLive)) {
+      return normalizeLiveCrowd(options.live, mix, minLive);
+    }
+    var sim = simulateDive(mix, seed, options.players);
+    sim.minLivePlayers = minLive;
+    sim.prompts = sim.perIndex;
+    return sim;
   }
 
   /** Display a simulated answer share: 13% · 5.2% · <1% (never a misleading 0% for a real answer).
@@ -2156,7 +2416,12 @@
     formatNumber: formatNumber, shareText: shareText, dayIndex: dayIndex, dateKey: dateKey,
     TIER_WEIGHTS: TIER_WEIGHTS, rarityShares: rarityShares, rarityShareFor: rarityShareFor,
     sameRarityAnswer: sameRarityAnswer,
-    simulateDive: simulateDive, percentileOf: percentileOf, scoreHistogram: scoreHistogram, formatShare: formatShare
+    CROWD_SIM_TARGET_PLAYERS: CROWD_SIM_TARGET_PLAYERS, CROWD_SIM_MIN_PLAYERS: CROWD_SIM_MIN_PLAYERS,
+    CROWD_SIM_MAX_PLAYERS: CROWD_SIM_MAX_PLAYERS, CROWD_LIVE_MIN_PLAYERS: CROWD_LIVE_MIN_PLAYERS,
+    CROWD_PROFILES: CROWD_PROFILES, difficultyOf: difficultyOf, resolveCrowd: resolveCrowd,
+    simulateDive: simulateDive, percentileOf: percentileOf, scoreHistogram: scoreHistogram,
+    percentileFromCounts: percentileFromCounts, histogramFromCounts: histogramFromCounts,
+    formatShare: formatShare
   };
 
   root.SaberLogic = api;

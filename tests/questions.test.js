@@ -349,27 +349,32 @@ try {
     const OPT_META = ['categories', 'factKey', 'variants', 'source', 'sourceTitle'];
     function stripOptMeta(keys) { return keys.filter((k) => !OPT_META.includes(k)); }
     runtime.mc.forEach((q) => {
-      assert.deepStrictEqual(stripOptMeta(Object.keys(q)), ['id', 'category', 'correct', 'question', 'options', 'explain']);
+      assert.deepStrictEqual(stripOptMeta(Object.keys(q)), ['id', 'category', 'correct', 'question', 'options', 'explain', 'difficulty']);
+      assert.ok(Number.isInteger(q.difficulty) && q.difficulty >= 1 && q.difficulty <= 3, 'runtime mc difficulty 1-3');
     });
     runtime.multi.forEach((q) => {
-      assert.deepStrictEqual(stripOptMeta(Object.keys(q)), ['id', 'category', 'correct', 'question', 'options', 'explain']);
+      assert.deepStrictEqual(stripOptMeta(Object.keys(q)), ['id', 'category', 'correct', 'question', 'options', 'explain', 'difficulty']);
       assert.ok(Array.isArray(q.correct) && q.correct.length >= 2 && q.correct.length < q.options.length);
+      assert.ok(Number.isInteger(q.difficulty) && q.difficulty >= 1 && q.difficulty <= 3, 'runtime multi difficulty 1-3');
     });
     runtime.magnitude.forEach((q) => {
       const keys = ['id', 'category', 'answer', 'unit'];
       if (q.dimension !== undefined) keys.push('dimension');
-      keys.push('question', 'hint', 'explain');
+      keys.push('question', 'hint', 'explain', 'difficulty');
       assert.deepStrictEqual(stripOptMeta(Object.keys(q)), keys);
+      assert.ok(Number.isInteger(q.difficulty) && q.difficulty >= 1 && q.difficulty <= 3, 'runtime magnitude difficulty 1-3');
     });
     runtime.numeric.forEach((q) => {
       const keys = ['id', 'category', 'answer', 'unit'];
       if (q.dimension !== undefined) keys.push('dimension');
-      keys.push('question', 'hint', 'explain');
+      keys.push('question', 'hint', 'explain', 'difficulty');
       assert.deepStrictEqual(stripOptMeta(Object.keys(q)), keys);
+      assert.ok(Number.isInteger(q.difficulty) && q.difficulty >= 1 && q.difficulty <= 3, 'runtime numeric difficulty 1-3');
     });
     runtime.sizing.forEach((q) => {
-      assert.deepStrictEqual(stripOptMeta(Object.keys(q)), ['id', 'category', 'answer', 'min', 'max', 'unit', 'question', 'hint', 'explain']);
+      assert.deepStrictEqual(stripOptMeta(Object.keys(q)), ['id', 'category', 'answer', 'min', 'max', 'unit', 'question', 'hint', 'explain', 'difficulty']);
       assert.ok(q.answer >= q.min && q.answer <= q.max);
+      assert.ok(Number.isInteger(q.difficulty) && q.difficulty >= 1 && q.difficulty <= 3, 'runtime sizing difficulty 1-3');
     });
     const runtimeMag = {};
     runtime.magnitude.forEach((q) => { runtimeMag[q.id] = q; });
@@ -380,7 +385,8 @@ try {
     assert.strictEqual('dimension' in runtimeMag['mag-02'], false, 'count unit has no dimension');
     assert.strictEqual('dimension' in runtimeMag['mag-19'], false, 'count unit has no dimension');
     runtime.rarity.forEach((q) => {
-      assert.ok(!('status' in q) && !('difficulty' in q) && !('addedAt' in q));
+      assert.ok(!('status' in q) && !('addedAt' in q));
+      assert.ok(Number.isInteger(q.difficulty) && q.difficulty >= 1 && q.difficulty <= 3, 'runtime rarity difficulty 1-3');
     });
     const html = fs.readFileSync(path.join(PUBLIC_DIR, 'index.html'), 'utf8');
     assert.ok(html.includes('questions.js'), 'app still loads questions.js');

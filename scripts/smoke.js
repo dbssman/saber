@@ -163,6 +163,16 @@ async function runSmoke(baseUrl, options) {
     return manifest.horizonDays + ' days, ' + manifest.futureDaysQueued + '/' + manifest.bufferTargetDays + ' buffer, cooldown ' + manifest.cooldownDays + 'd';
   });
 
+  await check('GET /logic.js (simulated crowd)', async () => {
+    const res = await fetchImpl(base + '/logic.js');
+    assert.strictEqual(res.status, 200, 'status ' + res.status);
+    assert.ok(headerIncludes(res.headers.get('content-type'), 'javascript'), 'JS content-type');
+    const js = await res.text();
+    assert.ok(js.includes('resolveCrowd') && js.includes('CROWD_LIVE_MIN_PLAYERS'), 'live crowd threshold seam present');
+    assert.ok(js.includes('CROWD_SIM_TARGET_PLAYERS') && js.includes('CROWD_PROFILES'), 'simulated crowd daily profile present');
+    return '~1,000/day simulated crowd + live threshold seam';
+  });
+
   await check('GET /sw.js', async () => {
     const res = await fetchImpl(base + '/sw.js');
     assert.strictEqual(res.status, 200, 'status ' + res.status);
