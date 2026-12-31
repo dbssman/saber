@@ -1,7 +1,9 @@
-/* Saber — live groups API (zero dependencies, in-memory).
+/* Saber — live groups API (zero dependencies; optional SQLite persistence).
    Mounted from src/server.js at /api/groups...; scoring is authoritative on the
    server using public/logic.js + public/questions.js. Rooms live for 12 h of
-   inactivity (polling refreshes the TTL) and reset on restart.
+   inactivity (polling refreshes the TTL). When a backend db is supplied the
+   room state is persisted to the `groups` table and finished matches/scores to
+   `group_matches`, so groups and scores survive server restarts.
 
    Privacy/security model:
    - each player gets a secret bearer `playerId` (96-bit random, returned only
@@ -14,6 +16,7 @@
 const crypto = require('crypto');
 const L = require('../public/logic.js');
 const D = require('../public/questions.js');
+const { nowIso } = require('./db');
 
 const MAX_BODY = 64 * 1024;
 const GROUP_TTL_MS = 12 * 60 * 60 * 1000;
@@ -30,10 +33,51 @@ function makeStore(options) {
   const sweepIntervalMs = opts.sweepIntervalMs === 0
     ? 0
     : (Number(opts.sweepIntervalMs) > 0 ? Number(opts.sweepIntervalMs) : SWEEP_INTERVAL_MS);
+  const db = opts.db || null;
   const groups = new Map();
 
   function lastActivity(group) {
     return Math.max(group.updatedAt || 0, group.seenAt || 0);
+  }
+  function removeRow(code) {
+    if (!db) return;
+    try { db.prepare('DELETE FROM groups WHERE code = ?').run(code); } catch (err) { /* ignore */ }
+  }
+  function persist(group) {
+    if (!db || !group || !group.code) return;
+    const nowMs = now();
+    const expires = nowIso(lastActivity(group) + ttlMs);
+    try {
+      db.prepare(
+        'INSERT INTO groups (code, state_json, created_at, updated_at, seen_at, expires_at) VALUES (?, ?, ?, ?, ?, ?) ' +
+        'ON CONFLICT(code) DO UPDATE SET state_json = excluded.state_json, updated_at = excluded.updated_at, ' +
+        'seen_at = excluded.seen_at, expires_at = excluded.expires_at'
+      ).run(
+        group.code,
+        JSON.stringify(group),
+        nowIso(group.createdAt || nowMs),
+        nowIso(group.updatedAt || nowMs),
+        nowIso(group.seenAt || group.updatedAt || nowMs),
+        expires
+      );
+    } catch (err) { /* persistence must never break live gameplay */ }
+  }
+  function loadRow(code) {
+    if (!db) return null;
+    let row = null;
+    try { row = db.prepare('SELECT state_json FROM groups WHERE code = ?').get(code); } catch (err) { row = null; }
+    if (!row) return null;
+    try {
+      const parsed = JSON.parse(row.state_json);
+      if (!parsed || typeof parsed !== 'object' || !Array.isArray(parsed.players)) {
+        removeRow(code);
+        return null;
+      }
+      return parsed;
+    } catch (err) {
+      removeRow(code);
+      return null;
+    }
   }
   function cleanup(at) {
     const t = at == null ? now() : at;
@@ -42,19 +86,49 @@ function makeStore(options) {
     for (const [code, group] of groups) {
       if (lastActivity(group) < cutoff) {
         groups.delete(code);
+        removeRow(code);
         removed++;
       }
+    }
+    if (db) {
+      try { db.prepare('DELETE FROM groups WHERE expires_at <= ?').run(nowIso(t)); } catch (err) { /* ignore */ }
     }
     return removed;
   }
   function get(code) {
-    const group = groups.get(code);
+    let group = groups.get(code);
+    if (!group && db) {
+      const loaded = loadRow(code);
+      if (!loaded) return null;
+      group = loaded;
+      if (lastActivity(group) < now() - ttlMs) {
+        removeRow(code);
+        return null;
+      }
+      groups.set(code, group);
+    }
     if (!group) return null;
     if (lastActivity(group) < now() - ttlMs) {
       groups.delete(code);
+      removeRow(code);
       return null;
     }
     return group;
+  }
+
+  if (db) {
+    try {
+      const rows = db.prepare('SELECT code, state_json FROM groups').all();
+      for (const row of rows) {
+        try {
+          const parsed = JSON.parse(row.state_json);
+          if (parsed && typeof parsed === 'object' && Array.isArray(parsed.players) && parsed.code) {
+            groups.set(parsed.code, parsed);
+          }
+        } catch (err) { /* skip corrupt row */ }
+      }
+    } catch (err) { /* ignore load errors */ }
+    cleanup();
   }
 
   let timer = null;
@@ -63,12 +137,47 @@ function makeStore(options) {
     if (timer.unref) timer.unref();
   }
 
+  function save(group) {
+    persist(group);
+    return group;
+  }
+
+  function saveMatch(group) {
+    if (!db || !group || !group.session) return;
+    const s = group.session;
+    if (s.phase !== 'done') return;
+    const pub = publicSession(group);
+    const players = group.players.map((p) => ({ id: p.pubId, name: p.name }));
+    const doneAt = s.doneAt || now();
+    const startedAt = s.startedAt || null;
+    try {
+      db.prepare(
+        'INSERT OR IGNORE INTO group_matches (code, session_id, preset, started_at, done_at, player_count, players_json, results_json, totals_json, winner_ids_json, created_at) ' +
+        'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
+      ).run(
+        group.code,
+        s.id,
+        s.preset,
+        startedAt == null ? null : nowIso(startedAt),
+        nowIso(doneAt),
+        players.length,
+        JSON.stringify(players),
+        JSON.stringify(pub.results || {}),
+        JSON.stringify(pub.totals || {}),
+        JSON.stringify(pub.winnerIds || []),
+        nowIso(now())
+      );
+    } catch (err) { /* match history must never break gameplay */ }
+  }
+
   return {
     groups,
     ttlMs,
     now,
     cleanup,
     get,
+    save,
+    saveMatch,
     size() { return groups.size; },
     stop() {
       if (timer) {
@@ -331,8 +440,14 @@ function createGroupsApi(options) {
   const store = opts.store || makeStore();
   const sendJson = typeof opts.sendJson === 'function' ? opts.sendJson : fallbackSendJson;
 
-  function touch(group) { group.updatedAt = store.now(); }
-  function markSeen(group) { group.seenAt = store.now(); }
+  function touch(group) {
+    group.updatedAt = store.now();
+    if (typeof store.save === 'function') store.save(group);
+  }
+  function markSeen(group) {
+    group.seenAt = store.now();
+    if (typeof store.save === 'function') store.save(group);
+  }
 
   async function handle(req, res, url) {
     const parts = url.pathname.split('/').filter(Boolean); // ['api','groups',CODE,...]
@@ -360,6 +475,7 @@ function createGroupsApi(options) {
         session: null, createdAt: now, updatedAt: now, seenAt: now
       };
       store.groups.set(code, group);
+      if (typeof store.save === 'function') store.save(group);
       return sendJson(req, res, 201, { code, playerId: hostId, group: publicGroup(group, hostId) });
     }
 
@@ -465,6 +581,7 @@ function createGroupsApi(options) {
       if (s.qIndex + 1 >= s.mix.length) {
         s.phase = 'done';
         s.doneAt = store.now();
+        if (typeof store.saveMatch === 'function') store.saveMatch(group);
       } else {
         s.qIndex += 1;
         s.phase = 'answer';
