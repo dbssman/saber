@@ -38,6 +38,10 @@ binds `HOST` (`0.0.0.0` in production) and `PORT`. Do **not** set `PORT`.
 | `GOOGLE_CLIENT_ID` | Google OAuth Web client id (optional; enables sign-in with the secret below) |
 | `GOOGLE_CLIENT_SECRET` | Google OAuth Web client secret (server-only; never exposed via `/api/config` or logs) |
 | `COOKIE_SECURE` | optional `1`/`0`; auto-detects `https://` from `SITE_URL` (leave unset in production) |
+| `LEGAL_OPERATOR_NAME`, `LEGAL_OPERATOR_NIF`, `LEGAL_OPERATOR_ADDRESS`, `LEGAL_CONTACT_EMAIL` | Legal operator identity rendered on `/legal`, `/privacy`, `/terms`, `/delete-account`, `/contact` and their Spanish versions; empty values show clearly marked placeholders naming the env var |
+| `LEGAL_PRIVACY_EMAIL`, `LEGAL_SECURITY_EMAIL` | Optional dedicated addresses; fall back to `LEGAL_CONTACT_EMAIL` when empty |
+| `LEGAL_DPO_NAME`, `LEGAL_DPO_EMAIL` | Optional Data Protection Officer; when empty the privacy policy states no DPO is appointed |
+| `ANALYTICS_ENABLED`, `ADS_ENABLED` | Off by default. Leave `false` at launch; when set to `true`, `/api/config` advertises the consent category and `public/consent.js` requires explicit prior consent (Accept all / Reject all / granular settings) before optional storage/scripts may run |
 
 `HOST` and `PORT` stay unset on Railway. The Postgres service is private
 (`postgres.railway.internal`); do not create a public TCP proxy unless needed
@@ -90,6 +94,10 @@ regenerated SEO files via `SITE_URL=https://your.domain npm run seo:build`.
 | `COOKIE_SECURE` | optional | auto from `SITE_URL` https | Override Secure cookie detection (`1`/`true` or `0`/`false`). |
 | `LOG_LEVEL` | optional | `info` | `debug`, `info`, `warn`, `error`, `silent`. Single-line JSON stdout. |
 | `RAILWAY_PUBLIC_DOMAIN` | auto (Railway) | — | Used as `SITE_URL` fallback in production when `SITE_URL` is unset. |
+| `LEGAL_OPERATOR_NAME` / `LEGAL_OPERATOR_NIF` / `LEGAL_OPERATOR_ADDRESS` / `LEGAL_CONTACT_EMAIL` | legal pages | empty (placeholder shown) | Required owner decisions before commercial publication; see `.env.example` and `docs/LEGAL_PRIVACY.md`. |
+| `LEGAL_PRIVACY_EMAIL` / `LEGAL_SECURITY_EMAIL` | optional | fall back to `LEGAL_CONTACT_EMAIL` | Dedicated privacy/security contacts. |
+| `LEGAL_DPO_NAME` / `LEGAL_DPO_EMAIL` | optional | empty | Optional DPO; empty discloses no DPO appointed. |
+| `ANALYTICS_ENABLED` / `ADS_ENABLED` | optional | `false` | Non-essential consent categories; keep false at launch. `/api/config` exposes `consent: { version, analytics, ads }`. |
 
 ## Startup and migrations
 
@@ -125,6 +133,26 @@ healthcheck reports the failure instead of silently losing data.
   `SIGTERM`/`SIGINT` stops accepting connections, closes idle keep-alive
   sockets, logs `shutdown`/`shutdown complete`, force-closes after ~10 s, and
   closes the PostgreSQL pool.
+
+### Legal pages, consent and retention
+
+- Server-rendered bilingual legal routes (GET/HEAD, `Cache-Control: no-cache`,
+  `Content-Language`): `/legal` & `/es/aviso-legal`, `/privacy` &
+  `/es/privacidad`, `/cookies` & `/es/cookies`, `/terms` & `/es/terminos`,
+  `/delete-account` & `/es/eliminar-cuenta`, `/contact` & `/es/contacto`.
+  Each has self-canonical, hreflang EN/ES/x-default, OG/Twitter and WebPage
+  JSON-LD built from `SITE_URL`; sitemap and robots list all routes.
+- `/api/config` returns `{ ok, authEnabled, provider: "google", consent: {
+  version, analytics, ads } }`. With both flags false (launch) no cookie
+  banner is shown or stored; the client consent manager is ready for future
+  analytics/ads (equal Accept all/Reject all, granular settings, withdrawal,
+  consent proof in `saber.consent.v1`).
+- Retention cleanup (`src/retention.js`) runs at startup and every 6 hours:
+  expired sessions/OAuth transactions/groups, `group_matches` after 30 days,
+  suggestions after 12 months (pending/rejected) or 24 months (approved), and
+  accounts inactive for 24 months (cascading data and suggestions).
+- `DELETE /api/auth/account` deletes account-linked suggestions and the user in
+  one transaction; `GET /api/auth/export` remains the JSON export path.
 
 ### Security headers, compression and caching
 

@@ -14,8 +14,9 @@ dependencies: everything is plain HTML plus Node 18+ built-ins (`http`, `fs`,
 | JSON-LD graph | `public/index.html` + `src/seo.js` | `WebSite` + `WebApplication` + `Organization` + `FAQPage` (3 Q&A pairs from real app facts); rebuilt in Spanish for `?lang=es`; `</script>` cannot appear in serialized output |
 | Share image | `assets/og-image.svg` → `public/og-image.png` | 1200×630 warm editorial card including the VectorCraft logo mark, rendered by `scripts/build-og.js` (~108 KB) |
 | Runtime `SITE_URL` injection | `src/server.js` + `src/seo.js` | `GET /` and `GET /index.html` replace the placeholder origin, set canonical/`og:url`, and localize `?lang=es`; template and rendered pages cached in memory |
-| `robots.txt` | `GET /robots.txt` (dynamic), `public/robots.txt` (static fallback) | `Allow: /` for all agents + absolute `Sitemap:` URL |
-| `sitemap.xml` | `GET /sitemap.xml` (dynamic), `public/sitemap.xml` (static fallback) | `/` (en, priority 1.0) and `/?lang=es` (es, priority 0.9), both with `xhtml:link` hreflang alternates, fixed `lastmod`, `changefreq=daily` |
+| `robots.txt` | `GET /robots.txt` (dynamic), `public/robots.txt` (static fallback) | `Allow: /` for all agents, explicit `Allow` lines for the EN/ES legal routes + absolute `Sitemap:` URL |
+| `sitemap.xml` | `GET /sitemap.xml` (dynamic), `public/sitemap.xml` (static fallback) | `/` (en, priority 1.0) and `/?lang=es` (es, priority 0.9) with `changefreq=daily`, plus the six legal pages in EN/ES (priority 0.3, `changefreq=yearly`), each with `xhtml:link` hreflang alternates and fixed `lastmod` |
+| Legal pages | `src/legal.js` + `public/legal.css` | Server-rendered crawlable EN/ES pages (`/legal` ↔ `/es/aviso-legal`, `/privacy` ↔ `/es/privacidad`, `/cookies` ↔ `/es/cookies`, `/terms` ↔ `/es/terminos`, `/delete-account` ↔ `/es/eliminar-cuenta`, `/contact` ↔ `/es/contacto`) with self-canonical, hreflang, OG/Twitter, WebPage JSON-LD and runtime `SITE_URL`; operator placeholders from `LEGAL_*` env vars |
 
 Copy and the structured-data builder live in `src/seo.js` (`META`, `buildJsonLd`,
 `renderIndexHtml`, `buildRobotsTxt`, `buildSitemapXml`). `public/index.html`
@@ -35,9 +36,10 @@ from `src/seo.js`.
   do not run JavaScript. The client app still switches language from
   `?lang=es`/`?lang=en` or its own toggle exactly as before.
 
-The site is a single-page app; the sitemap intentionally lists only these two
-language URLs. Hash/query parameters used by the app (`?date=`, `?ch=`, `?ads=`)
-are not separate pages.
+The game itself is a single-page app at `/` and `/?lang=es` (hash/query
+parameters used by the app such as `?date=`, `?ch=`, `?ads=` are not separate
+pages). The sitemap also lists the six server-rendered legal pages in both
+languages, each with its own `en`/`es`/`x-default` hreflang alternates.
 
 ## How `SITE_URL` works
 

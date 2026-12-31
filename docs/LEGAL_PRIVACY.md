@@ -1,7 +1,13 @@
 # Saber — legal, privacy, cookie and consent plan (Spain/EU + app stores)
 
-Status: **investigation + implementation plan**, 2026-12-31. No app behaviour or
-copy changed by this document. This is a product/compliance plan, **not legal
+Status: **investigation + implementation plan**, 2026-12-31. Implementation
+status: the six legal pages (EN/ES) are now server-rendered in `src/legal.js`
+with configurable `LEGAL_*` operator placeholders, linked from the app footer
+and sign-in modal, listed in sitemap/robots, covered by `tests/legal.test.js`;
+the consent manager (`public/consent.js`, no banner while `ANALYTICS_ENABLED`/
+`ADS_ENABLED` are false) and retention cleanup (`src/retention.js`,
+`002_retention.sql`, account deletion deleting linked suggestions) are
+implemented. This document remains a product/compliance plan, **not legal
 advice**: have Spanish counsel review the final pages, controller identity,
 retention schedule and any store declarations before publishing. Law and store
 policies change; re-verify the linked official sources at publication time.

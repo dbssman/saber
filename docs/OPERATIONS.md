@@ -16,6 +16,12 @@ Before/after any deploy, confirm the service variables in Railway:
 - [ ] `GOOGLE_CLIENT_ID` + `GOOGLE_CLIENT_SECRET` both set to enable Google
       sign-in, or both empty for local-only mode (never commit the secret)
 - [ ] `LOG_LEVEL` is `info` (or `warn`/`error`; `silent` only if logs ship elsewhere)
+- [ ] Legal operator identity set: `LEGAL_OPERATOR_NAME`, `LEGAL_OPERATOR_NIF`,
+      `LEGAL_OPERATOR_ADDRESS`, `LEGAL_CONTACT_EMAIL` (plus optional
+      `LEGAL_PRIVACY_EMAIL`, `LEGAL_SECURITY_EMAIL`, `LEGAL_DPO_NAME/EMAIL`);
+      empty values show clearly marked placeholders on the legal pages
+- [ ] `ANALYTICS_ENABLED=false` and `ADS_ENABLED=false` at launch (no consent
+      banner required; flip only together with updated privacy/cookie pages)
 - [ ] No secrets in git, `.env.example`, logs, `/api/config` or browser JS
 
 After a domain change update `SITE_URL`, update the Google OAuth client's
@@ -44,9 +50,13 @@ Post-deploy checklist:
 - [ ] `GET /api/health` → `200`, `ok:true`, `app:"saber"`, expected `version`,
       `features.auth` matches Google env config, `features.sync:true`,
       `features.groups:true`, `groups` count from Postgres
-- [ ] `GET /api/config` → `{ ok:true, authEnabled:<bool>, provider:"google" }`
-- [ ] Smoke passes all 10 checks (health, SEO/PWA shell, robots/sitemap,
-      manifest, SW no-cache, og-image, config, gzip, security headers)
+- [ ] `GET /api/config` → `{ ok:true, authEnabled:<bool>, provider:"google", consent:{ version, analytics, ads } }`
+- [ ] Smoke passes all checks (health, SEO/PWA shell, robots/sitemap + legal
+      URLs, bilingual legal pages, manifest, SW no-cache, og-image, config,
+      gzip, security headers)
+- [ ] Legal pages render in EN/ES (`/legal`, `/privacy`, `/cookies`, `/terms`,
+      `/delete-account`, `/contact` + Spanish paths) with configured operator
+      identity or clearly marked placeholders; footer links present on the game
 - [ ] Groups persistence: create a room, finish a session, redeploy/restart,
       confirm the room still serves its final leaderboard and `group_matches`
       rows exist in Postgres
@@ -92,7 +102,13 @@ Post-deploy checklist:
   existing sessions remain valid until expiry/logout unless revoked in
   `sessions`.
 - Account/data deletion: `DELETE /api/auth/account` with `{ "confirm": true }`
-  cascades user-owned rows and nulls suggestion ownership; `GET /api/auth/export`
-  gives a JSON data export.
+  deletes account-linked suggestions and the user in one transaction (cascading
+  sessions/synced data/settings/presets/tournaments); `GET /api/auth/export`
+  gives a JSON export. The public deletion page is `/delete-account` (ES:
+  `/es/eliminar-cuenta`).
+- Retention cleanup (`src/retention.js`) runs at startup and every 6 hours:
+  expired sessions (30 d)/OAuth (10 min)/groups (12 h), `group_matches` after
+  30 days, suggestions after 12 months (pending/rejected) or 24 months
+  (approved), and accounts inactive for 24 months (cascading data/suggestions).
 - Logs: Railway service → Deployments → Logs. One JSON line per request, no
   query strings/headers/bodies/tokens. Correlate with `X-Request-Id`.

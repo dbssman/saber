@@ -22,8 +22,9 @@ Environment:
 | `DATABASE_SSL` / `PGSSLMODE` | Optional `require` if a connection needs TLS (Railway private networking does not). |
 | default (no `DATABASE_URL`) | Local dev/tests use an in-process Postgres-compatible database (`pg-mem`); `:memory:` is fresh per server, named test paths share in-process. |
 
-Migrations in `src/migrations/*.sql` (currently `001_init.sql`) are applied
-idempotently at startup (`schema_migrations` records applied versions). Tables:
+Migrations in `src/migrations/*.sql` (currently `001_init.sql` and
+`002_retention.sql`) are applied idempotently at startup (`schema_migrations`
+records applied versions). Tables:
 
 - `users` — one row per Google account (`google_sub` unique/stable key, email,
   email_verified, display_name, avatar_url, locale).
@@ -43,7 +44,8 @@ idempotently at startup (`schema_migrations` records applied versions). Tables:
 - `groups` — live room state (players with secret/private ids, host-paced
   session, answers/scores, 12 h inactivity TTL).
 - `group_matches` — immutable snapshot of each completed group session
-  (players, per-question results, totals, winner ids; unique per session id).
+  (players, per-question results, totals, winner ids; unique per session id;
+  deleted automatically after 30 days by retention cleanup).
 
 ## Auth API (Google OAuth 2.0 / OIDC)
 
@@ -59,7 +61,7 @@ local-only.
 | `GET /api/auth/google/callback?code&state` | Validates the transaction cookie, state hash and expiry; exchanges the code server-side with Google (redirects disabled, 8 s timeout, secret + PKCE verifier); verifies the RS256 ID token against Google JWKS (issuer, audience, expiry, nonce hash, subject); upserts the user by `google_sub`; creates a 30-day opaque session; sets `saber_session` (HttpOnly, SameSite=Lax, Path=/, Secure on HTTPS); 303 to `return_to?auth=callback`. Provider/verification failures redirect with `auth=error&error=<code>` and never create a session. |
 | `GET /api/auth/me` | Returns `{ authenticated, user }` (`user`: id, displayName, avatarUrl, locale, email, emailVerified, createdAt). |
 | `POST /api/auth/logout` | Origin-checked; deletes the session row, clears the cookie, 204. |
-| `DELETE /api/auth/account` | Origin-checked; requires JSON `{ "confirm": true }`; deletes the user (cascades synced data; suggestions become guest/null-owned), clears cookie, 204. |
+| `DELETE /api/auth/account` | Origin-checked; requires JSON `{ "confirm": true }`; in one transaction deletes account-linked suggestions and the user (cascades sessions, synced results, runs, settings, presets and tournaments), clears cookie, 204. |
 | `GET /api/auth/export` | Authenticated JSON export of profile, settings, daily results, runs, presets, tournaments and own suggestions. |
 
 No tokens are exposed to client JavaScript; `public/auth.js` only talks to
@@ -107,8 +109,17 @@ the PostgreSQL `groups` table on every mutation/poll, loading active rooms on
 startup and deleting expired rooms on cleanup. When a host advances past the
 last question, the completed session snapshot is written once to
 `group_matches` (`ON CONFLICT (session_id) DO NOTHING`) with per-question
-results, totals and winner ids. Rooms still expire after 12 h of inactivity;
-finished match history is retained.
+results, totals and winner ids. Rooms expire after 12 h of inactivity and
+finished match snapshots are deleted after 30 days.
+
+## Retention cleanup
+
+`src/retention.js` implements the storage-limitation schedule: expired sessions
+(30 d) and OAuth transactions (10 min), expired groups (12 h), `group_matches`
+(30 days), pending/rejected suggestions (12 months) and approved suggestions
+(24 months), and accounts with 24 months without login/session/sync activity
+(cascading their data and deleting account-linked suggestions). It runs once at
+startup, on a 6-hour interval, and is covered by `tests/retention.test.js`.
 
 ## Tests
 
