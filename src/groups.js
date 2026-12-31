@@ -20,6 +20,7 @@ const { nowIso } = require('./db');
 
 const MAX_BODY = 64 * 1024;
 const GROUP_TTL_MS = 12 * 60 * 60 * 1000;
+const GROUP_MATCH_TTL_MS = 30 * 24 * 60 * 60 * 1000;
 const SWEEP_INTERVAL_MS = 30 * 60 * 1000;
 const MAX_PLAYERS = 40;
 const CODE_ALPHABET = 'ABCDEFGHJKLMNPQRSTUVWXYZ23456789';
@@ -28,6 +29,7 @@ const CODE_LEN = 6;
 function makeStore(options) {
   const opts = options || {};
   const ttlMs = Number(opts.ttlMs) > 0 ? Number(opts.ttlMs) : GROUP_TTL_MS;
+  const matchTtlMs = Number(opts.matchTtlMs) > 0 ? Number(opts.matchTtlMs) : GROUP_MATCH_TTL_MS;
   const now = typeof opts.now === 'function' ? opts.now : () => Date.now();
   const autoSweep = opts.autoSweep !== false;
   const sweepIntervalMs = opts.sweepIntervalMs === 0
@@ -94,6 +96,9 @@ function makeStore(options) {
     }
     if (db) {
       try { await db.run('DELETE FROM groups WHERE expires_at <= ?', [nowIso(t)]); } catch (err) { /* ignore */ }
+      // Finished match snapshots contain display names and answers: keep them
+      // only for the retention window (30 days by default).
+      try { await db.run('DELETE FROM group_matches WHERE created_at <= ?', [nowIso(t - matchTtlMs)]); } catch (err) { /* ignore */ }
     }
     return removed;
   }
@@ -616,6 +621,7 @@ module.exports = {
   cleanName,
   normalizeCode,
   GROUP_TTL_MS,
+  GROUP_MATCH_TTL_MS,
   MAX_PLAYERS,
   MAX_BODY
 };

@@ -551,7 +551,15 @@ function createAuthService(options) {
     if (!body || body.confirm !== true) {
       throw new AuthError(400, 'confirmation_required', 'body.confirm must be true', ['body.confirm must be true']);
     }
-    await db.run('DELETE FROM users WHERE id = ?', [session.user.id]);
+    const userId = session.user.id;
+    // Delete account-linked suggestions explicitly: the FK is ON DELETE SET NULL,
+    // which would otherwise retain the free-text suggestion after erasure.
+    // Deleting the user cascades sessions/daily_results/runs/settings/presets/
+    // tournaments (see src/migrations/001_init.sql).
+    await db.transaction(async (tx) => {
+      await tx.run('DELETE FROM question_suggestions WHERE user_id = ?', [userId]);
+      await tx.run('DELETE FROM users WHERE id = ?', [userId]);
+    });
     return { ok: true, setCookie: clearSessionCookie() };
   }
 

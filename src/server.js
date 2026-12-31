@@ -42,6 +42,7 @@ const { openDatabase, nowIso } = require('./db');
 const { createAuthService, parseCookies, SESSION_COOKIE } = require('./auth');
 const { createSyncService, validateSyncPayload, MAX_SYNC_BODY } = require('./sync');
 const { createGroupsApi, createGroupsStore } = require('./groups');
+const { createMaintenanceScheduler } = require('./retention');
 const legal = require('./legal');
 const seo = require('./seo');
 const APP_VERSION = require('../package.json').version;
@@ -562,6 +563,13 @@ function createSaberServer(options) {
     ? opts.suggestionsRateLimit
     : (opts.rateLimit !== undefined ? opts.rateLimit : DEFAULT_RATE_LIMIT);
   const limiter = createRateLimiter(rateRule, now);
+  const maintenance = createMaintenanceScheduler({
+    db,
+    logger,
+    now,
+    intervalMs: opts.maintenanceIntervalMs
+  });
+  maintenance.start();
 
   // Report partial Google OAuth configuration once at startup (auth stays off).
   const rawClientId = String(config.googleClientId == null ? '' : config.googleClientId).trim();
@@ -920,6 +928,7 @@ function createSaberServer(options) {
   });
 
   server.on('close', () => {
+    maintenance.stop();
     if (groupsApi.store && typeof groupsApi.store.stop === 'function') groupsApi.store.stop();
     if (ownsDb && db && typeof db.close === 'function') {
       Promise.resolve().then(() => db.close()).catch(() => {});
@@ -935,6 +944,7 @@ function createSaberServer(options) {
     db,
     auth: authService,
     sync: syncService,
+    maintenance
   };
 }
 
@@ -1006,6 +1016,9 @@ async function startServer(options) {
   const { server, config, logger } = created;
   if (created.db && created.db.ready) {
     await created.db.ready;
+  }
+  if (created.maintenance && typeof created.maintenance.runNow === 'function') {
+    await created.maintenance.runNow();
   }
 
   await new Promise((resolve, reject) => {

@@ -497,7 +497,8 @@ async function checkOAuthFlow() {
       assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM sessions WHERE user_id = ?', [userRow.id])).n, 0);
       assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM daily_results WHERE user_id = ?', [userRow.id])).n, 0);
       assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM runs WHERE user_id = ?', [userRow.id])).n, 0);
-      assert.strictEqual((await ctx.db.get('SELECT user_id FROM question_suggestions WHERE id = ?', [sugUser.json.id])).user_id, null, 'suggestion kept with user_id null');
+      assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM question_suggestions WHERE id = ?', [sugUser.json.id])).n, 0, 'account-linked suggestion deleted on account deletion');
+      assert.strictEqual((await ctx.db.get('SELECT COUNT(*) AS n FROM question_suggestions WHERE id = ?', [sugGuest.json.id])).n, 1, 'guest suggestion not linked to the deleted account is kept until retention cleanup');
       assert.strictEqual((await ctx.call('GET', '/api/auth/me', { headers: authHeaders(second.sessionPair) })).json.authenticated, false);
     });
     console.log('ok OAuth/session flow: PKCE+state+nonce, secure cookies, me, suggestions, export, logout, account delete');
