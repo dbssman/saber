@@ -2,7 +2,7 @@
 
 > **Feature expansion (Dec 31, 2026):** presets, categories, six question types and opt-in game modes.
 > - **Question types:** single-choice trivia (`mc`), multiple-correct (`multi`), numeric free-entry with closeness feedback (`numeric`), Fermi estimates (`magnitude`), Magnetoodle-style relative sizing slider (`sizing`) and name-one rarity (`rarity`).
-> - **Presets** (8 prompts, 40 pts): General trivia, Geography trivia, Geography classic (Fermi + numeric + rarity), Full mix (all six types), Classic and Naming; plus a General/single-category picker that scopes any preset to one category (e.g. Classic + History).
+> - **Presets, question types & categories** (cleanly separated): game presets are category-agnostic recipes — Classic and Full mix on the home screen, with **More presets** for Trivia only, Naming and custom presets; the six question types are shown separately; the category picker (General + 13 topics) narrows any preset independently. Legacy `geo-trivia`/`geo-classic` ids/saves migrate to Classic/Trivia only + Geography.
 > - **Game modes** (opt-in, hot-seat, practice-style so streaks stay untouched): Turn-based duel (Trivial Pursuit style categories/wedges), Golden Bullet (sudden-death pot sections) and Answer grid (claim tiles from prompts with many valid answers; valid keeps the turn, a miss passes it).
 > - **Custom presets & tournaments:** create 8-prompt recipes (categories + type counts) and single quick-run or multi-day tournaments; persisted locally and synced to the custom backend (`user_presets`, `tournaments` tables) when signed in.
 > - **Content:** 122 published bilingual prompts (50 mc · 14 multi · 10 numeric · 24 magnitude · 8 sizing · 16 rarity), strict-validated. Full design/data model: [docs/FEATURE_EXPANSION.md](docs/FEATURE_EXPANSION.md). Tests: `tests/features.test.js` (`npm run test:features`).
@@ -113,7 +113,7 @@ Create a named room, share the **6-character code** or invite link (`?group=CODE
 - **Challenge a friend** — `?ch=28&chdate=…&chmix=…&chitems=…&chn=…` links; same exact mix for daily, archive, practice and Blitz; win/lose/tie banner.
 - **Streaks / repair / stats** — streak, best, days; streak repair via simulated rewarded ad; fun votes; local experiment stats + JSON export; simulated fair-monetisation shop and rewarded-ad hint flow.
 - **Accounts & sync (optional)** — custom backend Google login + HttpOnly cookie sessions (`public/auth.js`, dependency-free; active when `GOOGLE_CLIENT_ID` + `GOOGLE_CLIENT_SECRET` are configured), account modal EN/ES (avatar, sign-out, delete account), `GET/POST /api/sync` progress/scores/settings/presets/tournaments merge, `GET /api/auth/export`, `POST /api/suggestions` stored in PostgreSQL. Without Google credentials auth stays disabled and the app is local-only with zero console errors.
-- **PWA** — installable web app: `manifest.webmanifest`, VectorCraft logo + generated favicon/icon set, offline service worker (`public/sw.js` precaches app shell incl. `groups.js`, network-first navigation with cached `index.html` fallback, SWR static assets, `/api/health` offline JSON, network-only other APIs), update bar, install/iOS hint, offline pill, EN/ES copy. See [docs/PWA.md](docs/PWA.md).
+- **PWA** — installable web app: `manifest.webmanifest`, VectorCraft logo + generated favicon/icon set, offline service worker (`public/sw.js` precaches app shell incl. `groups.js`, network-first navigation with cached `index.html` fallback, SWR static assets, `/api/health` offline JSON, network-only other APIs), unobtrusive light high-contrast update card (hidden during play/group sessions/modals; **Not now** snoozes 12 h; **Update now** applies + reloads once), install/iOS hint, offline pill, EN/ES copy. See [docs/PWA.md](docs/PWA.md).
 - **Live groups** — see above.
 - **Content** — 122 published bilingual prompts (50 trivia · 14 multiple-correct · 10 numeric · 24 estimate · 8 sizing · 16 name-one) with aliases/synonyms and sources, compiled from `content/bank/`.
 
@@ -124,7 +124,7 @@ public/                  static assets — the only directory the server exposes
   index.html             shell (SEO meta/OG/Twitter/JSON-LD, manifest link, #app root, cache-busted scripts)
   manifest.webmanifest   PWA manifest (name, icons, theme, shortcuts)
   sw.js                  service worker: precache app shell, offline fallback, SWR assets, /api/health fallback
-  pwa.js                 PWA client: SW registration, update bar, install pill/iOS hint, offline pill
+  pwa.js                 PWA client: SW registration, unobtrusive update card, install pill/iOS hint, offline pill
   icons/ · favicon* · apple-touch-icon.png · og-image.png · robots.txt · sitemap.xml
   styles.css             design system (Fraunces @font-face, tokens, components, motion, responsive, PWA UI)
   i18n.js                EN/ES UI copy (window.SABER_I18N) — loaded before auth.js/app.js

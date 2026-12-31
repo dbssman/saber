@@ -73,12 +73,16 @@ Canonical ids (already used by the bank and i18n `cat_*` keys), in picker order:
 `geography, science, history, spain, world, space, biology, film, music, sport, landmark, time, everyday`
 
 - A preset declares `categories: ['*']` (general/mixed) or a list of category ids (e.g.
-  `['geography']`).
+  `['geography']`). The home UI catalog is strictly separated: current presets
+  (`PRESET_CATALOG_IDS`: Classic, Full mix, Trivia only, Naming) are all category-agnostic
+  (`['*']`), question types are displayed as their own breakdown, and category is a separate
+  picker. Only 1–2 presets show on the main screen; the rest live behind **More presets**.
 - The home **Category** picker lets a player choose `General` (all categories) or one category.
   A specific category overrides the preset’s default filter for that run (so “Classic” +
   “History” is a History classic round). If a scoped category lacks enough items for the
   requested recipe, remaining slots are filled adaptively from other unused items in that same
-  category (never silently pull from unrelated categories).
+  category (never silently pull from unrelated categories); the UI shows the real per-type
+  counts and a shorter-round note so it is clear what will play.
 
 ## 4. Presets
 
@@ -98,16 +102,19 @@ existing daily/challenge format):
 }
 ```
 
-Built-in presets (ids are stable; `classic` and `naming` keep their legacy behaviour and seeds):
+Built-in presets (ids are stable; `classic` and `naming` keep their legacy behaviour and seeds).
+The UI catalog (`PRESET_CATALOG_IDS`) hides the two legacy category-baked presets and migrates
+old `geo-trivia`/`geo-classic` selections (and synced settings) to `general`/`classic` +
+`geography`; legacy ids still resolve for old challenge links and tournaments.
 
-| id | Name (EN / ES) | Categories | Mix |
-|---|---|---|---|
-| `general` | General trivia / Trivia general | all | 4 mc · 4 multi |
-| `geo-trivia` | Geography trivia / Trivia de geografía | geography (overrideable) | 4 mc · 4 multi |
-| `geo-classic` | Geography classic / Geografía clásica | geography (overrideable) | 3 mc · 1 numeric · 2 mag · 2 rarity |
-| `full` | Full mix / Ronda completa | all | 2 mc · 1 multi · 1 numeric · 1 mag · 1 sizing · 2 rarity |
-| `classic` | Classic / Clásica | all | 4 mc · 2 mag · 2 rarity |
-| `naming` | Naming / Nombra uno | all | 2 mc · 2 mag · 4 rarity |
+| id | Name (EN / ES) | Categories | Mix | UI |
+|---|---|---|---|---|
+| `classic` | Classic / Clásica | all | 4 mc · 2 mag · 2 rarity | Featured on home |
+| `full` | Full mix / Ronda completa | all | 2 mc · 1 multi · 1 numeric · 1 mag · 1 sizing · 2 rarity | Featured on home |
+| `general` | Trivia only / Solo trivia | all | 4 mc · 4 multi | More presets |
+| `naming` | Naming / Nombra uno | all | 2 mc · 2 mag · 4 rarity | More presets |
+| `geo-trivia` | Geography trivia / Trivia de geografía | geography (legacy) | 4 mc · 4 multi | Legacy alias → Trivia only + Geography |
+| `geo-classic` | Geography classic / Geografía clásica | geography (legacy) | 3 mc · 1 numeric · 2 mag · 2 rarity | Legacy alias → Classic + Geography |
 
 Determinism: daily mixes use `saber:daily:<presetId>[:<category>]:<YYYY-MM-DD>`; legacy
 `classic`/`naming` general days keep the original `saber:daily:<preset>:<date>` seed and draw

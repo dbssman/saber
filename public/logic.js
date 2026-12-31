@@ -56,8 +56,8 @@
       pattern: ['rarity', 'mc', 'rarity', 'mag', 'rarity', 'mc', 'rarity', 'mag'], daily: true, builtin: true
     },
     general: {
-      label: 'General trivia', name: { en: 'General trivia', es: 'Trivia general' },
-      desc: { en: 'Mixed-category trivia with single-choice and multiple-correct questions.', es: 'Trivia de varias categorías con preguntas de opción única y de varias correctas.' },
+      label: 'Trivia only', name: { en: 'Trivia only', es: 'Solo trivia' },
+      desc: { en: 'Pure trivia: single-choice and multiple-correct questions — no estimates or name-one.', es: 'Trivia pura: preguntas tipo test y de varias correctas, sin estimaciones ni «nombra uno».' },
       categories: ['*'], counts: { mc: 4, multi: 4 },
       pattern: ['mc', 'multi', 'mc', 'multi', 'mc', 'multi', 'mc', 'multi'], daily: true, builtin: true
     },
@@ -67,20 +67,40 @@
       categories: ['*'], counts: { mc: 2, multi: 1, numeric: 1, mag: 1, sizing: 1, rarity: 2 },
       pattern: ['mc', 'numeric', 'rarity', 'multi', 'mag', 'sizing', 'mc', 'rarity'], daily: true, builtin: true
     },
+    /* Legacy category-baked presets: kept so old saves, tournaments and
+       challenge links keep resolving. New UI migrates them to a pure preset +
+       separate category; they are not shown in the preset picker. */
     'geo-trivia': {
       label: 'Geography trivia', name: { en: 'Geography trivia', es: 'Trivia de geografía' },
       desc: { en: 'Single-choice and multiple-correct questions, all about geography.', es: 'Preguntas de opción única y de varias correctas, todas de geografía.' },
       categories: ['geography'], counts: { mc: 4, multi: 4 },
-      pattern: ['mc', 'multi', 'mc', 'mc', 'multi', 'mc', 'multi', 'multi'], daily: true, builtin: true
+      pattern: ['mc', 'multi', 'mc', 'mc', 'multi', 'mc', 'multi', 'multi'], daily: true, builtin: true, legacy: true
     },
     'geo-classic': {
       label: 'Geography classic', name: { en: 'Geography classic', es: 'Geografía clásica' },
       desc: { en: 'Geography round with trivia, numeric facts, Fermi estimates and name-one rarity prompts.', es: 'Ronda de geografía con trivia, datos numéricos, estimaciones Fermi y «nombra uno».' },
       categories: ['geography'], counts: { mc: 3, numeric: 1, mag: 2, rarity: 2 },
-      pattern: ['mc', 'numeric', 'rarity', 'mc', 'mag', 'mc', 'rarity', 'mag'], daily: true, builtin: true
+      pattern: ['mc', 'numeric', 'rarity', 'mc', 'mag', 'mc', 'rarity', 'mag'], daily: true, builtin: true, legacy: true
     }
   };
+  /* All resolvable built-ins (includes legacy aliases) vs the clean UI catalog:
+     presets are category-agnostic recipes; category is always a separate choice. */
   var PRESET_IDS = ['general', 'geo-trivia', 'geo-classic', 'full', 'classic', 'naming'];
+  var PRESET_CATALOG_IDS = ['classic', 'full', 'general', 'naming'];
+  var FEATURED_PRESET_IDS = ['classic', 'full'];
+  var LEGACY_PRESET_IDS = ['geo-trivia', 'geo-classic'];
+  var LEGACY_PRESET_MIGRATION = {
+    'geo-trivia': { preset: 'general', category: 'geography' },
+    'geo-classic': { preset: 'classic', category: 'geography' }
+  };
+
+  /** Map a legacy category-baked preset to its pure preset + separate category. */
+  function migratePresetSelection(presetId, category) {
+    var legacy = LEGACY_PRESET_MIGRATION[presetId];
+    if (!legacy) return { preset: presetId, category: category || 'all' };
+    var cat = (category && category !== 'all' && CATEGORIES[category]) ? category : legacy.category;
+    return { preset: legacy.preset, category: cat };
+  }
 
   function presetOf(preset) {
     if (typeof preset === 'string' && PRESETS[preset]) return preset;
@@ -1531,7 +1551,9 @@
     hashString: hashString, mulberry32: mulberry32, shuffle: shuffle,
     MIX_KINDS: MIX_KINDS, BANK_KINDS: BANK_KINDS, MIX_TO_BANK: MIX_TO_BANK, BANK_TO_MIX: BANK_TO_MIX,
     CATEGORY_IDS: CATEGORY_IDS, CATEGORIES: CATEGORIES,
-    PRESETS: PRESETS, PRESET_IDS: PRESET_IDS, presetOf: presetOf, resolvePreset: resolvePreset,
+    PRESETS: PRESETS, PRESET_IDS: PRESET_IDS, PRESET_CATALOG_IDS: PRESET_CATALOG_IDS,
+    FEATURED_PRESET_IDS: FEATURED_PRESET_IDS, LEGACY_PRESET_IDS: LEGACY_PRESET_IDS,
+    migratePresetSelection: migratePresetSelection, presetOf: presetOf, resolvePreset: resolvePreset,
     bankForMixKind: bankForMixKind, bankItems: bankItems,
     patternForPreset: patternForPreset, countPattern: countPattern, presetCategories: presetCategories,
     buildPresetMix: buildPresetMix, buildMix: buildMix, dailyPresetMix: dailyPresetMix,

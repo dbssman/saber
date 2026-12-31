@@ -55,7 +55,22 @@ assert.deepStrictEqual(L.presetCategories('geo-trivia'), ['geography']);
 assert.deepStrictEqual(L.presetCategories('classic'), ['*']);
 assert.deepStrictEqual(L.presetCategories('classic', 'history'), ['history']);
 assert.deepStrictEqual(L.presetCategories('geo-trivia', 'science'), ['science']);
-console.log('ok categories + preset registry/patterns');
+/* Clean separation: the UI catalog is category-agnostic; category is separate. */
+assert.deepStrictEqual(L.PRESET_CATALOG_IDS, ['classic', 'full', 'general', 'naming']);
+assert.deepStrictEqual(L.FEATURED_PRESET_IDS, ['classic', 'full']);
+assert.deepStrictEqual(L.LEGACY_PRESET_IDS, ['geo-trivia', 'geo-classic']);
+for (const id of L.PRESET_CATALOG_IDS) {
+  assert.deepStrictEqual(L.PRESETS[id].categories, ['*'], id + ' catalog preset is not category-baked');
+  assert.ok(!L.PRESETS[id].legacy, id + ' is current (not legacy)');
+}
+assert.strictEqual(L.migratePresetSelection('geo-classic', 'all').preset, 'classic');
+assert.strictEqual(L.migratePresetSelection('geo-classic', 'all').category, 'geography');
+assert.strictEqual(L.migratePresetSelection('geo-trivia', 'all').preset, 'general');
+assert.strictEqual(L.migratePresetSelection('geo-trivia', 'all').category, 'geography');
+assert.deepStrictEqual(L.migratePresetSelection('geo-classic', 'science'), { preset: 'classic', category: 'science' });
+assert.deepStrictEqual(L.migratePresetSelection('classic', 'all'), { preset: 'classic', category: 'all' });
+assert.deepStrictEqual(L.migratePresetSelection('custom-x', 'history'), { preset: 'custom-x', category: 'history' });
+console.log('ok categories + preset registry/patterns + catalog separation/migration');
 
 const D = makeData();
 /* legacy classic/naming exact shape */
@@ -381,6 +396,8 @@ const requiredUiKeys = [
   'mixName_general', 'mixName_full', 'mixName_geo-trivia', 'mixName_geo-classic',
   'presetDesc_general', 'presetDesc_full', 'presetDesc_geo-trivia', 'presetDesc_geo-classic',
   'presetsTitle', 'categoryTitle', 'categoryAll', 'modesTitle',
+  'setupTitle', 'typesTitle', 'presetsMore', 'presetsModalTitle', 'presetsModalSub',
+  'roundSummary', 'roundShortNote', 'customPresetDesc', 'customTypesNote',
   'mode_turn_name', 'mode_turn_desc', 'mode_golden_name', 'mode_golden_desc', 'mode_grid_name', 'mode_grid_desc',
   'modeSetupTitle', 'modeP1', 'modeP2', 'modeStart', 'modeGridUses',
   'gameTurnOf', 'gamePickCategory', 'gameTurnRule', 'gameWedge', 'gameNoWedges', 'gamePot', 'gameShooter', 'gameGoldenRule',
@@ -420,12 +437,19 @@ for (const token of [
   'function evaluateAnswer', 'function multiInputHtml', 'function sizingInputHtml', 'function numericInputHtml',
   "a === 'custom-new'", "a === 'tournament-new'", 'function submitCustomPresetForm', 'function submitTournamentForm',
   "a === 'play-tournament'", 'function onPlayTournament', "a === 'custom-delete'", "a === 'tournament-delete'",
-  "a === 'game-rematch'", "a === 'category'", 'presetObjFor', 'L.validateCustomPreset', 'L.validateTournament',
-  'L.turnAutoPick', 'L.goldenAnswer', 'L.gridGuess', 'L.numericPoints', 'L.multiPoints', 'L.sizingValueAt'
+  "a === 'game-rematch'", "a === 'category'", "a === 'more-presets'", 'presetObjFor', 'L.validateCustomPreset', 'L.validateTournament',
+  'L.turnAutoPick', 'L.goldenAnswer', 'L.gridGuess', 'L.numericPoints', 'L.multiPoints', 'L.sizingValueAt',
+  'function renderSetupSection', 'function renderTypesBlock', 'function renderCategoryBlock', 'function openPresetsModal',
+  'function homePresetIds', 'L.PRESET_CATALOG_IDS', 'L.FEATURED_PRESET_IDS', 'L.migratePresetSelection',
+  'function openCustomPresetModal', 'data-action="more-presets"', 'preset-row'
 ]) {
   assert.ok(appSrc.includes(token), 'app.js wires ' + token);
 }
-for (const cls of ['.preset-grid', '.preset-btn', '.cat-chip', '.mode-btn', '.multi-opt', '.sizing-box', '.duel-board', '.grid-board', '.grid-tile', '.duel-final', '.cp-cats', '.tour-row']) {
+// Home renders only the featured/active preset cards; the rest live behind More presets.
+assert.ok(!/L\.PRESET_IDS\.forEach/.test(appSrc), 'home no longer iterates every built-in preset');
+assert.ok(appSrc.includes("categories: ['*'], counts: counts"), 'custom presets are category-agnostic recipes');
+assert.ok(!appSrc.includes('name="cp-cat"'), 'custom preset builder does not bake categories into presets');
+for (const cls of ['.preset-grid', '.preset-btn', '.cat-chip', '.mode-btn', '.multi-opt', '.sizing-box', '.duel-board', '.grid-board', '.grid-tile', '.duel-final', '.cp-cats', '.tour-row', '.type-chip', '.more-presets', '.preset-row', '.setup-card']) {
   assert.ok(cssSrc.includes(cls), 'styles.css styles ' + cls);
 }
 const swSrc = fs.readFileSync(path.join(__dirname, '..', 'public', 'sw.js'), 'utf8');

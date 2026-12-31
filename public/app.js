@@ -120,6 +120,11 @@
     if (!s.dailyResults || typeof s.dailyResults !== 'object' || Array.isArray(s.dailyResults)) s.dailyResults = {};
     if (!L.PRESETS[s.mix] && !s.customPresets.some(function (p) { return p.id === s.mix; })) s.mix = 'classic';
     if (s.category !== 'all' && !L.CATEGORIES[s.category]) s.category = 'all';
+    /* Migrate old category-baked presets (geo-*) to a pure preset + category. */
+    if (L.migratePresetSelection) {
+      var mig = L.migratePresetSelection(s.mix, s.category);
+      s.mix = mig.preset; s.category = mig.category;
+    }
     return s;
   }
   function saveState(noSync) {
@@ -426,29 +431,53 @@
     if (!Array.isArray(cats) || !cats.length || cats.indexOf('*') !== -1) return t('categoryAll');
     return cats.map(function (c) { return t('cat_' + c); }).join(' · ');
   }
+  function presetCatalogIds() {
+    var ids = L.PRESET_CATALOG_IDS.slice();
+    (S.customPresets || []).forEach(function (p) {
+      if (p && p.id && ids.indexOf(p.id) === -1) ids.push(p.id);
+    });
+    return ids;
+  }
+  function homePresetIds() {
+    var ids = [];
+    if (S.mix && (L.PRESET_CATALOG_IDS.indexOf(S.mix) !== -1 || customPresetById(S.mix))) ids.push(S.mix);
+    L.FEATURED_PRESET_IDS.forEach(function (id) {
+      if (ids.length < 2 && ids.indexOf(id) === -1) ids.push(id);
+    });
+    return ids;
+  }
+  function presetDescFor(id) {
+    return customPresetById(id) ? t('customPresetDesc') : presetDesc(id);
+  }
   function presetCardHtml(id) {
     var cp = customPresetById(id);
-    var presetObj = cp || L.PRESETS[id];
     var active = S.mix === id;
     var name = mixName(id);
-    var desc = cp ? categoriesText(cp.categories) : presetDesc(id);
-    var meta = compositionText(presetObj);
+    var desc = presetDescFor(id);
     return '<div class="preset-wrap' + (active ? ' active' : '') + '">' +
       '<button type="button" class="preset-btn' + (active ? ' active' : '') + '" data-action="mix" data-mix="' + esc(id) + '" aria-pressed="' + (active ? 'true' : 'false') + '">' +
       '<span class="preset-name">' + esc(name) + '</span>' +
       '<span class="preset-desc">' + esc(desc) + '</span>' +
-      '<span class="preset-meta">' + esc(meta) + '</span>' +
       '</button>' +
       (cp ? '<button type="button" class="preset-del" data-action="custom-delete" data-id="' + esc(id) + '" aria-label="' + esc(t('customDelete') + ' · ' + name) + '" title="' + esc(t('customDelete')) + '">' + icon('x') + '</button>' : '') +
       '</div>';
   }
-  function renderPresetsSection() {
-    var html = '<section class="card tight presets-card"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('presetsTitle')) + '</div>' +
-      '<div class="preset-grid">';
-    L.PRESET_IDS.forEach(function (id) { html += presetCardHtml(id); });
-    (S.customPresets || []).forEach(function (p) { html += presetCardHtml(p.id); });
-    html += '</div>';
-    html += '<div class="eyebrow" style="margin:14px 0 8px">' + esc(t('categoryTitle')) + '</div>' +
+  function renderTypesBlock(sample) {
+    var html = '<div class="setup-block">' +
+      '<div class="setup-label">' + esc(t('typesTitle')) + '</div>' +
+      '<div class="type-grid" role="list" aria-label="' + esc(t('typesTitle')) + '">';
+    L.MIX_KINDS.forEach(function (k) {
+      var n = (sample && sample.counts && sample.counts[k]) || 0;
+      html += '<span class="type-chip ' + kindCls(k) + (n ? '' : ' off') + '" role="listitem">' +
+        kindIcon(k) + '<span class="type-chip-label">' + esc(kindLabel(k)) + '</span>' +
+        '<span class="type-chip-n">' + (n ? '×' + n : '—') + '</span></span>';
+    });
+    html += '</div></div>';
+    return html;
+  }
+  function renderCategoryBlock(sample) {
+    var html = '<div class="setup-block">' +
+      '<div class="setup-label">' + esc(t('categoryTitle')) + '</div>' +
       '<div class="cat-chips" role="group" aria-label="' + esc(t('categoryTitle')) + '">';
     var allActive = S.category === 'all';
     html += '<button type="button" class="cat-chip' + (allActive ? ' active' : '') + '" data-action="category" data-cat="all" aria-pressed="' + (allActive ? 'true' : 'false') + '">' + esc(t('categoryAll')) + '</button>';
@@ -456,8 +485,54 @@
       var on = S.category === c;
       html += '<button type="button" class="cat-chip' + (on ? ' active' : '') + '" data-action="category" data-cat="' + esc(c) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(t('cat_' + c)) + '</button>';
     });
-    html += '</div><div class="fineprint" style="text-align:left;padding:8px 0 0">' + esc(t('presetsNote')) + '</div></section>';
+    html += '</div>';
+    if (sample && sample.length < 8) {
+      var catName = (S.category && S.category !== 'all') ? categoryLabel(S.category) : t('categoryAll');
+      html += '<div class="setup-note" role="status">' + esc(tpl('roundShortNote', { n: sample.length, category: catName })) + '</div>';
+    }
+    html += '</div>';
     return html;
+  }
+  function renderSetupSection(sample) {
+    var homeIds = homePresetIds();
+    var html = '<section class="card tight setup-card">' +
+      '<div class="setup-head"><div class="eyebrow">' + esc(t('setupTitle')) + '</div>' +
+      '<span class="setup-summary">' + esc(tpl('roundSummary', { n: sample.length, pts: sample.length * 5 })) + '</span></div>' +
+      '<div class="setup-block">' +
+      '<div class="setup-label">' + esc(t('presetsTitle')) + '</div>' +
+      '<div class="preset-grid">';
+    homeIds.forEach(function (id) { html += presetCardHtml(id); });
+    html += '</div>' +
+      '<button type="button" class="more-presets" data-action="more-presets" aria-haspopup="dialog">' +
+      '<span>' + esc(t('presetsMore')) + '</span>' + icon('arrow') + '</button>' +
+      '</div>' +
+      renderTypesBlock(sample) +
+      renderCategoryBlock(sample) +
+      '<div class="fineprint setup-note-line">' + esc(t('presetsNote')) + '</div>' +
+      '</section>';
+    return html;
+  }
+  function openPresetsModal() {
+    var ids = presetCatalogIds();
+    var html = '<h2>' + esc(t('presetsModalTitle')) + '</h2>' +
+      '<p>' + esc(t('presetsModalSub')) + '</p><div class="preset-list">';
+    ids.forEach(function (id) {
+      var cp = customPresetById(id);
+      var active = S.mix === id;
+      var name = mixName(id);
+      html += '<div class="preset-row-wrap">' +
+        '<button type="button" class="preset-row' + (active ? ' active' : '') + '" data-action="mix" data-mix="' + esc(id) + '" aria-pressed="' + (active ? 'true' : 'false') + '">' +
+        '<span class="preset-row-main"><span class="preset-row-name">' + esc(name) + '</span>' +
+        '<span class="preset-row-desc">' + esc(presetDescFor(id)) + '</span></span>' +
+        '<span class="preset-row-check" aria-hidden="true">' + (active ? icon('check') : '') + '</span>' +
+        '</button>' +
+        (cp ? '<button type="button" class="preset-del preset-del-row" data-action="custom-delete" data-id="' + esc(id) + '" aria-label="' + esc(t('customDelete') + ' · ' + name) + '" title="' + esc(t('customDelete')) + '">' + icon('x') + '</button>' : '') +
+        '</div>';
+    });
+    html += '</div>' +
+      '<button class="btn secondary small" type="button" data-action="custom-new">' + icon('plus') + esc(t('customCreate')) + '</button>' +
+      '<button class="btn secondary" type="button" data-action="modal-close">' + esc(t('close')) + '</button>';
+    openModal(html);
   }
   function renderModesSection(sample) {
     var presetObj = presetObjFor(S.mix);
@@ -558,7 +633,7 @@
       '<div class="stat"><span class="sic">' + icon('calendar') + '</span><div class="num">' + (S.days || 0) + '</div><div class="lbl">' + esc(t('statDays')) + '</div></div>' +
       '</div>';
 
-    html += renderPresetsSection();
+    html += renderSetupSection(sample);
 
     if (samePreset) {
       html += '<button class="btn accent" data-action="see-result">' + esc(t('seeResult')) + ' · ' + todayRes.score + '/' + todayRes.max + '</button>';
@@ -1869,12 +1944,6 @@
 
   /* ---------------- custom presets & tournaments ---------------- */
   function openCustomPresetModal() {
-    var cats = '<div class="cp-cats" id="cp-cats">' +
-      '<label class="cp-cat"><input type="checkbox" name="cp-cat" value="*" checked><span>' + esc(t('customCatAll')) + '</span></label>';
-    L.CATEGORY_IDS.forEach(function (c) {
-      cats += '<label class="cp-cat"><input type="checkbox" name="cp-cat" value="' + esc(c) + '"><span>' + esc(t('cat_' + c)) + '</span></label>';
-    });
-    cats += '</div>';
     var defaults = { mc: 4, multi: 0, numeric: 0, mag: 2, sizing: 0, rarity: 2 };
     var typeRows = '';
     L.MIX_KINDS.forEach(function (k) {
@@ -1882,10 +1951,10 @@
         '<input type="number" class="cp-count" data-cp-count="' + k + '" min="0" max="8" step="1" value="' + defaults[k] + '" aria-label="' + esc(kindLabel(k)) + '"></label>';
     });
     openModal('<h2>' + esc(t('customModalTitle')) + '</h2>' +
+      '<p>' + esc(t('customTypesNote')) + '</p>' +
       '<form id="cp-form" autocomplete="off" novalidate>' +
       '<label class="modal-label" for="cp-name">' + esc(t('customName')) + '</label>' +
       '<input id="cp-name" class="modal-input" type="text" maxlength="48" placeholder="' + esc(t('customNamePh')) + '" value="">' +
-      '<div class="modal-label">' + esc(t('customCats')) + '</div>' + cats +
       '<div class="modal-label">' + esc(t('customTypes')) + '</div>' + typeRows +
       '<div class="cp-total" id="cp-total">' + esc(tpl('customTotal', { n: 8 })) + '</div>' +
       '<div class="form-error" id="cp-error" role="alert"></div>' +
@@ -1903,16 +1972,13 @@
   function submitCustomPresetForm() {
     var nameEl = document.getElementById('cp-name');
     var name = nameEl ? nameEl.value.trim() : '';
-    var cats = [];
-    var cbs = document.querySelectorAll('#cp-cats input[type="checkbox"]:checked');
-    for (var i = 0; i < cbs.length; i++) cats.push(cbs[i].value);
-    if (cats.indexOf('*') !== -1) cats = ['*'];
     var counts = {};
     L.MIX_KINDS.forEach(function (k) {
       var el = document.querySelector('[data-cp-count="' + k + '"]');
       counts[k] = el ? Number(el.value) : 0;
     });
-    var v = L.validateCustomPreset({ name: { en: name, es: name }, categories: cats, counts: counts });
+    /* Custom presets are pure question-type recipes; category stays separate. */
+    var v = L.validateCustomPreset({ name: { en: name, es: name }, categories: ['*'], counts: counts });
     var errEl = document.getElementById('cp-error');
     if (!v.ok) { if (errEl) errEl.textContent = t('customErr'); return; }
     var baseId = v.preset.id;
@@ -2295,7 +2361,11 @@
     if (data.settings) {
       if ((data.settings.lang === 'en' || data.settings.lang === 'es') && data.settings.lang !== S.lang) S.lang = data.settings.lang;
       if (typeof data.settings.mix === 'string' && data.settings.mix !== S.mix) {
-        if (L.PRESETS[data.settings.mix] || (S.customPresets || []).some(function (p) { return p.id === data.settings.mix; })) S.mix = data.settings.mix;
+        if (L.PRESETS[data.settings.mix] || (S.customPresets || []).some(function (p) { return p.id === data.settings.mix; })) {
+          var syncedMix = L.migratePresetSelection ? L.migratePresetSelection(data.settings.mix, S.category) : { preset: data.settings.mix, category: S.category };
+          S.mix = syncedMix.preset;
+          if (S.category === 'all' && syncedMix.category && syncedMix.category !== 'all') S.category = syncedMix.category;
+        }
       }
       if (data.settings.clientUpdatedAt) S.settingsUpdatedAt = data.settings.clientUpdatedAt;
     }
@@ -2612,10 +2682,13 @@
     if (a === 'mix') {
       var wantedMix = el.getAttribute('data-mix');
       if (wantedMix && (L.PRESETS[wantedMix] || customPresetById(wantedMix))) {
-        S.mix = wantedMix; saveState(); render();
+        S.mix = wantedMix; saveState();
+        if (document.querySelector('#modal-root .modal')) closeModal();
+        render();
       }
       return;
     }
+    if (a === 'more-presets') { openPresetsModal(); return; }
     if (a === 'category') {
       var wantedCat = el.getAttribute('data-cat');
       if (wantedCat === 'all' || L.CATEGORIES[wantedCat]) { S.category = wantedCat; saveState(); render(); }
@@ -2634,7 +2707,9 @@
       if (S.mix === delId) S.mix = 'classic';
       if (!Array.isArray(S.deletedPresets)) S.deletedPresets = [];
       if (S.deletedPresets.indexOf(delId) === -1) S.deletedPresets.push(delId);
-      saveState(); render(); return;
+      saveState();
+      if (document.querySelector('#modal-root .modal')) closeModal();
+      render(); return;
     }
     if (a === 'tournament-delete') {
       var delTour = el.getAttribute('data-id');
