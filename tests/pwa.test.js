@@ -101,7 +101,7 @@ function checkManifestAndIcons() {
   const manifestRaw = fs.readFileSync(path.join(PUBLIC, 'manifest.webmanifest'), 'utf8');
   const manifest = JSON.parse(manifestRaw);
 
-  assert.strictEqual(manifest.name, 'Saber — daily knowledge mix');
+  assert.strictEqual(manifest.name, 'Saber — daily trivia & estimates');
   assert.strictEqual(manifest.short_name, 'Saber');
   assert.ok(typeof manifest.description === 'string' && manifest.description.length > 30, 'EN description');
   assert.strictEqual(manifest.id, '/');

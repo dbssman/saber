@@ -12,14 +12,14 @@
 'use strict';
 
 const PLACEHOLDER_SITE_URL = 'https://saber.up.railway.app';
-const LAST_MOD = '2026-12-30'; // Fixed release date for sitemap <lastmod>; bump on releases.
+const LAST_MOD = '2026-12-31'; // Fixed release date for sitemap <lastmod>; bump on releases.
 const OG_IMAGE = { path: '/og-image.png', width: 1200, height: 630 };
 
 const META = {
   en: {
     htmlLang: 'en',
     title: 'Saber — Daily Trivia, Estimates and Name One',
-    description: "Play Saber's free daily knowledge mix: quick trivia, Fermi-style estimates and name-one prompts. Three minutes a day, in English and Spanish, no sign-up.",
+    description: 'Play Saber’s free daily mix of eight prompts: trivia, numbers, estimates and name-one. Three minutes a day in English and Spanish, no sign-up.',
     imageAlt: 'Saber — Know it. Estimate it. Name it. Daily trivia, estimates and name-one prompts in English and Spanish.',
     ogLocale: 'en_US',
     ogLocaleAlternate: 'es_ES',
@@ -33,22 +33,22 @@ const META = {
     faq: [
       {
         q: 'What is Saber?',
-        a: 'Saber is a free daily knowledge mix in the browser that combines trivia, Fermi-style estimates and name-one prompts in one three-minute ritual.'
+        a: 'Saber is a free daily browser game that combines trivia, number estimates and name-one prompts into a three-minute round.'
       },
       {
         q: 'How is Saber scored?',
-        a: 'Each daily mix has eight prompts worth up to 40 points: 4 trivia questions (+5 each), 2 estimates scored 0–5 by closeness (within 1.5× earns 4 or 5 points, and even 10× off earns 1) and 2 name-one prompts scored 2–5 by how rare the answer is.'
+        a: 'Each daily round has eight prompts worth up to 40 points: 4 trivia questions (+5 each), 2 estimates scored 0–5 by closeness (within 1.5× earns 4 or 5 points, and even 10× off earns 1) and 2 name-one prompts scored 2–5 by how rare the answer is.'
       },
       {
         q: 'Is Saber free and available in Spanish?',
-        a: 'Yes. Saber is free to play in the browser with no sign-up, and every mix and prompt is available in English and Spanish. You can also play free practice, a 25-second Blitz mode, replay the last 7 daily mixes and challenge friends with a link.'
+        a: 'Yes. Saber is free to play in the browser with no sign-up, and every round and prompt is available in English and Spanish. You can also play free practice, a 25-second Blitz mode, replay the last 7 daily mixes and challenge friends with a link.'
       }
     ]
   },
   es: {
     htmlLang: 'es',
     title: 'Saber — Trivia diaria, estimaciones y «nombra uno»',
-    description: 'Juega gratis a la ronda diaria de Saber: trivia rápida, estimaciones a ojo tipo Fermi y «nombra uno». Tres minutos al día, en español e inglés y sin registro.',
+    description: 'Juega gratis a la ronda diaria de Saber: trivia, cifras, estimaciones y «nombra uno». Tres minutos al día, en español e inglés y sin registro.',
     imageAlt: 'Saber — Sábelo. Estímalo. Nómbralo. Trivia diaria, estimaciones y «nombra uno» en español e inglés.',
     ogLocale: 'es_ES',
     ogLocaleAlternate: 'en_US',
@@ -62,11 +62,11 @@ const META = {
     faq: [
       {
         q: '¿Qué es Saber?',
-        a: 'Saber es una ronda diaria de conocimiento gratis en el navegador que combina trivia, estimaciones a ojo tipo Fermi y «nombra uno» en un ritual de tres minutos.'
+        a: 'Saber es un juego diario gratuito en el navegador que combina trivia, estimaciones numéricas y «nombra uno» en una ronda de tres minutos.'
       },
       {
         q: '¿Cómo se puntúa en Saber?',
-        a: 'Cada ronda diaria tiene ocho preguntas y un máximo de 40 puntos: 4 de trivia (+5 cada una), 2 estimaciones puntuadas de 0 a 5 según lo cerca que te quedes (a menos de 1,5× se suman 4 o 5 puntos, y hasta un error de 10× suma 1) y 2 de «nombra uno» puntuadas de 2 a 5 según lo rara que sea la respuesta.'
+        a: 'Cada ronda diaria tiene ocho preguntas y un máximo de 40 puntos: 4 de trivia (+5 cada una), 2 estimaciones puntuadas de 0 a 5 según lo cerca que te quedes (a menos de 1,5× se suman 4 o 5 puntos, y hasta un error de 10× suma 1) y 2 de «nombra uno» puntuadas de 2 a 5 según lo poco común que sea la respuesta.'
       },
       {
         q: '¿Saber es gratis y se puede jugar en español?',

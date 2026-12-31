@@ -1,8 +1,8 @@
 {
   "id": "/",
-  "name": "Saber — daily knowledge mix",
+  "name": "Saber — daily trivia & estimates",
   "short_name": "Saber",
-  "description": "Play Saber's free daily knowledge mix: quick trivia, Fermi-style estimates and name-one prompts. Three minutes a day, in English and Spanish, no sign-up.",
+  "description": "Play Saber’s free daily mix of eight prompts: trivia, numbers, estimates and name-one. Three minutes a day in English and Spanish, no sign-up.",
   "lang": "en",
   "dir": "ltr",
   "start_url": "/?source=pwa",
