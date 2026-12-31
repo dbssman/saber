@@ -9,10 +9,15 @@
 | Railway project / service | `saber` (`724f65c5-6ef1-46b4-b88c-ecd48619a849`) / `web` (`329ed3ed-3b74-4f2a-9c40-47d5470e63be`) |
 | Deploy source | GitHub `dbssman/saber` `main` (Dockerfile via `railway.json`) |
 | Runtime env | `NODE_ENV=production`, `SITE_URL=https://web-production-66af03c7.up.railway.app`, `LOG_LEVEL=info`, `DATABASE_URL=${{Postgres.DATABASE_URL}}` |
-| Database | Railway Postgres service in the same project (private networking); schema migrations applied automatically at startup |
+| Database | Railway Postgres service `Postgres` (`5eaecaa7-9755-4ea0-99bc-7c8ecb6f4272`) in the same project (private networking); schema migrations applied automatically at startup |
+| Latest deployment | `176eb345-9c54-437a-9174-21539234e52b` (`SUCCESS`, commit `047dcf0`) |
 
 Smoke: `npm run smoke -- https://web-production-66af03c7.up.railway.app` →
-**SMOKE-OK (10 checks)**.
+**SMOKE-OK (10 checks)**. Live Postgres persistence check: created a group room
+(`4ZLXGW`) and suggestion before deleting the unused SQLite volume/redeploy;
+after redeploy `/api/health` still reported `groups:1`, `GET /api/groups/4ZLXGW`
+returned `200` with the persisted room, and a new suggestion returned `201`
+(`id:2`).
 
 ## Custom-backend migration (2026-12-31)
 
@@ -58,9 +63,12 @@ the project's custom Node backend backed by a Railway Postgres service:
   match rows.
 - **Legacy cleanup:** obsolete provider directories/scripts/docs/tests absent,
   no provider references in code/config/docs/env.
-- **Deploy:** Railway Postgres service provisioned, `web` variable
-  `DATABASE_URL` linked to it, deployment verified with smoke + Postgres-backed
-  API persistence checks.
+- **Deploy:** Railway Postgres service provisioned (`Postgres`, deployment
+  `43eb9fc4-abb7-4c7a-bf21-16daa5dd82c6` `SUCCESS`), `web` variable
+  `DATABASE_URL=${{Postgres.DATABASE_URL}}` linked to it, unused SQLite volume
+  removed from `web` (volume mounts now empty), `web` deployment `176eb345...`
+  verified with smoke + Postgres-backed group persistence across redeploy.
+  Backup schedules currently empty (`list-service-backups` reports no backups).
 
 ## Remaining / pending
 
@@ -71,8 +79,9 @@ the project's custom Node backend backed by a Railway Postgres service:
    (plus localhost for local dev) and `GOOGLE_CLIENT_ID` +
    `GOOGLE_CLIENT_SECRET` are set on Railway. Real Google consent and
    cross-device sync still need an end-to-end live check once credentials exist.
-2. **Postgres backups / restore drill.** Enable/verify Railway Postgres backup
-   schedules (or scheduled `pg_dump`) and test a restore.
+2. **Postgres backups / restore drill.** The Railway Postgres volume currently
+   has no backup schedules/backups (`list-service-backups` empty). Configure
+   daily/weekly backups or scheduled `pg_dump` and test a restore.
 3. **GitHub Actions runners** remain externally queued; verification was local.
 4. **Out of scope / unchanged:** in-room live scoring remains Classic/Naming
    only; suggestion moderation UI is still out-of-band; suggestions rate limiter

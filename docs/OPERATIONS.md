@@ -81,8 +81,9 @@ Post-deploy checklist:
 - All persistent data lives in the Railway Postgres service (`users`,
   `sessions`, `oauth_transactions`, `daily_results`, `runs`, `user_settings`,
   `question_suggestions`, `user_presets`, `tournaments`, `groups`,
-  `group_matches`). Configure Postgres backups (Railway volume backup
-  schedules or scheduled `pg_dump`) and periodically test a restore.
+  `group_matches`). The Postgres volume currently has **no backup schedules**
+  configured; enable Railway volume backup schedules (or scheduled `pg_dump`)
+  and periodically test a restore.
 - Manual backup: `pg_dump "$DATABASE_URL" --format=custom --file=saber.dump`
   from a machine with access (or Railway shell); restore with `pg_restore`.
 - Google client secret, `DATABASE_URL` and other Railway variables stay in
