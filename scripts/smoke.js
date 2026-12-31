@@ -102,7 +102,32 @@ async function runSmoke(baseUrl, options) {
     const xml = await res.text();
     assert.ok(xml.includes('<loc>' + base + '/</loc>'), 'EN URL present');
     assert.ok(xml.includes('<loc>' + base + '/?lang=es</loc>'), 'ES URL present');
-    return 'EN + ES URLs';
+    for (const p of ['/legal', '/es/aviso-legal', '/privacy', '/es/privacidad', '/cookies', '/es/cookies', '/terms', '/es/terminos', '/delete-account', '/es/eliminar-cuenta', '/contact', '/es/contacto']) {
+      assert.ok(xml.includes('<loc>' + base + p + '</loc>'), 'legal URL present: ' + p);
+    }
+    return 'EN + ES home + legal URLs';
+  });
+
+  await check('GET legal pages (EN + ES)', async () => {
+    const pages = [
+      ['/legal', 'en'], ['/es/aviso-legal', 'es'],
+      ['/privacy', 'en'], ['/es/privacidad', 'es'],
+      ['/cookies', 'en'], ['/es/cookies', 'es'],
+      ['/terms', 'en'], ['/es/terminos', 'es'],
+      ['/delete-account', 'en'], ['/es/eliminar-cuenta', 'es'],
+      ['/contact', 'en'], ['/es/contacto', 'es']
+    ];
+    for (const [pathname, lang] of pages) {
+      const res = await fetchImpl(base + pathname);
+      assert.strictEqual(res.status, 200, pathname + ' status ' + res.status);
+      assert.ok(headerIncludes(res.headers.get('content-type'), 'text/html'), pathname + ' HTML content-type');
+      const html = await res.text();
+      assert.ok(html.includes('<html lang="' + lang + '">'), pathname + ' html lang ' + lang);
+      assert.ok(/<link\b[^>]*\brel="canonical"[^>]*\bhref="[^"]+"/i.test(html), pathname + ' canonical');
+      assert.ok(/<h1>[^<]+<\/h1>/.test(html), pathname + ' heading');
+      assert.ok(!/<script\b[^>]*\bsrc="https?:/i.test(html), pathname + ' no third-party scripts');
+    }
+    return pages.length + ' bilingual legal pages';
   });
 
   await check('GET /manifest.webmanifest', async () => {

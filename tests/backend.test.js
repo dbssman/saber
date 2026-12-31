@@ -226,13 +226,14 @@ async function checkSchema() {
       assert.ok(tables.includes(table), 'table created: ' + table);
     }
     const versions = await db1.all('SELECT version, name FROM schema_migrations ORDER BY version');
-    assert.strictEqual(versions.length, 1);
+    const migrationFiles = fs.readdirSync(path.join(ROOT, 'src', 'migrations')).filter((name) => /^\d+_.+\.sql$/.test(name));
+    assert.strictEqual(versions.length, migrationFiles.length, 'all migrations applied');
     assert.strictEqual(versions[0].version, 1);
     await db1.close();
     const db2 = openDatabase({ path: schemaCheckName });
     await db2.ready;
     const versions2 = await db2.all('SELECT version FROM schema_migrations');
-    assert.strictEqual(versions2.length, 1, 'migrations are idempotent');
+    assert.strictEqual(versions2.length, migrationFiles.length, 'migrations are idempotent');
     await db2.close();
   } finally {
     if (db1) { try { await db1.close(); } catch (err) { /* ignore */ } }
@@ -317,7 +318,7 @@ async function checkOAuthFlow() {
       google: mock.google
     }, async (ctx) => {
       const cfg = await ctx.call('GET', '/api/config');
-      assert.deepStrictEqual(cfg.json, { ok: true, authEnabled: true, provider: 'google' });
+      assert.deepStrictEqual(cfg.json, { ok: true, authEnabled: true, provider: 'google', consent: { version: '1.0', analytics: false, ads: false } });
       const health = await ctx.call('GET', '/api/health');
       assert.strictEqual(health.json.features.auth, true);
       assert.strictEqual(health.json.features.sync, true);
@@ -616,7 +617,7 @@ async function checkAuthSecurity() {
 
     // Auth disabled mode.
     await withServer({ env: { NODE_ENV: 'test' } }, async (ctx) => {
-      assert.deepStrictEqual((await ctx.call('GET', '/api/config')).json, { ok: true, authEnabled: false, provider: 'google' });
+      assert.deepStrictEqual((await ctx.call('GET', '/api/config')).json, { ok: true, authEnabled: false, provider: 'google', consent: { version: '1.0', analytics: false, ads: false } });
       const start = await ctx.call('GET', '/api/auth/google/start');
       assert.strictEqual(start.status, 503);
       assert.strictEqual(start.json.error, 'auth_not_configured');

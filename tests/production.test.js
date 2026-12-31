@@ -196,7 +196,7 @@ async function checkSecurityHeaders() {
     assert.strictEqual(res.headers['content-security-policy'], BASE_CSP, 'CSP remains strict self-only with auth enabled');
     const configRes = await fetch(base + '/api/config');
     const configJson = await configRes.json();
-    assert.deepStrictEqual(configJson, { ok: true, authEnabled: true, provider: 'google' });
+    assert.deepStrictEqual(configJson, { ok: true, authEnabled: true, provider: 'google', consent: { version: '1.0', analytics: false, ads: false } });
     const health = await fetch(base + '/api/health');
     const healthJson = await health.json();
     assert.strictEqual(healthJson.features.auth, true);
@@ -206,7 +206,7 @@ async function checkSecurityHeaders() {
   // Partial auth config keeps auth disabled.
   await withServer({ env: { NODE_ENV: 'test', GOOGLE_CLIENT_ID: 'partial' } }, async (base) => {
     const configJson = await (await fetch(base + '/api/config')).json();
-    assert.deepStrictEqual(configJson, { ok: true, authEnabled: false, provider: 'google' });
+    assert.deepStrictEqual(configJson, { ok: true, authEnabled: false, provider: 'google', consent: { version: '1.0', analytics: false, ads: false } });
   });
   console.log('ok security headers: strict self-only CSP, nosniff/referrer/permissions/frame/COOP, HSTS over HTTPS only');
 }

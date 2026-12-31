@@ -77,7 +77,7 @@ async function main() {
     assert.strictEqual(health.features.sync, true);
     r = await fetch(base + '/api/config');
     assert.strictEqual(r.status, 200);
-    assert.deepStrictEqual(await r.json(), { ok: true, authEnabled: false, provider: 'google' });
+    assert.deepStrictEqual(await r.json(), { ok: true, authEnabled: false, provider: 'google', consent: { version: '1.0', analytics: false, ads: false } });
     r = await fetch(base + '/api/groups');
     assert.strictEqual(r.status, 405);
     assert.strictEqual((await r.json()).error, 'method_not_allowed');

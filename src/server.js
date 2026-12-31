@@ -37,11 +37,12 @@ const fs = require('fs');
 const path = require('path');
 const zlib = require('zlib');
 const crypto = require('crypto');
-const { loadConfig, getAuthConfig } = require('./config');
+const { loadConfig, getAuthConfig, getConsentConfig } = require('./config');
 const { openDatabase, nowIso } = require('./db');
 const { createAuthService, parseCookies, SESSION_COOKIE } = require('./auth');
 const { createSyncService, validateSyncPayload, MAX_SYNC_BODY } = require('./sync');
 const { createGroupsApi, createGroupsStore } = require('./groups');
+const legal = require('./legal');
 const seo = require('./seo');
 const APP_VERSION = require('../package.json').version;
 
@@ -607,7 +608,8 @@ function createSaberServer(options) {
     return sendJson(req, res, 200, {
       ok: true,
       authEnabled: authConfig.authEnabled,
-      provider: 'google'
+      provider: 'google',
+      consent: getConsentConfig(config)
     });
   }
 
@@ -826,6 +828,22 @@ function createSaberServer(options) {
         'Cache-Control': 'public, max-age=3600'
       }, seo.buildSitemapXml(siteUrl));
     }
+    // Crawlable, server-rendered legal pages (EN + Spain-Spanish) with runtime
+    // SITE_URL metadata and configurable operator identity placeholders.
+    const legalRoute = legal.resolveLegalPath(url.pathname);
+    if (legalRoute) {
+      if (req.method !== 'GET' && req.method !== 'HEAD') return methodNotAllowed(res);
+      const html = legal.renderLegalPage(legalRoute.page.id, legalRoute.lang, { siteUrl, config });
+      if (html == null) {
+        res.writeHead(500, { 'Content-Type': 'text/plain; charset=utf-8' });
+        return res.end('Internal error');
+      }
+      return sendBody(req, res, 200, {
+        'Content-Type': 'text/html; charset=utf-8',
+        'Cache-Control': 'no-cache',
+        'Content-Language': legalRoute.lang
+      }, html);
+    }
     return serveStatic(req, res, url, getIndexHtml);
   }
 
@@ -916,7 +934,7 @@ function createSaberServer(options) {
     storeGroups: groupsApi.store.groups,
     db,
     auth: authService,
-    sync: syncService
+    sync: syncService,
   };
 }
 

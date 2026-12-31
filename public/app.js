@@ -342,9 +342,70 @@
       parent.removeChild(rm);
     }
   }
+  /* ---------------- legal footer + sign-in links ---------------- */
+  var LEGAL_PATHS = {
+    en: { privacy: '/privacy', cookies: '/cookies', terms: '/terms', legal: '/legal', deleteAccount: '/delete-account', contact: '/contact' },
+    es: { privacy: '/es/privacidad', cookies: '/es/cookies', terms: '/es/terminos', legal: '/es/aviso-legal', deleteAccount: '/es/eliminar-cuenta', contact: '/es/contacto' }
+  };
+  function legalHref(page) {
+    var map = LEGAL_PATHS[S.lang] || LEGAL_PATHS.en;
+    return map[page] || '/';
+  }
+  function legalLink(page, labelKey) {
+    return '<a class="text-link" href="' + esc(legalHref(page)) + '">' + esc(t(labelKey)) + '</a>';
+  }
+  function consentActive() {
+    try {
+      return !!(window.SaberConsent && typeof window.SaberConsent.isActive === 'function' && window.SaberConsent.isActive());
+    } catch (e) { return false; }
+  }
+  function renderSiteFooter() {
+    var links = [
+      legalLink('privacy', 'legalFooterPrivacy'),
+      legalLink('cookies', 'legalFooterCookies'),
+      legalLink('terms', 'legalFooterTerms'),
+      legalLink('legal', 'legalFooterLegal'),
+      legalLink('deleteAccount', 'legalFooterDelete'),
+      legalLink('contact', 'legalFooterContact')
+    ];
+    var html = '<footer class="site-footer" aria-label="' + esc(t('legalFooterAria')) + '">' +
+      '<nav class="site-footer-links" aria-label="' + esc(t('legalFooterAria')) + '">' + links.join('') + '</nav>';
+    if (consentActive()) {
+      html += '<button type="button" class="text-link site-footer-cookie" data-action="cookie-settings">' + esc(t('cookieSettings')) + '</button>';
+    }
+    html += '<div class="site-footer-note">' + esc(t('legalFooterNote')) + '</div></footer>';
+    return html;
+  }
+  function refreshSiteFooter() {
+    try {
+      var footer = document.querySelector('#app .site-footer');
+      if (!footer) return;
+      var holder = document.createElement('div');
+      holder.innerHTML = renderSiteFooter();
+      var next = holder.firstChild;
+      if (next && footer.parentNode) footer.parentNode.replaceChild(next, footer);
+    } catch (e) {}
+  }
+  function authLegalNoteHtml(includeConsentSentence) {
+    var html = '<div class="auth-legal">';
+    if (includeConsentSentence) {
+      html += '<p>' + esc(t('authLegalLead')) + ' <a href="' + esc(legalHref('terms')) + '" target="_blank" rel="noopener">' +
+        esc(t('authLegalTermsLink')) + '</a> ' + esc(t('authLegalMiddle')) + ' <a href="' + esc(legalHref('privacy')) +
+        '" target="_blank" rel="noopener">' + esc(t('authLegalPrivacyLink')) + '</a>' + esc(t('authLegalEnd')) + '</p>';
+    }
+    html += '<p class="auth-legal-links">' +
+      '<a href="' + esc(legalHref('privacy')) + '" target="_blank" rel="noopener">' + esc(t('legalFooterPrivacy')) + '</a> · ' +
+      '<a href="' + esc(legalHref('cookies')) + '" target="_blank" rel="noopener">' + esc(t('legalFooterCookies')) + '</a> · ' +
+      '<a href="' + esc(legalHref('terms')) + '" target="_blank" rel="noopener">' + esc(t('legalFooterTerms')) + '</a> · ' +
+      '<a href="' + esc(legalHref('deleteAccount')) + '" target="_blank" rel="noopener">' + esc(t('legalFooterDelete')) + '</a> · ' +
+      '<a href="' + esc(legalHref('contact')) + '" target="_blank" rel="noopener">' + esc(t('legalFooterContact')) + '</a>' +
+      '</p></div>';
+    return html;
+  }
   function paintApp(html) {
     var app = $app();
     if (!app) return;
+    if (String(html).indexOf('class="site-footer"') === -1) html = html + renderSiteFooter();
     if (!app.firstChild) { app.innerHTML = html; return; }
     var tpl = document.createElement('template');
     if (!('content' in tpl)) { app.innerHTML = html; return; }
@@ -2110,6 +2171,7 @@
       openModal('<h2>' + esc(t('signInTitle')) + '</h2>' +
         '<p>' + esc(t('authUnavailableBody')) + '</p>' +
         '<div class="auth-local-note">' + icon('check') + '<span>' + esc(t('accountLocalNote')) + '</span></div>' +
+        authLegalNoteHtml(true) +
         '<button class="btn accent auth-google" type="button" disabled aria-disabled="true"><span class="google-g" aria-hidden="true">G</span><span>' +
         esc(t('continueGoogle')) + '</span></button>' +
         '<div class="auth-unavailable-note" role="status">' + esc(t('authUnavailableBadge')) + '</div>' +
@@ -2130,6 +2192,7 @@
         (email ? '<span>' + esc(email) + '</span>' : '') +
         '</div></div>' +
         '<div class="auth-local-note">' + icon('check') + '<span>' + esc(t('accountLocalNote')) + '</span></div>' +
+        authLegalNoteHtml(false) +
         '<button class="btn accent" data-action="sign-out">' + esc(t('signOut')) + '</button>' +
         '<button class="btn secondary" data-action="account-delete">' + esc(t('deleteAccount')) + '</button>' +
         '<button class="btn secondary" data-action="modal-close">' + esc(t('close')) + '</button>');
@@ -2139,6 +2202,7 @@
       '<p>' + esc(t('accountSignedOutBody')) + '</p>' +
       '<div class="auth-local-note">' + icon('check') + '<span>' + esc(t('accountLocalNote')) + '</span></div>' +
       (authErrorRaw ? '<div class="auth-error" role="alert">' + esc(authErrorText()) + '</div>' : '') +
+      authLegalNoteHtml(true) +
       '<button class="btn accent auth-google" data-action="login-google"><span class="google-g" aria-hidden="true">G</span><span data-auth-label>' + esc(t('continueGoogle')) + '</span></button>' +
       '<button class="btn secondary" data-action="modal-close">' + esc(t('close')) + '</button>');
   }
@@ -2556,6 +2620,9 @@
   /* Loads /api/config and handles ?auth=callback without blocking the first
      render; any failure leaves the solo app fully usable and local-only. */
   function initAuth() {
+    try {
+      document.addEventListener('saber:consent', function () { refreshSiteFooter(); });
+    } catch (e) {}
     if (!AUTH || typeof AUTH.loadConfig !== 'function') return;
     try {
       AUTH.onChange(function () { render(); });
@@ -2681,7 +2748,14 @@
     if (a === 'lang') {
       var wanted = el.getAttribute('data-lang');
       var next = (wanted === 'en' || wanted === 'es') ? wanted : (S.lang === 'en' ? 'es' : 'en');
-      if (next !== S.lang) { S.lang = next; saveState(); render(); }
+      if (next !== S.lang) {
+        S.lang = next; saveState(); render();
+        try { if (window.SaberConsent && typeof window.SaberConsent.refresh === 'function') window.SaberConsent.refresh(); } catch (e) {}
+      }
+      return;
+    }
+    if (a === 'cookie-settings') {
+      try { if (window.SaberConsent && typeof window.SaberConsent.openSettings === 'function') window.SaberConsent.openSettings(); } catch (e) {}
       return;
     }
     if (a === 'account') { openAccountModal(); return; }

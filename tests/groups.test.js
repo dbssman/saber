@@ -85,7 +85,7 @@ function checkClientWiring() {
   const re = /<script\b[^>]*\bsrc="([^"]+)"[^>]*>/g;
   let m;
   while ((m = re.exec(html))) scripts.push(m[1].split('?')[0]);
-  assert.deepStrictEqual(scripts, ['questions.js', 'logic.js', 'i18n.js', 'auth.js', 'app.js', 'groups.js', 'pwa.js'],
+  assert.deepStrictEqual(scripts, ['questions.js', 'logic.js', 'i18n.js', 'auth.js', 'consent.js', 'app.js', 'groups.js', 'pwa.js'],
     'groups.js loads after app.js; auth/app/pwa order preserved');
   assert.ok(/styles\.css\?v=\d+/.test(html), 'cache-busted styles enabled');
 
