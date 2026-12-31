@@ -1,25 +1,35 @@
 #!/usr/bin/env node
-/* Saber — zero-dependency static server for the solo app + live groups.
+/* Saber — zero-dependency static server + custom backend.
    Run: node src/server.js   (PORT env or 4173, HOST env or 127.0.0.1 in dev,
    0.0.0.0 when NODE_ENV=production)
-   Static assets are served from public/ only. Live groups (in-memory rooms,
-   host-paced sessions) are implemented in src/groups.js and mounted at /api/groups...
+   Static assets are served from public/ only. The custom backend stores all
+   persistent data in SQLite (src/db.js + src/migrations/): Google OAuth and
+   HttpOnly cookie sessions (src/auth.js), score/progress sync + custom presets
+   and tournaments (src/sync.js), suggestions, and live groups with match-score
+   persistence (src/groups.js).
 
    SEO: GET / and /index.html render public/index.html with SITE_URL injected into
    canonical/hreflang/Open Graph/Twitter/JSON-LD (and a Spanish head for ?lang=es),
    caching the template and rendered pages in memory. GET /robots.txt and
    GET /sitemap.xml are generated from the same SITE_URL. See docs/SEO.md.
 
-   Production hardening: security headers + CSP (including the configured Supabase
-   origin), gzip for compressible responses, cache policy, structured request logs,
-   request timeouts and graceful shutdown. See docs/DEPLOYMENT.md.
+   Production hardening: strict self-only CSP, security headers, gzip for
+   compressible responses, cache policy, structured request logs, request
+   timeouts and graceful shutdown. See docs/DEPLOYMENT.md and docs/BACKEND.md.
 
    APIs (zero dependencies):
-     GET  /api/health       liveness/readiness probe (version, uptime, features, groups count)
-     GET  /api/config       public Supabase URL + anon key only when both env vars are set
-     POST /api/suggestions  validate + relay name-one suggestions to Supabase REST
-                            (202 local-only when Supabase is unconfigured). See docs/SUPABASE.md.
-     POST /api/groups ...   live groups & sessions API (src/groups.js, in-memory) */
+     GET  /api/health              liveness/readiness probe (features, groups count)
+     GET  /api/config              public auth config (Google enabled boolean only)
+     GET  /api/auth/google/start   begin Google OAuth (PKCE + state + nonce)
+     GET  /api/auth/google/callback finish Google OAuth, set HttpOnly session cookie
+     GET  /api/auth/me             current session user
+     POST /api/auth/logout         revoke session + clear cookie
+     DELETE /api/auth/account      delete account (cascades synced data)
+     GET  /api/auth/export         export profile/progress/suggestions
+     GET  /api/sync                merged progress/scores/settings/presets/tournaments
+     POST /api/sync                merge local progress/scores (<= 64 KB)
+     POST /api/suggestions         validate + store name-one suggestions
+     POST /api/groups ...          live groups & sessions API (persistent rooms) */
 'use strict';
 
 const http = require('http');
@@ -27,7 +37,10 @@ const fs = require('fs');
 const path = require('path');
 const zlib = require('zlib');
 const crypto = require('crypto');
-const { loadConfig, getSupabaseConfig } = require('./config');
+const { loadConfig, getAuthConfig } = require('./config');
+const { openDatabase, nowIso } = require('./db');
+const { createAuthService, parseCookies, SESSION_COOKIE } = require('./auth');
+const { createSyncService, validateSyncPayload, MAX_SYNC_BODY } = require('./sync');
 const { createGroupsApi, createGroupsStore } = require('./groups');
 const seo = require('./seo');
 const APP_VERSION = require('../package.json').version;
@@ -133,39 +146,16 @@ function createLogger(options) {
 
 /* ---------------- security headers / CSP ---------------- */
 
-function originFromSupabaseUrl(supabaseUrl) {
-  const raw = String(supabaseUrl == null ? '' : supabaseUrl).trim();
-  if (!raw) return '';
-  try {
-    const parsed = new URL(raw);
-    if (parsed.protocol !== 'https:' && parsed.protocol !== 'http:') return '';
-    return parsed.origin;
-  } catch (err) {
-    return '';
-  }
-}
-
-/* Strict CSP compatible with the PWA, service worker, self-hosted fonts and
-   Google avatars. The Supabase origin (plus its websocket origin for realtime)
-   is only added to connect-src when Supabase auth is configured. */
-function buildCsp(supabaseUrl) {
-  const connect = ["'self'"];
-  const origin = originFromSupabaseUrl(supabaseUrl);
-  if (origin) {
-    connect.push(origin);
-    try {
-      const parsed = new URL(origin);
-      const wsOrigin = (parsed.protocol === 'https:' ? 'wss://' : 'ws://') + parsed.host;
-      if (connect.indexOf(wsOrigin) === -1) connect.push(wsOrigin);
-    } catch (err) { /* ignore */ }
-  }
+/* Strict self-only CSP compatible with the PWA, service worker, self-hosted
+   fonts and Google avatar images. All auth/API requests are same-origin. */
+function buildCsp() {
   return [
     "default-src 'self'",
     "script-src 'self'",
     "style-src 'self' 'unsafe-inline'",
     "img-src 'self' data: https://lh3.googleusercontent.com https://*.googleusercontent.com",
     "font-src 'self'",
-    'connect-src ' + connect.join(' '),
+    "connect-src 'self'",
     "frame-ancestors 'none'",
     "base-uri 'self'",
     "form-action 'self'",
@@ -185,9 +175,9 @@ function isHttpsRequest(req) {
   return false;
 }
 
-function buildSecurityHeaders(req, supabaseUrl) {
+function buildSecurityHeaders(req) {
   const headers = {
-    'Content-Security-Policy': buildCsp(supabaseUrl),
+    'Content-Security-Policy': buildCsp(),
     'X-Content-Type-Options': 'nosniff',
     'Referrer-Policy': 'strict-origin-when-cross-origin',
     'X-Frame-Options': 'DENY',
@@ -200,8 +190,8 @@ function buildSecurityHeaders(req, supabaseUrl) {
   return headers;
 }
 
-function applySecurityHeaders(req, res, supabaseUrl) {
-  const headers = buildSecurityHeaders(req, supabaseUrl);
+function applySecurityHeaders(req, res) {
+  const headers = buildSecurityHeaders(req);
   for (const name of Object.keys(headers)) res.setHeader(name, headers[name]);
   // Never advertise the framework/server. Node does not add this by default,
   // but keep the guarantee explicit if a proxy or future code sets it.
@@ -545,32 +535,55 @@ function resolveConfig(options) {
 function createSaberServer(options) {
   const config = resolveConfig(options);
   const opts = options || {};
-  const publicSupabase = getSupabaseConfig(config);
-  const supabaseCspUrl = publicSupabase.authEnabled ? publicSupabase.supabaseUrl : '';
+  const authConfig = getAuthConfig(config);
   const logger = opts.logger || createLogger({
     env: { NODE_ENV: config.nodeEnv, LOG_LEVEL: config.logLevel }
   });
   const fetchImpl = opts.fetchImpl || ((url, init) => fetch(url, init));
   const now = typeof opts.now === 'function' ? opts.now : () => Date.now();
+  const db = opts.db || openDatabase({ path: config.databasePath });
+  const ownsDb = !opts.db;
+  const authService = createAuthService({
+    db,
+    config,
+    fetchImpl,
+    now,
+    logger,
+    upstreamTimeoutMs: opts.upstreamTimeoutMs,
+    google: opts.google
+  });
+  const syncService = createSyncService({ db, now });
   const groupsApi = createGroupsApi({
-    store: opts.groupsStore || createGroupsStore(),
+    store: opts.groupsStore || createGroupsStore({ db }),
     sendJson
   });
-  const timeoutMs = Number(opts.upstreamTimeoutMs) > 0 ? Number(opts.upstreamTimeoutMs) : DEFAULT_UPSTREAM_TIMEOUT_MS;
   const rateRule = opts.suggestionsRateLimit !== undefined
     ? opts.suggestionsRateLimit
     : (opts.rateLimit !== undefined ? opts.rateLimit : DEFAULT_RATE_LIMIT);
   const limiter = createRateLimiter(rateRule, now);
 
-  // Warn once when Supabase settings are half-configured (auth stays disabled).
-  const rawUrl = String(config.supabaseUrl == null ? '' : config.supabaseUrl).trim();
-  const rawKey = String(config.supabaseAnonKey == null ? '' : config.supabaseAnonKey).trim();
-  if (((rawUrl && !rawKey) || (!rawUrl && rawKey) || (rawUrl && rawKey && !publicSupabase.authEnabled)) &&
-      typeof logger.warn === 'function') {
-    logger.warn('Saber: Supabase auth disabled — set both SUPABASE_URL (http/https) and SUPABASE_ANON_KEY to enable login. Partial or invalid config is ignored.');
+  // Report partial Google OAuth configuration once at startup (auth stays off).
+  const rawClientId = String(config.googleClientId == null ? '' : config.googleClientId).trim();
+  const rawClientSecret = String(config.googleClientSecret == null ? '' : config.googleClientSecret).trim();
+  if ((rawClientId || rawClientSecret) && !authConfig.authEnabled && typeof logger.warn === 'function') {
+    logger.warn('Saber: Google auth disabled — set both GOOGLE_CLIENT_ID and GOOGLE_CLIENT_SECRET to enable sign-in.');
   }
 
   const siteUrl = seo.normalizeSiteUrl(config.siteUrl, 'http://localhost:' + (config.port || 4173));
+
+  function isAllowedOrigin(req) {
+    const origin = req && req.headers && req.headers.origin;
+    if (!origin) return true; // non-browser clients; SameSite=Lax still protects browser writes
+    let expected = '';
+    try { expected = new URL(siteUrl).origin; } catch (err) { expected = ''; }
+    if (expected && origin === expected) return true;
+    const host = req.headers && req.headers.host;
+    if (host) {
+      const proto = isHttpsRequest(req) ? 'https' : 'http';
+      if (origin === proto + '://' + host) return true;
+    }
+    return false;
+  }
 
   let indexTemplate = null;
   const htmlCache = new Map();
@@ -593,15 +606,18 @@ function createSaberServer(options) {
     }
     return sendJson(req, res, 200, {
       ok: true,
-      authEnabled: publicSupabase.authEnabled,
-      supabaseUrl: publicSupabase.supabaseUrl,
-      supabaseAnonKey: publicSupabase.supabaseAnonKey
+      authEnabled: authConfig.authEnabled,
+      provider: 'google'
     });
   }
 
   async function handleSuggestions(req, res) {
     if (req.method !== 'POST') {
       return sendJson(req, res, 405, { error: 'method_not_allowed' }, { Allow: 'POST' });
+    }
+    if (!isAllowedOrigin(req)) {
+      req.resume();
+      return sendJson(req, res, 403, { error: 'forbidden_origin' });
     }
     if (limiter) {
       const limited = limiter.check(clientIp(req));
@@ -622,82 +638,129 @@ function createSaberServer(options) {
     }
     const payload = validation.value;
 
-    if (!publicSupabase.authEnabled) {
-      return sendJson(req, res, 202, { ok: true, stored: false, reason: 'not_configured' });
-    }
-
-    // Optional player session: verify the bearer token with Supabase Auth.
-    // An invalid/expired token gets 401 so the client can clear its session
-    // instead of silently storing the suggestion as anonymous.
-    const authHeader = req.headers.authorization || req.headers.Authorization || '';
-    let userToken = null;
+    // Signed-in suggestions attach the session user (derived server-side from
+    // the HttpOnly cookie). Guests store user_id NULL. A stale/invalid cookie
+    // returns 401 so the client can refresh its auth state.
+    const cookies = parseCookies(req.headers && req.headers.cookie);
     let userId = null;
-    if (authHeader) {
-      const match = /^Bearer\s+(.+)$/i.exec(String(authHeader).trim());
-      if (!match || !match[1].trim()) return sendJson(req, res, 401, { error: 'invalid_token' });
-      userToken = match[1].trim();
-      let userRes;
-      try {
-        userRes = await fetchWithTimeout(fetchImpl, publicSupabase.supabaseUrl + '/auth/v1/user', {
-          method: 'GET',
-          headers: {
-            apikey: publicSupabase.supabaseAnonKey,
-            Authorization: 'Bearer ' + userToken,
-            Accept: 'application/json'
-          }
-        }, timeoutMs);
-      } catch (err) {
-        return sendJson(req, res, 502, { error: 'upstream_error' });
-      }
-      if (!userRes.ok) {
-        if (userRes.status >= 400 && userRes.status < 500 && userRes.status !== 429) {
-          return sendJson(req, res, 401, { error: 'invalid_token' });
-        }
-        return sendJson(req, res, 502, { error: 'upstream_error' });
-      }
-      let userData = null;
-      try { userData = await userRes.json(); } catch (err) { userData = null; }
-      const userObj = userData && userData.user && typeof userData.user === 'object' ? userData.user : userData;
-      if (!userObj || typeof userObj.id !== 'string' || !userObj.id.trim()) {
-        return sendJson(req, res, 401, { error: 'invalid_token' });
-      }
-      userId = userObj.id.trim();
+    if (cookies[SESSION_COOKIE]) {
+      const session = authService.getSessionUser(req);
+      if (!session) return sendJson(req, res, 401, { error: 'invalid_session' });
+      userId = session.user.id;
     }
-
-    const insertBody = {
-      prompt_id: payload.promptId,
-      suggestion: payload.text,
-      lang: payload.lang,
-      user_id: userId
-    };
-    let insertRes;
     try {
-      insertRes = await fetchWithTimeout(fetchImpl, publicSupabase.supabaseUrl + '/rest/v1/question_suggestions', {
-        method: 'POST',
-        headers: {
-          apikey: publicSupabase.supabaseAnonKey,
-          // Use the player's JWT when present so RLS sees auth.uid(); guests
-          // authenticate with the public anon key and send user_id null.
-          Authorization: 'Bearer ' + (userToken || publicSupabase.supabaseAnonKey),
-          'Content-Type': 'application/json',
-          Prefer: 'return=minimal',
-          Accept: 'application/json'
-        },
-        body: JSON.stringify(insertBody)
-      }, timeoutMs);
+      const info = db.prepare(
+        'INSERT INTO question_suggestions (user_id, prompt_id, suggestion, lang, status, created_at) VALUES (?, ?, ?, ?, ?, ?)'
+      ).run(userId, payload.promptId, payload.text, payload.lang, 'pending', nowIso(now()));
+      return sendJson(req, res, 201, { ok: true, stored: true, id: Number(info.lastInsertRowid) });
     } catch (err) {
-      return sendJson(req, res, 502, { error: 'upstream_error' });
+      if (typeof logger.error === 'function') logger.error('Saber: suggestion insert failed');
+      return sendJson(req, res, 500, { error: 'storage_error' });
     }
-    // We do not need the response body; cancel it to release the socket.
-    try {
-      if (insertRes && insertRes.body && typeof insertRes.body.cancel === 'function' && !insertRes.bodyUsed) {
-        await insertRes.body.cancel();
+  }
+
+  async function handleAuth(req, res, url) {
+    const pathname = url.pathname;
+    if (pathname === '/api/auth/google/start') {
+      if (req.method !== 'GET') return sendJson(req, res, 405, { error: 'method_not_allowed' }, { Allow: 'GET' });
+      return authService.startGoogle(req, res, url, sendJson);
+    }
+    if (pathname === '/api/auth/google/callback') {
+      if (req.method !== 'GET') return sendJson(req, res, 405, { error: 'method_not_allowed' }, { Allow: 'GET' });
+      return authService.googleCallback(req, res, url, sendJson);
+    }
+    if (pathname === '/api/auth/me') {
+      if (req.method !== 'GET' && req.method !== 'HEAD') {
+        return sendJson(req, res, 405, { error: 'method_not_allowed' }, { Allow: 'GET, HEAD' });
       }
-    } catch (err) { /* ignore */ }
-    if (insertRes.status === 200 || insertRes.status === 201 || insertRes.status === 204) {
-      return sendJson(req, res, 201, { ok: true, stored: true });
+      const session = authService.getSessionUser(req);
+      return sendJson(req, res, 200, session
+        ? { authenticated: true, user: session.user }
+        : { authenticated: false, user: null });
     }
-    return sendJson(req, res, 502, { error: 'upstream_error' });
+    if (pathname === '/api/auth/logout') {
+      if (req.method !== 'POST') return sendJson(req, res, 405, { error: 'method_not_allowed' }, { Allow: 'POST' });
+      req.resume();
+      if (!isAllowedOrigin(req)) return sendJson(req, res, 403, { error: 'forbidden_origin' });
+      const result = authService.logout(req);
+      res.writeHead(204, { 'Cache-Control': 'no-store', 'Set-Cookie': [result.setCookie] });
+      return res.end();
+    }
+    if (pathname === '/api/auth/account') {
+      if (req.method !== 'DELETE' && req.method !== 'POST') {
+        return sendJson(req, res, 405, { error: 'method_not_allowed' }, { Allow: 'DELETE' });
+      }
+      if (!isAllowedOrigin(req)) {
+        req.resume();
+        return sendJson(req, res, 403, { error: 'forbidden_origin' });
+      }
+      const parsed = await readJsonBody(req, SUGGESTIONS_BODY_LIMIT);
+      if (parsed.tooLarge) return sendJson(req, res, 413, { error: 'payload_too_large' });
+      if (parsed.aborted) return;
+      if (parsed.invalidJson) {
+        return sendJson(req, res, 400, { error: 'invalid_payload', details: ['body must be valid JSON'] });
+      }
+      try {
+        const result = authService.deleteAccount(req, parsed.value);
+        res.writeHead(204, { 'Cache-Control': 'no-store', 'Set-Cookie': [result.setCookie] });
+        return res.end();
+      } catch (err) {
+        if (err && err.code && err.status) {
+          return sendJson(req, res, err.status, { error: err.code, details: err.details });
+        }
+        throw err;
+      }
+    }
+    if (pathname === '/api/auth/export') {
+      if (req.method !== 'GET' && req.method !== 'HEAD') {
+        return sendJson(req, res, 405, { error: 'method_not_allowed' }, { Allow: 'GET, HEAD' });
+      }
+      try {
+        return sendJson(req, res, 200, authService.exportData(req));
+      } catch (err) {
+        if (err && err.code && err.status) {
+          return sendJson(req, res, err.status, { error: err.code, details: err.details });
+        }
+        throw err;
+      }
+    }
+    return sendJson(req, res, 404, { error: 'not_found' });
+  }
+
+  async function handleSync(req, res) {
+    if (req.method !== 'GET' && req.method !== 'POST') {
+      return sendJson(req, res, 405, { error: 'method_not_allowed' }, { Allow: 'GET, POST' });
+    }
+    const session = authService.getSessionUser(req);
+    if (!session) {
+      if (req.method === 'POST') req.resume();
+      return sendJson(req, res, 401, { error: 'unauthorized' });
+    }
+    if (req.method === 'GET') {
+      const state = syncService.getState(session.user.id);
+      return sendJson(req, res, 200, Object.assign({ ok: true, user: session.user }, state));
+    }
+    if (!isAllowedOrigin(req)) {
+      req.resume();
+      return sendJson(req, res, 403, { error: 'forbidden_origin' });
+    }
+    const parsed = await readJsonBody(req, MAX_SYNC_BODY);
+    if (parsed.tooLarge) return sendJson(req, res, 413, { error: 'payload_too_large' });
+    if (parsed.aborted) return;
+    if (parsed.invalidJson) {
+      return sendJson(req, res, 400, { error: 'invalid_payload', details: ['body must be valid JSON'] });
+    }
+    const validation = validateSyncPayload(parsed.value, { now });
+    if (!validation.ok) {
+      return sendJson(req, res, 400, { error: 'invalid_payload', details: validation.details });
+    }
+    try {
+      const state = syncService.applySync(session.user.id, validation.value);
+      return sendJson(req, res, 200, Object.assign({ ok: true, user: session.user }, state));
+    } catch (err) {
+      if (typeof logger.error === 'function') logger.error('Saber: sync write failed');
+      return sendJson(req, res, 500, { error: 'storage_error' });
+    }
   }
 
   async function handleApi(req, res, url) {
@@ -712,14 +775,21 @@ function createSaberServer(options) {
         uptime: Math.round(process.uptime()),
         groups: groupsApi.store.size(),
         features: {
-          auth: publicSupabase.authEnabled,
+          auth: authConfig.authEnabled,
           suggestions: true,
-          groups: true
+          groups: true,
+          sync: true
         }
       });
     }
     if (url.pathname === '/api/config') {
       return handleConfig(req, res);
+    }
+    if (url.pathname === '/api/auth' || url.pathname.startsWith('/api/auth/')) {
+      return handleAuth(req, res, url);
+    }
+    if (url.pathname === '/api/sync') {
+      return handleSync(req, res);
     }
     if (url.pathname === '/api/suggestions') {
       return handleSuggestions(req, res);
@@ -761,7 +831,7 @@ function createSaberServer(options) {
     const started = process.hrtime.bigint();
     const requestId = crypto.randomBytes(6).toString('hex');
     res.setHeader('X-Request-Id', requestId);
-    applySecurityHeaders(req, res, supabaseCspUrl);
+    applySecurityHeaders(req, res);
 
     let logged = false;
     function logRequest() {
@@ -831,9 +901,21 @@ function createSaberServer(options) {
 
   server.on('close', () => {
     if (groupsApi.store && typeof groupsApi.store.stop === 'function') groupsApi.store.stop();
+    if (ownsDb) {
+      try { db.close(); } catch (err) { /* ignore */ }
+    }
   });
 
-  return { server, config, logger, groups: groupsApi.store, storeGroups: groupsApi.store.groups };
+  return {
+    server,
+    config,
+    logger,
+    groups: groupsApi.store,
+    storeGroups: groupsApi.store.groups,
+    db,
+    auth: authService,
+    sync: syncService
+  };
 }
 
 /* ---------------- graceful shutdown / start helper ---------------- */
@@ -936,7 +1018,7 @@ async function startServer(options) {
       host: boundHost,
       port: boundPort,
       nodeEnv: config.nodeEnv,
-      authEnabled: publicSupabaseEnabled(config)
+      authEnabled: getAuthConfig(config).authEnabled
     });
   }
 
@@ -969,10 +1051,6 @@ async function startServer(options) {
     close: shutdown.close,
     shutdown
   };
-}
-
-function publicSupabaseEnabled(config) {
-  return getSupabaseConfig(config).authEnabled;
 }
 
 if (require.main === module) {
