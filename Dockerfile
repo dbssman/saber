@@ -1,16 +1,20 @@
 # Saber — zero-dependency production image (Node 22 LTS, Alpine).
-# No package installation step is needed: the runtime uses Node built-ins only.
+# Uses Node's built-in node:sqlite for the custom backend database, so no
+# package installation step is needed: the runtime uses Node built-ins only.
 FROM node:22-alpine
 
 ENV NODE_ENV=production \
     HOST=0.0.0.0 \
-    PORT=8080
+    PORT=8080 \
+    DATA_DIR=/data
 
 WORKDIR /app
 
 COPY --chown=node:node package.json ./
 COPY --chown=node:node src ./src
 COPY --chown=node:node public ./public
+
+RUN mkdir -p /data && chown node:node /data
 
 USER node
 

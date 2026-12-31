@@ -13,10 +13,11 @@ content
 docs
 tests
 assets
-supabase
 scripts
 README.md
 railway.json
+.data
+data
 *.log
 *.tmp
 *.swp
