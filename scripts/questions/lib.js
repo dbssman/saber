@@ -7,7 +7,7 @@ const fs = require('fs');
 const path = require('path');
 
 const ROOT = path.join(__dirname, '..', '..');
-const KINDS = ['mc', 'magnitude', 'rarity'];
+const KINDS = ['mc', 'multi', 'numeric', 'magnitude', 'sizing', 'rarity'];
 const STATUSES = ['draft', 'published', 'retired'];
 
 const DEFAULT_PATHS = {
@@ -204,7 +204,17 @@ function toRuntimeItem(kind, item) {
       explain: bilingual(item.explain)
     };
   }
-  if (kind === 'magnitude') {
+  if (kind === 'multi') {
+    return {
+      id: item.id,
+      category: item.category,
+      correct: item.correct.slice(),
+      question: bilingual(item.question),
+      options: item.options.map(bilingual),
+      explain: bilingual(item.explain)
+    };
+  }
+  if (kind === 'magnitude' || kind === 'numeric') {
     const out = {
       id: item.id,
       category: item.category,
@@ -216,6 +226,19 @@ function toRuntimeItem(kind, item) {
     out.hint = bilingual(item.hint);
     out.explain = bilingual(item.explain);
     return out;
+  }
+  if (kind === 'sizing') {
+    return {
+      id: item.id,
+      category: item.category,
+      answer: item.answer,
+      min: item.min,
+      max: item.max,
+      unit: bilingual(item.unit),
+      question: bilingual(item.question),
+      hint: bilingual(item.hint),
+      explain: bilingual(item.explain)
+    };
   }
   return {
     id: item.id,

@@ -50,6 +50,81 @@ D.rarity.forEach((q) => {
 });
 console.log('ok content integrity:', D.mc.length, 'trivia,', D.magnitude.length, 'estimates,', D.rarity.length, 'name-one');
 
+/* ---------- expanded question types (multi, numeric, sizing) ---------- */
+assert.ok(Array.isArray(D.multi) && D.multi.length >= 8, 'need >= 8 multiple-correct questions');
+assert.ok(Array.isArray(D.numeric) && D.numeric.length >= 6, 'need >= 6 numeric questions');
+assert.ok(Array.isArray(D.sizing) && D.sizing.length >= 6, 'need >= 6 sizing questions');
+D.multi.forEach((q) => {
+  assert.ok(!ids.has(q.id)); ids.add(q.id);
+  checkBilingual(q.question, q.id + ' question');
+  checkBilingual(q.explain, q.id + ' explain');
+  assert.strictEqual(q.options.length, 4, q.id + ' options');
+  q.options.forEach((o, i) => checkBilingual(o, q.id + ' option ' + i));
+  assert.ok(Array.isArray(q.correct) && q.correct.length >= 2 && q.correct.length < 4, q.id + ' multiple correct');
+  assert.strictEqual(new Set(q.correct).size, q.correct.length, q.id + ' unique correct indices');
+  q.correct.forEach((ci) => assert.ok(Number.isInteger(ci) && ci >= 0 && ci < 4, q.id + ' correct index'));
+  assert.ok(q.category, q.id + ' category');
+});
+D.numeric.forEach((q) => {
+  assert.ok(!ids.has(q.id)); ids.add(q.id);
+  checkBilingual(q.question, q.id + ' question');
+  checkBilingual(q.hint, q.id + ' hint');
+  checkBilingual(q.explain, q.id + ' explain');
+  checkBilingual(q.unit, q.id + ' unit');
+  assert.ok(typeof q.answer === 'number' && isFinite(q.answer) && q.answer > 0, q.id + ' answer');
+  assert.ok(q.category, q.id + ' category');
+});
+D.sizing.forEach((q) => {
+  assert.ok(!ids.has(q.id)); ids.add(q.id);
+  checkBilingual(q.question, q.id + ' question');
+  checkBilingual(q.hint, q.id + ' hint');
+  checkBilingual(q.explain, q.id + ' explain');
+  checkBilingual(q.unit, q.id + ' unit');
+  assert.ok(typeof q.answer === 'number' && q.answer > 0, q.id + ' answer');
+  assert.ok(q.min > 0 && q.max > q.min && q.answer >= q.min && q.answer <= q.max, q.id + ' sizing bounds');
+  assert.ok(q.category, q.id + ' category');
+});
+// Population / numeric recall items live in geography/spain, not a separate category.
+const populationQuestions = D.numeric.filter((q) => /people|population|inhabitants|residents/i.test(q.question.en));
+assert.ok(populationQuestions.length >= 3, 'population numeric questions present');
+assert.ok(populationQuestions.every((q) => ['geography', 'spain', 'world'].includes(q.category)), 'population sits in geography-family categories');
+console.log('ok expanded content:', D.multi.length, 'multi-correct,', D.numeric.length, 'numeric,', D.sizing.length, 'sizing; bank total', D.mc.length + D.multi.length + D.numeric.length + D.magnitude.length + D.sizing.length + D.rarity.length);
+
+/* ---------- presets on the real 122-prompt bank ---------- */
+for (const pid of L.PRESET_IDS) {
+  const a = L.dailyMix(D, '2026-12-31', pid);
+  const b = L.dailyMix(D, '2026-12-31', pid);
+  assert.strictEqual(a.length, 8, pid + ' yields 8 prompts on the real bank: got ' + a.length);
+  assert.strictEqual(new Set(a.map((x) => x.item.id)).size, 8, pid + ' no duplicate prompts');
+  assert.deepStrictEqual(a.map((x) => x.item.id), b.map((x) => x.item.id), pid + ' deterministic');
+  const expected = L.countPattern(L.PRESETS[pid].pattern);
+  assert.deepStrictEqual(L.countPattern(a.map((x) => x.kind)), expected, pid + ' composition matches recipe');
+}
+const realGeoClassic = L.dailyMix(D, '2026-12-31', 'geo-classic');
+assert.ok(realGeoClassic.every((x) => x.item.category === 'geography'), 'geo-classic all geography');
+assert.ok(realGeoClassic.some((x) => x.kind === 'mag') && realGeoClassic.some((x) => x.kind === 'rarity') && realGeoClassic.some((x) => x.kind === 'numeric'), 'geo-classic includes Fermi, rarity and numeric');
+const realGeoTrivia = L.dailyMix(D, '2026-12-31', 'geo-trivia');
+assert.ok(realGeoTrivia.every((x) => x.item.category === 'geography'), 'geo-trivia all geography');
+assert.ok(realGeoTrivia.every((x) => x.kind === 'mc' || x.kind === 'multi'), 'geo-trivia only trivia/multi');
+const realFull = L.dailyMix(D, '2026-12-31', 'full');
+const fullKinds = new Set(realFull.map((x) => x.kind));
+['mc', 'multi', 'numeric', 'mag', 'sizing', 'rarity'].forEach((k) => assert.ok(fullKinds.has(k), 'full mix includes ' + k));
+// Single-category overrides work on the real bank for well-stocked categories.
+const sciClassic = L.dailyMix(D, '2026-12-31', 'classic', 'science');
+assert.strictEqual(sciClassic.length, 8, 'science classic fills 8 from science');
+assert.ok(sciClassic.every((x) => x.item.category === 'science'), 'science classic stays in science');
+const historyGeneral = L.dailyMix(D, '2026-12-31', 'general', 'history');
+assert.strictEqual(historyGeneral.length, 8, 'history general fills 8 from history');
+assert.ok(historyGeneral.every((x) => x.item.category === 'history'));
+// Daily variation across days and 30-day full coverage of new kinds via full mix
+const fullSeen = new Set();
+for (let i = 0; i < 30; i++) {
+  const key = new Date(Date.UTC(2027, 0, 1 + i)).toISOString().slice(0, 10);
+  L.dailyMix(D, key, 'full').forEach((x) => fullSeen.add(x.item.id));
+}
+assert.ok(fullSeen.size >= 60, 'full mix varies across 30 days');
+console.log('ok real-bank presets: all 6 built-ins 8 prompts, scoped geo/science/history coverage, all 6 types in full mix');
+
 /* ---------- daily mix ---------- */
 const m1 = L.dailyMix(D, '2026-12-30');
 const m2 = L.dailyMix(D, '2026-12-30');

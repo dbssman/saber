@@ -28,7 +28,9 @@ function renderQuestionsJs(data) {
 }
 
 function renderQuestionsJson(data) {
-  return JSON.stringify({ version: 1, mc: data.mc, magnitude: data.magnitude, rarity: data.rarity }, null, 2) + '\n';
+  const out = { version: 1 };
+  for (const kind of lib.KINDS) out[kind] = data[kind];
+  return JSON.stringify(out, null, 2) + '\n';
 }
 
 /** Compile in-memory banks into the two output file payloads. */

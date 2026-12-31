@@ -1,0 +1,198 @@
+{
+  "version": 1,
+  "kind": "sizing",
+  "items": [
+    {
+      "id": "siz-01",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Association_football_pitch",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "answer": 4.4,
+      "min": 1,
+      "max": 30,
+      "unit": { "en": "× longer", "es": "× más largo" },
+      "question": {
+        "en": "A standard football pitch is about how many times longer than a tennis court?",
+        "es": "¿Cuántas veces más largo es un campo de fútbol reglamentario que una pista de tenis?"
+      },
+      "hint": {
+        "en": "Somewhere between 2× and 10×.",
+        "es": "Entre 2 y 10 veces."
+      },
+      "explain": {
+        "en": "A football pitch is about 105 m long and a tennis court 23.77 m, so roughly 4.4 times.",
+        "es": "Un campo de fútbol mide unos 105 m y una pista de tenis 23,77 m: unas 4,4 veces."
+      }
+    },
+    {
+      "id": "siz-02",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Eiffel_Tower",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "answer": 3.55,
+      "min": 0.5,
+      "max": 30,
+      "unit": { "en": "× taller", "es": "× más alta" },
+      "question": {
+        "en": "The Eiffel Tower is about how many times taller than the Statue of Liberty including its pedestal?",
+        "es": "¿Cuántas veces más alta es la torre Eiffel que la Estatua de la Libertad con su pedestal?"
+      },
+      "hint": {
+        "en": "Between 1× and 10×.",
+        "es": "Entre 1 y 10 veces."
+      },
+      "explain": {
+        "en": "330 m compared with 93 m including the pedestal gives about 3.55×.",
+        "es": "330 m frente a 93 m con pedestal dan unas 3,55 veces."
+      }
+    },
+    {
+      "id": "siz-03",
+      "category": "spain",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Sagrada_Fam%C3%ADlia",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "answer": 1.66,
+      "min": 0.5,
+      "max": 10,
+      "unit": { "en": "× taller", "es": "× más alta" },
+      "question": {
+        "en": "How many times taller is the Sagrada Família’s central tower (172.5 m) than Seville’s Giralda (104 m)?",
+        "es": "¿Cuántas veces más alta es la torre central de la Sagrada Família (172,5 m) que la Giralda de Sevilla (104 m)?"
+      },
+      "hint": {
+        "en": "Between 1× and 3×.",
+        "es": "Entre 1 y 3 veces."
+      },
+      "explain": {
+        "en": "172.5 divided by 104 is about 1.66.",
+        "es": "172,5 entre 104 da unas 1,66 veces."
+      }
+    },
+    {
+      "id": "siz-04",
+      "category": "biology",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Blue_whale",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "answer": 25,
+      "min": 1,
+      "max": 200,
+      "unit": { "en": "× heavier", "es": "× más pesada" },
+      "question": {
+        "en": "An adult blue whale is about how many times heavier than an adult African elephant?",
+        "es": "¿Cuántas veces más pesa una ballena azul adulta que un elefante africano adulto?"
+      },
+      "hint": {
+        "en": "Between 5× and 100×.",
+        "es": "Entre 5 y 100 veces."
+      },
+      "explain": {
+        "en": "About 150 tonnes versus 6 tonnes — roughly 25 times.",
+        "es": "Unas 150 toneladas frente a 6: alrededor de 25 veces."
+      }
+    },
+    {
+      "id": "siz-05",
+      "category": "space",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Rings_of_Saturn",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "answer": 22,
+      "min": 1,
+      "max": 200,
+      "unit": { "en": "× wider", "es": "× más ancho" },
+      "question": {
+        "en": "Saturn’s ring system spans about how many times Earth’s diameter?",
+        "es": "El sistema de anillos de Saturno mide unas cuantas veces el diámetro de la Tierra. ¿Cuántas?"
+      },
+      "hint": {
+        "en": "Between 5× and 100×.",
+        "es": "Entre 5 y 100 veces."
+      },
+      "explain": {
+        "en": "About 282,000 km across versus 12,742 km — roughly 22 times.",
+        "es": "Unos 282.000 km de diámetro frente a 12.742 km: aproximadamente 22 veces."
+      }
+    },
+    {
+      "id": "siz-06",
+      "category": "everyday",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/ISO_216",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "answer": 1.41,
+      "min": 0.8,
+      "max": 3,
+      "unit": { "en": "× taller", "es": "× más alto" },
+      "question": {
+        "en": "An A4 sheet of paper is about how many times taller than it is wide?",
+        "es": "¿Cuántas veces más alto que ancho es un folio A4?"
+      },
+      "hint": {
+        "en": "Between 1× and 2×.",
+        "es": "Entre 1 y 2 veces."
+      },
+      "explain": {
+        "en": "297 mm divided by 210 mm is about 1.41, the square root of 2.",
+        "es": "297 mm entre 210 mm son unas 1,41 veces, la raíz de 2."
+      }
+    },
+    {
+      "id": "siz-07",
+      "category": "landmark",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "answer": 86,
+      "min": 1,
+      "max": 300,
+      "unit": { "en": "× taller", "es": "× más alta" },
+      "question": {
+        "en": "The Great Pyramid of Giza was originally about how many times taller than an adult person?",
+        "es": "¿Cuántas veces más alta era originalmente la Gran Pirámide de Guiza que una persona adulta?"
+      },
+      "hint": {
+        "en": "Between 20× and 200×.",
+        "es": "Entre 20 y 200 veces."
+      },
+      "explain": {
+        "en": "About 146.6 m tall versus roughly 1.7 m — around 86 times.",
+        "es": "Unos 146,6 m frente a 1,70 m: alrededor de 86 veces."
+      }
+    },
+    {
+      "id": "siz-08",
+      "category": "sport",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Usain_Bolt",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "answer": 7.5,
+      "min": 1,
+      "max": 50,
+      "unit": { "en": "× faster", "es": "× más rápido" },
+      "question": {
+        "en": "Usain Bolt’s 100 m world record (9.58 s) is about how many times faster than a brisk walk at 5 km/h?",
+        "es": "¿Cuántas veces más rápido es el récord mundial de Usain Bolt en 100 m (9,58 s) que un paseo rápido a 5 km/h?"
+      },
+      "hint": {
+        "en": "Between 2× and 20×.",
+        "es": "Entre 2 y 20 veces."
+      },
+      "explain": {
+        "en": "10.44 m/s versus 1.39 m/s — about 7.5 times faster.",
+        "es": "10,44 m/s frente a 1,39 m/s: unas 7,5 veces más rápido."
+      }
+    }
+  ]
+}

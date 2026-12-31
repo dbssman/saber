@@ -1,0 +1,228 @@
+{
+  "version": 1,
+  "kind": "numeric",
+  "items": [
+    {
+      "id": "num-01",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Demographics_of_Brazil",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "answer": 203000000,
+      "unit": { "en": "people", "es": "habitantes" },
+      "question": {
+        "en": "Roughly how many people live in Brazil?",
+        "es": "¿Cuántas personas viven aproximadamente en Brasil?"
+      },
+      "hint": {
+        "en": "Somewhere between 150 and 250 million.",
+        "es": "Entre 150 y 250 millones."
+      },
+      "explain": {
+        "en": "About 203 million according to the 2022 census.",
+        "es": "Unos 203 millones según el censo de 2022."
+      }
+    },
+    {
+      "id": "num-02",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Demographics_of_Australia",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "answer": 26600000,
+      "unit": { "en": "people", "es": "habitantes" },
+      "question": {
+        "en": "What is the population of Australia, roughly?",
+        "es": "¿Cuál es la población aproximada de Australia?"
+      },
+      "hint": {
+        "en": "Between 20 and 35 million.",
+        "es": "Entre 20 y 35 millones."
+      },
+      "explain": {
+        "en": "Around 26.6 million in 2023 — a bit more than the population of Madrid and Barcelona combined.",
+        "es": "Unos 26,6 millones en 2023, algo más que la población de Madrid y Barcelona juntas."
+      }
+    },
+    {
+      "id": "num-03",
+      "category": "geography",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Demographics_of_the_United_States",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "answer": 335000000,
+      "unit": { "en": "people", "es": "habitantes" },
+      "question": {
+        "en": "How many residents does the United States have, approximately?",
+        "es": "¿Cuántos residentes tiene aproximadamente Estados Unidos?"
+      },
+      "hint": {
+        "en": "More than 250 million, fewer than 450 million.",
+        "es": "Más de 250 millones y menos de 450 millones."
+      },
+      "explain": {
+        "en": "About 335 million in 2023.",
+        "es": "Unos 335 millones en 2023."
+      }
+    },
+    {
+      "id": "num-04",
+      "category": "spain",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Demographics_of_Spain",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "answer": 48600000,
+      "unit": { "en": "people", "es": "habitantes" },
+      "question": {
+        "en": "Could you estimate the number of inhabitants in Spain?",
+        "es": "¿Sabrías estimar el número de habitantes de España?"
+      },
+      "hint": {
+        "en": "Between 40 and 55 million.",
+        "es": "Entre 40 y 55 millones."
+      },
+      "explain": {
+        "en": "About 48.6 million at the start of 2024.",
+        "es": "Unos 48,6 millones a principios de 2024."
+      }
+    },
+    {
+      "id": "num-05",
+      "category": "spain",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Autonomous_communities_of_Spain",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "answer": 17,
+      "unit": { "en": "communities", "es": "comunidades" },
+      "question": {
+        "en": "How many autonomous communities does Spain have?",
+        "es": "¿Cuántas comunidades autónomas tiene España?"
+      },
+      "hint": {
+        "en": "More than 10, fewer than 25.",
+        "es": "Más de 10 y menos de 25."
+      },
+      "explain": {
+        "en": "Seventeen communities, plus the two autonomous cities of Ceuta and Melilla.",
+        "es": "Diecisiete comunidades, además de las dos ciudades autónomas de Ceuta y Melilla."
+      }
+    },
+    {
+      "id": "num-06",
+      "category": "space",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Mercury_(planet)",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "answer": 88,
+      "unit": { "en": "days", "es": "días" },
+      "dimension": "time",
+      "question": {
+        "en": "How many Earth days does Mercury take to orbit the Sun?",
+        "es": "¿Cuántos días terrestres tarda Mercurio en dar una vuelta al Sol?"
+      },
+      "hint": {
+        "en": "Between 50 and 150 days.",
+        "es": "Entre 50 y 150 días."
+      },
+      "explain": {
+        "en": "About 88 Earth days — the shortest year in the Solar System.",
+        "es": "Unos 88 días terrestres: el año más corto del sistema solar."
+      }
+    },
+    {
+      "id": "num-07",
+      "category": "space",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Sun",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "answer": 109,
+      "unit": { "en": "times", "es": "veces" },
+      "question": {
+        "en": "How many times wider is the Sun’s diameter than Earth’s?",
+        "es": "¿Cuántas veces es mayor el diámetro del Sol que el de la Tierra?"
+      },
+      "hint": {
+        "en": "Between 50 and 200.",
+        "es": "Entre 50 y 200."
+      },
+      "explain": {
+        "en": "About 109 Earths would fit across the Sun’s diameter.",
+        "es": "Unos 109 diámetros terrestres caben a lo ancho del Sol."
+      }
+    },
+    {
+      "id": "num-08",
+      "category": "biology",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Human_skeleton",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "answer": 206,
+      "unit": { "en": "bones", "es": "huesos" },
+      "question": {
+        "en": "How many bones are there in an adult human body?",
+        "es": "¿Cuántos huesos tiene el cuerpo humano adulto?"
+      },
+      "hint": {
+        "en": "More than 150, fewer than 300.",
+        "es": "Más de 150 y menos de 300."
+      },
+      "explain": {
+        "en": "Adults have 206 bones; babies start with around 270, some of which fuse.",
+        "es": "Los adultos tenemos 206 huesos; los bebés nacen con unos 270 que después se fusionan."
+      }
+    },
+    {
+      "id": "num-09",
+      "category": "biology",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Chromosome",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "answer": 46,
+      "unit": { "en": "chromosomes", "es": "cromosomas" },
+      "question": {
+        "en": "How many chromosomes do human body cells normally contain?",
+        "es": "¿Cuántos cromosomas tienen normalmente las células del cuerpo humano?"
+      },
+      "hint": {
+        "en": "Between 20 and 80.",
+        "es": "Entre 20 y 80."
+      },
+      "explain": {
+        "en": "46 chromosomes organised in 23 pairs.",
+        "es": "46 cromosomas organizados en 23 parejas."
+      }
+    },
+    {
+      "id": "num-10",
+      "category": "sport",
+      "status": "published",
+      "source": "https://en.wikipedia.org/wiki/Marathon",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "answer": 42.195,
+      "unit": { "en": "km", "es": "km" },
+      "dimension": "length",
+      "question": {
+        "en": "How many kilometres long is a marathon?",
+        "es": "¿Cuántos kilómetros mide un maratón?"
+      },
+      "hint": {
+        "en": "Between 30 and 60 km.",
+        "es": "Entre 30 y 60 km."
+      },
+      "explain": {
+        "en": "Exactly 42.195 km, a distance fixed in 1921.",
+        "es": "Exactamente 42,195 km, una distancia fijada en 1921."
+      }
+    }
+  ]
+}

@@ -153,7 +153,62 @@ function validateItem(kind, item, errors, warnings) {
     return;
   }
 
-  if (kind === 'magnitude') {
+  if (kind === 'multi') {
+    checkBilingual(item.question, tag + ' question', errors);
+    checkBilingual(item.explain, tag + ' explain', errors);
+    checkLengthWarnings(item.question, tag + ' question', LIMITS.question, warnings);
+    checkLengthWarnings(item.explain, tag + ' explain', LIMITS.explain, warnings);
+    if (!Array.isArray(item.options)) {
+      errors.push(tag + ': options must be an array');
+    } else {
+      if (item.options.length !== 4) {
+        errors.push(tag + ': expected exactly 4 options, found ' + item.options.length);
+      }
+      const seen = new Map();
+      item.options.forEach((opt, idx) => {
+        const label = tag + ' option[' + idx + ']';
+        checkBilingual(opt, label, errors);
+        checkLengthWarnings(opt, label, LIMITS.option, warnings);
+        if (isPlainObject(opt)) {
+          const own = new Set();
+          for (const lang of ['en', 'es']) {
+            if (!nonEmptyString(opt[lang])) continue;
+            const norm = normalizeFlat(opt[lang]);
+            if (!norm) { errors.push(label + ': normalized text is empty'); continue; }
+            own.add(norm);
+          }
+          own.forEach((norm) => {
+            if (seen.has(norm) && seen.get(norm) !== idx) {
+              errors.push(tag + ': duplicate normalized option "' + norm + '" (options ' + seen.get(norm) + ' and ' + idx + ')');
+            } else if (!seen.has(norm)) seen.set(norm, idx);
+          });
+        }
+      });
+    }
+    if (!Array.isArray(item.correct)) {
+      errors.push(tag + ': correct must be an array of option indices');
+    } else {
+      const seenCorrect = new Set();
+      item.correct.forEach((idx, ci) => {
+        if (!Number.isInteger(idx)) {
+          errors.push(tag + ': correct[' + ci + '] must be an integer option index');
+        } else if (idx < 0 || idx >= 4 || (Array.isArray(item.options) && idx >= item.options.length)) {
+          errors.push(tag + ': correct index ' + idx + ' out of bounds (0-3)');
+        } else if (seenCorrect.has(idx)) {
+          errors.push(tag + ': duplicate correct index ' + idx);
+        } else {
+          seenCorrect.add(idx);
+        }
+      });
+      if (item.correct.length < 2) errors.push(tag + ': multiple-correct needs at least 2 correct options');
+      if (Array.isArray(item.options) && item.correct.length >= item.options.length) {
+        errors.push(tag + ': multiple-correct needs at least one incorrect option');
+      }
+    }
+    return;
+  }
+
+  if (kind === 'magnitude' || kind === 'numeric') {
     checkBilingual(item.question, tag + ' question', errors);
     checkBilingual(item.hint, tag + ' hint', errors);
     checkBilingual(item.explain, tag + ' explain', errors);
@@ -184,6 +239,32 @@ function validateItem(kind, item, errors, warnings) {
         warnings.push(tag + ': convertible unit ' + JSON.stringify(item.unit && item.unit.en) +
           ' looks like "' + inferred + '" — declare "dimension": "' + inferred + '"');
       }
+    }
+    return;
+  }
+
+  if (kind === 'sizing') {
+    checkBilingual(item.question, tag + ' question', errors);
+    checkBilingual(item.hint, tag + ' hint', errors);
+    checkBilingual(item.explain, tag + ' explain', errors);
+    checkBilingual(item.unit, tag + ' unit', errors);
+    checkLengthWarnings(item.question, tag + ' question', LIMITS.question, warnings);
+    checkLengthWarnings(item.explain, tag + ' explain', LIMITS.explain, warnings);
+    if (typeof item.answer !== 'number' || !isFinite(item.answer) || item.answer <= 0) {
+      errors.push(tag + ': answer must be a positive finite number');
+    }
+    if (typeof item.min !== 'number' || !isFinite(item.min) || item.min <= 0) {
+      errors.push(tag + ': min must be a positive finite number');
+    }
+    if (typeof item.max !== 'number' || !isFinite(item.max)) {
+      errors.push(tag + ': max must be a finite number');
+    }
+    if (typeof item.min === 'number' && typeof item.max === 'number' && isFinite(item.min) && isFinite(item.max) && item.max <= item.min) {
+      errors.push(tag + ': max must be greater than min');
+    }
+    if (typeof item.answer === 'number' && typeof item.min === 'number' && typeof item.max === 'number' &&
+        (item.answer < item.min || item.answer > item.max)) {
+      errors.push(tag + ': answer must lie between min and max');
     }
     return;
   }
@@ -281,7 +362,8 @@ function validateBanks(banks, opts) {
   }
 
   const idOwners = new Map();
-  const publishedByKind = { mc: [], magnitude: [], rarity: [] };
+  const publishedByKind = {};
+  KINDS.forEach((kind) => { publishedByKind[kind] = []; });
 
   for (const kind of KINDS) {
     const bank = banks[kind];

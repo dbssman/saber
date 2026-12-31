@@ -62,7 +62,7 @@ function parseTargets(rawList, banks) {
     const kind = spec.slice(0, eq).trim();
     const valRaw = spec.slice(eq + 1).trim();
     if (!KINDS.includes(kind)) {
-      errors.push('unknown --target kind "' + kind + '" (expected mc, magnitude or rarity)');
+      errors.push('unknown --target kind "' + kind + '" (expected ' + KINDS.join(', ') + ')');
       continue;
     }
     if (!/^\d+$/.test(valRaw)) {
@@ -111,11 +111,11 @@ function findLongItems(banks) {
   }
   for (const kind of KINDS) {
     publishedByKind(banks, kind).forEach((item) => {
-      if (kind === 'mc') {
+      if (kind === 'mc' || kind === 'multi') {
         checkText(kind, item.id, 'question', item.question, LIMITS.question);
         checkText(kind, item.id, 'explain', item.explain, LIMITS.explain);
         (item.options || []).forEach((o, i) => checkText(kind, item.id, 'option[' + i + ']', o, LIMITS.option));
-      } else if (kind === 'magnitude') {
+      } else if (kind === 'magnitude' || kind === 'numeric' || kind === 'sizing') {
         checkText(kind, item.id, 'question', item.question, LIMITS.question);
         checkText(kind, item.id, 'explain', item.explain, LIMITS.explain);
       } else if (kind === 'rarity') {

@@ -1552,6 +1552,698 @@
       }
     }
   ],
+  "multi": [
+    {
+      "id": "mul-01",
+      "category": "geography",
+      "correct": [
+        0,
+        1
+      ],
+      "question": {
+        "en": "Which of these countries are landlocked? Select all that apply.",
+        "es": "¿Cuáles de estos países no tienen salida al mar? Marca todos los que correspondan."
+      },
+      "options": [
+        {
+          "en": "Bolivia",
+          "es": "Bolivia"
+        },
+        {
+          "en": "Paraguay",
+          "es": "Paraguay"
+        },
+        {
+          "en": "Peru",
+          "es": "Perú"
+        },
+        {
+          "en": "Chile",
+          "es": "Chile"
+        }
+      ],
+      "explain": {
+        "en": "Bolivia and Paraguay are landlocked; Peru and Chile both have Pacific coastlines.",
+        "es": "Bolivia y Paraguay no tienen salida al mar; Perú y Chile sí tienen costa en el Pacífico."
+      }
+    },
+    {
+      "id": "mul-02",
+      "category": "geography",
+      "correct": [
+        0,
+        1
+      ],
+      "question": {
+        "en": "Which of these rivers flow into the Atlantic Ocean? Select all that apply.",
+        "es": "¿Cuáles de estos ríos desembocan en el océano Atlántico? Marca todos los que correspondan."
+      },
+      "options": [
+        {
+          "en": "Amazon",
+          "es": "Amazonas"
+        },
+        {
+          "en": "Tagus",
+          "es": "Tajo"
+        },
+        {
+          "en": "Danube",
+          "es": "Danubio"
+        },
+        {
+          "en": "Nile",
+          "es": "Nilo"
+        }
+      ],
+      "explain": {
+        "en": "The Amazon and the Tagus flow into the Atlantic; the Danube reaches the Black Sea and the Nile the Mediterranean.",
+        "es": "El Amazonas y el Tajo desembocan en el Atlántico; el Danubio va al mar Negro y el Nilo, al Mediterráneo."
+      }
+    },
+    {
+      "id": "mul-03",
+      "category": "geography",
+      "correct": [
+        0,
+        1
+      ],
+      "question": {
+        "en": "Which of these countries are member states of the European Union? Select all that apply.",
+        "es": "¿Cuáles de estos países son Estados miembros de la Unión Europea? Marca todos los que correspondan."
+      },
+      "options": [
+        {
+          "en": "Spain",
+          "es": "España"
+        },
+        {
+          "en": "France",
+          "es": "Francia"
+        },
+        {
+          "en": "Norway",
+          "es": "Noruega"
+        },
+        {
+          "en": "Switzerland",
+          "es": "Suiza"
+        }
+      ],
+      "explain": {
+        "en": "Spain and France are EU members; Norway and Switzerland stay outside the EU.",
+        "es": "España y Francia son miembros de la UE; Noruega y Suiza se quedan fuera."
+      }
+    },
+    {
+      "id": "mul-04",
+      "category": "geography",
+      "correct": [
+        0,
+        1
+      ],
+      "question": {
+        "en": "Pick the countries with a Mediterranean coast — select every one that applies.",
+        "es": "Marca todos los países que dan al mar Mediterráneo."
+      },
+      "options": [
+        {
+          "en": "Spain",
+          "es": "España"
+        },
+        {
+          "en": "Italy",
+          "es": "Italia"
+        },
+        {
+          "en": "Portugal",
+          "es": "Portugal"
+        },
+        {
+          "en": "Hungary",
+          "es": "Hungría"
+        }
+      ],
+      "explain": {
+        "en": "Spain and Italy have Mediterranean coasts; Portugal faces the Atlantic and Hungary is landlocked.",
+        "es": "España e Italia tienen costa mediterránea; Portugal mira al Atlántico y Hungría no tiene salida al mar."
+      }
+    },
+    {
+      "id": "mul-05",
+      "category": "spain",
+      "correct": [
+        0,
+        1
+      ],
+      "question": {
+        "en": "Which of these languages are official in Spain? Select all that apply.",
+        "es": "¿Cuáles de estas lenguas son oficiales en España? Marca todas las que correspondan."
+      },
+      "options": [
+        {
+          "en": "Catalan",
+          "es": "Catalán"
+        },
+        {
+          "en": "Basque",
+          "es": "Euskera"
+        },
+        {
+          "en": "Portuguese",
+          "es": "Portugués"
+        },
+        {
+          "en": "French",
+          "es": "Francés"
+        }
+      ],
+      "explain": {
+        "en": "Catalan and Basque are co-official in their regions alongside Spanish; Portuguese and French are not official in Spain.",
+        "es": "El catalán y el euskera son cooficiales en sus territorios junto al castellano; el portugués y el francés no son oficiales en España."
+      }
+    },
+    {
+      "id": "mul-06",
+      "category": "spain",
+      "correct": [
+        0,
+        1
+      ],
+      "question": {
+        "en": "Which of these autonomous communities border France? Select all that apply.",
+        "es": "¿Cuáles de estas comunidades autónomas limitan con Francia? Marca todas las que correspondan."
+      },
+      "options": [
+        {
+          "en": "Catalonia",
+          "es": "Cataluña"
+        },
+        {
+          "en": "Aragon",
+          "es": "Aragón"
+        },
+        {
+          "en": "Castile and León",
+          "es": "Castilla y León"
+        },
+        {
+          "en": "Galicia",
+          "es": "Galicia"
+        }
+      ],
+      "explain": {
+        "en": "Catalonia and Aragon share the Pyrenees border with France; Navarre and the Basque Country do too, while Castile and León and Galicia do not.",
+        "es": "Cataluña y Aragón comparten la frontera pirenaica con Francia; Navarra y el País Vasco también, mientras que Castilla y León y Galicia no."
+      }
+    },
+    {
+      "id": "mul-07",
+      "category": "science",
+      "correct": [
+        0,
+        1
+      ],
+      "question": {
+        "en": "Which of these are noble gases? Select all that apply.",
+        "es": "¿Cuáles de estos son gases nobles? Marca todos los que correspondan."
+      },
+      "options": [
+        {
+          "en": "Helium",
+          "es": "Helio"
+        },
+        {
+          "en": "Neon",
+          "es": "Neón"
+        },
+        {
+          "en": "Nitrogen",
+          "es": "Nitrógeno"
+        },
+        {
+          "en": "Oxygen",
+          "es": "Oxígeno"
+        }
+      ],
+      "explain": {
+        "en": "Helium and neon sit in group 18 of the periodic table; nitrogen and oxygen are not noble gases.",
+        "es": "El helio y el neón están en el grupo 18 de la tabla periódica; el nitrógeno y el oxígeno no son gases nobles."
+      }
+    },
+    {
+      "id": "mul-08",
+      "category": "biology",
+      "correct": [
+        0,
+        1
+      ],
+      "question": {
+        "en": "Which of these animals are mammals? Select all that apply.",
+        "es": "¿Cuáles de estos animales son mamíferos? Marca todos los que correspondan."
+      },
+      "options": [
+        {
+          "en": "Bat",
+          "es": "Murciélago"
+        },
+        {
+          "en": "Dolphin",
+          "es": "Delfín"
+        },
+        {
+          "en": "Penguin",
+          "es": "Pingüino"
+        },
+        {
+          "en": "Shark",
+          "es": "Tiburón"
+        }
+      ],
+      "explain": {
+        "en": "Bats and dolphins are mammals; penguins are birds and sharks are fish.",
+        "es": "Los murciélagos y los delfines son mamíferos; los pingüinos son aves y los tiburones, peces."
+      }
+    },
+    {
+      "id": "mul-09",
+      "category": "space",
+      "correct": [
+        0,
+        1
+      ],
+      "question": {
+        "en": "Which of these planets are gas giants? Select all that apply.",
+        "es": "¿Cuáles de estos planetas son gigantes gaseosos? Marca todos los que correspondan."
+      },
+      "options": [
+        {
+          "en": "Jupiter",
+          "es": "Júpiter"
+        },
+        {
+          "en": "Saturn",
+          "es": "Saturno"
+        },
+        {
+          "en": "Mars",
+          "es": "Marte"
+        },
+        {
+          "en": "Venus",
+          "es": "Venus"
+        }
+      ],
+      "explain": {
+        "en": "Jupiter and Saturn are gas giants; Mars and Venus are rocky planets.",
+        "es": "Júpiter y Saturno son gigantes gaseosos; Marte y Venus son planetas rocosos."
+      }
+    },
+    {
+      "id": "mul-10",
+      "category": "history",
+      "correct": [
+        0,
+        1
+      ],
+      "question": {
+        "en": "Which of these countries were Allied powers in the Second World War? Select all that apply.",
+        "es": "¿Cuáles de estos países fueron potencias aliadas en la Segunda Guerra Mundial? Marca todos los que correspondan."
+      },
+      "options": [
+        {
+          "en": "United Kingdom",
+          "es": "Reino Unido"
+        },
+        {
+          "en": "Soviet Union",
+          "es": "Unión Soviética"
+        },
+        {
+          "en": "Italy",
+          "es": "Italia"
+        },
+        {
+          "en": "Japan",
+          "es": "Japón"
+        }
+      ],
+      "explain": {
+        "en": "The United Kingdom and the Soviet Union fought with the Allies; Italy and Japan were Axis powers.",
+        "es": "El Reino Unido y la Unión Soviética lucharon con los Aliados; Italia y Japón eran potencias del Eje."
+      }
+    },
+    {
+      "id": "mul-11",
+      "category": "history",
+      "correct": [
+        0,
+        1
+      ],
+      "question": {
+        "en": "Which of these monuments were built in ancient Egypt? Select all that apply.",
+        "es": "¿Cuáles de estos monumentos se construyeron en el antiguo Egipto? Marca todos los que correspondan."
+      },
+      "options": [
+        {
+          "en": "Great Pyramid of Giza",
+          "es": "Gran Pirámide de Guiza"
+        },
+        {
+          "en": "Great Sphinx of Giza",
+          "es": "Gran Esfinge de Guiza"
+        },
+        {
+          "en": "Colosseum",
+          "es": "Coliseo"
+        },
+        {
+          "en": "Parthenon",
+          "es": "Partenón"
+        }
+      ],
+      "explain": {
+        "en": "The Giza pyramid and Sphinx are ancient Egyptian; the Colosseum is Roman and the Parthenon Greek.",
+        "es": "La pirámide y la Esfinge de Guiza son del antiguo Egipto; el Coliseo es romano y el Partenón, griego."
+      }
+    },
+    {
+      "id": "mul-12",
+      "category": "film",
+      "correct": [
+        0,
+        1
+      ],
+      "question": {
+        "en": "Which of these films were directed by Steven Spielberg? Select all that apply.",
+        "es": "¿Cuáles de estas películas dirigió Steven Spielberg? Marca todas las que correspondan."
+      },
+      "options": [
+        {
+          "en": "Jaws",
+          "es": "Tiburón"
+        },
+        {
+          "en": "Jurassic Park",
+          "es": "Parque Jurásico"
+        },
+        {
+          "en": "Pulp Fiction",
+          "es": "Pulp Fiction"
+        },
+        {
+          "en": "The Godfather",
+          "es": "El padrino"
+        }
+      ],
+      "explain": {
+        "en": "Spielberg directed Jaws and Jurassic Park; Pulp Fiction is Tarantino’s and The Godfather is Coppola’s.",
+        "es": "Spielberg dirigió Tiburón y Parque Jurásico; Pulp Fiction es de Tarantino y El padrino, de Coppola."
+      }
+    },
+    {
+      "id": "mul-13",
+      "category": "film",
+      "correct": [
+        0,
+        1
+      ],
+      "question": {
+        "en": "Which of these animated films were made by Pixar? Select all that apply.",
+        "es": "¿Cuáles de estas películas de animación son de Pixar? Marca todas las que correspondan."
+      },
+      "options": [
+        {
+          "en": "Toy Story",
+          "es": "Toy Story"
+        },
+        {
+          "en": "Finding Nemo",
+          "es": "Buscando a Nemo"
+        },
+        {
+          "en": "Shrek",
+          "es": "Shrek"
+        },
+        {
+          "en": "Ice Age",
+          "es": "Ice Age"
+        }
+      ],
+      "explain": {
+        "en": "Toy Story and Finding Nemo are Pixar films; Shrek is DreamWorks and Ice Age is Blue Sky.",
+        "es": "Toy Story y Buscando a Nemo son de Pixar; Shrek es de DreamWorks e Ice Age, de Blue Sky."
+      }
+    },
+    {
+      "id": "mul-14",
+      "category": "music",
+      "correct": [
+        0,
+        1
+      ],
+      "question": {
+        "en": "Which of these are string instruments? Select all that apply.",
+        "es": "¿Cuáles de estos son instrumentos de cuerda? Marca todos los que correspondan."
+      },
+      "options": [
+        {
+          "en": "Violin",
+          "es": "Violín"
+        },
+        {
+          "en": "Cello",
+          "es": "Violonchelo"
+        },
+        {
+          "en": "Flute",
+          "es": "Flauta"
+        },
+        {
+          "en": "Trumpet",
+          "es": "Trompeta"
+        }
+      ],
+      "explain": {
+        "en": "The violin and cello are bowed string instruments; the flute and trumpet are wind instruments.",
+        "es": "El violín y el violonchelo son instrumentos de cuerda frotada; la flauta y la trompeta son de viento."
+      }
+    }
+  ],
+  "numeric": [
+    {
+      "id": "num-01",
+      "category": "geography",
+      "answer": 203000000,
+      "unit": {
+        "en": "people",
+        "es": "habitantes"
+      },
+      "question": {
+        "en": "Roughly how many people live in Brazil?",
+        "es": "¿Cuántas personas viven aproximadamente en Brasil?"
+      },
+      "hint": {
+        "en": "Somewhere between 150 and 250 million.",
+        "es": "Entre 150 y 250 millones."
+      },
+      "explain": {
+        "en": "About 203 million according to the 2022 census.",
+        "es": "Unos 203 millones según el censo de 2022."
+      }
+    },
+    {
+      "id": "num-02",
+      "category": "geography",
+      "answer": 26600000,
+      "unit": {
+        "en": "people",
+        "es": "habitantes"
+      },
+      "question": {
+        "en": "What is the population of Australia, roughly?",
+        "es": "¿Cuál es la población aproximada de Australia?"
+      },
+      "hint": {
+        "en": "Between 20 and 35 million.",
+        "es": "Entre 20 y 35 millones."
+      },
+      "explain": {
+        "en": "Around 26.6 million in 2023 — a bit more than the population of Madrid and Barcelona combined.",
+        "es": "Unos 26,6 millones en 2023, algo más que la población de Madrid y Barcelona juntas."
+      }
+    },
+    {
+      "id": "num-03",
+      "category": "geography",
+      "answer": 335000000,
+      "unit": {
+        "en": "people",
+        "es": "habitantes"
+      },
+      "question": {
+        "en": "How many residents does the United States have, approximately?",
+        "es": "¿Cuántos residentes tiene aproximadamente Estados Unidos?"
+      },
+      "hint": {
+        "en": "More than 250 million, fewer than 450 million.",
+        "es": "Más de 250 millones y menos de 450 millones."
+      },
+      "explain": {
+        "en": "About 335 million in 2023.",
+        "es": "Unos 335 millones en 2023."
+      }
+    },
+    {
+      "id": "num-04",
+      "category": "spain",
+      "answer": 48600000,
+      "unit": {
+        "en": "people",
+        "es": "habitantes"
+      },
+      "question": {
+        "en": "Could you estimate the number of inhabitants in Spain?",
+        "es": "¿Sabrías estimar el número de habitantes de España?"
+      },
+      "hint": {
+        "en": "Between 40 and 55 million.",
+        "es": "Entre 40 y 55 millones."
+      },
+      "explain": {
+        "en": "About 48.6 million at the start of 2024.",
+        "es": "Unos 48,6 millones a principios de 2024."
+      }
+    },
+    {
+      "id": "num-05",
+      "category": "spain",
+      "answer": 17,
+      "unit": {
+        "en": "communities",
+        "es": "comunidades"
+      },
+      "question": {
+        "en": "How many autonomous communities does Spain have?",
+        "es": "¿Cuántas comunidades autónomas tiene España?"
+      },
+      "hint": {
+        "en": "More than 10, fewer than 25.",
+        "es": "Más de 10 y menos de 25."
+      },
+      "explain": {
+        "en": "Seventeen communities, plus the two autonomous cities of Ceuta and Melilla.",
+        "es": "Diecisiete comunidades, además de las dos ciudades autónomas de Ceuta y Melilla."
+      }
+    },
+    {
+      "id": "num-06",
+      "category": "space",
+      "answer": 88,
+      "unit": {
+        "en": "days",
+        "es": "días"
+      },
+      "dimension": "time",
+      "question": {
+        "en": "How many Earth days does Mercury take to orbit the Sun?",
+        "es": "¿Cuántos días terrestres tarda Mercurio en dar una vuelta al Sol?"
+      },
+      "hint": {
+        "en": "Between 50 and 150 days.",
+        "es": "Entre 50 y 150 días."
+      },
+      "explain": {
+        "en": "About 88 Earth days — the shortest year in the Solar System.",
+        "es": "Unos 88 días terrestres: el año más corto del sistema solar."
+      }
+    },
+    {
+      "id": "num-07",
+      "category": "space",
+      "answer": 109,
+      "unit": {
+        "en": "times",
+        "es": "veces"
+      },
+      "question": {
+        "en": "How many times wider is the Sun’s diameter than Earth’s?",
+        "es": "¿Cuántas veces es mayor el diámetro del Sol que el de la Tierra?"
+      },
+      "hint": {
+        "en": "Between 50 and 200.",
+        "es": "Entre 50 y 200."
+      },
+      "explain": {
+        "en": "About 109 Earths would fit across the Sun’s diameter.",
+        "es": "Unos 109 diámetros terrestres caben a lo ancho del Sol."
+      }
+    },
+    {
+      "id": "num-08",
+      "category": "biology",
+      "answer": 206,
+      "unit": {
+        "en": "bones",
+        "es": "huesos"
+      },
+      "question": {
+        "en": "How many bones are there in an adult human body?",
+        "es": "¿Cuántos huesos tiene el cuerpo humano adulto?"
+      },
+      "hint": {
+        "en": "More than 150, fewer than 300.",
+        "es": "Más de 150 y menos de 300."
+      },
+      "explain": {
+        "en": "Adults have 206 bones; babies start with around 270, some of which fuse.",
+        "es": "Los adultos tenemos 206 huesos; los bebés nacen con unos 270 que después se fusionan."
+      }
+    },
+    {
+      "id": "num-09",
+      "category": "biology",
+      "answer": 46,
+      "unit": {
+        "en": "chromosomes",
+        "es": "cromosomas"
+      },
+      "question": {
+        "en": "How many chromosomes do human body cells normally contain?",
+        "es": "¿Cuántos cromosomas tienen normalmente las células del cuerpo humano?"
+      },
+      "hint": {
+        "en": "Between 20 and 80.",
+        "es": "Entre 20 y 80."
+      },
+      "explain": {
+        "en": "46 chromosomes organised in 23 pairs.",
+        "es": "46 cromosomas organizados en 23 parejas."
+      }
+    },
+    {
+      "id": "num-10",
+      "category": "sport",
+      "answer": 42.195,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "How many kilometres long is a marathon?",
+        "es": "¿Cuántos kilómetros mide un maratón?"
+      },
+      "hint": {
+        "en": "Between 30 and 60 km.",
+        "es": "Entre 30 y 60 km."
+      },
+      "explain": {
+        "en": "Exactly 42.195 km, a distance fixed in 1921.",
+        "es": "Exactamente 42,195 km, una distancia fijada en 1921."
+      }
+    }
+  ],
   "magnitude": [
     {
       "id": "mag-01",
@@ -2074,6 +2766,192 @@
       "explain": {
         "en": "22.4 L (22.414 more precisely) at 0 °C and 1 atm; at 25 °C the same mole fills about 24.5 L.",
         "es": "22,4 L (22,414 con más precisión) a 0 °C y 1 atm; a 25 °C ese mismo mol ocupa unos 24,5 L."
+      }
+    }
+  ],
+  "sizing": [
+    {
+      "id": "siz-01",
+      "category": "geography",
+      "answer": 4.4,
+      "min": 1,
+      "max": 30,
+      "unit": {
+        "en": "× longer",
+        "es": "× más largo"
+      },
+      "question": {
+        "en": "A standard football pitch is about how many times longer than a tennis court?",
+        "es": "¿Cuántas veces más largo es un campo de fútbol reglamentario que una pista de tenis?"
+      },
+      "hint": {
+        "en": "Somewhere between 2× and 10×.",
+        "es": "Entre 2 y 10 veces."
+      },
+      "explain": {
+        "en": "A football pitch is about 105 m long and a tennis court 23.77 m, so roughly 4.4 times.",
+        "es": "Un campo de fútbol mide unos 105 m y una pista de tenis 23,77 m: unas 4,4 veces."
+      }
+    },
+    {
+      "id": "siz-02",
+      "category": "geography",
+      "answer": 3.55,
+      "min": 0.5,
+      "max": 30,
+      "unit": {
+        "en": "× taller",
+        "es": "× más alta"
+      },
+      "question": {
+        "en": "The Eiffel Tower is about how many times taller than the Statue of Liberty including its pedestal?",
+        "es": "¿Cuántas veces más alta es la torre Eiffel que la Estatua de la Libertad con su pedestal?"
+      },
+      "hint": {
+        "en": "Between 1× and 10×.",
+        "es": "Entre 1 y 10 veces."
+      },
+      "explain": {
+        "en": "330 m compared with 93 m including the pedestal gives about 3.55×.",
+        "es": "330 m frente a 93 m con pedestal dan unas 3,55 veces."
+      }
+    },
+    {
+      "id": "siz-03",
+      "category": "spain",
+      "answer": 1.66,
+      "min": 0.5,
+      "max": 10,
+      "unit": {
+        "en": "× taller",
+        "es": "× más alta"
+      },
+      "question": {
+        "en": "How many times taller is the Sagrada Família’s central tower (172.5 m) than Seville’s Giralda (104 m)?",
+        "es": "¿Cuántas veces más alta es la torre central de la Sagrada Família (172,5 m) que la Giralda de Sevilla (104 m)?"
+      },
+      "hint": {
+        "en": "Between 1× and 3×.",
+        "es": "Entre 1 y 3 veces."
+      },
+      "explain": {
+        "en": "172.5 divided by 104 is about 1.66.",
+        "es": "172,5 entre 104 da unas 1,66 veces."
+      }
+    },
+    {
+      "id": "siz-04",
+      "category": "biology",
+      "answer": 25,
+      "min": 1,
+      "max": 200,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesada"
+      },
+      "question": {
+        "en": "An adult blue whale is about how many times heavier than an adult African elephant?",
+        "es": "¿Cuántas veces más pesa una ballena azul adulta que un elefante africano adulto?"
+      },
+      "hint": {
+        "en": "Between 5× and 100×.",
+        "es": "Entre 5 y 100 veces."
+      },
+      "explain": {
+        "en": "About 150 tonnes versus 6 tonnes — roughly 25 times.",
+        "es": "Unas 150 toneladas frente a 6: alrededor de 25 veces."
+      }
+    },
+    {
+      "id": "siz-05",
+      "category": "space",
+      "answer": 22,
+      "min": 1,
+      "max": 200,
+      "unit": {
+        "en": "× wider",
+        "es": "× más ancho"
+      },
+      "question": {
+        "en": "Saturn’s ring system spans about how many times Earth’s diameter?",
+        "es": "El sistema de anillos de Saturno mide unas cuantas veces el diámetro de la Tierra. ¿Cuántas?"
+      },
+      "hint": {
+        "en": "Between 5× and 100×.",
+        "es": "Entre 5 y 100 veces."
+      },
+      "explain": {
+        "en": "About 282,000 km across versus 12,742 km — roughly 22 times.",
+        "es": "Unos 282.000 km de diámetro frente a 12.742 km: aproximadamente 22 veces."
+      }
+    },
+    {
+      "id": "siz-06",
+      "category": "everyday",
+      "answer": 1.41,
+      "min": 0.8,
+      "max": 3,
+      "unit": {
+        "en": "× taller",
+        "es": "× más alto"
+      },
+      "question": {
+        "en": "An A4 sheet of paper is about how many times taller than it is wide?",
+        "es": "¿Cuántas veces más alto que ancho es un folio A4?"
+      },
+      "hint": {
+        "en": "Between 1× and 2×.",
+        "es": "Entre 1 y 2 veces."
+      },
+      "explain": {
+        "en": "297 mm divided by 210 mm is about 1.41, the square root of 2.",
+        "es": "297 mm entre 210 mm son unas 1,41 veces, la raíz de 2."
+      }
+    },
+    {
+      "id": "siz-07",
+      "category": "landmark",
+      "answer": 86,
+      "min": 1,
+      "max": 300,
+      "unit": {
+        "en": "× taller",
+        "es": "× más alta"
+      },
+      "question": {
+        "en": "The Great Pyramid of Giza was originally about how many times taller than an adult person?",
+        "es": "¿Cuántas veces más alta era originalmente la Gran Pirámide de Guiza que una persona adulta?"
+      },
+      "hint": {
+        "en": "Between 20× and 200×.",
+        "es": "Entre 20 y 200 veces."
+      },
+      "explain": {
+        "en": "About 146.6 m tall versus roughly 1.7 m — around 86 times.",
+        "es": "Unos 146,6 m frente a 1,70 m: alrededor de 86 veces."
+      }
+    },
+    {
+      "id": "siz-08",
+      "category": "sport",
+      "answer": 7.5,
+      "min": 1,
+      "max": 50,
+      "unit": {
+        "en": "× faster",
+        "es": "× más rápido"
+      },
+      "question": {
+        "en": "Usain Bolt’s 100 m world record (9.58 s) is about how many times faster than a brisk walk at 5 km/h?",
+        "es": "¿Cuántas veces más rápido es el récord mundial de Usain Bolt en 100 m (9,58 s) que un paseo rápido a 5 km/h?"
+      },
+      "hint": {
+        "en": "Between 2× and 20×.",
+        "es": "Entre 2 y 20 veces."
+      },
+      "explain": {
+        "en": "10.44 m/s versus 1.39 m/s — about 7.5 times faster.",
+        "es": "10,44 m/s frente a 1,39 m/s: unas 7,5 veces más rápido."
       }
     }
   ],

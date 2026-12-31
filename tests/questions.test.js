@@ -73,7 +73,10 @@ try {
   assert.strictEqual(baseRes.ok, true, 'current bank must validate: ' + baseRes.errors.join('; '));
   assert.deepStrictEqual(baseRes.errors, []);
   assert.strictEqual(baseRes.report.counts.mc.published, 50);
+  assert.strictEqual(baseRes.report.counts.multi.published, 14);
+  assert.strictEqual(baseRes.report.counts.numeric.published, 10);
   assert.strictEqual(baseRes.report.counts.magnitude.published, 24);
+  assert.strictEqual(baseRes.report.counts.sizing.published, 8);
   assert.strictEqual(baseRes.report.counts.rarity.published, 16);
   const strictRes = validator.validateBankDir(BANK_DIR, { strict: true });
   assert.strictEqual(strictRes.ok, true, 'current bank must pass --strict: ' + strictRes.errors.join('; '));
@@ -85,9 +88,17 @@ try {
     Array.from({ length: 50 }, (_, i) => 'mc-' + String(i + 1).padStart(2, '0')));
   assert.deepStrictEqual(baseBanks.magnitude.items.map((x) => x.id),
     Array.from({ length: 24 }, (_, i) => 'mag-' + String(i + 1).padStart(2, '0')));
+  assert.deepStrictEqual(baseBanks.multi.items.map((x) => x.id),
+    Array.from({ length: 14 }, (_, i) => 'mul-' + String(i + 1).padStart(2, '0')));
+  assert.deepStrictEqual(baseBanks.numeric.items.map((x) => x.id),
+    Array.from({ length: 10 }, (_, i) => 'num-' + String(i + 1).padStart(2, '0')));
+  assert.deepStrictEqual(baseBanks.magnitude.items.map((x) => x.id),
+    Array.from({ length: 24 }, (_, i) => 'mag-' + String(i + 1).padStart(2, '0')));
+  assert.deepStrictEqual(baseBanks.sizing.items.map((x) => x.id),
+    Array.from({ length: 8 }, (_, i) => 'siz-' + String(i + 1).padStart(2, '0')));
   assert.deepStrictEqual(baseBanks.rarity.items.map((x) => x.id),
     Array.from({ length: 16 }, (_, i) => 'rar-' + String(i + 1).padStart(2, '0')));
-  console.log('ok validator accepts current 90-item bank (default + strict)');
+  console.log('ok validator accepts current 122-item bank (default + strict)');
 
   /* ---------- 2. validator rejects malformed fixtures ---------- */
   {
@@ -247,6 +258,56 @@ try {
     assert.ok(r.warnings.some((w) => /near-duplicate mc questions/.test(w)));
   }
   {
+    // new kinds: multi-correct validation
+    const b = clone(baseBanks);
+    b.multi.items[0].correct = [0];
+    let r = validator.validateBanks(b);
+    assert.strictEqual(r.ok, false);
+    assert.ok(hasError(r, /at least 2 correct/), 'single correct multi rejected');
+    const b2 = clone(baseBanks);
+    b2.multi.items[0].correct = [0, 0, 1];
+    r = validator.validateBanks(b2);
+    assert.strictEqual(r.ok, false);
+    assert.ok(hasError(r, /duplicate correct index/), 'duplicate multi index rejected');
+    const b3 = clone(baseBanks);
+    b3.multi.items[0].correct = [0, 1, 2, 3];
+    r = validator.validateBanks(b3);
+    assert.strictEqual(r.ok, false);
+    assert.ok(hasError(r, /at least one incorrect/), 'all-correct multi rejected');
+    const b4 = clone(baseBanks);
+    b4.multi.items[0].correct = 1;
+    r = validator.validateBanks(b4);
+    assert.strictEqual(r.ok, false);
+    assert.ok(hasError(r, /correct must be an array/), 'scalar correct rejected for multi');
+    const b5 = clone(baseBanks);
+    b5.multi.items[0].options[1] = clone(b5.multi.items[0].options[0]);
+    r = validator.validateBanks(b5);
+    assert.ok(hasError(r, /duplicate normalized option/), 'duplicate multi option rejected');
+    // numeric validation reuses estimate rules
+    const b6 = clone(baseBanks);
+    b6.numeric.items[0].answer = 0;
+    r = validator.validateBanks(b6);
+    assert.strictEqual(r.ok, false);
+    assert.ok(hasError(r, /answer must be a positive finite number/), 'numeric answer must be positive');
+    const b7 = clone(baseBanks);
+    b7.numeric.items[0].unit = { en: '', es: '' };
+    r = validator.validateBanks(b7);
+    assert.ok(hasError(r, /missing or empty "en"/), 'numeric bilingual unit required');
+    // sizing bounds validation
+    const b8 = clone(baseBanks);
+    b8.sizing.items[0].min = 0;
+    r = validator.validateBanks(b8);
+    assert.ok(hasError(r, /min must be a positive finite number/), 'sizing min > 0');
+    const b9 = clone(baseBanks);
+    b9.sizing.items[0].max = b9.sizing.items[0].min;
+    r = validator.validateBanks(b9);
+    assert.ok(hasError(r, /max must be greater than min/), 'sizing max > min');
+    const b10 = clone(baseBanks);
+    b10.sizing.items[0].answer = 999;
+    r = validator.validateBanks(b10);
+    assert.ok(hasError(r, /answer must lie between min and max/), 'sizing answer within bounds');
+  }
+  {
     // CLI exit codes on a malformed temp bank
     const tmp = makeTmp('validate-cli');
     copyDir(BANK_DIR, path.join(tmp, 'bank'));
@@ -275,19 +336,40 @@ try {
     const runtimeJson = JSON.parse(pubJsonRaw);
     assert.deepStrictEqual(runtime, compiled.data, 'runtime JS exports compiled data');
     assert.strictEqual(runtimeJson.version, 1);
-    assert.deepStrictEqual({ mc: runtimeJson.mc, magnitude: runtimeJson.magnitude, rarity: runtimeJson.rarity }, runtime);
-    assert.deepStrictEqual(Object.keys(runtime), ['mc', 'magnitude', 'rarity']);
+    assert.deepStrictEqual({
+      mc: runtimeJson.mc, multi: runtimeJson.multi, numeric: runtimeJson.numeric,
+      magnitude: runtimeJson.magnitude, sizing: runtimeJson.sizing, rarity: runtimeJson.rarity
+    }, runtime);
+    assert.deepStrictEqual(Object.keys(runtime), lib.KINDS);
+    assert.deepStrictEqual(lib.KINDS, ['mc', 'multi', 'numeric', 'magnitude', 'sizing', 'rarity']);
     assert.strictEqual(runtime.mc.length, 50);
+    assert.strictEqual(runtime.multi.length, 14);
+    assert.strictEqual(runtime.numeric.length, 10);
     assert.strictEqual(runtime.magnitude.length, 24);
+    assert.strictEqual(runtime.sizing.length, 8);
     assert.strictEqual(runtime.rarity.length, 16);
     runtime.mc.forEach((q) => {
       assert.deepStrictEqual(Object.keys(q), ['id', 'category', 'correct', 'question', 'options', 'explain']);
+    });
+    runtime.multi.forEach((q) => {
+      assert.deepStrictEqual(Object.keys(q), ['id', 'category', 'correct', 'question', 'options', 'explain']);
+      assert.ok(Array.isArray(q.correct) && q.correct.length >= 2 && q.correct.length < q.options.length);
     });
     runtime.magnitude.forEach((q) => {
       const keys = ['id', 'category', 'answer', 'unit'];
       if (q.dimension !== undefined) keys.push('dimension');
       keys.push('question', 'hint', 'explain');
       assert.deepStrictEqual(Object.keys(q), keys);
+    });
+    runtime.numeric.forEach((q) => {
+      const keys = ['id', 'category', 'answer', 'unit'];
+      if (q.dimension !== undefined) keys.push('dimension');
+      keys.push('question', 'hint', 'explain');
+      assert.deepStrictEqual(Object.keys(q), keys);
+    });
+    runtime.sizing.forEach((q) => {
+      assert.deepStrictEqual(Object.keys(q), ['id', 'category', 'answer', 'min', 'max', 'unit', 'question', 'hint', 'explain']);
+      assert.ok(q.answer >= q.min && q.answer <= q.max);
     });
     const runtimeMag = {};
     runtime.magnitude.forEach((q) => { runtimeMag[q.id] = q; });
@@ -557,7 +639,7 @@ try {
     assert.strictEqual(rB.ok, true, 'apply B ok: ' + rB.errors.join('; '));
     assert.ok(rA.actions.some((a) => a.action === 'rebalance-mc' && a.moved.length > 0));
     // deterministic across independent temp dirs
-    for (const rel of ['bank/mc.json', 'bank/magnitude.json', 'bank/rarity.json', 'public/questions.js', 'public/questions.json', 'rework-log.json']) {
+    for (const rel of ['bank/mc.json', 'bank/multi.json', 'bank/numeric.json', 'bank/magnitude.json', 'bank/sizing.json', 'bank/rarity.json', 'public/questions.js', 'public/questions.json', 'rework-log.json']) {
       assert.strictEqual(
         fs.readFileSync(path.join(tA, rel), 'utf8'),
         fs.readFileSync(path.join(tB, rel), 'utf8'),
