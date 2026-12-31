@@ -79,6 +79,13 @@ function makeStore(options) {
   };
 }
 
+/* Live rooms currently render only the two legacy 90-prompt presets
+   (classic 4·2·2 / naming 2·2·4). New kinds are solo/game-mode only until the
+   room UI learns to render them, so unknown presets safely fall back to classic. */
+function groupPreset(value) {
+  return value === 'naming' ? 'naming' : 'classic';
+}
+
 function findItem(kind, id) {
   const bank = kind === 'mc' ? D.mc : (kind === 'mag' ? D.magnitude : D.rarity);
   for (let i = 0; i < bank.length; i++) if (bank[i].id === id) return bank[i];
@@ -348,7 +355,7 @@ function createGroupsApi(options) {
       const hostId = newId();
       const now = store.now();
       const group = {
-        code, name, hostId, preset: L.presetOf(body.preset || 'classic'),
+        code, name, hostId, preset: groupPreset(body.preset),
         players: [{ id: hostId, pubId: newId(), name: hostName, joinedAt: now }],
         session: null, createdAt: now, updatedAt: now, seenAt: now
       };
@@ -405,7 +412,7 @@ function createGroupsApi(options) {
       const prev = group.session;
       if (prev && prev.phase !== 'done') return sendJson(req, res, 409, { error: 'session_active' });
       const rematch = !!body.rematch && !!(prev && Array.isArray(prev.mix));
-      const preset = L.presetOf(rematch ? prev.preset : (body.preset || group.preset || 'classic'));
+      const preset = groupPreset(rematch ? prev.preset : (body.preset || group.preset || 'classic'));
       const seed = L.hashString(group.code + ':' + store.now() + ':' + crypto.randomBytes(6).toString('hex'));
       const mix = rematch ? prev.mix : L.practiceMix(D, L.mulberry32(seed), preset).map((x) => ({ kind: x.kind, id: x.item.id }));
       group.preset = preset;

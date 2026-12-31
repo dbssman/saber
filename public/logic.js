@@ -30,17 +30,116 @@
     return a;
   }
 
-  /* ---------------- mix presets (Mix Lab A/B) ---------------- */
+  /* ---------------- kinds, categories & presets ----------------
+     Mix kinds use short aliases: mag = magnitude (Fermi), rarity = name-one.
+     Bank kinds match content/bank/<kind>.json and public/questions.js arrays. */
+  var MIX_KINDS = ['mc', 'multi', 'numeric', 'mag', 'sizing', 'rarity'];
+  var BANK_KINDS = ['mc', 'multi', 'numeric', 'magnitude', 'sizing', 'rarity'];
+  var MIX_TO_BANK = { mc: 'mc', multi: 'multi', numeric: 'numeric', mag: 'magnitude', sizing: 'sizing', rarity: 'rarity' };
+  var BANK_TO_MIX = { mc: 'mc', multi: 'multi', numeric: 'numeric', magnitude: 'mag', sizing: 'sizing', rarity: 'rarity' };
+
+  var CATEGORY_IDS = ['geography', 'science', 'history', 'spain', 'world', 'space', 'biology', 'film', 'music', 'sport', 'landmark', 'time', 'everyday'];
+  var CATEGORIES = {};
+  CATEGORY_IDS.forEach(function (id) { CATEGORIES[id] = { id: id }; });
+
   var PRESETS = {
-    classic: { label: 'Classic', counts: { mc: 4, mag: 2, rarity: 2 },
-      pattern: ['mc', 'mag', 'rarity', 'mc', 'mc', 'mag', 'rarity', 'mc'] },
-    naming: { label: 'Naming', counts: { mc: 2, mag: 2, rarity: 4 },
-      pattern: ['rarity', 'mc', 'rarity', 'mag', 'rarity', 'mc', 'rarity', 'mag'] }
+    classic: {
+      label: 'Classic', name: { en: 'Classic', es: 'Clásica' },
+      desc: { en: 'The original general mix: trivia, Fermi estimates and name-one.', es: 'La ronda general de siempre: trivia, estimaciones Fermi y «nombra uno».' },
+      categories: ['*'], counts: { mc: 4, mag: 2, rarity: 2 },
+      pattern: ['mc', 'mag', 'rarity', 'mc', 'mc', 'mag', 'rarity', 'mc'], daily: true, builtin: true
+    },
+    naming: {
+      label: 'Naming', name: { en: 'Naming', es: 'Nombra uno' },
+      desc: { en: 'More open name-one prompts: rare answers score more.', es: 'Más preguntas de «nombra uno»: las respuestas raras puntúan más.' },
+      categories: ['*'], counts: { mc: 2, mag: 2, rarity: 4 },
+      pattern: ['rarity', 'mc', 'rarity', 'mag', 'rarity', 'mc', 'rarity', 'mag'], daily: true, builtin: true
+    },
+    general: {
+      label: 'General trivia', name: { en: 'General trivia', es: 'Trivia general' },
+      desc: { en: 'Mixed-category trivia with single-choice and multiple-correct questions.', es: 'Trivia de varias categorías con preguntas de opción única y de varias correctas.' },
+      categories: ['*'], counts: { mc: 4, multi: 4 },
+      pattern: ['mc', 'multi', 'mc', 'multi', 'mc', 'multi', 'mc', 'multi'], daily: true, builtin: true
+    },
+    full: {
+      label: 'Full mix', name: { en: 'Full mix', es: 'Ronda completa' },
+      desc: { en: 'All six question types in one round: trivia, multiple correct, numeric, Fermi, sizing and name-one.', es: 'Los seis tipos de pregunta en una ronda: trivia, varias correctas, numérica, Fermi, tamaño y «nombra uno».' },
+      categories: ['*'], counts: { mc: 2, multi: 1, numeric: 1, mag: 1, sizing: 1, rarity: 2 },
+      pattern: ['mc', 'numeric', 'rarity', 'multi', 'mag', 'sizing', 'mc', 'rarity'], daily: true, builtin: true
+    },
+    'geo-trivia': {
+      label: 'Geography trivia', name: { en: 'Geography trivia', es: 'Trivia de geografía' },
+      desc: { en: 'Single-choice and multiple-correct questions, all about geography.', es: 'Preguntas de opción única y de varias correctas, todas de geografía.' },
+      categories: ['geography'], counts: { mc: 4, multi: 4 },
+      pattern: ['mc', 'multi', 'mc', 'mc', 'multi', 'mc', 'multi', 'multi'], daily: true, builtin: true
+    },
+    'geo-classic': {
+      label: 'Geography classic', name: { en: 'Geography classic', es: 'Geografía clásica' },
+      desc: { en: 'Geography round with trivia, numeric facts, Fermi estimates and name-one rarity prompts.', es: 'Ronda de geografía con trivia, datos numéricos, estimaciones Fermi y «nombra uno».' },
+      categories: ['geography'], counts: { mc: 3, numeric: 1, mag: 2, rarity: 2 },
+      pattern: ['mc', 'numeric', 'rarity', 'mc', 'mag', 'mc', 'rarity', 'mag'], daily: true, builtin: true
+    }
   };
+  var PRESET_IDS = ['general', 'geo-trivia', 'geo-classic', 'full', 'classic', 'naming'];
 
-  function presetOf(preset) { return PRESETS[preset] ? preset : 'classic'; }
+  function presetOf(preset) {
+    if (typeof preset === 'string' && PRESETS[preset]) return preset;
+    if (preset && typeof preset === 'object' && PRESETS[preset.id]) return preset.id;
+    return 'classic';
+  }
 
-  function buildMix(data, rng, preset) {
+  /** Resolve a preset id or preset object; unknown values fall back to classic. */
+  function resolvePreset(preset) {
+    if (preset && typeof preset === 'object' && Array.isArray(preset.pattern)) return preset;
+    if (typeof preset === 'string' && PRESETS[preset]) return PRESETS[preset];
+    return PRESETS.classic;
+  }
+
+  function bankForMixKind(data, kind) {
+    var bankKind = MIX_TO_BANK[kind] || kind;
+    return (data && Array.isArray(data[bankKind])) ? data[bankKind] : [];
+  }
+
+  function bankItems(data, kind) { return bankForMixKind(data, kind); }
+
+  /** Preset recipe pattern (explicit pattern, or round-robin expansion of counts). */
+  function patternForPreset(preset) {
+    var p = resolvePreset(preset);
+    if (Array.isArray(p.pattern) && p.pattern.length) return p.pattern.slice();
+    var counts = p.counts || {};
+    var rem = {}, pattern = [];
+    MIX_KINDS.forEach(function (k) {
+      var n = counts[k] == null ? 0 : Number(counts[k]) || 0;
+      rem[k] = Math.max(0, Math.floor(n));
+    });
+    while (pattern.length < 64) {
+      var added = false;
+      for (var i = 0; i < MIX_KINDS.length; i++) {
+        var kind = MIX_KINDS[i];
+        if (rem[kind] > 0) { pattern.push(kind); rem[kind] -= 1; added = true; }
+      }
+      if (!added) break;
+    }
+    return pattern;
+  }
+
+  function countPattern(pattern) {
+    var counts = {};
+    MIX_KINDS.forEach(function (k) { counts[k] = 0; });
+    (pattern || []).forEach(function (k) { if (counts[k] == null) counts[k] = 0; counts[k] += 1; });
+    return counts;
+  }
+
+  /** Effective category filter for a preset with an optional single-category override. */
+  function presetCategories(preset, category) {
+    if (category && category !== 'all' && CATEGORIES[category]) return [category];
+    var p = resolvePreset(preset);
+    var cats = p && Array.isArray(p.categories) && p.categories.length ? p.categories : ['*'];
+    return cats.slice();
+  }
+
+  /* Legacy 4·2·2 / 2·2·4 draw order: kept byte-for-byte compatible with v1 seeds. */
+  function buildLegacyMix(data, rng, preset) {
     preset = presetOf(preset);
     var cfg = PRESETS[preset];
     var mc = shuffle(data.mc, rng).slice(0, cfg.counts.mc);
@@ -56,15 +155,248 @@
     return out;
   }
 
+  /* Generalised recipe builder: filters by category, draws each requested kind
+     without replacement, then fills any shortfall from unused items of the same
+     category (so a single-category round never silently pulls from elsewhere). */
+  function buildRecipeMix(data, rng, preset, category) {
+    var p = resolvePreset(preset);
+    var pattern = patternForPreset(p);
+    var cats = presetCategories(p, category);
+    var allCats = cats.indexOf('*') !== -1;
+    var usedIds = {};
+    var pools = {};
+    MIX_KINDS.forEach(function (k) {
+      var items = bankForMixKind(data, k).filter(function (it) {
+        return it && (allCats || cats.indexOf(it.category) !== -1) && !usedIds[it.id];
+      });
+      pools[k] = shuffle(items, rng);
+    });
+    var out = [];
+    var deferred = [];
+    for (var i = 0; i < pattern.length; i++) {
+      var kind = pattern[i];
+      var pool = pools[kind] || [];
+      var picked = null;
+      while (pool.length) {
+        var cand = pool.shift();
+        if (cand && !usedIds[cand.id]) { picked = cand; break; }
+      }
+      if (picked) {
+        usedIds[picked.id] = true;
+        out[i] = { kind: kind, item: picked };
+      } else {
+        deferred.push(i);
+      }
+    }
+    if (deferred.length) {
+      var leftovers = [];
+      MIX_KINDS.forEach(function (k) {
+        (pools[k] || []).forEach(function (it) {
+          if (it && !usedIds[it.id]) leftovers.push({ kind: k, item: it });
+        });
+      });
+      for (var d = 0; d < deferred.length && leftovers.length; d++) {
+        var next = leftovers.shift();
+        usedIds[next.item.id] = true;
+        out[deferred[d]] = next;
+      }
+    }
+    return out.filter(Boolean);
+  }
+
+  /** Build a mix for a built-in or custom preset, optionally scoped to one category. */
+  function buildPresetMix(data, rng, preset, category) {
+    var p = resolvePreset(preset);
+    var id = typeof preset === 'string' ? preset : p.id;
+    var catScoped = !!(category && category !== 'all' && CATEGORIES[category]);
+    if (!catScoped && p === PRESETS[id] && (id === 'classic' || id === 'naming')) {
+      return buildLegacyMix(data, rng, id);
+    }
+    return buildRecipeMix(data, rng, p, category);
+  }
+
+  /** Backwards-compatible alias for the original buildMix API. */
+  function buildMix(data, rng, preset, category) {
+    return buildPresetMix(data, rng || Math.random, preset, category);
+  }
+
+  /** Deterministic daily mix for a built-in/custom preset + optional category. */
+  function dailyPresetMix(data, dateStr, preset, category) {
+    var p = resolvePreset(preset);
+    var key = typeof preset === 'string' ? preset : (p.id || 'custom');
+    var catScoped = !!(category && category !== 'all' && CATEGORIES[category]);
+    var seed = 'saber:daily:' + key + (catScoped ? ':' + category : '') + ':' + dateStr;
+    return buildPresetMix(data, mulberry32(hashString(seed)), preset, category);
+  }
+
   /** Deterministic daily mix: everyone gets the same prompts for a date + preset. */
-  function dailyMix(data, dateStr, preset) {
-    preset = presetOf(preset);
-    return buildMix(data, mulberry32(hashString('saber:daily:' + preset + ':' + dateStr)), preset);
+  function dailyMix(data, dateStr, preset, category) {
+    return dailyPresetMix(data, dateStr, preset, category);
   }
 
   /** Practice / Blitz / Archive random mix with the same 8-prompt format. */
-  function practiceMix(data, rng, preset) {
-    return buildMix(data, rng || Math.random, preset);
+  function practicePresetMix(data, rng, preset, category) {
+    return buildPresetMix(data, rng || Math.random, preset, category);
+  }
+  function practiceMix(data, rng, preset, category) {
+    return practicePresetMix(data, rng, preset, category);
+  }
+
+  /** Composition preview for a preset + category (deterministic sample, no UI RNG). */
+  function presetPreview(data, preset, category) {
+    var p = resolvePreset(preset);
+    var key = typeof preset === 'string' ? preset : (p.id || 'custom');
+    var cat = category && category !== 'all' && CATEGORIES[category] ? category : 'all';
+    var mix = buildPresetMix(data, mulberry32(hashString('saber:preview:' + key + ':' + cat)), preset, category);
+    var counts = {};
+    MIX_KINDS.forEach(function (k) { counts[k] = 0; });
+    mix.forEach(function (x) { counts[x.kind] = (counts[x.kind] || 0) + 1; });
+    return { mix: mix, counts: counts, length: mix.length, categories: presetCategories(p, category) };
+  }
+
+  /** Game modes compatible with a resolved mix (opt-in; UI hides the rest). */
+  function modesForMix(mix) {
+    var modes = [];
+    if (!Array.isArray(mix) || !mix.length) return modes;
+    if (mix.length >= 2) { modes.push('blitz'); modes.push('turn'); modes.push('golden'); }
+    var hasGrid = mix.some(function (x) {
+      return x && x.kind === 'rarity' && x.item && Array.isArray(x.item.answers) && x.item.answers.length >= 5;
+    });
+    if (hasGrid) modes.push('grid');
+    return modes;
+  }
+
+  function slugifyPresetId(name) {
+    var base = normalizeText(name).replace(/ /g, '-').replace(/-+/g, '-').slice(0, 28).replace(/^-|-$/g, '');
+    return 'custom-' + (base || 'preset');
+  }
+
+  /** Validate + normalise a user-created 8-prompt preset. */
+  function validateCustomPreset(raw) {
+    var errors = [];
+    if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
+      return { ok: false, errors: ['preset must be an object'], preset: null };
+    }
+    var name = raw.name;
+    if (typeof name === 'string') name = { en: name.trim(), es: name.trim() };
+    var nEn = name && typeof name.en === 'string' ? name.en.trim() : '';
+    var nEs = name && typeof name.es === 'string' ? name.es.trim() : '';
+    if (!nEn || !nEs) errors.push('name.en and name.es are required');
+    if (nEn.length > 48 || nEs.length > 48) errors.push('name is too long (max 48)');
+    var id = (typeof raw.id === 'string' && /^custom-[a-z0-9-]{1,44}$/.test(raw.id)) ? raw.id : slugifyPresetId(nEn || nEs);
+
+    var cats = raw.categories;
+    var cleanCats = [];
+    if (!Array.isArray(cats) || !cats.length) {
+      errors.push('categories must be a non-empty array');
+    } else {
+      for (var i = 0; i < cats.length; i++) {
+        var c = cats[i];
+        if (c === '*') { cleanCats = ['*']; break; }
+        if (!CATEGORIES[c]) { errors.push('unknown category "' + c + '"'); continue; }
+        if (cleanCats.indexOf(c) === -1) cleanCats.push(c);
+      }
+      if (!cleanCats.length) errors.push('categories must include "*" or valid category ids');
+    }
+
+    var pattern = null;
+    if (Array.isArray(raw.pattern) && raw.pattern.length) {
+      pattern = raw.pattern.slice();
+      for (var p = 0; p < pattern.length; p++) {
+        if (MIX_KINDS.indexOf(pattern[p]) === -1) errors.push('unknown question type "' + pattern[p] + '"');
+      }
+      if (pattern.length !== 8) errors.push('pattern must contain exactly 8 prompts (got ' + pattern.length + ')');
+    } else {
+      var counts = raw.counts;
+      if (!counts || typeof counts !== 'object' || Array.isArray(counts)) {
+        errors.push('counts or pattern is required');
+      } else {
+        var rem = {}, total = 0, bad = false;
+        MIX_KINDS.forEach(function (k) {
+          var value = counts[k];
+          if (k === 'mag' && value == null && counts.magnitude != null) value = counts.magnitude;
+          var n = value == null ? 0 : value;
+          if (!Number.isInteger(n) || n < 0) { errors.push('counts.' + k + ' must be a non-negative integer'); bad = true; n = 0; }
+          rem[k] = n; total += n;
+        });
+        if (!bad && total !== 8) errors.push('counts must add up to exactly 8 prompts (got ' + total + ')');
+        var expanded = [];
+        while (expanded.length < 8) {
+          var added = false;
+          for (var ki = 0; ki < MIX_KINDS.length; ki++) {
+            var kind = MIX_KINDS[ki];
+            if (rem[kind] > 0) { expanded.push(kind); rem[kind] -= 1; added = true; }
+          }
+          if (!added) break;
+        }
+        pattern = expanded;
+      }
+    }
+
+    var modes = ['blitz', 'turn', 'golden', 'grid'];
+    if (Array.isArray(raw.modes)) {
+      modes = raw.modes.filter(function (m) { return ['blitz', 'turn', 'golden', 'grid'].indexOf(m) !== -1; });
+    }
+
+    if (errors.length) return { ok: false, errors: errors, preset: null };
+    return {
+      ok: true, errors: [],
+      preset: {
+        id: id, name: { en: nEn, es: nEs }, label: nEn, desc: null,
+        categories: cleanCats, counts: countPattern(pattern), pattern: pattern,
+        daily: false, builtin: false, custom: true, modes: modes
+      }
+    };
+  }
+
+  function isDateKey(s) {
+    if (typeof s !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(s)) return false;
+    var d = new Date(s + 'T00:00:00Z');
+    return !isNaN(d.getTime()) && d.toISOString().slice(0, 10) === s;
+  }
+
+  /** Validate a custom or multi-day tournament definition. */
+  function validateTournament(raw, customPresets) {
+    var errors = [];
+    if (!raw || typeof raw !== 'object' || Array.isArray(raw)) {
+      return { ok: false, errors: ['tournament must be an object'], tournament: null };
+    }
+    var name = raw.name;
+    if (typeof name === 'string') name = { en: name.trim(), es: name.trim() };
+    var nEn = name && typeof name.en === 'string' ? name.en.trim() : '';
+    var nEs = name && typeof name.es === 'string' ? name.es.trim() : '';
+    if (!nEn || !nEs) errors.push('name.en and name.es are required');
+    if (nEn.length > 48 || nEs.length > 48) errors.push('name is too long (max 48)');
+    var presetId = typeof raw.presetId === 'string' ? raw.presetId : '';
+    var known = !!PRESETS[presetId];
+    if (!known && Array.isArray(customPresets)) {
+      known = customPresets.some(function (p) { return p && p.id === presetId; });
+    }
+    if (!known) errors.push('unknown presetId "' + presetId + '"');
+    var category = raw.category == null ? 'all' : raw.category;
+    if (category !== 'all' && !CATEGORIES[category]) errors.push('unknown category "' + category + '"');
+    var days = raw.days == null ? 1 : raw.days;
+    if (!Number.isInteger(days) || days < 1 || days > 14) errors.push('days must be an integer 1-14');
+    var startDate = raw.startDate == null ? '' : raw.startDate;
+    if (startDate && !isDateKey(startDate)) errors.push('startDate must be YYYY-MM-DD');
+    var id = (typeof raw.id === 'string' && /^tour-[a-z0-9-]{1,44}$/.test(raw.id)) ? raw.id : null;
+    if (errors.length) return { ok: false, errors: errors, tournament: null };
+    return {
+      ok: true, errors: [],
+      tournament: {
+        id: id || ('tour-' + hashString(nEn.toLowerCase() + ':' + presetId).toString(36)),
+        name: { en: nEn, es: nEs }, presetId: presetId, category: category,
+        days: days, startDate: startDate || null
+      }
+    };
+  }
+
+  /** Date key for a 0-based tournament day (UTC-safe). */
+  function tournamentDayDate(startDate, dayIndex) {
+    var base = isDateKey(startDate) ? startDate : dateKey(new Date());
+    var p = base.split('-').map(Number);
+    var dt = new Date(Date.UTC(p[0], p[1] - 1, p[2] + (Number(dayIndex) || 0)));
+    return dt.toISOString().slice(0, 10);
   }
 
   /* ---------------- numbers ----------------
@@ -245,6 +577,291 @@
     if (f <= 5) return 2;
     if (f <= 10) return 1;
     return 0;
+  }
+
+  /* ---------------- new question-type scoring ---------------- */
+
+  function normalizeMultiSet(values) {
+    var seen = {}, out = [];
+    (Array.isArray(values) ? values : []).forEach(function (v) {
+      var n = Number(v);
+      if (!Number.isInteger(n) || n < 0 || seen[n]) return;
+      seen[n] = 1; out.push(n);
+    });
+    return out.sort(function (a, b) { return a - b; });
+  }
+
+  /** Exact-set check for multiple-correct questions (order and duplicates ignored). */
+  function isMultiCorrect(selected, correct) {
+    var a = normalizeMultiSet(selected), b = normalizeMultiSet(correct);
+    if (!a.length && !b.length) return false;
+    if (a.length !== b.length) return false;
+    for (var i = 0; i < a.length; i++) if (a[i] !== b[i]) return false;
+    return true;
+  }
+
+  /** Multiple-correct scoring: +5 only when every correct option (and no wrong one) is selected. */
+  function multiPoints(selected, correct) {
+    return isMultiCorrect(selected, correct) ? 5 : 0;
+  }
+
+  function numericError(guess, answer) {
+    if (!isFinite(guess) || guess <= 0 || !isFinite(answer) || answer <= 0) return Infinity;
+    return Math.abs(guess - answer) / answer;
+  }
+
+  /** Numeric recall closeness: relative error ≤2% 5 · ≤10% 4 · ≤25% 3 · ≤50% 2 · ≤100% 1. */
+  function numericPoints(guess, answer) {
+    var e = numericError(guess, answer);
+    if (!isFinite(e)) return 0;
+    if (e <= 0.02) return 5;
+    if (e <= 0.10) return 4;
+    if (e <= 0.25) return 3;
+    if (e <= 0.50) return 2;
+    if (e <= 1.00) return 1;
+    return 0;
+  }
+
+  function sizingBounds(item) {
+    var min = item && isFinite(item.min) && item.min > 0 ? Number(item.min) : 0.1;
+    var max = item && isFinite(item.max) && item.max > min ? Number(item.max) : min * 1000;
+    if (item && isFinite(item.answer) && item.answer > max) max = item.answer * 2;
+    if (item && isFinite(item.answer) && item.answer < min) min = item.answer / 2;
+    return { min: min, max: max };
+  }
+
+  /** Log-scale slider position 0..1 → actual sizing value between min and max. */
+  function sizingValueAt(t, min, max) {
+    var f = isFinite(t) ? Math.max(0, Math.min(1, Number(t))) : 0.5;
+    if (!(min > 0) || !(max > min)) return NaN;
+    return min * Math.pow(max / min, f);
+  }
+
+  /** Inverse of sizingValueAt: actual value → 0..1 slider position. */
+  function sizingTFor(value, min, max) {
+    if (!(min > 0) || !(max > min) || !(value > 0)) return 0.5;
+    return Math.max(0, Math.min(1, Math.log(value / min) / Math.log(max / min)));
+  }
+
+  /** Sizing scoring reuses Fermi factor bands on the ratio. */
+  function sizingPoints(guess, answer) { return magPoints(guess, answer); }
+
+  /* ---------------- game mode engines (pure, hot-seat) ---------------- */
+
+  function normalizePlayers(players) {
+    var out = [];
+    (Array.isArray(players) ? players : []).slice(0, 2).forEach(function (p, i) {
+      var name = typeof p === 'string' ? p : (p && p.name ? String(p.name) : '');
+      name = name.trim().slice(0, 24) || ('P' + (i + 1));
+      out.push({ name: name, score: 0, wedges: [] });
+    });
+    while (out.length < 2) out.push({ name: 'P' + (out.length + 1), score: 0, wedges: [] });
+    return out;
+  }
+
+  /** Indices of players tied for the top score (all players when scores are level). */
+  function gameWinners(state) {
+    if (!state || !Array.isArray(state.players) || !state.players.length) return [];
+    var max = -Infinity;
+    state.players.forEach(function (p) { if (p.score > max) max = p.score; });
+    var out = [];
+    state.players.forEach(function (p, i) { if (p.score === max) out.push(i); });
+    return out;
+  }
+
+  /* Turn-based duel (Trivial Pursuit style): alternate turns, pick a category,
+     answer one prompt from it, earn a wedge for pts >= 4. */
+  function createTurnGame(mix, players) {
+    mix = Array.isArray(mix) ? mix : [];
+    return {
+      mode: 'turn', players: normalizePlayers(players), active: 0, used: [],
+      phase: mix.length ? 'pick' : 'done', category: null, currentIdx: null,
+      turnCount: 0, last: null, log: [], done: !mix.length
+    };
+  }
+
+  function turnAvailableCategories(state, mix) {
+    var out = [];
+    if (!state || state.done || !Array.isArray(mix)) return out;
+    for (var i = 0; i < mix.length; i++) {
+      if (state.used.indexOf(i) !== -1) continue;
+      var c = mix[i] && mix[i].item && mix[i].item.category;
+      if (c && out.indexOf(c) === -1) out.push(c);
+    }
+    return out;
+  }
+
+  function turnPickCategory(state, mix, category) {
+    if (!state || state.done || state.phase !== 'pick' || !Array.isArray(mix)) return false;
+    for (var i = 0; i < mix.length; i++) {
+      if (state.used.indexOf(i) !== -1) continue;
+      if (mix[i].item && mix[i].item.category === category) {
+        state.category = category; state.currentIdx = i; state.phase = 'question';
+        return true;
+      }
+    }
+    return false;
+  }
+
+  function turnAutoPick(state, mix) {
+    if (!state || state.phase !== 'pick') return false;
+    var cats = turnAvailableCategories(state, mix);
+    if (cats.length === 1) return turnPickCategory(state, mix, cats[0]);
+    return false;
+  }
+
+  function turnAnswer(state, mix, ans) {
+    if (!state || state.phase !== 'question' || state.currentIdx == null || !mix[state.currentIdx]) return state;
+    var idx = state.currentIdx, item = mix[idx].item, player = state.active;
+    var pts = ans && isFinite(ans.pts) ? Number(ans.pts) : 0;
+    var wedge = pts >= 4;
+    state.players[player].score += pts;
+    if (wedge && item.category && state.players[player].wedges.indexOf(item.category) === -1) {
+      state.players[player].wedges.push(item.category);
+    }
+    state.used.push(idx);
+    state.turnCount += 1;
+    state.last = { player: player, idx: idx, ans: ans || null, wedge: wedge, category: item.category };
+    state.log.push({ player: player, idx: idx, category: item.category, pts: pts, wedge: wedge });
+    state.phase = 'feedback';
+    return state;
+  }
+
+  function turnContinue(state, mix) {
+    if (!state || state.phase !== 'feedback') return state;
+    var total = Array.isArray(mix) ? mix.length : 0;
+    if (state.used.length >= total) {
+      state.done = true; state.phase = 'done'; state.currentIdx = null; state.last = null;
+      return state;
+    }
+    state.active = (state.active + 1) % state.players.length;
+    state.category = null; state.currentIdx = null; state.phase = 'pick'; state.last = null;
+    return state;
+  }
+
+  /* Golden Bullet: one shooter banks points into a pot; a miss hands the whole
+     pot to the opponent, clearing the section keeps it. Roles swap per section. */
+  function createGoldenGame(mix, players, sections) {
+    mix = Array.isArray(mix) ? mix : [];
+    var n = mix.length;
+    var secCount = Math.max(1, Math.min(Number(sections) || 2, Math.max(1, n)));
+    var queues = [], start = 0;
+    for (var s = 0; s < secCount; s++) {
+      var size = Math.ceil((n - start) / (secCount - s));
+      var q = [];
+      for (var j = 0; j < size && start + j < n; j++) q.push(start + j);
+      if (q.length) queues.push(q);
+      start += size;
+    }
+    if (!queues.length) queues.push([]);
+    return {
+      mode: 'golden', players: normalizePlayers(players), active: 0, pot: 0,
+      section: 0, sectionsTotal: queues.length, queues: queues, qPos: 0,
+      currentIdx: n ? queues[0][0] : null, phase: n ? 'question' : 'done',
+      last: null, lastAward: null, roundLog: [], log: [], done: !n
+    };
+  }
+
+  function goldenAward(state, winner, reason) {
+    var amount = state.pot;
+    state.players[winner].score += amount;
+    state.pot = 0;
+    state.lastAward = { winner: winner, amount: amount, reason: reason, section: state.section };
+    state.roundLog.push({ section: state.section, winner: winner, amount: amount, reason: reason });
+  }
+
+  function goldenAnswer(state, mix, ans) {
+    if (!state || state.phase !== 'question' || state.currentIdx == null || !mix[state.currentIdx]) return state;
+    var idx = state.currentIdx, shooter = state.active;
+    var pts = ans && isFinite(ans.pts) ? Number(ans.pts) : 0;
+    var good = pts >= 4;
+    if (good) state.pot += pts;
+    state.last = { player: shooter, idx: idx, ans: ans || null, good: good };
+    state.log.push({ player: shooter, idx: idx, pts: pts, good: good });
+    var q = state.queues[state.section];
+    var lastInSection = state.qPos >= q.length - 1;
+    if (!good) {
+      goldenAward(state, (shooter + 1) % state.players.length, 'missed');
+    } else if (lastInSection) {
+      goldenAward(state, shooter, 'cleared');
+    }
+    state.phase = 'feedback';
+    return state;
+  }
+
+  function goldenContinue(state, mix) {
+    if (!state || state.phase !== 'feedback') return state;
+    if (state.lastAward) {
+      if (state.section + 1 >= state.sectionsTotal) {
+        state.done = true; state.phase = 'done'; state.currentIdx = null; state.last = null;
+        return state;
+      }
+      state.section += 1;
+      state.qPos = 0;
+      state.active = (state.active + 1) % state.players.length;
+      state.currentIdx = state.queues[state.section][0];
+      state.last = null; state.lastAward = null; state.phase = 'question';
+      return state;
+    }
+    state.qPos += 1;
+    state.currentIdx = state.queues[state.section][state.qPos];
+    state.last = null; state.phase = 'question';
+    return state;
+  }
+
+  /* Answer grid / board: many valid answers as concealed tiles. A valid new
+     answer claims the tile and keeps the turn; a fail passes the turn. The
+     board ends when all answers are found or both players fail back-to-back. */
+  function createGridGame(item, players) {
+    var source = item && Array.isArray(item.answers) ? item.answers : [];
+    var answers = source.map(function (a) {
+      return { en: a.en, es: a.es, tier: a.tier, found: false, owner: null, text: null };
+    });
+    return {
+      mode: 'grid', itemId: item ? item.id : null, players: normalizePlayers(players),
+      active: 0, answers: answers, foundCount: 0, total: answers.length,
+      misses: 0, consecutiveMisses: 0, phase: answers.length ? 'play' : 'done',
+      done: !answers.length, last: null, log: []
+    };
+  }
+
+  function gridMiss(state, text, reason) {
+    var from = state.active;
+    state.misses += 1;
+    state.consecutiveMisses += 1;
+    state.last = { type: reason, player: from, text: text };
+    state.log.push({ type: reason, player: from, text: text });
+    state.active = (state.active + 1) % state.players.length;
+    if (state.consecutiveMisses >= state.players.length) {
+      state.done = true; state.phase = 'done';
+    }
+    return { ok: false, reason: reason, player: from, passTo: state.active, passes: true, done: state.done };
+  }
+
+  function gridGuess(state, item, raw) {
+    if (!state || state.done) return { ok: false, reason: 'done', passes: false, done: true, passTo: state ? state.active : 0 };
+    var txt = String(raw == null ? '' : raw).trim().replace(/\s+/g, ' ').slice(0, 80);
+    if (!txt) return gridMiss(state, '', 'empty');
+    var m = item ? matchRarity(item, txt) : null;
+    if (!m) return gridMiss(state, txt, 'invalid');
+    var idx = -1;
+    for (var i = 0; i < item.answers.length; i++) {
+      if (item.answers[i] === m.answer ||
+        (item.answers[i].en === m.answer.en && item.answers[i].tier === m.answer.tier)) { idx = i; break; }
+    }
+    var slot = idx >= 0 ? state.answers[idx] : null;
+    if (slot && !slot.found) {
+      slot.found = true; slot.owner = state.active; slot.text = txt;
+      state.foundCount += 1;
+      state.consecutiveMisses = 0;
+      var pts = rarityPoints(slot.tier);
+      state.players[state.active].score += pts;
+      state.last = { type: 'found', player: state.active, en: slot.en, es: slot.es, tier: slot.tier, pts: pts };
+      state.log.push({ type: 'found', player: state.active, answer: slot.en, pts: pts });
+      if (state.foundCount >= state.total) { state.done = true; state.phase = 'done'; }
+      return { ok: true, reason: 'found', answer: slot, pts: pts, player: state.active, passes: false, done: state.done };
+    }
+    return gridMiss(state, txt, 'duplicate');
   }
 
   /* ---------------- units ----------------
@@ -845,13 +1462,13 @@
       var total = 0;
       for (var i = 0; i < mix.length; i++) {
         var cur = mix[i], item = cur.item, pts = 0;
-        if (cur.kind === 'mc') {
+        if (cur.kind === 'mc' || cur.kind === 'multi') {
           if (rng() < 0.55) { pts = 5; perIndex[i].correct++; }
-        } else if (cur.kind === 'mag') {
+        } else if (cur.kind === 'mag' || cur.kind === 'numeric' || cur.kind === 'sizing') {
           if (rng() >= 0.15) {
             var f = Math.exp(gaussian(rng) * 0.65);
             var guess = f >= 1 ? item.answer * f : item.answer / f;
-            pts = magPoints(guess, item.answer);
+            pts = cur.kind === 'numeric' ? numericPoints(guess, item.answer) : magPoints(guess, item.answer);
             if (f <= 2) perIndex[i].within2x++;
           }
         } else {
@@ -912,9 +1529,25 @@
 
   var api = {
     hashString: hashString, mulberry32: mulberry32, shuffle: shuffle,
-    PRESETS: PRESETS, presetOf: presetOf, buildMix: buildMix,
-    dailyMix: dailyMix, practiceMix: practiceMix,
+    MIX_KINDS: MIX_KINDS, BANK_KINDS: BANK_KINDS, MIX_TO_BANK: MIX_TO_BANK, BANK_TO_MIX: BANK_TO_MIX,
+    CATEGORY_IDS: CATEGORY_IDS, CATEGORIES: CATEGORIES,
+    PRESETS: PRESETS, PRESET_IDS: PRESET_IDS, presetOf: presetOf, resolvePreset: resolvePreset,
+    bankForMixKind: bankForMixKind, bankItems: bankItems,
+    patternForPreset: patternForPreset, countPattern: countPattern, presetCategories: presetCategories,
+    buildPresetMix: buildPresetMix, buildMix: buildMix, dailyPresetMix: dailyPresetMix,
+    dailyMix: dailyMix, practicePresetMix: practicePresetMix, practiceMix: practiceMix,
+    presetPreview: presetPreview, modesForMix: modesForMix,
+    slugifyPresetId: slugifyPresetId, validateCustomPreset: validateCustomPreset,
+    validateTournament: validateTournament, tournamentDayDate: tournamentDayDate,
     parseNumber: parseNumber, magFactor: magFactor, magPoints: magPoints,
+    normalizeMultiSet: normalizeMultiSet, isMultiCorrect: isMultiCorrect, multiPoints: multiPoints,
+    numericError: numericError, numericPoints: numericPoints,
+    sizingBounds: sizingBounds, sizingValueAt: sizingValueAt, sizingTFor: sizingTFor, sizingPoints: sizingPoints,
+    normalizePlayers: normalizePlayers, gameWinners: gameWinners,
+    createTurnGame: createTurnGame, turnAvailableCategories: turnAvailableCategories,
+    turnPickCategory: turnPickCategory, turnAutoPick: turnAutoPick, turnAnswer: turnAnswer, turnContinue: turnContinue,
+    createGoldenGame: createGoldenGame, goldenAnswer: goldenAnswer, goldenContinue: goldenContinue,
+    createGridGame: createGridGame, gridGuess: gridGuess,
     UNITS: UNITS, DIMENSIONS: DIMENSIONS, unitInfo: unitInfo, unitLabel: unitLabel,
     unitsForItem: unitsForItem, itemDimension: itemDimension, itemBaseUnit: itemBaseUnit,
     convertUnit: convertUnit, convertToItemUnit: convertToItemUnit,
