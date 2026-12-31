@@ -18,4 +18,112 @@
     <xhtml:link rel="alternate" hreflang="es" href="https://saber.up.railway.app/?lang=es"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://saber.up.railway.app/"/>
   </url>
+  <url>
+    <loc>https://saber.up.railway.app/legal</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saber.up.railway.app/legal"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saber.up.railway.app/es/aviso-legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saber.up.railway.app/legal"/>
+  </url>
+  <url>
+    <loc>https://saber.up.railway.app/es/aviso-legal</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saber.up.railway.app/legal"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saber.up.railway.app/es/aviso-legal"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saber.up.railway.app/legal"/>
+  </url>
+  <url>
+    <loc>https://saber.up.railway.app/privacy</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saber.up.railway.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saber.up.railway.app/es/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saber.up.railway.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://saber.up.railway.app/es/privacidad</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saber.up.railway.app/privacy"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saber.up.railway.app/es/privacidad"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saber.up.railway.app/privacy"/>
+  </url>
+  <url>
+    <loc>https://saber.up.railway.app/cookies</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saber.up.railway.app/cookies"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saber.up.railway.app/es/cookies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saber.up.railway.app/cookies"/>
+  </url>
+  <url>
+    <loc>https://saber.up.railway.app/es/cookies</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saber.up.railway.app/cookies"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saber.up.railway.app/es/cookies"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saber.up.railway.app/cookies"/>
+  </url>
+  <url>
+    <loc>https://saber.up.railway.app/terms</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saber.up.railway.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saber.up.railway.app/es/terminos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saber.up.railway.app/terms"/>
+  </url>
+  <url>
+    <loc>https://saber.up.railway.app/es/terminos</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saber.up.railway.app/terms"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saber.up.railway.app/es/terminos"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saber.up.railway.app/terms"/>
+  </url>
+  <url>
+    <loc>https://saber.up.railway.app/delete-account</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saber.up.railway.app/delete-account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saber.up.railway.app/es/eliminar-cuenta"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saber.up.railway.app/delete-account"/>
+  </url>
+  <url>
+    <loc>https://saber.up.railway.app/es/eliminar-cuenta</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saber.up.railway.app/delete-account"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saber.up.railway.app/es/eliminar-cuenta"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saber.up.railway.app/delete-account"/>
+  </url>
+  <url>
+    <loc>https://saber.up.railway.app/contact</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saber.up.railway.app/contact"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saber.up.railway.app/es/contacto"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saber.up.railway.app/contact"/>
+  </url>
+  <url>
+    <loc>https://saber.up.railway.app/es/contacto</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>yearly</changefreq>
+    <priority>0.3</priority>
+    <xhtml:link rel="alternate" hreflang="en" href="https://saber.up.railway.app/contact"/>
+    <xhtml:link rel="alternate" hreflang="es" href="https://saber.up.railway.app/es/contacto"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://saber.up.railway.app/contact"/>
+  </url>
 </urlset>

@@ -11,6 +11,8 @@
    metadata in index.html in sync with META below — tests/seo.test.js checks it. */
 'use strict';
 
+const legal = require('./legal');
+
 const PLACEHOLDER_SITE_URL = 'https://saber.up.railway.app';
 const LAST_MOD = '2026-12-31'; // Fixed release date for sitemap <lastmod>; bump on releases.
 const OG_IMAGE = { path: '/og-image.png', width: 1200, height: 630 };
@@ -250,10 +252,16 @@ function renderIndexHtml(template, options) {
 
 function buildRobotsTxt(siteUrl) {
   const site = normalizeSiteUrl(siteUrl);
+  const legalPaths = [];
+  for (const page of legal.PAGE_DEFINITIONS) {
+    legalPaths.push(page.paths.en, page.paths.es);
+  }
   return [
     '# Saber — allow crawlers everywhere; see docs/SEO.md',
+    '# Public legal pages (EN/ES): ' + legalPaths.join(', '),
     'User-agent: *',
     'Allow: /',
+    'Allow: ' + legalPaths.join('\nAllow: '),
     '',
     'Sitemap: ' + site + '/sitemap.xml',
     ''
@@ -265,26 +273,39 @@ function buildSitemapXml(siteUrl, lastmod) {
   const last = /^\d{4}-\d{2}-\d{2}$/.test(String(lastmod || '')) ? String(lastmod) : LAST_MOD;
   const en = site + '/';
   const es = site + '/?lang=es';
-  const alternates = [
-    '    <xhtml:link rel="alternate" hreflang="en" href="' + escapeXml(en) + '"/>',
-    '    <xhtml:link rel="alternate" hreflang="es" href="' + escapeXml(es) + '"/>',
-    '    <xhtml:link rel="alternate" hreflang="x-default" href="' + escapeXml(en) + '"/>'
-  ].join('\n');
-  function urlEntry(loc, priority) {
+  function alternatesFor(enUrl, esUrl) {
+    return [
+      '    <xhtml:link rel="alternate" hreflang="en" href="' + escapeXml(enUrl) + '"/>',
+      '    <xhtml:link rel="alternate" hreflang="es" href="' + escapeXml(esUrl) + '"/>',
+      '    <xhtml:link rel="alternate" hreflang="x-default" href="' + escapeXml(enUrl) + '"/>'
+    ].join('\n');
+  }
+  function urlEntry(loc, priority, changefreq, alternates) {
     return [
       '  <url>',
       '    <loc>' + escapeXml(loc) + '</loc>',
       '    <lastmod>' + last + '</lastmod>',
-      '    <changefreq>daily</changefreq>',
+      '    <changefreq>' + changefreq + '</changefreq>',
       '    <priority>' + priority + '</priority>',
       alternates,
       '  </url>'
     ].join('\n');
   }
+  const homeAlternates = alternatesFor(en, es);
+  const entries = [
+    urlEntry(en, '1.0', 'daily', homeAlternates),
+    urlEntry(es, '0.9', 'daily', homeAlternates)
+  ];
+  for (const page of legal.PAGE_DEFINITIONS) {
+    const pageEn = site + page.paths.en;
+    const pageEs = site + page.paths.es;
+    const pageAlternates = alternatesFor(pageEn, pageEs);
+    entries.push(urlEntry(pageEn, '0.3', 'yearly', pageAlternates));
+    entries.push(urlEntry(pageEs, '0.3', 'yearly', pageAlternates));
+  }
   return '<?xml version="1.0" encoding="UTF-8"?>\n' +
     '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">\n' +
-    urlEntry(en, '1.0') + '\n' +
-    urlEntry(es, '0.9') + '\n' +
+    entries.join('\n') + '\n' +
     '</urlset>\n';
 }
 

@@ -114,7 +114,7 @@ function assertSitemap(xml, site) {
   assert.ok(xml.includes('xmlns:xhtml="http://www.w3.org/1999/xhtml"'), 'sitemap xhtml namespace');
   assert.ok(!xml.includes(PLACEHOLDER) || site === PLACEHOLDER, 'sitemap uses configured site URL');
   const urls = parseSitemap(xml);
-  assert.strictEqual(urls.length, 2, 'sitemap has EN and ES entries');
+  assert.strictEqual(urls.length, 14, 'sitemap has home + 6 legal pages in EN and ES');
   const en = urls.find((u) => u.loc === site + '/');
   const es = urls.find((u) => u.loc === site + '/?lang=es');
   assert.ok(en, 'sitemap has EN URL');
@@ -129,6 +129,29 @@ function assertSitemap(xml, site) {
       { rel: 'alternate', hreflang: 'es', href: site + '/?lang=es' },
       { rel: 'alternate', hreflang: 'x-default', href: site + '/' }
     ]);
+  }
+  const legalPairs = [
+    ['/legal', '/es/aviso-legal'],
+    ['/privacy', '/es/privacidad'],
+    ['/cookies', '/es/cookies'],
+    ['/terms', '/es/terminos'],
+    ['/delete-account', '/es/eliminar-cuenta'],
+    ['/contact', '/es/contacto']
+  ];
+  for (const [enPath, esPath] of legalPairs) {
+    const legalEn = urls.find((u) => u.loc === site + enPath);
+    const legalEs = urls.find((u) => u.loc === site + esPath);
+    assert.ok(legalEn && legalEs, 'sitemap has legal pair ' + enPath + ' / ' + esPath);
+    for (const entry of [legalEn, legalEs]) {
+      assert.strictEqual(entry.changefreq, 'yearly');
+      assert.strictEqual(entry.priority, '0.3');
+      assert.match(entry.lastmod, /^\d{4}-\d{2}-\d{2}$/);
+      assert.deepStrictEqual(entry.links, [
+        { rel: 'alternate', hreflang: 'en', href: site + enPath },
+        { rel: 'alternate', hreflang: 'es', href: site + esPath },
+        { rel: 'alternate', hreflang: 'x-default', href: site + enPath }
+      ]);
+    }
   }
 }
 

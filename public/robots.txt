@@ -1,5 +1,18 @@
 # Saber — allow crawlers everywhere; see docs/SEO.md
+# Public legal pages (EN/ES): /legal, /es/aviso-legal, /privacy, /es/privacidad, /cookies, /es/cookies, /terms, /es/terminos, /delete-account, /es/eliminar-cuenta, /contact, /es/contacto
 User-agent: *
 Allow: /
+Allow: /legal
+Allow: /es/aviso-legal
+Allow: /privacy
+Allow: /es/privacidad
+Allow: /cookies
+Allow: /es/cookies
+Allow: /terms
+Allow: /es/terminos
+Allow: /delete-account
+Allow: /es/eliminar-cuenta
+Allow: /contact
+Allow: /es/contacto
 
 Sitemap: https://saber.up.railway.app/sitemap.xml

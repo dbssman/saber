@@ -27,6 +27,15 @@ function parseCookieSecure(source, siteUrl) {
   return /^https:\/\//i.test(String(siteUrl || ''));
 }
 
+function parseBool(value) {
+  const raw = String(value == null ? '' : value).trim().toLowerCase();
+  return raw === '1' || raw === 'true' || raw === 'yes' || raw === 'on';
+}
+
+function cleanString(value) {
+  return String(value == null ? '' : value).trim();
+}
+
 function loadConfig(env = process.env) {
   const source = env || {};
   const nodeEnv = String(source.NODE_ENV || 'development').trim() || 'development';
@@ -50,7 +59,35 @@ function loadConfig(env = process.env) {
     googleClientId: String(source.GOOGLE_CLIENT_ID || '').trim(),
     googleClientSecret: String(source.GOOGLE_CLIENT_SECRET || '').trim(),
     cookieSecure: parseCookieSecure(source, siteUrl),
-    logLevel: String(source.LOG_LEVEL || '').trim()
+    logLevel: String(source.LOG_LEVEL || '').trim(),
+    // Operator identity for the LSSI legal notice, privacy policy, terms and
+    // deletion/contact pages. Empty values render as clearly marked placeholders
+    // with the matching env var name so the owner can configure them without
+    // editing code. See docs/LEGAL_PRIVACY.md and .env.example.
+    legalOperatorName: cleanString(source.LEGAL_OPERATOR_NAME),
+    legalOperatorNif: cleanString(source.LEGAL_OPERATOR_NIF),
+    legalOperatorAddress: cleanString(source.LEGAL_OPERATOR_ADDRESS),
+    legalContactEmail: cleanString(source.LEGAL_CONTACT_EMAIL),
+    legalPrivacyEmail: cleanString(source.LEGAL_PRIVACY_EMAIL),
+    legalSecurityEmail: cleanString(source.LEGAL_SECURITY_EMAIL),
+    legalDpoName: cleanString(source.LEGAL_DPO_NAME),
+    legalDpoEmail: cleanString(source.LEGAL_DPO_EMAIL),
+    // Non-essential processing is off at launch. Flip these to true only after
+    // the matching scripts/partners are added to the cookie and privacy pages;
+    // the client consent manager then requires an explicit choice before any
+    // analytics or advertising storage/script may run.
+    analyticsEnabled: parseBool(source.ANALYTICS_ENABLED),
+    adsEnabled: parseBool(source.ADS_ENABLED)
+  };
+}
+
+/* Public consent configuration for GET /api/config. No secrets are exposed;
+   flags only say whether a non-essential category is active on this server. */
+function getConsentConfig(config) {
+  return {
+    version: '1.0',
+    analytics: !!(config && config.analyticsEnabled),
+    ads: !!(config && config.adsEnabled)
   };
 }
 
@@ -70,6 +107,8 @@ function getAuthConfig(config) {
 module.exports = {
   loadConfig,
   getAuthConfig,
+  getConsentConfig,
+  parseBool,
   parsePort,
   parseCookieSecure,
   DEFAULT_PORT,
