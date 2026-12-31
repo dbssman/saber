@@ -648,7 +648,7 @@
       '</div></section>';
 
     html += '<div class="stats">' +
-      '<div class="stat' + (S.streak > 0 ? ' hot' : '') + '"><span class="sic">' + icon('flame') + '</span><div class="num">' + esc(streakTxt) + '</div><div class="lbl">' + esc(t('statStreak')) + '</div></div>' +
+      '<div class="stat' + (S.streak > 0 ? ' hot' : '') + (S.streak >= 3 ? ' milestone' : '') + '"><span class="sic">' + icon('flame') + '</span><div class="num">' + esc(streakTxt) + '</div><div class="lbl">' + esc(t('statStreak')) + '</div></div>' +
       '<div class="stat"><span class="sic">' + icon('star') + '</span><div class="num">' + (S.best || 0) + '<small>/' + L.DAILY_MAX_POINTS + '</small></div><div class="lbl">' + esc(t('statBest')) + '</div></div>' +
       '<div class="stat"><span class="sic">' + icon('calendar') + '</span><div class="num">' + (S.days || 0) + '</div><div class="lbl">' + esc(t('statDays')) + '</div></div>' +
       '</div>';
@@ -1179,12 +1179,34 @@
     rng.setAttribute('aria-valuetext', text);
   }
 
-  function feedbackHeadHtml(ans) {
+  function currentRunStreak() {
+    if (!run || !Array.isArray(run.answers)) return 0;
+    var n = 0;
+    for (var i = run.idx; i >= 0; i--) {
+      var a = run.answers[i];
+      if (!a || !(a.pts >= 4)) break;
+      n += 1;
+    }
+    return n;
+  }
+
+  function feedbackHeadHtml(ans, reward) {
+    reward = reward || {};
     var badgeCls = ans.pts >= 4 ? 'good' : (ans.pts > 0 ? 'partial' : 'bad');
     var badgeTxt = ans.timeout ? t('fbTimeUp') : (ans.pts >= 4 ? t('fbNailed') : (ans.pts > 0 ? t('fbClose') : t('fbMissed')));
     var badgeIcon = ans.timeout ? 'clock' : (ans.pts >= 4 ? 'check' : (ans.pts > 0 ? 'estimate' : 'x'));
-    return '<div class="fb-head"><span class="fb-badge ' + badgeCls + '">' + icon(badgeIcon) + esc(badgeTxt) + '</span>' +
-      '<span class="fb-pts">+' + ans.pts + '<small>/5</small></span></div>';
+    var pills = '';
+    if (reward.rareTier === 5) {
+      pills += '<span class="reward-pill rare-5">' + icon('name') + esc(t('rewardRare5')) + '</span>';
+    } else if (reward.rareTier === 4) {
+      pills += '<span class="reward-pill rare-4">' + icon('name') + esc(t('rewardRare4')) + '</span>';
+    }
+    if (reward.streak >= 3) {
+      pills += '<span class="reward-pill streak-hit">' + icon('flame') + esc(tpl('rewardStreak', { n: reward.streak })) + '</span>';
+    }
+    var ptsCls = 'fb-pts' + (ans.pts >= 5 || reward.rareTier >= 4 || reward.streak >= 3 ? ' pop' : '');
+    return '<div class="fb-head"><div class="fb-badges"><span class="fb-badge ' + badgeCls + '">' + icon(badgeIcon) + esc(badgeTxt) + '</span>' + pills + '</div>' +
+      '<span class="' + ptsCls + '">+' + ans.pts + '<small>/5</small></span></div>';
   }
 
   function feedbackBodyHtml(kind, item, ans, opts) {
@@ -1239,7 +1261,8 @@
       html += '<div class="fb-answer"><small>' + esc(tpl('fbValidCount', { n: item.answers.length })) + '</small></div><div class="answers-cloud">';
       shown.forEach(function (a) {
         var isYou = L.sameRarityAnswer(ans.matched, a);
-        html += '<span class="ans-chip' + (a.tier === 5 ? ' s5' : '') + (isYou ? ' you' : '') + '">' + esc(pick(a)) + ' +' + a.tier + '</span>';
+        var rareHit = isYou && a.tier === 5;
+        html += '<span class="ans-chip' + (a.tier === 5 ? ' s5' : '') + (isYou ? ' you' : '') + (rareHit ? ' rare-pulse' : '') + '">' + esc(pick(a)) + ' +' + a.tier + '</span>';
       });
       if (sorted.length > shown.length) html += '<span class="ans-chip">' + esc(tpl('fbMore', { n: sorted.length - shown.length })) + '</span>';
       html += '</div>';
@@ -1261,7 +1284,11 @@
 
   function feedbackHtml(kind, item, ans, opts) {
     opts = opts || {};
-    var html = '<div class="fb">' + feedbackHeadHtml(ans) + feedbackBodyHtml(kind, item, ans, opts);
+    var rareTier = (kind === 'rarity' && ans.matched && ans.matched.tier >= 4) ? ans.matched.tier : 0;
+    var streak = (!opts.game && ans.pts >= 4) ? currentRunStreak() : 0;
+    var reward = { rareTier: rareTier, streak: streak };
+    var fbCls = 'fb' + (rareTier === 5 ? ' fb-reward-rare' : (streak >= 3 ? ' fb-reward-streak' : ''));
+    var html = '<div class="' + fbCls + '">' + feedbackHeadHtml(ans, reward) + feedbackBodyHtml(kind, item, ans, opts);
     if (opts.nextAction) {
       html += '<button class="btn" data-action="' + esc(opts.nextAction) + '">' + esc(opts.nextLabel || t('gameContinue')) + icon('arrow') + '</button></div>';
     } else {
@@ -1677,12 +1704,19 @@
     if (!r) { view = 'home'; renderHome(); return; }
     var tk = todayKey();
     var html = topbar();
+    var isMilestone = r.mode === 'daily' && (r.newBest || S.streak >= 3);
+    var ribbons = '';
+    if (r.mode === 'daily') {
+      if (r.newBest) ribbons += '<span class="reward-ribbon best">' + icon('star') + esc(t('rewardNewBest')) + '</span>';
+      if (S.streak >= 3) ribbons += '<span class="reward-ribbon streak">' + icon('flame') + esc(tpl('resStreak', { n: S.streak })) + '</span>';
+    }
     html += '<section class="card result-hero">' +
       '<div class="eyebrow">' + resultEyebrow(r) + '</div>' +
       '<h1 class="res-title">' + esc(resultTitle(r)) + '</h1>' +
-      '<div class="score-ring" style="--p:' + Math.round(100 * r.score / Math.max(1, r.max)) + '"><div class="score-ring-in">' +
+      '<div class="score-ring' + (isMilestone ? ' milestone' : '') + '" style="--p:' + Math.round(100 * r.score / Math.max(1, r.max)) + '"><div class="score-ring-in">' +
       '<div class="result-score">' + r.score + '<small>/' + r.max + '</small></div></div></div>' +
       '<div class="result-rank">' + esc(rankFor(r.score, r.max)) + '</div>' +
+      (ribbons ? '<div class="reward-ribbons">' + ribbons + '</div>' : '') +
       '<div class="result-marks">' + r.marks.join('') + '</div>' +
       '<div class="result-sub">' + esc(resultSubtitle(r)) + '</div>' +
       '</section>';

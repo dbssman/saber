@@ -413,7 +413,8 @@ const requiredUiKeys = [
   'customTotal', 'customSave', 'customDelete', 'customErr',
   'tournamentCreate', 'tournamentModalTitle', 'tournamentEmpty', 'tournamentName', 'tournamentDays',
   'tournamentPresetNote', 'tournamentSave', 'tournamentProgress', 'tournamentPlay', 'tournamentDone',
-  'tournamentRoundNote', 'tournamentResTitle', 'tournamentResSub', 'dateLabelTournament'
+  'tournamentRoundNote', 'tournamentResTitle', 'tournamentResSub', 'dateLabelTournament',
+  'rewardStreak', 'rewardRare5', 'rewardRare4', 'rewardNewBest'
 ];
 for (const key of requiredUiKeys) {
   assert.ok(typeof I18N.en[key] === 'string' && I18N.en[key].trim(), 'EN key present: ' + key);
@@ -449,9 +450,10 @@ for (const token of [
 assert.ok(!/L\.PRESET_IDS\.forEach/.test(appSrc), 'home no longer iterates every built-in preset');
 assert.ok(appSrc.includes("categories: ['*'], counts: counts"), 'custom presets are category-agnostic recipes');
 assert.ok(!appSrc.includes('name="cp-cat"'), 'custom preset builder does not bake categories into presets');
-for (const cls of ['.preset-grid', '.preset-btn', '.cat-chip', '.mode-btn', '.multi-opt', '.sizing-box', '.duel-board', '.grid-board', '.grid-tile', '.duel-final', '.cp-cats', '.tour-row', '.type-chip', '.more-presets', '.preset-row', '.setup-card']) {
+for (const cls of ['.preset-grid', '.preset-btn', '.cat-chip', '.mode-btn', '.multi-opt', '.sizing-box', '.duel-board', '.grid-board', '.grid-tile', '.duel-final', '.cp-cats', '.tour-row', '.type-chip', '.more-presets', '.preset-row', '.setup-card', '.reward-pill', '.reward-ribbon', '.rare-pulse']) {
   assert.ok(cssSrc.includes(cls), 'styles.css styles ' + cls);
 }
+assert.ok(cssSrc.includes('prefers-reduced-motion: reduce') && cssSrc.includes('.ans-chip.you.rare-pulse::after'), 'reward micro-animations respect prefers-reduced-motion');
 const swSrc = fs.readFileSync(path.join(__dirname, '..', 'public', 'sw.js'), 'utf8');
 assert.ok(/const SW_VERSION = 'v[7-9]'/.test(swSrc) || /const SW_VERSION = 'v\d{2,}'/.test(swSrc), 'service worker cache version bumped for the expansion');
 console.log('ok UI wiring + bilingual copy for presets, categories, new question types, game modes, custom presets/tournaments');

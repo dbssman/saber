@@ -1210,6 +1210,95 @@ body .app { padding-bottom: calc(max(36px, env(safe-area-inset-bottom)) + var(--
 .fun-mark { display: inline-flex; align-items: center; justify-content: center; color: var(--muted); }
 .fun-mark .ic { width: 14px; height: 14px; vertical-align: 0; }
 
+/* ---------- subtle reward micro-animations (streaks & rare answers) ---------- */
+.fb-badges { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; min-width: 0; }
+.reward-pill {
+  display: inline-flex; align-items: center; gap: 5px;
+  border-radius: 999px; padding: 6px 10px 6px 8px;
+  font-size: 12px; font-weight: 800; letter-spacing: .01em; line-height: 1;
+}
+.reward-pill .ic { width: 13px; height: 13px; vertical-align: 0; }
+.reward-pill.rare-5 {
+  background: linear-gradient(135deg, #e2f2eb 0%, #fbf1da 100%);
+  color: #0b5239; border: 1px solid rgba(15, 107, 74, .28);
+}
+.reward-pill.rare-4 {
+  background: var(--green-soft); color: var(--accent-deep);
+  border: 1px solid rgba(15, 107, 74, .18);
+}
+.reward-pill.streak-hit {
+  background: var(--gold-soft); color: var(--gold);
+  border: 1px solid rgba(138, 90, 16, .22);
+}
+#app.enter .reward-pill, #app.answered .reward-pill {
+  animation: rewardSettle .46s var(--spring) .08s both;
+}
+#app.enter .fb-pts.pop, #app.answered .fb-pts.pop {
+  animation: scorePop .42s var(--spring) .04s both;
+}
+.fb.fb-reward-rare {
+  position: relative;
+  border-radius: 14px;
+}
+.ans-chip.you.rare-pulse {
+  position: relative;
+  background: var(--dark-1); color: #d8f5e6;
+}
+#app.enter .ans-chip.you.rare-pulse::after, #app.answered .ans-chip.you.rare-pulse::after {
+  content: ""; position: absolute; inset: -2px; border-radius: inherit;
+  border: 1.5px solid var(--green-bright); pointer-events: none;
+  animation: chipRing .75s var(--ease) .1s 1 forwards;
+}
+.reward-ribbons {
+  display: flex; flex-wrap: wrap; justify-content: center; gap: 6px;
+  margin-top: 10px;
+}
+.reward-ribbon {
+  display: inline-flex; align-items: center; gap: 5px;
+  border-radius: 999px; padding: 5px 11px 5px 9px;
+  font-size: 11.5px; font-weight: 800; letter-spacing: .02em;
+  background: rgba(255, 255, 255, .1); color: var(--cream);
+  border: 1px solid rgba(166, 227, 194, .24);
+}
+.reward-ribbon .ic { width: 13px; height: 13px; vertical-align: 0; color: #8ee0b8; }
+.reward-ribbon.best .ic { color: #f0c96e; }
+.reward-ribbon.streak .ic { color: #8ee0b8; }
+#app.enter .reward-ribbon { animation: rewardSettle .48s var(--spring) .16s both; }
+#app.enter .score-ring.milestone { animation: ringMilestone .7s var(--ease) both; }
+.stat.hot.milestone .sic {
+  background: linear-gradient(145deg, #d7f1e5, #fbf1da);
+  color: var(--accent-deep);
+}
+#app.enter .stat.hot.milestone .sic { animation: rewardSettle .46s var(--spring) .12s both; }
+
+@keyframes rewardSettle {
+  0% { opacity: 0; transform: translateY(4px) scale(.92); }
+  65% { opacity: 1; transform: translateY(0) scale(1.03); }
+  100% { opacity: 1; transform: none; }
+}
+@keyframes scorePop {
+  0% { transform: scale(.86); opacity: .6; }
+  60% { transform: scale(1.08); opacity: 1; }
+  100% { transform: scale(1); opacity: 1; }
+}
+@keyframes chipRing {
+  0% { opacity: .85; transform: scale(1); }
+  100% { opacity: 0; transform: scale(1.14, 1.38); }
+}
+@keyframes ringMilestone {
+  0% { opacity: 0; transform: scale(.88); box-shadow: 0 0 0 0 rgba(79, 224, 165, .36); }
+  55% { opacity: 1; transform: scale(1.015); box-shadow: 0 0 0 10px rgba(79, 224, 165, .08); }
+  100% { opacity: 1; transform: none; box-shadow: 0 0 0 0 rgba(79, 224, 165, 0); }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .reward-pill, .reward-ribbon, .fb-pts.pop, .score-ring.milestone, .stat.hot.milestone .sic,
+  .ans-chip.you.rare-pulse::after {
+    animation: none !important; transition: none !important;
+  }
+  .ans-chip.you.rare-pulse::after { display: none; }
+}
+
 @media (max-width: 380px) {
   .preset-grid { grid-template-columns: 1fr; }
   .duel-board, .duel-final { grid-template-columns: 1fr; }
