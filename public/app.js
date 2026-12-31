@@ -246,7 +246,10 @@
     turn: '<path d="M4 8.5h13l-3-3M20 15.5H7l3 3"/>',
     golden: '<circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2.6"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2"/>',
     grid: '<rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/>',
-    plus: '<path d="M12 5v14M5 12h14"/>'
+    plus: '<path d="M12 5v14M5 12h14"/>',
+    thumbUp: '<path d="M7 11v9H4v-9h3zm0 0 4-7a2 2 0 0 1 2 2v4h5a2 2 0 0 1 1.9 2.5l-1.3 5A2 2 0 0 1 16.7 20H7"/>',
+    thumbDown: '<path d="M17 13V4h3v9h-3zm0 0-4 7a2 2 0 0 1-2-2v-4H6a2 2 0 0 1-1.9-2.5l1.3-5A2 2 0 0 1 7.3 4H17"/>',
+    shield: '<path d="M12 3l7 3v5c0 4.6-3 8.4-7 10-4-1.6-7-5.4-7-10V6l7-3z"/>'
   };
   function icon(name, cls) {
     return '<svg class="ic' + (cls ? ' ' + cls : '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" ' +
@@ -568,7 +571,7 @@
       html += '<div class="fineprint" style="text-align:left;padding:8px 0 0">' + esc(t('customManageNote')) + '</div>';
     }
     if (!tours.length) {
-      html += '<div class="fineprint" style="text-align:left;padding:8px 0 0">' + esc(t('tournamentEmpty')) + '</div>';
+      html += '<div class="empty-state">' + esc(t('tournamentEmpty')) + '</div>';
     } else {
       html += '<div class="tour-list">';
       tours.forEach(function (tor) {
@@ -595,7 +598,7 @@
     var day = L.dayIndex(tk);
     var todayRes = (S.today && S.today.date === tk) ? S.today : null;
     var samePreset = todayRes && todayRes.preset === S.mix && (todayRes.category || 'all') === S.category;
-    var streakTxt = S.streak > 0 ? '🔥 ' + S.streak : '—';
+    var streakTxt = S.streak > 0 ? String(S.streak) : '—';
     var sample = L.presetPreview(D, presetObjFor(S.mix), S.category);
     var html = topbar();
 
@@ -607,7 +610,6 @@
     }
 
     html += '<section class="card hero">' +
-      '<div class="hero-orbit" aria-hidden="true"><span class="orbit-dot d1"></span><span class="orbit-dot d2"></span><span class="orbit-dot d3"></span></div>' +
       '<div class="eyebrow">' + esc(tpl('heroEyebrow', { day: day, date: formatDateLabel(tk) })) + '</div>' +
       '<h1 class="hero-title"><span class="ht-line ht-1">' + esc(t('heroA')) + '</span><em class="ht-line ht-2">' + esc(t('heroB')) + '</em><span class="ht-line ht-3">' + esc(t('heroC')) + '</span></h1>' +
       '<p class="hero-sub">' + esc(t('heroSub')) + '</p>' +
@@ -616,7 +618,6 @@
 
     // Groups / live sessions entry
     html += '<section class="group-cta">' +
-      '<div class="gc-glow" aria-hidden="true"></div>' +
       '<div class="gc-head"><span class="gc-icon">' + icon('users') + '</span>' +
       '<div class="gc-titles"><div class="gc-eyebrow">' + esc(t('gEyebrow')) + '</div>' +
       '<div class="gc-title">' + esc(t('gTitle')) + '</div></div>' +
@@ -1087,7 +1088,7 @@
     }
     return '<p class="q-sub">' + esc(t(kind === 'numeric' ? 'qSubNumeric' : 'qSubMag')) + '</p>' +
       '<form id="' + formId + '" autocomplete="off" novalidate>' + row +
-      '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
+      '<div class="form-error" role="alert">' + esc(formError ? t(formError) : '') + '</div>' +
       '<button class="btn" type="submit">' + esc(t('lockIn')) + '</button></form>';
   }
 
@@ -1095,7 +1096,7 @@
     return '<p class="q-sub">' + esc(t('qSubMulti')) + '</p>' +
       '<form id="multi-form" autocomplete="off" novalidate>' +
       optionRowsMulti(item, 'live', { selected: run._draftMulti || [] }) +
-      '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
+      '<div class="form-error" role="alert">' + esc(formError ? t(formError) : '') + '</div>' +
       '<button class="btn" type="submit">' + esc(t('lockIn')) + '</button></form>';
   }
 
@@ -1111,7 +1112,7 @@
       '<input id="siz-range" type="range" min="0" max="1000" step="1" value="' + sliderVal + '" ' +
       'aria-label="' + esc(t('kind_sizing')) + '" aria-valuetext="' + esc(readout) + '">' +
       '<div class="sizing-scale"><span>' + esc(L.formatNumber(b.min, S.lang)) + '</span><span>' + esc(L.formatNumber(b.max, S.lang)) + '</span></div></div>' +
-      '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
+      '<div class="form-error" role="alert">' + esc(formError ? t(formError) : '') + '</div>' +
       '<button class="btn" type="submit">' + esc(t('lockIn')) + '</button></form>';
   }
 
@@ -1120,7 +1121,7 @@
       '<form id="rar-form" autocomplete="off" novalidate><div class="input-wrap text">' +
       '<input id="rar-input" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" placeholder="' +
       esc(t('phRar')) + '" value="' + esc(run._draftRar || '') + '"></div>' +
-      '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
+      '<div class="form-error" role="alert">' + esc(formError ? t(formError) : '') + '</div>' +
       '<button class="btn" type="submit">' + esc(t('lockIn')) + '</button>' +
       '<button class="text-link" type="button" data-action="skip" style="width:100%">' + esc(t('skip')) + '</button></form>';
   }
@@ -1532,7 +1533,7 @@
         '<p class="q-sub"><b>' + esc(tpl('gridTurn', { name: p.name })) + '</b></p>' +
         '<div class="input-wrap text"><input id="grid-input" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" placeholder="' +
         esc(t('gridInputPh')) + '" value="' + esc(run._draftGrid || '') + '"></div>' +
-        '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
+        '<div class="form-error" role="alert">' + esc(formError ? t(formError) : '') + '</div>' +
         '<button class="btn" type="submit">' + esc(t('gridSubmit')) + '</button>' +
         '<button class="text-link" type="button" data-action="grid-pass" style="width:100%">' + esc(t('gridPass')) + '</button></form></section>';
     }
@@ -1671,7 +1672,7 @@
     }
 
     if (r.mode === 'daily' && S.today && S.today.date === tk && S.today.repair) {
-      html += '<div class="streak-row"><span>❄️ ' + esc(tpl('repairText', { n: S.today.repair.oldStreak })) + '</span>' +
+      html += '<div class="streak-row"><span class="streak-row-main">' + icon('shield') + '<span>' + esc(tpl('repairText', { n: S.today.repair.oldStreak })) + '</span></span>' +
         '<button class="btn small" data-action="repair">' + esc(t('repairBtn')) + '</button></div>';
     }
 
@@ -1698,10 +1699,10 @@
     // fun vote
     html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(r.fun == null ? t('funQ') : t('funThanks')) + '</div>';
     if (r.fun == null) {
-      html += '<div class="btn-row"><button class="btn secondary" data-action="fun" data-v="1">' + esc(t('funYes')) + '</button>' +
-        '<button class="btn secondary" data-action="fun" data-v="0">' + esc(t('funNo')) + '</button></div>';
+      html += '<div class="btn-row"><button class="btn secondary" data-action="fun" data-v="1">' + icon('thumbUp') + esc(t('funYes')) + '</button>' +
+        '<button class="btn secondary" data-action="fun" data-v="0">' + icon('thumbDown') + esc(t('funNo')) + '</button></div>';
     } else {
-      html += '<div class="result-sub">' + (r.fun ? esc(t('funYes')) : esc(t('funNo'))) + '</div>';
+      html += '<div class="result-sub fun-voted">' + icon(r.fun ? 'thumbUp' : 'thumbDown') + '<span>' + (r.fun ? esc(t('funYes')) : esc(t('funNo'))) + '</span></div>';
     }
     html += '</section>';
 
@@ -1771,12 +1772,12 @@
       if (a.kind === 'mc') {
         html += '<div class="dl-stat">' + esc(tpl('crowdMc', { p: stat.correctPct })) + '</div>' +
           '<div class="dl-you">' + esc(t('fbYourAnswer')) + ': ' + esc(a.timeout || a.chosen < 0 ? t('fbNoAnswer') : pick(item.options[a.chosen])) +
-          (a.pts ? ' ✅' : ' ❌ ' + esc(pick(item.options[item.correct]))) + '</div>';
+          (a.pts ? ' <span class="dl-mark good">' + icon('check') + '</span>' : ' <span class="dl-mark bad">' + icon('x') + ' ' + esc(pick(item.options[item.correct])) + '</span>') + '</div>';
       } else if (a.kind === 'multi') {
         var yourSet = (a.selected || []).slice().sort(function (x, y) { return x - y; }).map(function (x) { return pick(item.options[x]); }).join(' · ');
         html += '<div class="dl-stat">' + esc(tpl('crowdMc', { p: stat.correctPct })) + '</div>' +
           '<div class="dl-you">' + esc(t('fbYourAnswer')) + ': ' + esc(yourSet || t('fbNoAnswer')) +
-          (a.pts ? ' ✅' : ' ❌ ' + esc(correctLetters(item) + ' · ' + item.correct.slice().sort(function (x, y) { return x - y; }).map(function (x) { return pick(item.options[x]); }).join(' / '))) + '</div>';
+          (a.pts ? ' <span class="dl-mark good">' + icon('check') + '</span>' : ' <span class="dl-mark bad">' + icon('x') + ' ' + esc(correctLetters(item) + ' · ' + item.correct.slice().sort(function (x, y) { return x - y; }).map(function (x) { return pick(item.options[x]); }).join(' / ')) + '</span>') + '</div>';
       } else if (a.kind === 'mag' || a.kind === 'numeric' || a.kind === 'sizing') {
         html += '<div class="dl-stat">' + esc(tpl('crowdMag', { p: stat.within2xPct })) + '</div>' +
           '<div class="dl-you">' + esc(t('fbActual')) + ': ' + esc(L.formatNumber(item.answer, S.lang) + ' ' + pick(item.unit)) +
@@ -1837,7 +1838,7 @@
     });
     var mixKeys = Object.keys(by);
     html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('statsByMix')) + '</div>';
-    if (!mixKeys.length) html += '<div class="result-sub">' + esc(t('statsNoData')) + '</div>';
+    if (!mixKeys.length) html += '<div class="empty-state">' + esc(t('statsNoData')) + '</div>';
     else {
       html += '<div class="trow thead mixrow"><span>' + esc(t('colMix')) + '</span><span>' + esc(t('colRuns')) + '</span><span>' + esc(t('colAvg')) + '</span><span>' + esc(t('colFun')) + '</span></div>';
       mixKeys.forEach(function (mx) {
@@ -1853,12 +1854,12 @@
     // history
     html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('statsHistory')) + '</div>';
     var recent = S.history.slice(-12).reverse();
-    if (!recent.length) html += '<div class="result-sub">' + esc(t('statsNoData')) + '</div>';
+    if (!recent.length) html += '<div class="empty-state">' + esc(t('statsNoData')) + '</div>';
     else {
       html += '<div class="trow thead runrow"><span>' + esc(t('colDate')) + '</span><span>' + esc(t('colMode')) + '</span><span>' + esc(t('colScore')) + '</span><span>' + esc(t('colHints')) + '</span></div>';
       recent.forEach(function (h) {
-        html += '<div class="trow runrow"><span>' + esc(h.date.slice(5)) + '</span><span>' + esc(t('mode_' + h.mode)) + ' · ' + esc(mixName(h.mix)) + '</span><span>' + h.score + '/' + h.max + '</span><span>' +
-          (h.fun == null ? '—' : (h.fun ? '👍' : '👎')) + '</span></div>';
+        html += '<div class="trow runrow"><span>' + esc(h.date.slice(5)) + '</span><span>' + esc(t('mode_' + h.mode)) + ' · ' + esc(mixName(h.mix)) + '</span><span>' + h.score + '/' + h.max + '</span><span class="fun-mark">' +
+          (h.fun == null ? '—' : icon(h.fun ? 'thumbUp' : 'thumbDown')) + '</span></div>';
       });
     }
     html += '</section>';

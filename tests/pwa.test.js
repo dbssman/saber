@@ -262,7 +262,8 @@ function checkHtmlAndClient() {
   assert.ok(pwaUpdateBlock && pwaUpdateBlock[0].includes('#fffefa') && pwaUpdateBlock[0].includes('color: var(--ink)'), 'update card is light with ink text');
   assert.ok(!pwaUpdateBlock[0].includes('rgba(255, 138, 85'), 'old orange glow removed from update card');
   const primaryBlock = stylesCss.match(/\.pwa-btn-primary \{[\s\S]*?\n\}/);
-  assert.ok(primaryBlock && primaryBlock[0].includes('background: #b83817') && primaryBlock[0].includes('color: #fffaf4'), 'update primary button uses solid deep persimmon + cream');
+  assert.ok(primaryBlock && primaryBlock[0].includes('background: #0f5c41') && primaryBlock[0].includes('color: #fffaf4'), 'update primary button uses solid deep forest green + cream');
+  assert.ok(pwa.includes('querySelector(\'[data-pwa-action="update"]\')'), 'pwa.js targets the real data-pwa-action="update" button');
   function luminance(hex) {
     const rgb = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4)));
     return 0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2];
@@ -271,10 +272,10 @@ function checkHtmlAndClient() {
     const la = luminance(a), lb = luminance(b);
     return (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05);
   }
-  assert.ok(contrast('#b83817', '#fffaf4') >= 4.5, 'update button contrast ≥ 4.5:1');
-  assert.ok(contrast('#1b1712', '#fffdf8') >= 7, 'update card text contrast ≥ 7:1');
-  assert.ok(contrast('#352d24', '#fffdf8') >= 7, 'update ghost button contrast ≥ 7:1');
-  assert.ok(contrast('#9a3316', '#fbe7da') >= 4.5, 'update icon contrast ≥ 4.5:1');
+  assert.ok(contrast('#0f5c41', '#fffaf4') >= 4.5, 'update button contrast ≥ 4.5:1');
+  assert.ok(contrast('#171d19', '#fffdf9') >= 7, 'update card text contrast ≥ 7:1');
+  assert.ok(contrast('#2f3832', '#fffdf9') >= 7, 'update ghost button contrast ≥ 7:1');
+  assert.ok(contrast('#0b5239', '#e2f2eb') >= 4.5, 'update icon contrast ≥ 4.5:1');
   for (const key of ['pwaUpdating']) {
     assert.ok(typeof I18N.en[key] === 'string' && I18N.en[key].trim().length > 0, 'EN PWA string: ' + key);
     assert.ok(typeof I18N.es[key] === 'string' && I18N.es[key].trim().length > 0, 'ES PWA string: ' + key);

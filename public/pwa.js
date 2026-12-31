@@ -241,7 +241,7 @@
 
   function resetUpdateButton() {
     if (!updateBar) return;
-    var btn = updateBar.querySelector('[data-action="update"]');
+    var btn = updateBar.querySelector('[data-pwa-action="update"]');
     if (!btn) return;
     btn.disabled = false;
     btn.textContent = t('pwaUpdateNow');
@@ -252,7 +252,7 @@
     updateApplying = true;
     reloading = true;
     if (updateBar) {
-      var btn = updateBar.querySelector('[data-action="update"]');
+      var btn = updateBar.querySelector('[data-pwa-action="update"]');
       if (btn) { btn.disabled = true; btn.textContent = t('pwaUpdating'); }
     }
     try {
