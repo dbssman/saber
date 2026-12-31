@@ -118,8 +118,8 @@
         "es": "habitantes"
       },
       "question": {
-        "en": "How many people called Spain home around 2025?",
-        "es": "¿Cuántos habitantes tenía España alrededor de 2025?"
+        "en": "Roughly how many people live in Spain?",
+        "es": "¿Cuántos habitantes tiene España aproximadamente?"
       },
       "hint": {
         "en": "Somewhere between 20 and 100 million.",
@@ -170,8 +170,8 @@
       },
       "dimension": "time",
       "question": {
-        "en": "How many seconds are packed into a non-leap year?",
-        "es": "¿Cuántos segundos caben en un año no bisiesto?"
+        "en": "How many seconds are in a standard (non-leap) year?",
+        "es": "¿Cuántos segundos tiene un año no bisiesto?"
       },
       "hint": {
         "en": "Somewhere between 10 million and 100 million.",
@@ -195,8 +195,8 @@
         "es": "neuronas"
       },
       "question": {
-        "en": "Roughly how many neurons are wired into a human brain?",
-        "es": "Aproximadamente, ¿cuántas neuronas hay en un cerebro humano?"
+        "en": "Roughly how many neurons are in a human brain?",
+        "es": "¿Cuántas neuronas tiene aproximadamente un cerebro humano?"
       },
       "hint": {
         "en": "Somewhere between 10 billion and 100 billion.",
@@ -521,26 +521,26 @@
       "id": "mag-21",
       "category": "sport",
       "status": "published",
-      "source": "https://en.wikipedia.org/wiki/Marathon",
-      "difficulty": 1,
+      "source": "https://en.wikipedia.org/wiki/Ironman_Triathlon",
+      "difficulty": 2,
       "addedAt": "2026-12-30",
-      "answer": 42.195,
+      "answer": 226.3,
       "unit": {
         "en": "km",
         "es": "km"
       },
       "dimension": "length",
       "question": {
-        "en": "What is the official distance of a marathon, in kilometres?",
-        "es": "¿Cuál es la distancia oficial de un maratón, en kilómetros?"
+        "en": "How many kilometres does a full Ironman triathlon cover in total?",
+        "es": "¿Cuántos kilómetros cubre en total un triatlón Ironman completo?"
       },
       "hint": {
-        "en": "Between 10 and 100 km.",
-        "es": "Entre 10 y 100 km."
+        "en": "Between 100 and 500 km.",
+        "es": "Entre 100 y 500 km."
       },
       "explain": {
-        "en": "42.195 km — standardized in 1921 after the 1908 London Olympics course from Windsor to White City.",
-        "es": "42,195 km, fijados en 1921 a partir del recorrido de los Juegos de Londres de 1908, de Windsor al estadio de White City."
+        "en": "226.3 km in total: a 3.86 km swim, a 180.25 km bike ride and a 42.2 km marathon.",
+        "es": "226,3 km en total: 3,86 km de natación, 180,25 km de ciclismo y un maratón de 42,2 km."
       }
     },
     {

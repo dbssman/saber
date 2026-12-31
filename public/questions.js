@@ -11,8 +11,8 @@
       "category": "geography",
       "correct": 2,
       "question": {
-        "en": "The Tagus and the Ebro run neck and neck. Which is the longest river in Iberia?",
-        "es": "El Tajo y el Ebro van casi a la par. ¿Cuál es el río más largo de la península ibérica?"
+        "en": "Which is the longest river on the Iberian Peninsula?",
+        "es": "¿Cuál es el río más largo de la península ibérica?"
       },
       "options": [
         {
@@ -42,8 +42,8 @@
       "category": "science",
       "correct": 3,
       "question": {
-        "en": "One gas quietly dominates every breath you take. Which is it?",
-        "es": "Un gas domina en silencio cada respiración. ¿Cuál es?"
+        "en": "Which gas makes up most of Earth’s atmosphere?",
+        "es": "¿Qué gas constituye la mayor parte de la atmósfera terrestre?"
       },
       "options": [
         {
@@ -73,8 +73,8 @@
       "category": "science",
       "correct": 3,
       "question": {
-        "en": "Which vitamin does your skin start making the moment sunlight hits it?",
-        "es": "¿Qué vitamina empieza a fabricar tu piel en cuanto le da el sol?"
+        "en": "Which vitamin does human skin produce when exposed to sunlight?",
+        "es": "¿Qué vitamina produce la piel humana al exponerse al sol?"
       },
       "options": [
         {
@@ -105,7 +105,7 @@
       "correct": 2,
       "question": {
         "en": "Who directed “Pulp Fiction” (1994)?",
-        "es": "¿Quién dirigió “Pulp Fiction” (1994)?"
+        "es": "¿Quién dirigió «Pulp Fiction» (1994)?"
       },
       "options": [
         {
@@ -158,7 +158,7 @@
       ],
       "explain": {
         "en": "Bong Joon-ho’s “Parasite” took Best Picture at the 92nd Academy Awards in 2020.",
-        "es": "“Parásitos”, de Bong Joon-ho, ganó Mejor Película en la 92.ª edición de los Óscar (2020)."
+        "es": "«Parásitos», de Bong Joon-ho, ganó Mejor Película en la 92.ª edición de los Óscar (2020)."
       }
     },
     {
@@ -166,8 +166,8 @@
       "category": "music",
       "correct": 0,
       "question": {
-        "en": "Which band gave the world “The Dark Side of the Moon” (1973)?",
-        "es": "¿Qué banda regaló al mundo “The Dark Side of the Moon” (1973)?"
+        "en": "Which band released “The Dark Side of the Moon” (1973)?",
+        "es": "¿Qué banda publicó «The Dark Side of the Moon» (1973)?"
       },
       "options": [
         {
@@ -282,7 +282,7 @@
       ],
       "explain": {
         "en": "Possibly from the French “l’œuf” (egg) — a zero is shaped just like an egg.",
-        "es": "Quizá del francés “l’œuf” (huevo): un cero se parece mucho a un huevo."
+        "es": "Quizá del francés «l’œuf» (huevo): un cero se parece mucho a un huevo."
       }
     },
     {
@@ -321,7 +321,7 @@
       "category": "history",
       "correct": 2,
       "question": {
-        "en": "In which year did the Berlin Wall open?",
+        "en": "In which year did the Berlin Wall fall?",
         "es": "¿En qué año cayó el Muro de Berlín?"
       },
       "options": [
@@ -414,8 +414,8 @@
       "category": "space",
       "correct": 1,
       "question": {
-        "en": "Which planet answers to the nickname “the Red Planet”?",
-        "es": "¿Qué planeta responde al apodo de “planeta rojo”?"
+        "en": "Which planet is known as the Red Planet?",
+        "es": "¿Qué planeta se conoce como el «planeta rojo»?"
       },
       "options": [
         {
@@ -561,7 +561,7 @@
       ],
       "explain": {
         "en": "The symbol comes from “kalium”, the Latin name for potassium.",
-        "es": "El símbolo viene de “kalium”, el nombre latino del potasio."
+        "es": "El símbolo viene de «kalium», el nombre latino del potasio."
       }
     },
     {
@@ -623,7 +623,7 @@
       ],
       "explain": {
         "en": "Copernicus’s “De revolutionibus” argued that Earth and the planets orbit the Sun.",
-        "es": "El “De revolutionibus” de Copérnico sostenía que la Tierra y los planetas giran alrededor del Sol."
+        "es": "El «De revolutionibus» de Copérnico sostenía que la Tierra y los planetas giran alrededor del Sol."
       }
     },
     {
@@ -849,7 +849,7 @@
       "correct": 0,
       "question": {
         "en": "Who directed the 1975 blockbuster “Jaws”?",
-        "es": "¿Quién dirigió el taquillazo de 1975 “Tiburón”?"
+        "es": "¿Quién dirigió el taquillazo de 1975 «Tiburón»?"
       },
       "options": [
         {
@@ -871,7 +871,7 @@
       ],
       "explain": {
         "en": "“Jaws” was Steven Spielberg’s breakthrough and is often called the first summer blockbuster.",
-        "es": "“Tiburón” consagró a Steven Spielberg y suele considerarse el primer gran taquillazo del verano."
+        "es": "«Tiburón» consagró a Steven Spielberg y suele considerarse el primer gran taquillazo del verano."
       }
     },
     {
@@ -880,7 +880,7 @@
       "correct": 2,
       "question": {
         "en": "Who stars opposite Ingrid Bergman in the 1942 classic “Casablanca”?",
-        "es": "¿Quién protagoniza junto a Ingrid Bergman el clásico “Casablanca” (1942)?"
+        "es": "¿Quién protagoniza junto a Ingrid Bergman el clásico «Casablanca» (1942)?"
       },
       "options": [
         {
@@ -933,7 +933,7 @@
       ],
       "explain": {
         "en": "Hayao Miyazaki’s “Spirited Away” took the prize, giving Studio Ghibli its first Oscar.",
-        "es": "“El viaje de Chihiro”, de Hayao Miyazaki, se llevó el premio y dio a Studio Ghibli su primer Óscar."
+        "es": "«El viaje de Chihiro», de Hayao Miyazaki, se llevó el premio y dio a Studio Ghibli su primer Óscar."
       }
     },
     {
@@ -942,7 +942,7 @@
       "correct": 2,
       "question": {
         "en": "Which composer wrote the Ninth Symphony, whose finale features “Ode to Joy”?",
-        "es": "¿Qué compositor escribió la Novena Sinfonía, cuya parte final incluye la “Oda a la alegría”?"
+        "es": "¿Qué compositor escribió la Novena Sinfonía, cuya parte final incluye la «Oda a la alegría»?"
       },
       "options": [
         {
@@ -973,7 +973,7 @@
       "correct": 3,
       "question": {
         "en": "In sheet music, what does the Italian marking “forte” tell you to do?",
-        "es": "En una partitura, ¿qué indica la marca italiana “forte”?"
+        "es": "En una partitura, ¿qué indica la marca italiana «forte»?"
       },
       "options": [
         {
@@ -995,7 +995,7 @@
       ],
       "explain": {
         "en": "“Forte” means loud, often shortened to “f”; its opposite is “piano” (soft).",
-        "es": "“Forte” significa fuerte y se abrevia “f”; su contrario es “piano” (suave)."
+        "es": "«Forte» significa fuerte y se abrevia «f»; su contrario es «piano» (suave)."
       }
     },
     {
@@ -1190,7 +1190,7 @@
       "correct": 0,
       "question": {
         "en": "Who painted “Las Meninas”, now hanging in Madrid’s Prado Museum?",
-        "es": "¿Quién pintó “Las meninas”, que hoy cuelga en el Museo del Prado?"
+        "es": "¿Quién pintó «Las meninas», que hoy cuelga en el Museo del Prado?"
       },
       "options": [
         {
@@ -1345,7 +1345,7 @@
       "correct": 0,
       "question": {
         "en": "Which Latin phrase is shortened to “a.m.” on the 12-hour clock?",
-        "es": "¿De qué expresión latina viene la abreviatura “a. m.”?"
+        "es": "¿De qué expresión latina viene la abreviatura «a. m.»?"
       },
       "options": [
         {
@@ -1367,7 +1367,7 @@
       ],
       "explain": {
         "en": "“Ante meridiem” is Latin for “before midday”; “p.m.” stands for post meridiem.",
-        "es": "“Ante meridiem” significa en latín “antes del mediodía”; “p. m.” viene de post meridiem."
+        "es": "«Ante meridiem» significa en latín «antes del mediodía»; «p. m.» viene de post meridiem."
       }
     },
     {
@@ -1491,7 +1491,7 @@
       ],
       "explain": {
         "en": "Guacamole takes its name from the Nahuatl “ahuacamolli” — avocado sauce.",
-        "es": "El guacamole debe su nombre al náhuatl “ahuacamolli”: salsa de aguacate."
+        "es": "El guacamole debe su nombre al náhuatl «ahuacamolli»: salsa de aguacate."
       }
     },
     {
@@ -1566,8 +1566,8 @@
         1
       ],
       "question": {
-        "en": "Which of these countries are landlocked? Select all that apply.",
-        "es": "¿Cuáles de estos países no tienen salida al mar? Marca todos los que correspondan."
+        "en": "Which of these countries are landlocked?",
+        "es": "¿Cuáles de estos países no tienen salida al mar?"
       },
       "options": [
         {
@@ -1600,8 +1600,8 @@
         1
       ],
       "question": {
-        "en": "Which of these rivers flow into the Atlantic Ocean? Select all that apply.",
-        "es": "¿Cuáles de estos ríos desembocan en el océano Atlántico? Marca todos los que correspondan."
+        "en": "Which of these rivers flow into the Atlantic Ocean?",
+        "es": "¿Cuáles de estos ríos desembocan en el océano Atlántico?"
       },
       "options": [
         {
@@ -1634,8 +1634,8 @@
         1
       ],
       "question": {
-        "en": "Which of these countries are member states of the European Union? Select all that apply.",
-        "es": "¿Cuáles de estos países son Estados miembros de la Unión Europea? Marca todos los que correspondan."
+        "en": "Which of these countries are member states of the European Union?",
+        "es": "¿Cuáles de estos países son Estados miembros de la Unión Europea?"
       },
       "options": [
         {
@@ -1668,8 +1668,8 @@
         1
       ],
       "question": {
-        "en": "Pick the countries with a Mediterranean coast — select every one that applies.",
-        "es": "Marca todos los países que dan al mar Mediterráneo."
+        "en": "Which of these countries have a Mediterranean coast?",
+        "es": "¿Cuáles de estos países dan al mar Mediterráneo?"
       },
       "options": [
         {
@@ -1702,8 +1702,8 @@
         1
       ],
       "question": {
-        "en": "Which of these languages are official in Spain? Select all that apply.",
-        "es": "¿Cuáles de estas lenguas son oficiales en España? Marca todas las que correspondan."
+        "en": "Which of these languages are official in Spain?",
+        "es": "¿Cuáles de estas lenguas son oficiales en España?"
       },
       "options": [
         {
@@ -1736,8 +1736,8 @@
         1
       ],
       "question": {
-        "en": "Which of these autonomous communities border France? Select all that apply.",
-        "es": "¿Cuáles de estas comunidades autónomas limitan con Francia? Marca todas las que correspondan."
+        "en": "Which of these autonomous communities border France?",
+        "es": "¿Cuáles de estas comunidades autónomas limitan con Francia?"
       },
       "options": [
         {
@@ -1770,8 +1770,8 @@
         1
       ],
       "question": {
-        "en": "Which of these are noble gases? Select all that apply.",
-        "es": "¿Cuáles de estos son gases nobles? Marca todos los que correspondan."
+        "en": "Which of these are noble gases?",
+        "es": "¿Cuáles de estos son gases nobles?"
       },
       "options": [
         {
@@ -1804,8 +1804,8 @@
         1
       ],
       "question": {
-        "en": "Which of these animals are mammals? Select all that apply.",
-        "es": "¿Cuáles de estos animales son mamíferos? Marca todos los que correspondan."
+        "en": "Which of these animals are mammals?",
+        "es": "¿Cuáles de estos animales son mamíferos?"
       },
       "options": [
         {
@@ -1838,8 +1838,8 @@
         1
       ],
       "question": {
-        "en": "Which of these planets are gas giants? Select all that apply.",
-        "es": "¿Cuáles de estos planetas son gigantes gaseosos? Marca todos los que correspondan."
+        "en": "Which of these planets are gas giants?",
+        "es": "¿Cuáles de estos planetas son gigantes gaseosos?"
       },
       "options": [
         {
@@ -1872,8 +1872,8 @@
         1
       ],
       "question": {
-        "en": "Which of these countries were Allied powers in the Second World War? Select all that apply.",
-        "es": "¿Cuáles de estos países fueron potencias aliadas en la Segunda Guerra Mundial? Marca todos los que correspondan."
+        "en": "Which of these countries were Allied powers in the Second World War?",
+        "es": "¿Cuáles de estos países fueron potencias aliadas en la Segunda Guerra Mundial?"
       },
       "options": [
         {
@@ -1906,8 +1906,8 @@
         1
       ],
       "question": {
-        "en": "Which of these monuments were built in ancient Egypt? Select all that apply.",
-        "es": "¿Cuáles de estos monumentos se construyeron en el antiguo Egipto? Marca todos los que correspondan."
+        "en": "Which of these monuments were built in ancient Egypt?",
+        "es": "¿Cuáles de estos monumentos se construyeron en el antiguo Egipto?"
       },
       "options": [
         {
@@ -1940,8 +1940,8 @@
         1
       ],
       "question": {
-        "en": "Which of these films were directed by Steven Spielberg? Select all that apply.",
-        "es": "¿Cuáles de estas películas dirigió Steven Spielberg? Marca todas las que correspondan."
+        "en": "Which of these films were directed by Steven Spielberg?",
+        "es": "¿Cuáles de estas películas dirigió Steven Spielberg?"
       },
       "options": [
         {
@@ -1974,8 +1974,8 @@
         1
       ],
       "question": {
-        "en": "Which of these animated films were made by Pixar? Select all that apply.",
-        "es": "¿Cuáles de estas películas de animación son de Pixar? Marca todas las que correspondan."
+        "en": "Which of these animated films were made by Pixar?",
+        "es": "¿Cuáles de estas películas de animación son de Pixar?"
       },
       "options": [
         {
@@ -2008,8 +2008,8 @@
         1
       ],
       "question": {
-        "en": "Which of these are string instruments? Select all that apply.",
-        "es": "¿Cuáles de estos son instrumentos de cuerda? Marca todos los que correspondan."
+        "en": "Which of these are string instruments?",
+        "es": "¿Cuáles de estos son instrumentos de cuerda?"
       },
       "options": [
         {
@@ -2102,43 +2102,44 @@
     {
       "id": "num-04",
       "category": "spain",
-      "answer": 48600000,
+      "answer": 3715,
       "unit": {
-        "en": "people",
-        "es": "habitantes"
+        "en": "m",
+        "es": "m"
       },
+      "dimension": "length",
       "question": {
-        "en": "Could you estimate the number of inhabitants in Spain?",
-        "es": "¿Sabrías estimar el número de habitantes de España?"
+        "en": "How high is Mount Teide, Spain’s highest peak, in metres?",
+        "es": "¿Cuántos metros mide el Teide, el pico más alto de España?"
       },
       "hint": {
-        "en": "Between 40 and 55 million.",
-        "es": "Entre 40 y 55 millones."
+        "en": "Between 2,500 and 5,000 m.",
+        "es": "Entre 2.500 y 5.000 m."
       },
       "explain": {
-        "en": "About 48.6 million at the start of 2024.",
-        "es": "Unos 48,6 millones a principios de 2024."
+        "en": "3,715 metres above sea level on Tenerife, according to Spain’s National Geographic Institute (IGN).",
+        "es": "3.715 metros sobre el nivel del mar en Tenerife, según el Instituto Geográfico Nacional (IGN)."
       }
     },
     {
       "id": "num-05",
       "category": "spain",
-      "answer": 17,
+      "answer": 50,
       "unit": {
-        "en": "communities",
-        "es": "comunidades"
+        "en": "provinces",
+        "es": "provincias"
       },
       "question": {
-        "en": "How many autonomous communities does Spain have?",
-        "es": "¿Cuántas comunidades autónomas tiene España?"
+        "en": "How many provinces make up Spain?",
+        "es": "¿Cuántas provincias tiene España?"
       },
       "hint": {
-        "en": "More than 10, fewer than 25.",
-        "es": "Más de 10 y menos de 25."
+        "en": "Between 30 and 70.",
+        "es": "Entre 30 y 70."
       },
       "explain": {
-        "en": "Seventeen communities, plus the two autonomous cities of Ceuta and Melilla.",
-        "es": "Diecisiete comunidades, además de las dos ciudades autónomas de Ceuta y Melilla."
+        "en": "Spain is divided into 50 provinces across 17 autonomous communities, plus Ceuta and Melilla.",
+        "es": "España se divide en 50 provincias repartidas en 17 comunidades autónomas, más Ceuta y Melilla."
       }
     },
     {
@@ -2229,23 +2230,22 @@
     {
       "id": "num-10",
       "category": "sport",
-      "answer": 42.195,
+      "answer": 147,
       "unit": {
-        "en": "km",
-        "es": "km"
+        "en": "points",
+        "es": "puntos"
       },
-      "dimension": "length",
       "question": {
-        "en": "How many kilometres long is a marathon?",
-        "es": "¿Cuántos kilómetros mide un maratón?"
+        "en": "How many points is a standard maximum break in snooker?",
+        "es": "¿Cuántos puntos vale una tacada máxima estándar en snooker?"
       },
       "hint": {
-        "en": "Between 30 and 60 km.",
-        "es": "Entre 30 y 60 km."
+        "en": "Between 100 and 200 points.",
+        "es": "Entre 100 y 200 puntos."
       },
       "explain": {
-        "en": "Exactly 42.195 km, a distance fixed in 1921.",
-        "es": "Exactamente 42,195 km, una distancia fijada en 1921."
+        "en": "147 points: potting all 15 reds with 15 blacks (120) followed by the six colours in order (27).",
+        "es": "147 puntos: embocar las 15 bolas rojas siempre con la negra (120) y después las seis de color en orden (27)."
       }
     }
   ],
@@ -2346,8 +2346,8 @@
         "es": "habitantes"
       },
       "question": {
-        "en": "How many people called Spain home around 2025?",
-        "es": "¿Cuántos habitantes tenía España alrededor de 2025?"
+        "en": "Roughly how many people live in Spain?",
+        "es": "¿Cuántos habitantes tiene España aproximadamente?"
       },
       "hint": {
         "en": "Somewhere between 20 and 100 million.",
@@ -2390,8 +2390,8 @@
       },
       "dimension": "time",
       "question": {
-        "en": "How many seconds are packed into a non-leap year?",
-        "es": "¿Cuántos segundos caben en un año no bisiesto?"
+        "en": "How many seconds are in a standard (non-leap) year?",
+        "es": "¿Cuántos segundos tiene un año no bisiesto?"
       },
       "hint": {
         "en": "Somewhere between 10 million and 100 million.",
@@ -2411,8 +2411,8 @@
         "es": "neuronas"
       },
       "question": {
-        "en": "Roughly how many neurons are wired into a human brain?",
-        "es": "Aproximadamente, ¿cuántas neuronas hay en un cerebro humano?"
+        "en": "Roughly how many neurons are in a human brain?",
+        "es": "¿Cuántas neuronas tiene aproximadamente un cerebro humano?"
       },
       "hint": {
         "en": "Somewhere between 10 billion and 100 billion.",
@@ -2688,23 +2688,23 @@
     {
       "id": "mag-21",
       "category": "sport",
-      "answer": 42.195,
+      "answer": 226.3,
       "unit": {
         "en": "km",
         "es": "km"
       },
       "dimension": "length",
       "question": {
-        "en": "What is the official distance of a marathon, in kilometres?",
-        "es": "¿Cuál es la distancia oficial de un maratón, en kilómetros?"
+        "en": "How many kilometres does a full Ironman triathlon cover in total?",
+        "es": "¿Cuántos kilómetros cubre en total un triatlón Ironman completo?"
       },
       "hint": {
-        "en": "Between 10 and 100 km.",
-        "es": "Entre 10 y 100 km."
+        "en": "Between 100 and 500 km.",
+        "es": "Entre 100 y 500 km."
       },
       "explain": {
-        "en": "42.195 km — standardized in 1921 after the 1908 London Olympics course from Windsor to White City.",
-        "es": "42,195 km, fijados en 1921 a partir del recorrido de los Juegos de Londres de 1908, de Windsor al estadio de White City."
+        "en": "226.3 km in total: a 3.86 km swim, a 180.25 km bike ride and a 42.2 km marathon.",
+        "es": "226,3 km en total: 3,86 km de natación, 180,25 km de ciclismo y un maratón de 42,2 km."
       }
     },
     {
@@ -2879,7 +2879,7 @@
       },
       "question": {
         "en": "Saturn’s ring system spans about how many times Earth’s diameter?",
-        "es": "El sistema de anillos de Saturno mide unas cuantas veces el diámetro de la Tierra. ¿Cuántas?"
+        "es": "¿Cuántas veces más ancho que la Tierra es el sistema de anillos de Saturno?"
       },
       "hint": {
         "en": "Between 5× and 100×.",

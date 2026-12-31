@@ -10,16 +10,31 @@
       "difficulty": 2,
       "addedAt": "2026-12-31",
       "question": {
-        "en": "Which of these countries are landlocked? Select all that apply.",
-        "es": "¿Cuáles de estos países no tienen salida al mar? Marca todos los que correspondan."
+        "en": "Which of these countries are landlocked?",
+        "es": "¿Cuáles de estos países no tienen salida al mar?"
       },
       "options": [
-        { "en": "Bolivia", "es": "Bolivia" },
-        { "en": "Paraguay", "es": "Paraguay" },
-        { "en": "Peru", "es": "Perú" },
-        { "en": "Chile", "es": "Chile" }
+        {
+          "en": "Bolivia",
+          "es": "Bolivia"
+        },
+        {
+          "en": "Paraguay",
+          "es": "Paraguay"
+        },
+        {
+          "en": "Peru",
+          "es": "Perú"
+        },
+        {
+          "en": "Chile",
+          "es": "Chile"
+        }
       ],
-      "correct": [0, 1],
+      "correct": [
+        0,
+        1
+      ],
       "explain": {
         "en": "Bolivia and Paraguay are landlocked; Peru and Chile both have Pacific coastlines.",
         "es": "Bolivia y Paraguay no tienen salida al mar; Perú y Chile sí tienen costa en el Pacífico."
@@ -30,19 +45,34 @@
       "category": "geography",
       "status": "published",
       "source": "https://en.wikipedia.org/wiki/Atlantic_Ocean",
-      "difficulty": 2,
+      "difficulty": 3,
       "addedAt": "2026-12-31",
       "question": {
-        "en": "Which of these rivers flow into the Atlantic Ocean? Select all that apply.",
-        "es": "¿Cuáles de estos ríos desembocan en el océano Atlántico? Marca todos los que correspondan."
+        "en": "Which of these rivers flow into the Atlantic Ocean?",
+        "es": "¿Cuáles de estos ríos desembocan en el océano Atlántico?"
       },
       "options": [
-        { "en": "Amazon", "es": "Amazonas" },
-        { "en": "Tagus", "es": "Tajo" },
-        { "en": "Danube", "es": "Danubio" },
-        { "en": "Nile", "es": "Nilo" }
+        {
+          "en": "Amazon",
+          "es": "Amazonas"
+        },
+        {
+          "en": "Tagus",
+          "es": "Tajo"
+        },
+        {
+          "en": "Danube",
+          "es": "Danubio"
+        },
+        {
+          "en": "Nile",
+          "es": "Nilo"
+        }
       ],
-      "correct": [0, 1],
+      "correct": [
+        0,
+        1
+      ],
       "explain": {
         "en": "The Amazon and the Tagus flow into the Atlantic; the Danube reaches the Black Sea and the Nile the Mediterranean.",
         "es": "El Amazonas y el Tajo desembocan en el Atlántico; el Danubio va al mar Negro y el Nilo, al Mediterráneo."
@@ -56,16 +86,31 @@
       "difficulty": 1,
       "addedAt": "2026-12-31",
       "question": {
-        "en": "Which of these countries are member states of the European Union? Select all that apply.",
-        "es": "¿Cuáles de estos países son Estados miembros de la Unión Europea? Marca todos los que correspondan."
+        "en": "Which of these countries are member states of the European Union?",
+        "es": "¿Cuáles de estos países son Estados miembros de la Unión Europea?"
       },
       "options": [
-        { "en": "Spain", "es": "España" },
-        { "en": "France", "es": "Francia" },
-        { "en": "Norway", "es": "Noruega" },
-        { "en": "Switzerland", "es": "Suiza" }
+        {
+          "en": "Spain",
+          "es": "España"
+        },
+        {
+          "en": "France",
+          "es": "Francia"
+        },
+        {
+          "en": "Norway",
+          "es": "Noruega"
+        },
+        {
+          "en": "Switzerland",
+          "es": "Suiza"
+        }
       ],
-      "correct": [0, 1],
+      "correct": [
+        0,
+        1
+      ],
       "explain": {
         "en": "Spain and France are EU members; Norway and Switzerland stay outside the EU.",
         "es": "España y Francia son miembros de la UE; Noruega y Suiza se quedan fuera."
@@ -79,16 +124,31 @@
       "difficulty": 1,
       "addedAt": "2026-12-31",
       "question": {
-        "en": "Pick the countries with a Mediterranean coast — select every one that applies.",
-        "es": "Marca todos los países que dan al mar Mediterráneo."
+        "en": "Which of these countries have a Mediterranean coast?",
+        "es": "¿Cuáles de estos países dan al mar Mediterráneo?"
       },
       "options": [
-        { "en": "Spain", "es": "España" },
-        { "en": "Italy", "es": "Italia" },
-        { "en": "Portugal", "es": "Portugal" },
-        { "en": "Hungary", "es": "Hungría" }
+        {
+          "en": "Spain",
+          "es": "España"
+        },
+        {
+          "en": "Italy",
+          "es": "Italia"
+        },
+        {
+          "en": "Portugal",
+          "es": "Portugal"
+        },
+        {
+          "en": "Hungary",
+          "es": "Hungría"
+        }
       ],
-      "correct": [0, 1],
+      "correct": [
+        0,
+        1
+      ],
       "explain": {
         "en": "Spain and Italy have Mediterranean coasts; Portugal faces the Atlantic and Hungary is landlocked.",
         "es": "España e Italia tienen costa mediterránea; Portugal mira al Atlántico y Hungría no tiene salida al mar."
@@ -102,16 +162,31 @@
       "difficulty": 2,
       "addedAt": "2026-12-31",
       "question": {
-        "en": "Which of these languages are official in Spain? Select all that apply.",
-        "es": "¿Cuáles de estas lenguas son oficiales en España? Marca todas las que correspondan."
+        "en": "Which of these languages are official in Spain?",
+        "es": "¿Cuáles de estas lenguas son oficiales en España?"
       },
       "options": [
-        { "en": "Catalan", "es": "Catalán" },
-        { "en": "Basque", "es": "Euskera" },
-        { "en": "Portuguese", "es": "Portugués" },
-        { "en": "French", "es": "Francés" }
+        {
+          "en": "Catalan",
+          "es": "Catalán"
+        },
+        {
+          "en": "Basque",
+          "es": "Euskera"
+        },
+        {
+          "en": "Portuguese",
+          "es": "Portugués"
+        },
+        {
+          "en": "French",
+          "es": "Francés"
+        }
       ],
-      "correct": [0, 1],
+      "correct": [
+        0,
+        1
+      ],
       "explain": {
         "en": "Catalan and Basque are co-official in their regions alongside Spanish; Portuguese and French are not official in Spain.",
         "es": "El catalán y el euskera son cooficiales en sus territorios junto al castellano; el portugués y el francés no son oficiales en España."
@@ -122,19 +197,34 @@
       "category": "spain",
       "status": "published",
       "source": "https://en.wikipedia.org/wiki/Autonomous_communities_of_Spain",
-      "difficulty": 2,
+      "difficulty": 3,
       "addedAt": "2026-12-31",
       "question": {
-        "en": "Which of these autonomous communities border France? Select all that apply.",
-        "es": "¿Cuáles de estas comunidades autónomas limitan con Francia? Marca todas las que correspondan."
+        "en": "Which of these autonomous communities border France?",
+        "es": "¿Cuáles de estas comunidades autónomas limitan con Francia?"
       },
       "options": [
-        { "en": "Catalonia", "es": "Cataluña" },
-        { "en": "Aragon", "es": "Aragón" },
-        { "en": "Castile and León", "es": "Castilla y León" },
-        { "en": "Galicia", "es": "Galicia" }
+        {
+          "en": "Catalonia",
+          "es": "Cataluña"
+        },
+        {
+          "en": "Aragon",
+          "es": "Aragón"
+        },
+        {
+          "en": "Castile and León",
+          "es": "Castilla y León"
+        },
+        {
+          "en": "Galicia",
+          "es": "Galicia"
+        }
       ],
-      "correct": [0, 1],
+      "correct": [
+        0,
+        1
+      ],
       "explain": {
         "en": "Catalonia and Aragon share the Pyrenees border with France; Navarre and the Basque Country do too, while Castile and León and Galicia do not.",
         "es": "Cataluña y Aragón comparten la frontera pirenaica con Francia; Navarra y el País Vasco también, mientras que Castilla y León y Galicia no."
@@ -148,16 +238,31 @@
       "difficulty": 1,
       "addedAt": "2026-12-31",
       "question": {
-        "en": "Which of these are noble gases? Select all that apply.",
-        "es": "¿Cuáles de estos son gases nobles? Marca todos los que correspondan."
+        "en": "Which of these are noble gases?",
+        "es": "¿Cuáles de estos son gases nobles?"
       },
       "options": [
-        { "en": "Helium", "es": "Helio" },
-        { "en": "Neon", "es": "Neón" },
-        { "en": "Nitrogen", "es": "Nitrógeno" },
-        { "en": "Oxygen", "es": "Oxígeno" }
+        {
+          "en": "Helium",
+          "es": "Helio"
+        },
+        {
+          "en": "Neon",
+          "es": "Neón"
+        },
+        {
+          "en": "Nitrogen",
+          "es": "Nitrógeno"
+        },
+        {
+          "en": "Oxygen",
+          "es": "Oxígeno"
+        }
       ],
-      "correct": [0, 1],
+      "correct": [
+        0,
+        1
+      ],
       "explain": {
         "en": "Helium and neon sit in group 18 of the periodic table; nitrogen and oxygen are not noble gases.",
         "es": "El helio y el neón están en el grupo 18 de la tabla periódica; el nitrógeno y el oxígeno no son gases nobles."
@@ -171,16 +276,31 @@
       "difficulty": 1,
       "addedAt": "2026-12-31",
       "question": {
-        "en": "Which of these animals are mammals? Select all that apply.",
-        "es": "¿Cuáles de estos animales son mamíferos? Marca todos los que correspondan."
+        "en": "Which of these animals are mammals?",
+        "es": "¿Cuáles de estos animales son mamíferos?"
       },
       "options": [
-        { "en": "Bat", "es": "Murciélago" },
-        { "en": "Dolphin", "es": "Delfín" },
-        { "en": "Penguin", "es": "Pingüino" },
-        { "en": "Shark", "es": "Tiburón" }
+        {
+          "en": "Bat",
+          "es": "Murciélago"
+        },
+        {
+          "en": "Dolphin",
+          "es": "Delfín"
+        },
+        {
+          "en": "Penguin",
+          "es": "Pingüino"
+        },
+        {
+          "en": "Shark",
+          "es": "Tiburón"
+        }
       ],
-      "correct": [0, 1],
+      "correct": [
+        0,
+        1
+      ],
       "explain": {
         "en": "Bats and dolphins are mammals; penguins are birds and sharks are fish.",
         "es": "Los murciélagos y los delfines son mamíferos; los pingüinos son aves y los tiburones, peces."
@@ -194,16 +314,31 @@
       "difficulty": 1,
       "addedAt": "2026-12-31",
       "question": {
-        "en": "Which of these planets are gas giants? Select all that apply.",
-        "es": "¿Cuáles de estos planetas son gigantes gaseosos? Marca todos los que correspondan."
+        "en": "Which of these planets are gas giants?",
+        "es": "¿Cuáles de estos planetas son gigantes gaseosos?"
       },
       "options": [
-        { "en": "Jupiter", "es": "Júpiter" },
-        { "en": "Saturn", "es": "Saturno" },
-        { "en": "Mars", "es": "Marte" },
-        { "en": "Venus", "es": "Venus" }
+        {
+          "en": "Jupiter",
+          "es": "Júpiter"
+        },
+        {
+          "en": "Saturn",
+          "es": "Saturno"
+        },
+        {
+          "en": "Mars",
+          "es": "Marte"
+        },
+        {
+          "en": "Venus",
+          "es": "Venus"
+        }
       ],
-      "correct": [0, 1],
+      "correct": [
+        0,
+        1
+      ],
       "explain": {
         "en": "Jupiter and Saturn are gas giants; Mars and Venus are rocky planets.",
         "es": "Júpiter y Saturno son gigantes gaseosos; Marte y Venus son planetas rocosos."
@@ -217,16 +352,31 @@
       "difficulty": 2,
       "addedAt": "2026-12-31",
       "question": {
-        "en": "Which of these countries were Allied powers in the Second World War? Select all that apply.",
-        "es": "¿Cuáles de estos países fueron potencias aliadas en la Segunda Guerra Mundial? Marca todos los que correspondan."
+        "en": "Which of these countries were Allied powers in the Second World War?",
+        "es": "¿Cuáles de estos países fueron potencias aliadas en la Segunda Guerra Mundial?"
       },
       "options": [
-        { "en": "United Kingdom", "es": "Reino Unido" },
-        { "en": "Soviet Union", "es": "Unión Soviética" },
-        { "en": "Italy", "es": "Italia" },
-        { "en": "Japan", "es": "Japón" }
+        {
+          "en": "United Kingdom",
+          "es": "Reino Unido"
+        },
+        {
+          "en": "Soviet Union",
+          "es": "Unión Soviética"
+        },
+        {
+          "en": "Italy",
+          "es": "Italia"
+        },
+        {
+          "en": "Japan",
+          "es": "Japón"
+        }
       ],
-      "correct": [0, 1],
+      "correct": [
+        0,
+        1
+      ],
       "explain": {
         "en": "The United Kingdom and the Soviet Union fought with the Allies; Italy and Japan were Axis powers.",
         "es": "El Reino Unido y la Unión Soviética lucharon con los Aliados; Italia y Japón eran potencias del Eje."
@@ -240,16 +390,31 @@
       "difficulty": 1,
       "addedAt": "2026-12-31",
       "question": {
-        "en": "Which of these monuments were built in ancient Egypt? Select all that apply.",
-        "es": "¿Cuáles de estos monumentos se construyeron en el antiguo Egipto? Marca todos los que correspondan."
+        "en": "Which of these monuments were built in ancient Egypt?",
+        "es": "¿Cuáles de estos monumentos se construyeron en el antiguo Egipto?"
       },
       "options": [
-        { "en": "Great Pyramid of Giza", "es": "Gran Pirámide de Guiza" },
-        { "en": "Great Sphinx of Giza", "es": "Gran Esfinge de Guiza" },
-        { "en": "Colosseum", "es": "Coliseo" },
-        { "en": "Parthenon", "es": "Partenón" }
+        {
+          "en": "Great Pyramid of Giza",
+          "es": "Gran Pirámide de Guiza"
+        },
+        {
+          "en": "Great Sphinx of Giza",
+          "es": "Gran Esfinge de Guiza"
+        },
+        {
+          "en": "Colosseum",
+          "es": "Coliseo"
+        },
+        {
+          "en": "Parthenon",
+          "es": "Partenón"
+        }
       ],
-      "correct": [0, 1],
+      "correct": [
+        0,
+        1
+      ],
       "explain": {
         "en": "The Giza pyramid and Sphinx are ancient Egyptian; the Colosseum is Roman and the Parthenon Greek.",
         "es": "La pirámide y la Esfinge de Guiza son del antiguo Egipto; el Coliseo es romano y el Partenón, griego."
@@ -263,16 +428,31 @@
       "difficulty": 2,
       "addedAt": "2026-12-31",
       "question": {
-        "en": "Which of these films were directed by Steven Spielberg? Select all that apply.",
-        "es": "¿Cuáles de estas películas dirigió Steven Spielberg? Marca todas las que correspondan."
+        "en": "Which of these films were directed by Steven Spielberg?",
+        "es": "¿Cuáles de estas películas dirigió Steven Spielberg?"
       },
       "options": [
-        { "en": "Jaws", "es": "Tiburón" },
-        { "en": "Jurassic Park", "es": "Parque Jurásico" },
-        { "en": "Pulp Fiction", "es": "Pulp Fiction" },
-        { "en": "The Godfather", "es": "El padrino" }
+        {
+          "en": "Jaws",
+          "es": "Tiburón"
+        },
+        {
+          "en": "Jurassic Park",
+          "es": "Parque Jurásico"
+        },
+        {
+          "en": "Pulp Fiction",
+          "es": "Pulp Fiction"
+        },
+        {
+          "en": "The Godfather",
+          "es": "El padrino"
+        }
       ],
-      "correct": [0, 1],
+      "correct": [
+        0,
+        1
+      ],
       "explain": {
         "en": "Spielberg directed Jaws and Jurassic Park; Pulp Fiction is Tarantino’s and The Godfather is Coppola’s.",
         "es": "Spielberg dirigió Tiburón y Parque Jurásico; Pulp Fiction es de Tarantino y El padrino, de Coppola."
@@ -286,16 +466,31 @@
       "difficulty": 1,
       "addedAt": "2026-12-31",
       "question": {
-        "en": "Which of these animated films were made by Pixar? Select all that apply.",
-        "es": "¿Cuáles de estas películas de animación son de Pixar? Marca todas las que correspondan."
+        "en": "Which of these animated films were made by Pixar?",
+        "es": "¿Cuáles de estas películas de animación son de Pixar?"
       },
       "options": [
-        { "en": "Toy Story", "es": "Toy Story" },
-        { "en": "Finding Nemo", "es": "Buscando a Nemo" },
-        { "en": "Shrek", "es": "Shrek" },
-        { "en": "Ice Age", "es": "Ice Age" }
+        {
+          "en": "Toy Story",
+          "es": "Toy Story"
+        },
+        {
+          "en": "Finding Nemo",
+          "es": "Buscando a Nemo"
+        },
+        {
+          "en": "Shrek",
+          "es": "Shrek"
+        },
+        {
+          "en": "Ice Age",
+          "es": "Ice Age"
+        }
       ],
-      "correct": [0, 1],
+      "correct": [
+        0,
+        1
+      ],
       "explain": {
         "en": "Toy Story and Finding Nemo are Pixar films; Shrek is DreamWorks and Ice Age is Blue Sky.",
         "es": "Toy Story y Buscando a Nemo son de Pixar; Shrek es de DreamWorks e Ice Age, de Blue Sky."
@@ -309,16 +504,31 @@
       "difficulty": 1,
       "addedAt": "2026-12-31",
       "question": {
-        "en": "Which of these are string instruments? Select all that apply.",
-        "es": "¿Cuáles de estos son instrumentos de cuerda? Marca todos los que correspondan."
+        "en": "Which of these are string instruments?",
+        "es": "¿Cuáles de estos son instrumentos de cuerda?"
       },
       "options": [
-        { "en": "Violin", "es": "Violín" },
-        { "en": "Cello", "es": "Violonchelo" },
-        { "en": "Flute", "es": "Flauta" },
-        { "en": "Trumpet", "es": "Trompeta" }
+        {
+          "en": "Violin",
+          "es": "Violín"
+        },
+        {
+          "en": "Cello",
+          "es": "Violonchelo"
+        },
+        {
+          "en": "Flute",
+          "es": "Flauta"
+        },
+        {
+          "en": "Trumpet",
+          "es": "Trompeta"
+        }
       ],
-      "correct": [0, 1],
+      "correct": [
+        0,
+        1
+      ],
       "explain": {
         "en": "The violin and cello are bowed string instruments; the flute and trumpet are wind instruments.",
         "es": "El violín y el violonchelo son instrumentos de cuerda frotada; la flauta y la trompeta son de viento."

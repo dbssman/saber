@@ -11,8 +11,8 @@
       "addedAt": "2026-12-30",
       "correct": 2,
       "question": {
-        "en": "The Tagus and the Ebro run neck and neck. Which is the longest river in Iberia?",
-        "es": "El Tajo y el Ebro van casi a la par. ¿Cuál es el río más largo de la península ibérica?"
+        "en": "Which is the longest river on the Iberian Peninsula?",
+        "es": "¿Cuál es el río más largo de la península ibérica?"
       },
       "options": [
         {
@@ -46,8 +46,8 @@
       "addedAt": "2026-12-30",
       "correct": 3,
       "question": {
-        "en": "One gas quietly dominates every breath you take. Which is it?",
-        "es": "Un gas domina en silencio cada respiración. ¿Cuál es?"
+        "en": "Which gas makes up most of Earth’s atmosphere?",
+        "es": "¿Qué gas constituye la mayor parte de la atmósfera terrestre?"
       },
       "options": [
         {
@@ -81,8 +81,8 @@
       "addedAt": "2026-12-30",
       "correct": 3,
       "question": {
-        "en": "Which vitamin does your skin start making the moment sunlight hits it?",
-        "es": "¿Qué vitamina empieza a fabricar tu piel en cuanto le da el sol?"
+        "en": "Which vitamin does human skin produce when exposed to sunlight?",
+        "es": "¿Qué vitamina produce la piel humana al exponerse al sol?"
       },
       "options": [
         {
@@ -117,7 +117,7 @@
       "correct": 2,
       "question": {
         "en": "Who directed “Pulp Fiction” (1994)?",
-        "es": "¿Quién dirigió “Pulp Fiction” (1994)?"
+        "es": "¿Quién dirigió «Pulp Fiction» (1994)?"
       },
       "options": [
         {
@@ -174,7 +174,7 @@
       ],
       "explain": {
         "en": "Bong Joon-ho’s “Parasite” took Best Picture at the 92nd Academy Awards in 2020.",
-        "es": "“Parásitos”, de Bong Joon-ho, ganó Mejor Película en la 92.ª edición de los Óscar (2020)."
+        "es": "«Parásitos», de Bong Joon-ho, ganó Mejor Película en la 92.ª edición de los Óscar (2020)."
       }
     },
     {
@@ -186,8 +186,8 @@
       "addedAt": "2026-12-30",
       "correct": 0,
       "question": {
-        "en": "Which band gave the world “The Dark Side of the Moon” (1973)?",
-        "es": "¿Qué banda regaló al mundo “The Dark Side of the Moon” (1973)?"
+        "en": "Which band released “The Dark Side of the Moon” (1973)?",
+        "es": "¿Qué banda publicó «The Dark Side of the Moon» (1973)?"
       },
       "options": [
         {
@@ -314,7 +314,7 @@
       ],
       "explain": {
         "en": "Possibly from the French “l’œuf” (egg) — a zero is shaped just like an egg.",
-        "es": "Quizá del francés “l’œuf” (huevo): un cero se parece mucho a un huevo."
+        "es": "Quizá del francés «l’œuf» (huevo): un cero se parece mucho a un huevo."
       }
     },
     {
@@ -361,7 +361,7 @@
       "addedAt": "2026-12-30",
       "correct": 2,
       "question": {
-        "en": "In which year did the Berlin Wall open?",
+        "en": "In which year did the Berlin Wall fall?",
         "es": "¿En qué año cayó el Muro de Berlín?"
       },
       "options": [
@@ -466,8 +466,8 @@
       "addedAt": "2026-12-30",
       "correct": 1,
       "question": {
-        "en": "Which planet answers to the nickname “the Red Planet”?",
-        "es": "¿Qué planeta responde al apodo de “planeta rojo”?"
+        "en": "Which planet is known as the Red Planet?",
+        "es": "¿Qué planeta se conoce como el «planeta rojo»?"
       },
       "options": [
         {
@@ -497,7 +497,7 @@
       "category": "geography",
       "status": "published",
       "source": "https://en.wikipedia.org/wiki/Antarctic_desert",
-      "difficulty": 2,
+      "difficulty": 3,
       "addedAt": "2026-12-30",
       "correct": 0,
       "question": {
@@ -629,7 +629,7 @@
       ],
       "explain": {
         "en": "The symbol comes from “kalium”, the Latin name for potassium.",
-        "es": "El símbolo viene de “kalium”, el nombre latino del potasio."
+        "es": "El símbolo viene de «kalium», el nombre latino del potasio."
       }
     },
     {
@@ -672,7 +672,7 @@
       "category": "science",
       "status": "published",
       "source": "https://en.wikipedia.org/wiki/Nicolaus_Copernicus",
-      "difficulty": 2,
+      "difficulty": 3,
       "addedAt": "2026-12-30",
       "correct": 0,
       "question": {
@@ -699,7 +699,7 @@
       ],
       "explain": {
         "en": "Copernicus’s “De revolutionibus” argued that Earth and the planets orbit the Sun.",
-        "es": "El “De revolutionibus” de Copérnico sostenía que la Tierra y los planetas giran alrededor del Sol."
+        "es": "El «De revolutionibus» de Copérnico sostenía que la Tierra y los planetas giran alrededor del Sol."
       }
     },
     {
@@ -707,7 +707,7 @@
       "category": "science",
       "status": "published",
       "source": "https://en.wikipedia.org/wiki/Aluminium",
-      "difficulty": 2,
+      "difficulty": 3,
       "addedAt": "2026-12-30",
       "correct": 2,
       "question": {
@@ -777,7 +777,7 @@
       "category": "space",
       "status": "published",
       "source": "https://en.wikipedia.org/wiki/Proxima_Centauri",
-      "difficulty": 2,
+      "difficulty": 3,
       "addedAt": "2026-12-30",
       "correct": 1,
       "question": {
@@ -957,7 +957,7 @@
       "correct": 0,
       "question": {
         "en": "Who directed the 1975 blockbuster “Jaws”?",
-        "es": "¿Quién dirigió el taquillazo de 1975 “Tiburón”?"
+        "es": "¿Quién dirigió el taquillazo de 1975 «Tiburón»?"
       },
       "options": [
         {
@@ -979,7 +979,7 @@
       ],
       "explain": {
         "en": "“Jaws” was Steven Spielberg’s breakthrough and is often called the first summer blockbuster.",
-        "es": "“Tiburón” consagró a Steven Spielberg y suele considerarse el primer gran taquillazo del verano."
+        "es": "«Tiburón» consagró a Steven Spielberg y suele considerarse el primer gran taquillazo del verano."
       }
     },
     {
@@ -992,7 +992,7 @@
       "correct": 2,
       "question": {
         "en": "Who stars opposite Ingrid Bergman in the 1942 classic “Casablanca”?",
-        "es": "¿Quién protagoniza junto a Ingrid Bergman el clásico “Casablanca” (1942)?"
+        "es": "¿Quién protagoniza junto a Ingrid Bergman el clásico «Casablanca» (1942)?"
       },
       "options": [
         {
@@ -1022,7 +1022,7 @@
       "category": "film",
       "status": "published",
       "source": "https://en.wikipedia.org/wiki/Spirited_Away",
-      "difficulty": 2,
+      "difficulty": 3,
       "addedAt": "2026-12-30",
       "correct": 1,
       "question": {
@@ -1049,7 +1049,7 @@
       ],
       "explain": {
         "en": "Hayao Miyazaki’s “Spirited Away” took the prize, giving Studio Ghibli its first Oscar.",
-        "es": "“El viaje de Chihiro”, de Hayao Miyazaki, se llevó el premio y dio a Studio Ghibli su primer Óscar."
+        "es": "«El viaje de Chihiro», de Hayao Miyazaki, se llevó el premio y dio a Studio Ghibli su primer Óscar."
       }
     },
     {
@@ -1062,7 +1062,7 @@
       "correct": 2,
       "question": {
         "en": "Which composer wrote the Ninth Symphony, whose finale features “Ode to Joy”?",
-        "es": "¿Qué compositor escribió la Novena Sinfonía, cuya parte final incluye la “Oda a la alegría”?"
+        "es": "¿Qué compositor escribió la Novena Sinfonía, cuya parte final incluye la «Oda a la alegría»?"
       },
       "options": [
         {
@@ -1097,7 +1097,7 @@
       "correct": 3,
       "question": {
         "en": "In sheet music, what does the Italian marking “forte” tell you to do?",
-        "es": "En una partitura, ¿qué indica la marca italiana “forte”?"
+        "es": "En una partitura, ¿qué indica la marca italiana «forte»?"
       },
       "options": [
         {
@@ -1119,7 +1119,7 @@
       ],
       "explain": {
         "en": "“Forte” means loud, often shortened to “f”; its opposite is “piano” (soft).",
-        "es": "“Forte” significa fuerte y se abrevia “f”; su contrario es “piano” (suave)."
+        "es": "«Forte» significa fuerte y se abrevia «f»; su contrario es «piano» (suave)."
       }
     },
     {
@@ -1127,7 +1127,7 @@
       "category": "music",
       "status": "published",
       "source": "https://en.wikipedia.org/wiki/Yo-Yo_Ma",
-      "difficulty": 2,
+      "difficulty": 3,
       "addedAt": "2026-12-30",
       "correct": 1,
       "question": {
@@ -1342,7 +1342,7 @@
       "correct": 0,
       "question": {
         "en": "Who painted “Las Meninas”, now hanging in Madrid’s Prado Museum?",
-        "es": "¿Quién pintó “Las meninas”, que hoy cuelga en el Museo del Prado?"
+        "es": "¿Quién pintó «Las meninas», que hoy cuelga en el Museo del Prado?"
       },
       "options": [
         {
@@ -1517,7 +1517,7 @@
       "correct": 0,
       "question": {
         "en": "Which Latin phrase is shortened to “a.m.” on the 12-hour clock?",
-        "es": "¿De qué expresión latina viene la abreviatura “a. m.”?"
+        "es": "¿De qué expresión latina viene la abreviatura «a. m.»?"
       },
       "options": [
         {
@@ -1539,7 +1539,7 @@
       ],
       "explain": {
         "en": "“Ante meridiem” is Latin for “before midday”; “p.m.” stands for post meridiem.",
-        "es": "“Ante meridiem” significa en latín “antes del mediodía”; “p. m.” viene de post meridiem."
+        "es": "«Ante meridiem» significa en latín «antes del mediodía»; «p. m.» viene de post meridiem."
       }
     },
     {
@@ -1679,7 +1679,7 @@
       ],
       "explain": {
         "en": "Guacamole takes its name from the Nahuatl “ahuacamolli” — avocado sauce.",
-        "es": "El guacamole debe su nombre al náhuatl “ahuacamolli”: salsa de aguacate."
+        "es": "El guacamole debe su nombre al náhuatl «ahuacamolli»: salsa de aguacate."
       }
     },
     {

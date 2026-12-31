@@ -10,7 +10,10 @@
       "difficulty": 2,
       "addedAt": "2026-12-31",
       "answer": 203000000,
-      "unit": { "en": "people", "es": "habitantes" },
+      "unit": {
+        "en": "people",
+        "es": "habitantes"
+      },
       "question": {
         "en": "Roughly how many people live in Brazil?",
         "es": "¿Cuántas personas viven aproximadamente en Brasil?"
@@ -32,7 +35,10 @@
       "difficulty": 2,
       "addedAt": "2026-12-31",
       "answer": 26600000,
-      "unit": { "en": "people", "es": "habitantes" },
+      "unit": {
+        "en": "people",
+        "es": "habitantes"
+      },
       "question": {
         "en": "What is the population of Australia, roughly?",
         "es": "¿Cuál es la población aproximada de Australia?"
@@ -54,7 +60,10 @@
       "difficulty": 1,
       "addedAt": "2026-12-31",
       "answer": 335000000,
-      "unit": { "en": "people", "es": "habitantes" },
+      "unit": {
+        "en": "people",
+        "es": "habitantes"
+      },
       "question": {
         "en": "How many residents does the United States have, approximately?",
         "es": "¿Cuántos residentes tiene aproximadamente Estados Unidos?"
@@ -72,44 +81,51 @@
       "id": "num-04",
       "category": "spain",
       "status": "published",
-      "source": "https://en.wikipedia.org/wiki/Demographics_of_Spain",
-      "difficulty": 1,
+      "source": "https://en.wikipedia.org/wiki/Teide",
+      "difficulty": 2,
       "addedAt": "2026-12-31",
-      "answer": 48600000,
-      "unit": { "en": "people", "es": "habitantes" },
+      "answer": 3715,
+      "unit": {
+        "en": "m",
+        "es": "m"
+      },
       "question": {
-        "en": "Could you estimate the number of inhabitants in Spain?",
-        "es": "¿Sabrías estimar el número de habitantes de España?"
+        "en": "How high is Mount Teide, Spain’s highest peak, in metres?",
+        "es": "¿Cuántos metros mide el Teide, el pico más alto de España?"
       },
       "hint": {
-        "en": "Between 40 and 55 million.",
-        "es": "Entre 40 y 55 millones."
+        "en": "Between 2,500 and 5,000 m.",
+        "es": "Entre 2.500 y 5.000 m."
       },
       "explain": {
-        "en": "About 48.6 million at the start of 2024.",
-        "es": "Unos 48,6 millones a principios de 2024."
-      }
+        "en": "3,715 metres above sea level on Tenerife, according to Spain’s National Geographic Institute (IGN).",
+        "es": "3.715 metros sobre el nivel del mar en Tenerife, según el Instituto Geográfico Nacional (IGN)."
+      },
+      "dimension": "length"
     },
     {
       "id": "num-05",
       "category": "spain",
       "status": "published",
-      "source": "https://en.wikipedia.org/wiki/Autonomous_communities_of_Spain",
-      "difficulty": 1,
+      "source": "https://en.wikipedia.org/wiki/Provinces_of_Spain",
+      "difficulty": 2,
       "addedAt": "2026-12-31",
-      "answer": 17,
-      "unit": { "en": "communities", "es": "comunidades" },
+      "answer": 50,
+      "unit": {
+        "en": "provinces",
+        "es": "provincias"
+      },
       "question": {
-        "en": "How many autonomous communities does Spain have?",
-        "es": "¿Cuántas comunidades autónomas tiene España?"
+        "en": "How many provinces make up Spain?",
+        "es": "¿Cuántas provincias tiene España?"
       },
       "hint": {
-        "en": "More than 10, fewer than 25.",
-        "es": "Más de 10 y menos de 25."
+        "en": "Between 30 and 70.",
+        "es": "Entre 30 y 70."
       },
       "explain": {
-        "en": "Seventeen communities, plus the two autonomous cities of Ceuta and Melilla.",
-        "es": "Diecisiete comunidades, además de las dos ciudades autónomas de Ceuta y Melilla."
+        "en": "Spain is divided into 50 provinces across 17 autonomous communities, plus Ceuta and Melilla.",
+        "es": "España se divide en 50 provincias repartidas en 17 comunidades autónomas, más Ceuta y Melilla."
       }
     },
     {
@@ -120,7 +136,10 @@
       "difficulty": 2,
       "addedAt": "2026-12-31",
       "answer": 88,
-      "unit": { "en": "days", "es": "días" },
+      "unit": {
+        "en": "days",
+        "es": "días"
+      },
       "dimension": "time",
       "question": {
         "en": "How many Earth days does Mercury take to orbit the Sun?",
@@ -140,10 +159,13 @@
       "category": "space",
       "status": "published",
       "source": "https://en.wikipedia.org/wiki/Sun",
-      "difficulty": 2,
+      "difficulty": 3,
       "addedAt": "2026-12-31",
       "answer": 109,
-      "unit": { "en": "times", "es": "veces" },
+      "unit": {
+        "en": "times",
+        "es": "veces"
+      },
       "question": {
         "en": "How many times wider is the Sun’s diameter than Earth’s?",
         "es": "¿Cuántas veces es mayor el diámetro del Sol que el de la Tierra?"
@@ -165,7 +187,10 @@
       "difficulty": 1,
       "addedAt": "2026-12-31",
       "answer": 206,
-      "unit": { "en": "bones", "es": "huesos" },
+      "unit": {
+        "en": "bones",
+        "es": "huesos"
+      },
       "question": {
         "en": "How many bones are there in an adult human body?",
         "es": "¿Cuántos huesos tiene el cuerpo humano adulto?"
@@ -187,7 +212,10 @@
       "difficulty": 2,
       "addedAt": "2026-12-31",
       "answer": 46,
-      "unit": { "en": "chromosomes", "es": "cromosomas" },
+      "unit": {
+        "en": "chromosomes",
+        "es": "cromosomas"
+      },
       "question": {
         "en": "How many chromosomes do human body cells normally contain?",
         "es": "¿Cuántos cromosomas tienen normalmente las células del cuerpo humano?"
@@ -205,23 +233,25 @@
       "id": "num-10",
       "category": "sport",
       "status": "published",
-      "source": "https://en.wikipedia.org/wiki/Marathon",
-      "difficulty": 1,
+      "source": "https://en.wikipedia.org/wiki/Maximum_break",
+      "difficulty": 3,
       "addedAt": "2026-12-31",
-      "answer": 42.195,
-      "unit": { "en": "km", "es": "km" },
-      "dimension": "length",
+      "answer": 147,
+      "unit": {
+        "en": "points",
+        "es": "puntos"
+      },
       "question": {
-        "en": "How many kilometres long is a marathon?",
-        "es": "¿Cuántos kilómetros mide un maratón?"
+        "en": "How many points is a standard maximum break in snooker?",
+        "es": "¿Cuántos puntos vale una tacada máxima estándar en snooker?"
       },
       "hint": {
-        "en": "Between 30 and 60 km.",
-        "es": "Entre 30 y 60 km."
+        "en": "Between 100 and 200 points.",
+        "es": "Entre 100 y 200 puntos."
       },
       "explain": {
-        "en": "Exactly 42.195 km, a distance fixed in 1921.",
-        "es": "Exactamente 42,195 km, una distancia fijada en 1921."
+        "en": "147 points: potting all 15 reds with 15 blacks (120) followed by the six colours in order (27).",
+        "es": "147 puntos: embocar las 15 bolas rojas siempre con la negra (120) y después las seis de color en orden (27)."
       }
     }
   ]

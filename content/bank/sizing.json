@@ -12,7 +12,10 @@
       "answer": 4.4,
       "min": 1,
       "max": 30,
-      "unit": { "en": "× longer", "es": "× más largo" },
+      "unit": {
+        "en": "× longer",
+        "es": "× más largo"
+      },
       "question": {
         "en": "A standard football pitch is about how many times longer than a tennis court?",
         "es": "¿Cuántas veces más largo es un campo de fútbol reglamentario que una pista de tenis?"
@@ -36,7 +39,10 @@
       "answer": 3.55,
       "min": 0.5,
       "max": 30,
-      "unit": { "en": "× taller", "es": "× más alta" },
+      "unit": {
+        "en": "× taller",
+        "es": "× más alta"
+      },
       "question": {
         "en": "The Eiffel Tower is about how many times taller than the Statue of Liberty including its pedestal?",
         "es": "¿Cuántas veces más alta es la torre Eiffel que la Estatua de la Libertad con su pedestal?"
@@ -60,7 +66,10 @@
       "answer": 1.66,
       "min": 0.5,
       "max": 10,
-      "unit": { "en": "× taller", "es": "× más alta" },
+      "unit": {
+        "en": "× taller",
+        "es": "× más alta"
+      },
       "question": {
         "en": "How many times taller is the Sagrada Família’s central tower (172.5 m) than Seville’s Giralda (104 m)?",
         "es": "¿Cuántas veces más alta es la torre central de la Sagrada Família (172,5 m) que la Giralda de Sevilla (104 m)?"
@@ -84,7 +93,10 @@
       "answer": 25,
       "min": 1,
       "max": 200,
-      "unit": { "en": "× heavier", "es": "× más pesada" },
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesada"
+      },
       "question": {
         "en": "An adult blue whale is about how many times heavier than an adult African elephant?",
         "es": "¿Cuántas veces más pesa una ballena azul adulta que un elefante africano adulto?"
@@ -103,15 +115,18 @@
       "category": "space",
       "status": "published",
       "source": "https://en.wikipedia.org/wiki/Rings_of_Saturn",
-      "difficulty": 2,
+      "difficulty": 3,
       "addedAt": "2026-12-31",
       "answer": 22,
       "min": 1,
       "max": 200,
-      "unit": { "en": "× wider", "es": "× más ancho" },
+      "unit": {
+        "en": "× wider",
+        "es": "× más ancho"
+      },
       "question": {
         "en": "Saturn’s ring system spans about how many times Earth’s diameter?",
-        "es": "El sistema de anillos de Saturno mide unas cuantas veces el diámetro de la Tierra. ¿Cuántas?"
+        "es": "¿Cuántas veces más ancho que la Tierra es el sistema de anillos de Saturno?"
       },
       "hint": {
         "en": "Between 5× and 100×.",
@@ -132,7 +147,10 @@
       "answer": 1.41,
       "min": 0.8,
       "max": 3,
-      "unit": { "en": "× taller", "es": "× más alto" },
+      "unit": {
+        "en": "× taller",
+        "es": "× más alto"
+      },
       "question": {
         "en": "An A4 sheet of paper is about how many times taller than it is wide?",
         "es": "¿Cuántas veces más alto que ancho es un folio A4?"
@@ -151,12 +169,15 @@
       "category": "landmark",
       "status": "published",
       "source": "https://en.wikipedia.org/wiki/Great_Pyramid_of_Giza",
-      "difficulty": 2,
+      "difficulty": 3,
       "addedAt": "2026-12-31",
       "answer": 86,
       "min": 1,
       "max": 300,
-      "unit": { "en": "× taller", "es": "× más alta" },
+      "unit": {
+        "en": "× taller",
+        "es": "× más alta"
+      },
       "question": {
         "en": "The Great Pyramid of Giza was originally about how many times taller than an adult person?",
         "es": "¿Cuántas veces más alta era originalmente la Gran Pirámide de Guiza que una persona adulta?"
@@ -180,7 +201,10 @@
       "answer": 7.5,
       "min": 1,
       "max": 50,
-      "unit": { "en": "× faster", "es": "× más rápido" },
+      "unit": {
+        "en": "× faster",
+        "es": "× más rápido"
+      },
       "question": {
         "en": "Usain Bolt’s 100 m world record (9.58 s) is about how many times faster than a brisk walk at 5 km/h?",
         "es": "¿Cuántas veces más rápido es el récord mundial de Usain Bolt en 100 m (9,58 s) que un paseo rápido a 5 km/h?"
