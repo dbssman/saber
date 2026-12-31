@@ -123,10 +123,10 @@ draw with the same builder from a random RNG.
   days (1–14; 1 = single quick run), startDate }`. Day *n* uses
   `startDate + (n-1)` days as the deterministic daily seed, so every participant/device in a
   tournament gets the same round for that day.
-- Stored locally in `localStorage` (`saber.v1`: `customPresets`, `tournaments`) for all players
-  today; the schema mirrors the Supabase tables in
-  `supabase/migrations/20261231000001_presets_tournaments.sql` (`user_presets`, `tournaments`,
-  owner-only RLS) so registered-user sync can be switched on later without a data migration.
+- Stored locally in `localStorage` (`saber.v1`: `customPresets`, `tournaments`) for offline play
+  and synced to the custom backend when signed in: `src/sync.js` + `GET/POST /api/sync` persist
+  them in SQLite tables `user_presets` and `tournaments` (`src/migrations/001_init.sql`,
+  owner-scoped by session user). See [BACKEND.md](BACKEND.md).
 
 ## 5. Game modes (opt-in, hot-seat, pure engines in `public/logic.js`)
 
@@ -193,12 +193,12 @@ wedges/sections/tiles and a rematch button.
 4. `feat(ui): add category and preset picker, new question types and game modes` — app UI,
    i18n EN/ES, CSS, SW bump, UI tests.
 5. `feat(presets): add local custom preset builder and tournaments` — builder/tournament UI,
-   local persistence, Supabase migration + docs/tests.
+   local persistence, custom backend sync schema + docs/tests.
 6. `docs: document shipped feature expansion` — README/report updates after verification.
 
 All six phases are implemented: custom presets and single-run/multi-day tournaments are
 playable locally from the home screen (`My presets & tournaments`), persisted in
-`localStorage` (`saber.v1.customPresets` / `saber.v1.tournaments`), and mirrored by the
-Supabase migration above for future registered-user sync. Game modes are reachable from the
-home **Game modes · opt-in** cards (only compatible modes are shown for the chosen preset,
-e.g. the answer grid appears only when the mix includes a `rarity` prompt).
+`localStorage` (`saber.v1.customPresets` / `saber.v1.tournaments`), and synced to the custom
+backend (`user_presets` / `tournaments` tables via `/api/sync`) when signed in. Game modes are
+reachable from the home **Game modes · opt-in** cards (only compatible modes are shown for the
+chosen preset, e.g. the answer grid appears only when the mix includes a `rarity` prompt).

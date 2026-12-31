@@ -1,7 +1,7 @@
 # Saber — Operations runbook
 
-Short day-2 checklist for the Saber production service. Full setup and Railway
-steps live in [docs/DEPLOYMENT.md](DEPLOYMENT.md).
+Short day-2 checklist for the Saber production service. Full setup lives in
+[DEPLOYMENT.md](DEPLOYMENT.md) and [BACKEND.md](BACKEND.md).
 
 ## Environment checklist
 
@@ -10,80 +10,84 @@ Before/after any deploy, confirm the service variables in Railway:
 - [ ] `NODE_ENV=production` (host defaults to `0.0.0.0`, info logs enabled)
 - [ ] `PORT` left to Railway (injected at runtime); `HOST` unset
 - [ ] `SITE_URL=https://<public-domain>` matches the active domain (including
-      custom domains)
-- [ ] `SUPABASE_URL` + `SUPABASE_ANON_KEY` are either **both** set (public anon
-      key only — never a service-role/secret key) or **both** empty
-- [ ] `LOG_LEVEL` is `info` (or `warn`/`error`); use `silent` only if logs are
-      shipped elsewhere
-- [ ] No secrets in git, `.env.example`, logs or `/api/config`
+      custom domains; also used for the Google OAuth redirect URI)
+- [ ] `DATA_DIR=/data` and a Railway volume is mounted at `/data` (SQLite
+      `saber.sqlite` survives deploys/restarts)
+- [ ] `GOOGLE_CLIENT_ID` + `GOOGLE_CLIENT_SECRET` both set to enable Google
+      sign-in, or both empty for local-only mode (never commit the secret)
+- [ ] `LOG_LEVEL` is `info` (or `warn`/`error`; `silent` only if logs ship elsewhere)
+- [ ] No secrets in git, `.env.example`, logs, `/api/config` or browser JS
 
-After a domain change update `SITE_URL`, redeploy, and re-check
-`/robots.txt` + `/sitemap.xml` for the new absolute URLs. With Supabase auth
-enabled, also update Supabase URL Configuration and Google OAuth redirect URLs.
+After a domain change update `SITE_URL`, update the Google OAuth client's
+authorized redirect URI (`https://<domain>/api/auth/google/callback`), redeploy,
+and re-check `/robots.txt` + `/sitemap.xml`.
 
 ## Pre-deploy / post-deploy verification
 
 ```bash
-npm test                                          # full suite incl. production.test.js
+npm test                                          # full suite incl. backend.test.js + production.test.js
 npm run questions:validate -- --strict
 npm run questions:rework -- --check --strict
 
 # Local production-like check
-NODE_ENV=production HOST=127.0.0.1 PORT=8080 SITE_URL=http://127.0.0.1:8080 \
+DATA_DIR=/tmp/saber-data NODE_ENV=production HOST=127.0.0.1 PORT=8080 SITE_URL=http://127.0.0.1:8080 \
   node src/server.js
 node scripts/smoke.js http://127.0.0.1:8080
 
-# After the orchestrator deploys to Railway
+# After Railway deploys
 npm run smoke -- https://<domain>
 ```
 
-Smoke success prints 10 `ok` lines and `SMOKE-OK`; any `FAIL` line exits `1`.
-Checklist after deploy:
+Post-deploy checklist:
 
-- [ ] `GET /api/health` → `200`, `ok:true`, `app:"saber"`, expected `version`
-      (from `package.json`), `features.auth` matches Supabase config and
-      `features.groups` is `true` (with `groups` room count)
-- [ ] Smoke script passes all 10 checks (SEO, robots/sitemap, manifest, SW
-      no-cache, og-image 1200×630, config, gzip, security headers)
-- [ ] Groups API smoke: create a room via `POST /api/groups`, confirm
-      `GET /api/groups/:code` returns it and `/api/health` shows `groups: 1`
-- [ ] Response headers include CSP, `nosniff`, `Referrer-Policy`,
-      `Permissions-Policy`, `X-Frame-Options: DENY`, and HSTS on HTTPS
-- [ ] Deployment logs show the `listening` line with `url`, `host`, `port` and
-      `authEnabled`; request lines are single-line JSON without query strings
-- [ ] Service worker updates cleanly in a browser (no console/CSP errors);
-      bump `SW_VERSION` in `public/sw.js` when precache/caching changes
+- [ ] `GET /api/health` → `200`, `ok:true`, `app:"saber"`, expected `version`,
+      `features.auth` matches Google env config, `features.sync:true`,
+      `features.groups:true`, `groups` count from persistent store
+- [ ] `GET /api/config` → `{ ok:true, authEnabled:<bool>, provider:"google" }`
+- [ ] Smoke passes all 10 checks (health, SEO/PWA shell, robots/sitemap,
+      manifest, SW no-cache, og-image, config, gzip, security headers)
+- [ ] Groups persistence: create a room, finish a session, redeploy/restart,
+      confirm the room still serves its final leaderboard and `/data` volume
+      contains `saber.sqlite`
+- [ ] Auth flow (when Google credentials set): start sign-in → Google consent →
+      callback → `saber_session` HttpOnly cookie → `/api/auth/me` returns user;
+      sync persists a run (`POST/GET /api/sync`)
+- [ ] Response headers include strict self-only CSP, `nosniff`,
+      `Referrer-Policy`, `Permissions-Policy`, `X-Frame-Options: DENY`, HSTS
+      on HTTPS
+- [ ] Deployment logs show `listening` (`url`, `host`, `port`, `authEnabled`);
+      request logs contain no query strings/tokens
+- [ ] Service worker updates cleanly (`SW_VERSION` bumped when precache/script
+      changes)
 
 ## Incident basics
 
 | Symptom | First checks | Action |
 |---|---|---|
-| Railway deploy fails / healthcheck times out | Build logs; runtime logs for `Saber failed to start` / `EADDRINUSE`; `PORT` not set manually | Fix env or code, redeploy. Healthcheck is `/api/health`, timeout 30 s. |
-| `/api/health` 200 but site looks stale / wrong canonical URLs | `SITE_URL` variable vs actual domain; response headers `cache-control: no-cache` | Update `SITE_URL`, redeploy, rerun smoke. Content is cached in memory per process and refreshed on restart. |
-| Sign-in pill opens "Google sign-in coming soon" modal, `/api/config` says `authEnabled:false` | Whether both Supabase vars are set; `SUPABASE_URL` valid http(s); startup warning in logs | Set both variables (public anon key only) and redeploy. Empty both to intentionally stay local-only; the sign-in pill remains visible in both modes. |
-| Browser blocks Supabase auth requests (CSP) | CSP header `connect-src` contains the configured Supabase origin + `wss://` | Verify `SUPABASE_URL` is set and redeploy; CSP is derived automatically at startup. |
-| `/api/suggestions` returns `429 rate_limited` | `Retry-After` header; per-IP bucket 30 requests/10 min (in memory per instance) | Wait for window reset; if legitimate traffic, adjust limiter or move to shared store (see scaling notes). |
-| `/api/suggestions` returns `502 upstream_error` | Supabase status; logs `Saber: request failed`; auth token validity | Upstream/network issue or invalid config. App stays usable; suggestions fall back to local copy. |
-| `npm run smoke` fails on robots/sitemap base URL | Base URL passed to smoke vs `SITE_URL` (localhost vs 127.0.0.1, http vs https, trailing slash) | Run smoke against the exact `SITE_URL` origin; check redirects/TLS at proxy. |
-| Need to roll back | Railway Deployments history; recent merges to `main` | Redeploy previous good deployment in Railway or revert the commit/PR on `main`; then rerun smoke and verify `version`. |
+| Railway deploy fails / healthcheck times out | Build logs; runtime logs for `Saber failed to start` / `EADDRINUSE`; `PORT` not set manually; `/data` writable by `node` user | Fix env/volume or code, redeploy. Healthcheck is `/api/health`, timeout 30 s. |
+| Site stale / wrong canonical URLs | `SITE_URL` vs actual domain; `cache-control: no-cache` | Update `SITE_URL`, update Google redirect URI if domain changed, redeploy, rerun smoke. |
+| Sign-in modal shows "Google sign-in coming soon", `/api/config` says `authEnabled:false` | Both `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` set? Startup warning `partial Google OAuth`? | Set both variables and redeploy. Clear both to intentionally stay local-only. |
+| Google callback fails with `redirect_uri_mismatch` | Google Cloud authorized redirect URI vs `<SITE_URL>/api/auth/google/callback` | Add exact HTTPS callback URI (and localhost for local dev) in Google Cloud Console. |
+| Callback redirects `?auth=error&error=invalid_state` | Clock skew / expired 10 min transaction / browser blocked `saber_oauth` cookie / replay | Retry sign-in from the app; check HTTPS + `SITE_URL` and that cookies are not blocked. |
+| Data disappears after deploy / groups reset | Volume mounted at `/data`, `DATA_DIR=/data`, logs/storage errors | Attach persistent Railway volume at `/data`, redeploy; restore from volume backup if needed. |
+| `/api/suggestions` returns `429 rate_limited` | `Retry-After`; per-IP bucket 30 req/10 min (in-memory per instance) | Wait for window reset; scale single replica or move limiter to shared store. |
+| `/api/suggestions` returns `401 invalid_session` | Stale `saber_session` cookie | Client refreshes `/api/auth/me`; user signs in again. |
+| `/api/sync` returns `401 unauthorized` | No/expired session cookie | Sign in; sessions last 30 days and are revoked on logout. |
+| Need to roll back | Railway Deployments history; recent merges to `main` | Redeploy previous good deployment or revert commit/PR; data schema migrations are additive; verify smoke + health. |
 
-## Logs and debugging
+## Data, backups and secrets
 
-- Railway → service → **Deployments / Logs**; or `railway logs`.
-- Format: one JSON object per line on stdout (`ts`, `level`, `msg`, plus request
-  fields `method`, `path`, `status`, `durationMs`, `requestId`). Errors add a
-  concise error message; tokens/bodies/headers/query strings are never logged.
-- Correlate a user report with the `X-Request-Id` response header.
-- Graceful shutdown: `SIGTERM`/`SIGINT` logs `shutdown` then `shutdown complete`
-  (or a warning if connections were force-closed after ~10 s).
-
-## Secrets and access
-
-- Live deployment, Railway project/domain/env changes and Supabase setup are
-  performed by the orchestrator after PR merge — never commit credentials.
-- Supabase provisioning output lives outside the repo at
-  `~/.config/saber/supabase.env` (mode 600). Only `SUPABASE_URL` and the public
-  `SUPABASE_ANON_KEY` are copied to Railway; database password, access token and
-  service-role keys stay out of the app environment.
-- Rotate a leaked anon key via Supabase and update Railway variables; anon keys
-  are public by design, but abuse is controlled by RLS and the rate limiter.
+- SQLite data lives on the `/data` Railway volume (`saber.sqlite`, WAL/SHM
+  files). Enable Railway volume backup schedules and periodically test a
+  restore into a separate service/volume.
+- Manual backup: stop writes (or use SQLite `.backup`) and copy the database
+  files off the volume; restore by mounting the volume with the restored file.
+- Google client secret and Railway variables stay in Railway only; never in the
+  repo, `.env.example`, logs or browser JS. Rotate a leaked Google secret in
+  Google Cloud Console and update Railway variables; existing sessions remain
+  valid until expiry/logout unless revoked in `sessions`.
+- Account/data deletion: `DELETE /api/auth/account` with `{ "confirm": true }`
+  cascades user-owned rows and nulls suggestion ownership; `GET /api/auth/export`
+  gives a JSON data export.
+- Logs: Railway service → Deployments → Logs. One JSON line per request, no
+  query strings/headers/bodies/tokens. Correlate with `X-Request-Id`.

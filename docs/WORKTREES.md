@@ -4,7 +4,7 @@ Saber previously kept two active lines of work in separate git worktrees so solo
 
 | Branch | Worktree | What it is |
 |---|---|---|
-| `main` | `~/source/saber` (this checkout) | The complete app: daily mix, practice, Blitz, archive, Dive Log, challenges, stats, 90-prompt bank, units, SEO, PWA, optional Supabase auth, **plus** Groups & live sessions (`public/groups.js`, `src/groups.js`, groups i18n/styles/tests). Deployed to Railway. |
+| `main` | `~/source/saber` (this checkout) | The complete app: daily mix, practice, Blitz, archive, Dive Log, challenges, stats, 122-prompt bank, units, SEO, PWA, optional Google auth + sync on the custom SQLite backend, **plus** persistent Groups & live sessions (`public/groups.js`, `src/groups.js`, groups i18n/styles/tests). Deployed to Railway. |
 | `groups` | `~/source/saber-groups` (outside this repo, historical) | The former feature branch/worktree where Groups was developed and kept in sync with `main`; merged into `main` and safe to remove. Do not deploy it separately. |
 
 The groups worktree is a **sibling directory** (`~/source/saber-groups`), not `.worktrees/groups` inside the repo: `src/server.js` serves its `public/` folder, so a nested checkout would be exposed as static files or would have to be excluded from every deploy/static copy. That isolation was useful while the feature was in development; after the merge it is a normal historical worktree.
@@ -15,7 +15,7 @@ The groups worktree is a **sibling directory** (`~/source/saber-groups`), not `.
 cd ~/source/saber
 npm start                       # node src/server.js → http://127.0.0.1:4173 — static app + /api/health + /api/groups
 # or: PORT=4180 node src/server.js
-npm test                        # syntax check + logic, units, server, groups, SEO, PWA, questions, auth, supabase, production
+npm test                        # syntax check + logic, units, server, groups, features, SEO, PWA, questions, auth, backend, production
 npm run test:groups             # live groups API suite only (tests/groups.test.js)
 npm run smoke -- <baseUrl>      # live deployment smoke checks
 ```
@@ -26,10 +26,10 @@ Share links use the origin you opened the app on, so create/join rooms from the 
 
 - Shared static app: `public/index.html`, `public/app.js`, `public/auth.js`, `public/i18n.js`, `public/logic.js`, `public/questions.js`, `public/pwa.js`, `public/sw.js`, `public/styles.css`, fonts/icons/manifest/SEO assets.
 - Groups client: `public/groups.js` (loaded after `app.js`, before `pwa.js`; talks to `app.js` via `window.SaberUI`, including `morph`/`paintApp`).
-- Server: `src/server.js`, `src/config.js`, `src/seo.js` (SEO head injection, `/robots.txt`, `/sitemap.xml`, `/api/config`, `/api/suggestions`, `/api/health`, security headers/CSP, gzip, structured request logs, graceful shutdown, PWA headers, hidden-file/traversal protection).
-- Groups API: `src/groups.js` (`POST /api/groups`, `GET /api/groups/:code`, join/start/answer/reveal/next; in-memory rooms with 12 h TTL and 40-player cap; public-id vs bearer-token isolation; authoritative scoring with matcher v2 + estimate answer units). Mounted from `src/server.js`; `/api/health` reports `groups` count and `features.groups`.
-- PWA: `public/sw.js` (`SW_VERSION` `v6`) precaches the app shell including `groups.js`; `/api/groups` stays network-only in the service worker.
-- Tests: all suites in `tests/` (`logic`, `units`, `server`, `groups`, `seo`, `pwa`, `questions`, `auth`, `supabase`, `production`).
+- Server: `src/server.js`, `src/config.js`, `src/seo.js`, `src/db.js` + `src/migrations/001_init.sql`, `src/auth.js`, `src/sync.js` (static app + SEO head injection, `/robots.txt`, `/sitemap.xml`, `/api/config`, `/api/auth/*`, `/api/sync`, `/api/suggestions`, `/api/health`, security headers/CSP, gzip, structured request logs, graceful shutdown, PWA headers, hidden-file/traversal protection). See [BACKEND.md](BACKEND.md).
+- Groups API: `src/groups.js` (`POST /api/groups`, `GET /api/groups/:code`, join/start/answer/reveal/next; persistent SQLite rooms with 12 h TTL and 40-player cap; public-id vs bearer-token isolation; authoritative scoring with matcher v2 + estimate answer units; completed match scores in `group_matches`). Mounted from `src/server.js`; `/api/health` reports `groups` count and `features.groups`.
+- PWA: `public/sw.js` precaches the app shell including `groups.js`; `/api/groups` stays network-only in the service worker.
+- Tests: all suites in `tests/` (`logic`, `units`, `server`, `groups`, `features`, `seo`, `pwa`, `questions`, `auth`, `backend`, `production`).
 
 ## Working rules
 
