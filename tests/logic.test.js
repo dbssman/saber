@@ -101,10 +101,10 @@ for (const pid of L.PRESET_IDS) {
   assert.deepStrictEqual(L.countPattern(a.map((x) => x.kind)), expected, pid + ' composition matches recipe');
 }
 const realGeoClassic = L.dailyMix(D, '2026-12-31', 'geo-classic');
-assert.ok(realGeoClassic.every((x) => x.item.category === 'geography'), 'geo-classic all geography');
+assert.ok(realGeoClassic.every((x) => L.itemMatchesCategories(x.item, ['geography'])), 'geo-classic all geography');
 assert.ok(realGeoClassic.some((x) => x.kind === 'mag') && realGeoClassic.some((x) => x.kind === 'rarity') && realGeoClassic.some((x) => x.kind === 'numeric'), 'geo-classic includes Fermi, rarity and numeric');
 const realGeoTrivia = L.dailyMix(D, '2026-12-31', 'geo-trivia');
-assert.ok(realGeoTrivia.every((x) => x.item.category === 'geography'), 'geo-trivia all geography');
+assert.ok(realGeoTrivia.every((x) => L.itemMatchesCategories(x.item, ['geography'])), 'geo-trivia all geography');
 assert.ok(realGeoTrivia.every((x) => x.kind === 'mc' || x.kind === 'multi'), 'geo-trivia only trivia/multi');
 const realFull = L.dailyMix(D, '2026-12-31', 'full');
 const fullKinds = new Set(realFull.map((x) => x.kind));
@@ -112,10 +112,10 @@ const fullKinds = new Set(realFull.map((x) => x.kind));
 // Single-category overrides work on the real bank for well-stocked categories.
 const sciClassic = L.dailyMix(D, '2026-12-31', 'classic', 'science');
 assert.strictEqual(sciClassic.length, 8, 'science classic fills 8 from science');
-assert.ok(sciClassic.every((x) => x.item.category === 'science'), 'science classic stays in science');
+assert.ok(sciClassic.every((x) => L.itemMatchesCategories(x.item, ['science'])), 'science classic stays in science');
 const historyGeneral = L.dailyMix(D, '2026-12-31', 'general', 'history');
 assert.strictEqual(historyGeneral.length, 8, 'history general fills 8 from history');
-assert.ok(historyGeneral.every((x) => x.item.category === 'history'));
+assert.ok(historyGeneral.every((x) => L.itemMatchesCategories(x.item, ['history'])));
 // Daily variation across days and 30-day full coverage of new kinds via full mix
 const fullSeen = new Set();
 for (let i = 0; i < 30; i++) {
@@ -139,7 +139,7 @@ assert.strictEqual(new Set(m1.map((x) => x.item.id)).size, 8, 'no duplicate ids 
 // 120 days: all valid, no repeated mix, every bank item eventually appears (90-prompt bank)
 const sigs = new Set();
 const used = new Set();
-for (let i = 0; i < 120; i++) {
+for (let i = 0; i < 365; i++) {
   const d = new Date(Date.UTC(2026, 11, 1 + i));
   const key = d.toISOString().slice(0, 10);
   const mix = L.dailyMix(D, key);
@@ -149,9 +149,9 @@ for (let i = 0; i < 120; i++) {
   sigs.add(mix.map((x) => x.item.id).join('|'));
   mix.forEach((x) => used.add(x.item.id));
 }
-assert.ok(sigs.size >= 110, 'daily mixes should vary across days');
-assert.strictEqual(used.size, D.mc.length + D.magnitude.length + D.rarity.length, 'every bank item appears within 120 days');
-console.log('ok daily mix: deterministic, 4/2/2, varied, full coverage over 120 days');
+assert.ok(sigs.size >= 300, 'daily mixes should vary across days');
+assert.strictEqual(used.size, D.mc.length + D.magnitude.length + D.rarity.length, 'every bank item appears within 365 days');
+console.log('ok daily mix: deterministic, 4/2/2, varied, full coverage over 365 days');
 
 const pm = L.practiceMix(D, L.mulberry32(7));
 assert.deepStrictEqual(counts(pm), { mc: 4, mag: 2, rarity: 2 });
@@ -164,9 +164,9 @@ assert.deepStrictEqual(counts(n1), { mc: 2, mag: 2, rarity: 4 }, 'naming preset 
 assert.strictEqual(new Set(n1.map((x) => x.item.id)).size, 8);
 assert.notDeepStrictEqual(n1.map((x) => x.item.id), m1.map((x) => x.item.id), 'presets produce different mixes');
 assert.deepStrictEqual(counts(L.practiceMix(D, L.mulberry32(3), 'naming')), { mc: 2, mag: 2, rarity: 4 });
-// 120 days of naming: every bank item appears (expanded 90-prompt bank)
+// 365 days of naming: every bank item appears (expanded bank)
 const usedN = new Set(); const usedRar = new Set(); const usedMag = new Set();
-for (let i = 0; i < 120; i++) {
+for (let i = 0; i < 365; i++) {
   const key = new Date(Date.UTC(2026, 11, 1 + i)).toISOString().slice(0, 10);
   L.dailyMix(D, key, 'naming').forEach((x) => {
     usedN.add(x.item.id);
@@ -174,9 +174,9 @@ for (let i = 0; i < 120; i++) {
     if (x.kind === 'mag') usedMag.add(x.item.id);
   });
 }
-assert.strictEqual(usedRar.size, D.rarity.length, 'naming covers every rarity prompt in 120 days');
-assert.strictEqual(usedMag.size, D.magnitude.length, 'naming covers every estimate in 120 days');
-assert.strictEqual(usedN.size, D.mc.length + D.magnitude.length + D.rarity.length, 'naming covers the whole bank in 120 days');
+assert.strictEqual(usedRar.size, D.rarity.length, 'naming covers every rarity prompt in 365 days');
+assert.strictEqual(usedMag.size, D.magnitude.length, 'naming covers every estimate in 365 days');
+assert.strictEqual(usedN.size, D.mc.length + D.magnitude.length + D.rarity.length, 'naming covers the whole bank in 365 days');
 console.log('ok mix presets: classic 4/2/2 · naming 2/2/4, deterministic, coverage');
 
 /* ---------- number parsing (EN + ES formats) ---------- */

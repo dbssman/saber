@@ -2,6 +2,7 @@
 /* Saber — deterministic question draft generator (zero dependencies, Node 18+).
    Reads curated bilingual fact seeds from content/seeds/*.json and writes
    reviewable drafts to content/drafts/<kind>.json plus REVIEW.md.
+   Supports all 6 question kinds: mc, multi, numeric, magnitude, sizing, rarity.
    Drafts never ship until reviewed and promoted into content/bank/.
    CLI: node scripts/questions/generate.js --seed 2026 --out content/drafts [--seeds content/seeds] [--check] */
 'use strict';
@@ -11,8 +12,17 @@ const path = require('path');
 const lib = require('./lib');
 const validator = require('./validate');
 
-const GENERATOR_VERSION = 1;
-const SUPPORTED_KINDS = ['mc', 'magnitude'];
+const GENERATOR_VERSION = 2;
+const SUPPORTED_KINDS = lib.KINDS.slice();
+const KINDS_IN_ORDER = lib.KINDS.slice();
+const ID_PREFIX = {
+  mc: 'mc',
+  multi: 'mul',
+  numeric: 'num',
+  magnitude: 'mag',
+  sizing: 'siz',
+  rarity: 'rar'
+};
 
 function nonEmptyString(v) {
   return typeof v === 'string' && v.trim().length > 0;
@@ -20,6 +30,26 @@ function nonEmptyString(v) {
 
 function isBilingual(v) {
   return v && typeof v === 'object' && nonEmptyString(v.en) && nonEmptyString(v.es);
+}
+
+function checkUniqueOptions(options, where, errors) {
+  const seen = new Map();
+  options.forEach((opt, oi) => {
+    if (!isBilingual(opt)) return;
+    const own = new Set();
+    for (const lang of ['en', 'es']) {
+      const norm = lib.normalizeText(opt[lang]);
+      if (!norm) errors.push(where + ': option[' + oi + '] ' + lang + ' normalizes to empty');
+      else own.add(norm);
+    }
+    own.forEach((norm) => {
+      if (seen.has(norm) && seen.get(norm) !== oi) {
+        errors.push(where + ': duplicate normalized option "' + norm + '" (options ' + seen.get(norm) + ' and ' + oi + ')');
+      } else if (!seen.has(norm)) {
+        seen.set(norm, oi);
+      }
+    });
+  });
 }
 
 function normalizeSeed(raw, fileLabel, index) {
@@ -39,21 +69,48 @@ function normalizeSeed(raw, fileLabel, index) {
   if (raw.difficulty !== undefined && (!Number.isInteger(raw.difficulty) || raw.difficulty < 1 || raw.difficulty > 3)) {
     errors.push(where + ': difficulty must be an integer 1-3 when present');
   }
-  if (!isBilingual(raw.question)) errors.push(where + ': question must have non-empty en and es');
-  if (!isBilingual(raw.explain)) errors.push(where + ': explain must have non-empty en and es');
 
   const seed = {
     kind,
     category: raw.category,
     source: raw.source,
     difficulty: raw.difficulty === undefined ? 2 : raw.difficulty,
-    question: raw.question,
-    explain: raw.explain,
     file: fileLabel,
     index
   };
 
+  if (raw.categories !== undefined) {
+    if (!Array.isArray(raw.categories) || !raw.categories.length) {
+      errors.push(where + ': categories must be a non-empty array when present');
+    } else {
+      seed.categories = raw.categories.slice();
+    }
+  }
+  if (raw.factKey !== undefined) {
+    if (!nonEmptyString(raw.factKey)) errors.push(where + ': factKey must be a non-empty string when present');
+    else seed.factKey = raw.factKey.trim();
+  }
+  if (raw.variants !== undefined) {
+    if (!Array.isArray(raw.variants)) {
+      errors.push(where + ': variants must be an array of bilingual {en, es} prompts');
+    } else {
+      raw.variants.forEach((v, vi) => {
+        if (!isBilingual(v)) errors.push(where + ': variant[' + vi + '] must have non-empty en and es');
+      });
+      seed.variants = raw.variants.map((v) => ({ en: v.en, es: v.es }));
+    }
+  }
+  if (raw.sourceTitle !== undefined) {
+    if (!isBilingual(raw.sourceTitle)) errors.push(where + ': sourceTitle must have non-empty en and es');
+    else seed.sourceTitle = { en: raw.sourceTitle.en, es: raw.sourceTitle.es };
+  }
+  if (raw.sourceAccessedAt !== undefined) seed.sourceAccessedAt = raw.sourceAccessedAt;
+  if (raw.asOf !== undefined) seed.asOf = raw.asOf;
+  if (raw.reviewAfter !== undefined) seed.reviewAfter = raw.reviewAfter;
+
   if (kind === 'mc') {
+    if (!isBilingual(raw.question)) errors.push(where + ': question must have non-empty en and es');
+    if (!isBilingual(raw.explain)) errors.push(where + ': explain must have non-empty en and es');
     if (!isBilingual(raw.correct)) errors.push(where + ': correct must have non-empty en and es');
     if (!Array.isArray(raw.distractors) || raw.distractors.length < 3) {
       errors.push(where + ': distractors must be an array of at least 3 bilingual options');
@@ -61,37 +118,94 @@ function normalizeSeed(raw, fileLabel, index) {
       raw.distractors.forEach((d, di) => {
         if (!isBilingual(d)) errors.push(where + ': distractor[' + di + '] must have non-empty en and es');
       });
-      // Normalized uniqueness across correct + distractors (both languages, per option).
-      const seen = new Map();
-      const candidates = [raw.correct].concat(raw.distractors);
-      candidates.forEach((opt, oi) => {
-        if (!isBilingual(opt)) return;
-        const own = new Set();
-        for (const lang of ['en', 'es']) {
-          const norm = lib.normalizeText(opt[lang]);
-          if (!norm) errors.push(where + ': option[' + oi + '] ' + lang + ' normalizes to empty');
-          else own.add(norm);
-        }
-        own.forEach((norm) => {
-          if (seen.has(norm) && seen.get(norm) !== oi) {
-            errors.push(where + ': duplicate normalized option "' + norm + '" (options ' + seen.get(norm) + ' and ' + oi + ')');
-          } else if (!seen.has(norm)) {
-            seen.set(norm, oi);
-          }
-        });
-      });
+      checkUniqueOptions([raw.correct].concat(raw.distractors), where, errors);
     }
+    seed.question = raw.question;
+    seed.explain = raw.explain;
     seed.correct = raw.correct;
     seed.distractors = raw.distractors;
-  } else {
+  } else if (kind === 'multi') {
+    if (!isBilingual(raw.question)) errors.push(where + ': question must have non-empty en and es');
+    if (!isBilingual(raw.explain)) errors.push(where + ': explain must have non-empty en and es');
+    const opts = Array.isArray(raw.options) ? raw.options : null;
+    const correctIdx = Array.isArray(raw.correctIndexes) ? raw.correctIndexes : (Array.isArray(raw.correct) ? raw.correct : null);
+    if (!opts || opts.length !== 4) {
+      errors.push(where + ': multi seed requires exactly 4 bilingual options');
+    } else {
+      opts.forEach((o, oi) => {
+        if (!isBilingual(o)) errors.push(where + ': option[' + oi + '] must have non-empty en and es');
+      });
+      checkUniqueOptions(opts, where, errors);
+    }
+    if (!correctIdx || correctIdx.length < 2 || correctIdx.length > 3) {
+      errors.push(where + ': multi seed requires correctIndexes array with 2 or 3 indices');
+    } else {
+      const seenC = new Set();
+      correctIdx.forEach((ci) => {
+        if (!Number.isInteger(ci) || ci < 0 || ci > 3) errors.push(where + ': invalid correct index ' + ci);
+        else if (seenC.has(ci)) errors.push(where + ': duplicate correct index ' + ci);
+        else seenC.add(ci);
+      });
+    }
+    seed.question = raw.question;
+    seed.explain = raw.explain;
+    seed.options = opts;
+    seed.correctIndexes = correctIdx;
+  } else if (kind === 'magnitude' || kind === 'numeric') {
+    if (!isBilingual(raw.question)) errors.push(where + ': question must have non-empty en and es');
+    if (!isBilingual(raw.explain)) errors.push(where + ': explain must have non-empty en and es');
     if (typeof raw.answer !== 'number' || !isFinite(raw.answer) || raw.answer <= 0) {
       errors.push(where + ': answer must be a positive finite number');
     }
     if (!isBilingual(raw.unit)) errors.push(where + ': unit must have non-empty en and es');
     if (!isBilingual(raw.hint)) errors.push(where + ': hint must have non-empty en and es');
+    seed.question = raw.question;
+    seed.explain = raw.explain;
     seed.answer = raw.answer;
     seed.unit = raw.unit;
     seed.hint = raw.hint;
+    if (raw.dimension !== undefined && raw.dimension !== null) seed.dimension = raw.dimension;
+  } else if (kind === 'sizing') {
+    if (!isBilingual(raw.question)) errors.push(where + ': question must have non-empty en and es');
+    if (!isBilingual(raw.explain)) errors.push(where + ': explain must have non-empty en and es');
+    if (typeof raw.answer !== 'number' || !isFinite(raw.answer) || raw.answer <= 0) {
+      errors.push(where + ': answer must be a positive finite number');
+    }
+    if (typeof raw.min !== 'number' || !isFinite(raw.min) || raw.min <= 0) {
+      errors.push(where + ': min must be a positive finite number');
+    }
+    if (typeof raw.max !== 'number' || !isFinite(raw.max) || raw.max <= raw.min) {
+      errors.push(where + ': max must be a finite number greater than min');
+    }
+    if (typeof raw.answer === 'number' && typeof raw.min === 'number' && typeof raw.max === 'number' &&
+        (raw.answer < raw.min || raw.answer > raw.max)) {
+      errors.push(where + ': answer must lie between min and max');
+    }
+    if (!isBilingual(raw.unit)) errors.push(where + ': unit must have non-empty en and es');
+    if (!isBilingual(raw.hint)) errors.push(where + ': hint must have non-empty en and es');
+    seed.question = raw.question;
+    seed.explain = raw.explain;
+    seed.answer = raw.answer;
+    seed.min = raw.min;
+    seed.max = raw.max;
+    seed.unit = raw.unit;
+    seed.hint = raw.hint;
+  } else if (kind === 'rarity') {
+    if (!isBilingual(raw.prompt)) errors.push(where + ': prompt must have non-empty en and es');
+    if (!isBilingual(raw.hint)) errors.push(where + ': hint must have non-empty en and es');
+    if (!Array.isArray(raw.answers) || raw.answers.length < 5) {
+      errors.push(where + ': rarity seed requires at least 5 answers');
+    } else {
+      raw.answers.forEach((a, ai) => {
+        if (!isBilingual(a)) errors.push(where + ': answer[' + ai + '] must have non-empty en and es');
+        if (!Number.isInteger(a && a.tier) || a.tier < 2 || a.tier > 5) {
+          errors.push(where + ': answer[' + ai + '] tier must be an integer 2-5');
+        }
+      });
+    }
+    seed.prompt = raw.prompt;
+    seed.hint = raw.hint;
+    seed.answers = raw.answers;
   }
 
   return errors.length ? { errors } : { seed };
@@ -136,12 +250,23 @@ function parseSeed(seedRaw) {
   return /^-?\d+$/.test(String(seedRaw)) ? Number(seedRaw) : String(seedRaw);
 }
 
+function attachMeta(item, seed) {
+  if (seed.categories) item.categories = seed.categories.slice();
+  if (seed.factKey) item.factKey = seed.factKey;
+  if (seed.variants) item.variants = seed.variants.map((v) => ({ en: v.en, es: v.es }));
+  if (seed.sourceTitle) item.sourceTitle = { en: seed.sourceTitle.en, es: seed.sourceTitle.es };
+  if (seed.sourceAccessedAt) item.sourceAccessedAt = seed.sourceAccessedAt;
+  if (seed.asOf) item.asOf = seed.asOf;
+  if (seed.reviewAfter !== undefined) item.reviewAfter = seed.reviewAfter;
+  return item;
+}
+
 /** Expand one validated seed into a draft item using a deterministic PRNG. */
 function expandSeed(seed, seedValue) {
-  const identity = [seed.kind, seed.category, lib.normalizeText(seed.question.en), lib.normalizeText(seed.question.es)].join('|');
+  const promptObj = seed.kind === 'rarity' ? seed.prompt : seed.question;
+  const identity = [seed.kind, seed.category, lib.normalizeText(promptObj.en), lib.normalizeText(promptObj.es)].join('|');
   const idHash = lib.hash8(identity);
-  const idPrefix = seed.kind === 'mc' ? 'mc' : 'mag';
-  const id = idPrefix + '-draft-' + idHash;
+  const id = ID_PREFIX[seed.kind] + '-draft-' + idHash;
   const rng = lib.seededRng(String(seedValue) + ':' + seed.kind + ':' + idHash);
   const generatedFrom = {
     seed: seedValue,
@@ -151,7 +276,6 @@ function expandSeed(seed, seedValue) {
   };
 
   if (seed.kind === 'mc') {
-    // Deterministic distractor selection (keeps 3 if more provided) then option shuffle.
     const pool = lib.shuffle(seed.distractors, rng).slice(0, 3);
     const entries = [seed.correct].concat(pool).map((text, i) => ({
       isCorrect: i === 0,
@@ -159,7 +283,7 @@ function expandSeed(seed, seedValue) {
     }));
     const shuffled = lib.shuffle(entries, rng);
     const correct = shuffled.findIndex((e) => e.isCorrect);
-    return {
+    return attachMeta({
       id,
       category: seed.category,
       status: 'draft',
@@ -170,22 +294,86 @@ function expandSeed(seed, seedValue) {
       options: shuffled.map((e) => e.text),
       explain: { en: seed.explain.en, es: seed.explain.es },
       generatedFrom
-    };
+    }, seed);
   }
 
-  return {
+  if (seed.kind === 'multi') {
+    const correctSet = new Set(seed.correctIndexes);
+    const entries = seed.options.map((text, i) => ({
+      isCorrect: correctSet.has(i),
+      text: { en: text.en, es: text.es }
+    }));
+    const shuffled = lib.shuffle(entries, rng);
+    const correct = [];
+    shuffled.forEach((e, i) => { if (e.isCorrect) correct.push(i); });
+    return attachMeta({
+      id,
+      category: seed.category,
+      status: 'draft',
+      source: seed.source,
+      difficulty: seed.difficulty,
+      correct,
+      question: { en: seed.question.en, es: seed.question.es },
+      options: shuffled.map((e) => e.text),
+      explain: { en: seed.explain.en, es: seed.explain.es },
+      generatedFrom
+    }, seed);
+  }
+
+  if (seed.kind === 'magnitude' || seed.kind === 'numeric') {
+    const out = {
+      id,
+      category: seed.category,
+      status: 'draft',
+      source: seed.source,
+      difficulty: seed.difficulty,
+      answer: seed.answer,
+      unit: { en: seed.unit.en, es: seed.unit.es }
+    };
+    if (seed.dimension !== undefined) out.dimension = seed.dimension;
+    out.question = { en: seed.question.en, es: seed.question.es };
+    out.hint = { en: seed.hint.en, es: seed.hint.es };
+    out.explain = { en: seed.explain.en, es: seed.explain.es };
+    out.generatedFrom = generatedFrom;
+    return attachMeta(out, seed);
+  }
+
+  if (seed.kind === 'sizing') {
+    return attachMeta({
+      id,
+      category: seed.category,
+      status: 'draft',
+      source: seed.source,
+      difficulty: seed.difficulty,
+      answer: seed.answer,
+      min: seed.min,
+      max: seed.max,
+      unit: { en: seed.unit.en, es: seed.unit.es },
+      question: { en: seed.question.en, es: seed.question.es },
+      hint: { en: seed.hint.en, es: seed.hint.es },
+      explain: { en: seed.explain.en, es: seed.explain.es },
+      generatedFrom
+    }, seed);
+  }
+
+  // rarity
+  const answers = seed.answers.map((a) => {
+    const copy = { en: a.en, es: a.es, tier: a.tier };
+    if (Array.isArray(a.aliases) && a.aliases.length) copy.aliases = a.aliases.slice();
+    if (Array.isArray(a.synonyms) && a.synonyms.length) copy.synonyms = a.synonyms.slice();
+    return copy;
+  });
+  return attachMeta({
     id,
     category: seed.category,
     status: 'draft',
     source: seed.source,
     difficulty: seed.difficulty,
-    answer: seed.answer,
-    unit: { en: seed.unit.en, es: seed.unit.es },
-    question: { en: seed.question.en, es: seed.question.es },
+    prompt: { en: seed.prompt.en, es: seed.prompt.es },
     hint: { en: seed.hint.en, es: seed.hint.es },
-    explain: { en: seed.explain.en, es: seed.explain.es },
+    answers,
     generatedFrom
-  };
+  }, seed);
 }
 
 function renderDraftBank(kind, seedValue, items) {
@@ -227,38 +415,72 @@ function renderReviewMarkdown(seedValue, itemsByKind) {
       if (kind === 'mc') {
         lines.push('- [ ] Distractors plausible and unambiguous; exactly one correct answer: “' +
           item.options[item.correct].en + '” / “' + item.options[item.correct].es + '”');
+      } else if (kind === 'multi') {
+        const correctLabels = item.correct.map((ci) => '“' + item.options[ci].en + '”').join(', ');
+        lines.push('- [ ] Multiple-correct set verified (' + item.correct.length + '/4): ' + correctLabels);
+      } else if (kind === 'rarity') {
+        lines.push('- [ ] Valid answer list complete (' + item.answers.length + ' answers) with EN/ES aliases and calibrated tiers 2–5');
+      } else if (kind === 'sizing') {
+        lines.push('- [ ] Relative ratio and bounds checked: ' + item.answer + ' ' + item.unit.en + ' (range ' + item.min + '–' + item.max + ')');
       } else {
         lines.push('- [ ] Numeric answer and unit checked: ' + item.answer + ' ' +
           item.unit.en + ' / ' + item.unit.es);
         lines.push('- [ ] Hint range brackets the answer without giving it away');
       }
-      lines.push('- [ ] Difficulty (' + item.difficulty + ') and category (`' + item.category + '`) confirmed');
+      const catLabel = Array.isArray(item.categories) && item.categories.length > 1
+        ? item.categories.join(', ')
+        : item.category;
+      lines.push('- [ ] Difficulty (' + item.difficulty + ') and category (`' + catLabel + '`) confirmed');
       lines.push('- [ ] Promote: `node scripts/questions/promote.js --id ' + item.id + ' --reviewer "Your Name"`');
       lines.push('');
-      lines.push('**Question (EN):** ' + item.question.en);
-      lines.push('');
-      lines.push('**Question (ES):** ' + item.question.es);
-      lines.push('');
-      if (kind === 'mc') {
-        lines.push('**Correct:** “' + item.options[item.correct].en + '” / “' + item.options[item.correct].es + '”');
+      if (kind === 'rarity') {
+        lines.push('**Prompt (EN):** ' + item.prompt.en);
         lines.push('');
-        lines.push('**Options:** ' + bulletList(item.options));
-      } else {
-        lines.push('**Answer:** ' + item.answer + ' ' + item.unit.en + ' / ' + item.unit.es);
+        lines.push('**Prompt (ES):** ' + item.prompt.es);
         lines.push('');
         lines.push('**Hint (EN):** ' + item.hint.en);
         lines.push('');
         lines.push('**Hint (ES):** ' + item.hint.es);
+        lines.push('');
+        lines.push('**Answers (' + item.answers.length + '):** ' + item.answers.slice(0, 8).map((a) => a.en + ' (T' + a.tier + ')').join(', ') +
+          (item.answers.length > 8 ? ', …' : ''));
+      } else {
+        lines.push('**Question (EN):** ' + item.question.en);
+        lines.push('');
+        lines.push('**Question (ES):** ' + item.question.es);
+        lines.push('');
+        if (kind === 'mc') {
+          lines.push('**Correct:** “' + item.options[item.correct].en + '” / “' + item.options[item.correct].es + '”');
+          lines.push('');
+          lines.push('**Options:** ' + bulletList(item.options));
+        } else if (kind === 'multi') {
+          lines.push('**Correct:** ' + item.correct.map((ci) => '“' + item.options[ci].en + '” / “' + item.options[ci].es + '”').join(' · '));
+          lines.push('');
+          lines.push('**Options:** ' + bulletList(item.options));
+        } else if (kind === 'sizing') {
+          lines.push('**Answer:** ' + item.answer + ' ' + item.unit.en + ' / ' + item.unit.es + ' (bounds ' + item.min + '–' + item.max + ')');
+          lines.push('');
+          lines.push('**Hint (EN):** ' + item.hint.en);
+          lines.push('');
+          lines.push('**Hint (ES):** ' + item.hint.es);
+        } else {
+          lines.push('**Answer:** ' + item.answer + ' ' + item.unit.en + ' / ' + item.unit.es);
+          lines.push('');
+          lines.push('**Hint (EN):** ' + item.hint.en);
+          lines.push('');
+          lines.push('**Hint (ES):** ' + item.hint.es);
+        }
+        lines.push('');
+        lines.push('**Explain (EN):** ' + item.explain.en);
+        lines.push('');
+        lines.push('**Explain (ES):** ' + item.explain.es);
       }
-      lines.push('');
-      lines.push('**Explain (EN):** ' + item.explain.en);
-      lines.push('');
-      lines.push('**Explain (ES):** ' + item.explain.es);
       lines.push('');
       const from = item.generatedFrom
         ? 'from seed file `' + item.generatedFrom.file + '` #' + item.generatedFrom.index
         : 'manually authored draft';
-      lines.push('_Meta: category `' + item.category + '` · difficulty ' + item.difficulty + ' · ' + from + '_');
+      lines.push('_Meta: category `' + catLabel + '` · difficulty ' + item.difficulty +
+        (item.factKey ? ' · factKey `' + item.factKey + '`' : '') + ' · ' + from + '_');
       lines.push('');
     }
   }
@@ -269,8 +491,6 @@ function renderReviewMarkdown(seedValue, itemsByKind) {
   return lines.join('\n');
 }
 
-const KINDS_IN_ORDER = ['mc', 'magnitude'];
-
 /** Generate drafts in memory. Returns `{ ok, errors, seed, itemsByKind, files }`. */
 function generateDrafts(options) {
   const opts = options || {};
@@ -278,7 +498,8 @@ function generateDrafts(options) {
   const seedsDir = path.resolve(opts.seedsDir || lib.DEFAULT_PATHS.seeds);
   const loaded = loadSeeds(seedsDir);
   const errors = loaded.errors.slice();
-  const itemsByKind = { mc: [], magnitude: [] };
+  const itemsByKind = {};
+  for (const k of KINDS_IN_ORDER) itemsByKind[k] = [];
   const seenIds = new Map();
 
   for (const seed of loaded.seeds) {
@@ -365,6 +586,8 @@ if (require.main === module) {
 module.exports = {
   GENERATOR_VERSION,
   SUPPORTED_KINDS,
+  KINDS_IN_ORDER,
+  ID_PREFIX,
   loadSeeds,
   normalizeSeed,
   expandSeed,

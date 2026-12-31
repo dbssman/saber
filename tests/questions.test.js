@@ -72,31 +72,29 @@ try {
   const baseRes = validator.validateBankDir(BANK_DIR);
   assert.strictEqual(baseRes.ok, true, 'current bank must validate: ' + baseRes.errors.join('; '));
   assert.deepStrictEqual(baseRes.errors, []);
-  assert.strictEqual(baseRes.report.counts.mc.published, 50);
-  assert.strictEqual(baseRes.report.counts.multi.published, 14);
-  assert.strictEqual(baseRes.report.counts.numeric.published, 10);
-  assert.strictEqual(baseRes.report.counts.magnitude.published, 24);
-  assert.strictEqual(baseRes.report.counts.sizing.published, 8);
-  assert.strictEqual(baseRes.report.counts.rarity.published, 16);
+  assert.ok(baseRes.report.counts.mc.published >= 56, 'mc >= 56');
+  assert.ok(baseRes.report.counts.multi.published >= 56, 'multi >= 56');
+  assert.ok(baseRes.report.counts.numeric.published >= 14, 'numeric >= 14');
+  assert.ok(baseRes.report.counts.magnitude.published >= 28, 'magnitude >= 28');
+  assert.ok(baseRes.report.counts.sizing.published >= 14, 'sizing >= 14');
+  assert.ok(baseRes.report.counts.rarity.published >= 56, 'rarity >= 56');
   const strictRes = validator.validateBankDir(BANK_DIR, { strict: true });
   assert.strictEqual(strictRes.ok, true, 'current bank must pass --strict: ' + strictRes.errors.join('; '));
   const cliValidate = node('validate.js', []);
   assert.strictEqual(cliValidate.status, 0, 'validate CLI exit 0: ' + cliValidate.stderr);
   assert.ok(cliValidate.stdout.includes('OK'), 'validate CLI prints OK');
-  // expected existing ids preserved
-  assert.deepStrictEqual(baseBanks.mc.items.map((x) => x.id),
+  // expected original ids preserved
+  assert.deepStrictEqual(baseBanks.mc.items.slice(0, 50).map((x) => x.id),
     Array.from({ length: 50 }, (_, i) => 'mc-' + String(i + 1).padStart(2, '0')));
-  assert.deepStrictEqual(baseBanks.magnitude.items.map((x) => x.id),
+  assert.deepStrictEqual(baseBanks.magnitude.items.slice(0, 24).map((x) => x.id),
     Array.from({ length: 24 }, (_, i) => 'mag-' + String(i + 1).padStart(2, '0')));
-  assert.deepStrictEqual(baseBanks.multi.items.map((x) => x.id),
+  assert.deepStrictEqual(baseBanks.multi.items.slice(0, 14).map((x) => x.id),
     Array.from({ length: 14 }, (_, i) => 'mul-' + String(i + 1).padStart(2, '0')));
-  assert.deepStrictEqual(baseBanks.numeric.items.map((x) => x.id),
+  assert.deepStrictEqual(baseBanks.numeric.items.slice(0, 10).map((x) => x.id),
     Array.from({ length: 10 }, (_, i) => 'num-' + String(i + 1).padStart(2, '0')));
-  assert.deepStrictEqual(baseBanks.magnitude.items.map((x) => x.id),
-    Array.from({ length: 24 }, (_, i) => 'mag-' + String(i + 1).padStart(2, '0')));
-  assert.deepStrictEqual(baseBanks.sizing.items.map((x) => x.id),
+  assert.deepStrictEqual(baseBanks.sizing.items.slice(0, 8).map((x) => x.id),
     Array.from({ length: 8 }, (_, i) => 'siz-' + String(i + 1).padStart(2, '0')));
-  assert.deepStrictEqual(baseBanks.rarity.items.map((x) => x.id),
+  assert.deepStrictEqual(baseBanks.rarity.items.slice(0, 16).map((x) => x.id),
     Array.from({ length: 16 }, (_, i) => 'rar-' + String(i + 1).padStart(2, '0')));
   console.log('ok validator accepts current 122-item bank (default + strict)');
 
@@ -342,33 +340,35 @@ try {
     }, runtime);
     assert.deepStrictEqual(Object.keys(runtime), lib.KINDS);
     assert.deepStrictEqual(lib.KINDS, ['mc', 'multi', 'numeric', 'magnitude', 'sizing', 'rarity']);
-    assert.strictEqual(runtime.mc.length, 50);
-    assert.strictEqual(runtime.multi.length, 14);
-    assert.strictEqual(runtime.numeric.length, 10);
-    assert.strictEqual(runtime.magnitude.length, 24);
-    assert.strictEqual(runtime.sizing.length, 8);
-    assert.strictEqual(runtime.rarity.length, 16);
+    assert.strictEqual(runtime.mc.length, baseRes.report.counts.mc.published);
+    assert.strictEqual(runtime.multi.length, baseRes.report.counts.multi.published);
+    assert.strictEqual(runtime.numeric.length, baseRes.report.counts.numeric.published);
+    assert.strictEqual(runtime.magnitude.length, baseRes.report.counts.magnitude.published);
+    assert.strictEqual(runtime.sizing.length, baseRes.report.counts.sizing.published);
+    assert.strictEqual(runtime.rarity.length, baseRes.report.counts.rarity.published);
+    const OPT_META = ['categories', 'factKey', 'variants', 'source', 'sourceTitle'];
+    function stripOptMeta(keys) { return keys.filter((k) => !OPT_META.includes(k)); }
     runtime.mc.forEach((q) => {
-      assert.deepStrictEqual(Object.keys(q), ['id', 'category', 'correct', 'question', 'options', 'explain']);
+      assert.deepStrictEqual(stripOptMeta(Object.keys(q)), ['id', 'category', 'correct', 'question', 'options', 'explain']);
     });
     runtime.multi.forEach((q) => {
-      assert.deepStrictEqual(Object.keys(q), ['id', 'category', 'correct', 'question', 'options', 'explain']);
+      assert.deepStrictEqual(stripOptMeta(Object.keys(q)), ['id', 'category', 'correct', 'question', 'options', 'explain']);
       assert.ok(Array.isArray(q.correct) && q.correct.length >= 2 && q.correct.length < q.options.length);
     });
     runtime.magnitude.forEach((q) => {
       const keys = ['id', 'category', 'answer', 'unit'];
       if (q.dimension !== undefined) keys.push('dimension');
       keys.push('question', 'hint', 'explain');
-      assert.deepStrictEqual(Object.keys(q), keys);
+      assert.deepStrictEqual(stripOptMeta(Object.keys(q)), keys);
     });
     runtime.numeric.forEach((q) => {
       const keys = ['id', 'category', 'answer', 'unit'];
       if (q.dimension !== undefined) keys.push('dimension');
       keys.push('question', 'hint', 'explain');
-      assert.deepStrictEqual(Object.keys(q), keys);
+      assert.deepStrictEqual(stripOptMeta(Object.keys(q)), keys);
     });
     runtime.sizing.forEach((q) => {
-      assert.deepStrictEqual(Object.keys(q), ['id', 'category', 'answer', 'min', 'max', 'unit', 'question', 'hint', 'explain']);
+      assert.deepStrictEqual(stripOptMeta(Object.keys(q)), ['id', 'category', 'answer', 'min', 'max', 'unit', 'question', 'hint', 'explain']);
       assert.ok(q.answer >= q.min && q.answer <= q.max);
     });
     const runtimeMag = {};
@@ -380,7 +380,7 @@ try {
     assert.strictEqual('dimension' in runtimeMag['mag-02'], false, 'count unit has no dimension');
     assert.strictEqual('dimension' in runtimeMag['mag-19'], false, 'count unit has no dimension');
     runtime.rarity.forEach((q) => {
-      assert.ok(!('status' in q) && !('source' in q) && !('difficulty' in q) && !('addedAt' in q));
+      assert.ok(!('status' in q) && !('difficulty' in q) && !('addedAt' in q));
     });
     const html = fs.readFileSync(path.join(PUBLIC_DIR, 'index.html'), 'utf8');
     assert.ok(html.includes('questions.js'), 'app still loads questions.js');
@@ -579,23 +579,28 @@ try {
 
     const checkRes = rework.rework({ check: true });
     assert.strictEqual(checkRes.ok, true);
-    assert.strictEqual(checkRes.report.counts.mc.target, 50);
-    assert.strictEqual(checkRes.report.counts.magnitude.target, 24);
-    assert.strictEqual(checkRes.report.counts.rarity.target, 16);
+    const mcPub = baseRes.report.counts.mc.published;
+    const magPub = baseRes.report.counts.magnitude.published;
+    const rarPub = baseRes.report.counts.rarity.published;
+    assert.strictEqual(checkRes.report.counts.mc.target, mcPub);
+    assert.strictEqual(checkRes.report.counts.magnitude.target, magPub);
+    assert.strictEqual(checkRes.report.counts.rarity.target, rarPub);
     assert.strictEqual(checkRes.report.breaches.length, 0);
 
     // --resize + --target reports gaps honestly
-    const resizeRes = rework.rework({ target: ['mc=56,magnitude=24,rarity=16'], resize: true });
+    const mcTarget = mcPub + 6;
+    const targetSpec = 'mc=' + mcTarget + ',magnitude=' + magPub + ',rarity=' + rarPub;
+    const resizeRes = rework.rework({ target: [targetSpec], resize: true });
     assert.strictEqual(resizeRes.ok, true, 'non-strict resize report exits 0');
     assert.strictEqual(resizeRes.report.resize.mc.gap, 6);
     assert.strictEqual(resizeRes.report.resize.magnitude.gap, 0);
-    assert.ok(resizeRes.report.breaches.some((b) => /^mc: 50 published items, target is 56/.test(b)));
-    const resizeStrict = rework.rework({ target: ['mc=56'], strict: true });
+    assert.ok(resizeRes.report.breaches.some((b) => b.includes('mc: ' + mcPub + ' published items, target is ' + mcTarget)));
+    const resizeStrict = rework.rework({ target: ['mc=' + mcTarget], strict: true });
     assert.strictEqual(resizeStrict.ok, false, 'strict target shortfall fails');
-    const resizeCli = node('rework.js', ['--resize', '--target', 'mc=56,magnitude=24,rarity=16']);
+    const resizeCli = node('rework.js', ['--resize', '--target', targetSpec]);
     assert.strictEqual(resizeCli.status, 0);
-    assert.ok(resizeCli.stdout.includes('add 6 to reach target 56'), 'resize plan printed');
-    const resizeCliStrict = node('rework.js', ['--resize', '--strict', '--target', 'mc=56']);
+    assert.ok(resizeCli.stdout.includes('add 6 to reach target ' + mcTarget), 'resize plan printed');
+    const resizeCliStrict = node('rework.js', ['--resize', '--strict', '--target', 'mc=' + mcTarget]);
     assert.strictEqual(resizeCliStrict.status, 1, 'strict resize exits 1 on shortfall');
     const badTarget = rework.rework({ target: ['nope=5'] });
     assert.strictEqual(badTarget.ok, false);
@@ -650,7 +655,11 @@ try {
     const balanced = readBanksFrom(path.join(tA, 'bank'));
     const counts = [0, 0, 0, 0];
     balanced.mc.items.filter((it) => it.status === 'published').forEach((it) => { counts[it.correct] += 1; });
-    assert.deepStrictEqual(counts, [13, 13, 12, 12], 'balanced mc correct-index distribution');
+    const mcPub6 = balanced.mc.items.filter((it) => it.status === 'published').length;
+    const baseShare = Math.floor(mcPub6 / 4);
+    const remShare = mcPub6 % 4;
+    const expectedBalanced = [0, 1, 2, 3].map((i) => baseShare + (i < remShare ? 1 : 0));
+    assert.deepStrictEqual(counts, expectedBalanced, 'balanced mc correct-index distribution');
     assert.strictEqual(validator.validateBankDir(path.join(tA, 'bank'), { strict: true }).ok, true);
     assert.strictEqual(rework.rework({ check: true, strict: true, bankDir: path.join(tA, 'bank') }).ok, true);
     assert.strictEqual(builder.build({ bankDir: path.join(tA, 'bank'), publicDir: path.join(tA, 'public'), check: true }).ok, true);
@@ -690,8 +699,8 @@ try {
     assert.strictEqual(logA.version, 1);
     assert.strictEqual(logA.entries.length, 1);
     assert.strictEqual(logA.entries[0].action, 'rebalance-mc');
-    assert.deepStrictEqual(logA.entries[0].before, [50, 0, 0, 0]);
-    assert.deepStrictEqual(logA.entries[0].after, [13, 13, 12, 12]);
+    assert.deepStrictEqual(logA.entries[0].before, [mcPub6, 0, 0, 0]);
+    assert.deepStrictEqual(logA.entries[0].after, expectedBalanced);
     assert.ok(!JSON.stringify(logA).includes(tA), 'log contains no absolute temp paths');
 
     // idempotent: second apply is a no-op
@@ -725,10 +734,10 @@ try {
     assert.strictEqual(retired.status, 'retired');
     assert.strictEqual(retired.retiredAt, '2026-12-30');
     assert.strictEqual(retired.retiredReason, 'Replaced by a sharper prompt');
-    assert.strictEqual(res.report.counts.rarity.published, 15);
+    assert.strictEqual(res.report.counts.rarity.published, baseRes.report.counts.rarity.published - 1);
     const runtime = JSON.parse(fs.readFileSync(path.join(tmp, 'public', 'questions.json'), 'utf8'));
     assert.ok(!runtime.rarity.some((it) => it.id === 'rar-07'), 'retired item excluded from runtime');
-    assert.strictEqual(runtime.rarity.length, 15);
+    assert.strictEqual(runtime.rarity.length, baseRes.report.counts.rarity.published - 1);
     const log = lib.readJson(path.join(tmp, 'log.json'));
     const entry = log.entries.find((e) => e.action === 'retire');
     assert.ok(entry && entry.id === 'rar-07' && entry.reason === 'Replaced by a sharper prompt' && entry.date === '2026-12-30');

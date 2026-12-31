@@ -180,38 +180,103 @@
     return cats.slice();
   }
 
-  /* Legacy 4·2·2 / 2·2·4 draw order: kept byte-for-byte compatible with v1 seeds. */
+  /** All categories an item belongs to (primary + optional secondary tags). */
+  function itemCategories(item) {
+    if (!item) return [];
+    var seen = {};
+    var out = [];
+    if (item.category) { seen[item.category] = true; out.push(item.category); }
+    if (Array.isArray(item.categories)) {
+      for (var i = 0; i < item.categories.length; i++) {
+        var c = item.categories[i];
+        if (c && !seen[c]) { seen[c] = true; out.push(c); }
+      }
+    }
+    return out;
+  }
+
+  /** True if an item matches any category in `cats` (or '*' wildcard). */
+  function itemMatchesCategories(item, cats) {
+    if (!item) return false;
+    if (!cats || cats.indexOf('*') !== -1) return true;
+    var ic = itemCategories(item);
+    for (var i = 0; i < ic.length; i++) {
+      if (cats.indexOf(ic[i]) !== -1) return true;
+    }
+    return false;
+  }
+
+  /** Deterministically pick a wording variant if `item.variants` is present.
+      Returns `item` unchanged (and consumes no RNG) when no variants exist. */
+  function resolveItemVariant(kind, item, rng) {
+    if (!item || !Array.isArray(item.variants) || !item.variants.length) return item;
+    var field = kind === 'rarity' ? 'prompt' : 'question';
+    var base = item[field];
+    if (!base) return item;
+    var choices = [base].concat(item.variants);
+    var idx = Math.floor((rng ? rng() : Math.random()) * choices.length);
+    if (idx === 0) return item;
+    var copy = {};
+    Object.keys(item).forEach(function (k) { copy[k] = item[k]; });
+    copy[field] = choices[idx];
+    return copy;
+  }
+
+  /* Legacy 4·2·2 / 2·2·4 draw order: kept byte-for-byte compatible with v1 seeds
+     when items have no factKey/variants; avoids same-round factKey collisions
+     and resolves wording variants when present. */
   function buildLegacyMix(data, rng, preset) {
     preset = presetOf(preset);
     var cfg = PRESETS[preset];
-    var mc = shuffle(data.mc, rng).slice(0, cfg.counts.mc);
-    var mag = shuffle(data.magnitude, rng).slice(0, cfg.counts.mag);
-    var rar = shuffle(data.rarity, rng).slice(0, cfg.counts.rarity);
+    var usedFacts = {};
+    function pickDistinct(arr, count) {
+      var shuffled = shuffle(arr, rng);
+      var chosen = [];
+      var fallback = [];
+      for (var i = 0; i < shuffled.length && chosen.length < count; i++) {
+        var it = shuffled[i];
+        if (it && it.factKey && usedFacts[it.factKey]) {
+          fallback.push(it);
+          continue;
+        }
+        if (it && it.factKey) usedFacts[it.factKey] = true;
+        chosen.push(it);
+      }
+      for (var j = 0; j < fallback.length && chosen.length < count; j++) {
+        chosen.push(fallback[j]);
+      }
+      return chosen;
+    }
+    var mc = pickDistinct(data.mc, cfg.counts.mc);
+    var mag = pickDistinct(data.magnitude, cfg.counts.mag);
+    var rar = pickDistinct(data.rarity, cfg.counts.rarity);
     var made = { mc: 0, mag: 0, rarity: 0 };
     var out = [];
     for (var i = 0; i < cfg.pattern.length; i++) {
       var kind = cfg.pattern[i];
       var pool = kind === 'mc' ? mc : (kind === 'mag' ? mag : rar);
-      out.push({ kind: kind, item: pool[made[kind]++] });
+      var item = resolveItemVariant(kind, pool[made[kind]++], rng);
+      out.push({ kind: kind, item: item });
     }
     return out;
   }
 
-  /* Generalised recipe builder: filters by category, draws each requested kind
-     without replacement (preferring unused categories in general mixes for
-     better round variety), then fills any shortfall from unused items of the
-     same category (so a single-category round never silently pulls from elsewhere). */
+  /* Generalised recipe builder: filters by category (primary + secondary tags),
+     draws each requested kind without replacement (preferring unused categories
+     in general mixes and never repeating the same factKey in a round), then fills
+     any shortfall from unused items of the same category. */
   function buildRecipeMix(data, rng, preset, category) {
     var p = resolvePreset(preset);
     var pattern = patternForPreset(p);
     var cats = presetCategories(p, category);
     var allCats = cats.indexOf('*') !== -1;
     var usedIds = {};
+    var usedFacts = {};
     var usedCats = {};
     var pools = {};
     MIX_KINDS.forEach(function (k) {
       var items = bankForMixKind(data, k).filter(function (it) {
-        return it && (allCats || cats.indexOf(it.category) !== -1) && !usedIds[it.id];
+        return it && (allCats || itemMatchesCategories(it, cats)) && !usedIds[it.id];
       });
       pools[k] = shuffle(items, rng);
     });
@@ -220,10 +285,17 @@
       if (allCats) {
         for (var j = 0; j < pool.length; j++) {
           var c = pool[j];
-          if (c && !usedIds[c.id] && (!c.category || !usedCats[c.category])) {
+          if (c && !usedIds[c.id] && (!c.factKey || !usedFacts[c.factKey]) && (!c.category || !usedCats[c.category])) {
             pool.splice(j, 1);
             return c;
           }
+        }
+      }
+      for (var k = 0; k < pool.length; k++) {
+        var c2 = pool[k];
+        if (c2 && !usedIds[c2.id] && (!c2.factKey || !usedFacts[c2.factKey])) {
+          pool.splice(k, 1);
+          return c2;
         }
       }
       while (pool.length) {
@@ -239,8 +311,9 @@
       var picked = pickFromPool(pools[kind]);
       if (picked) {
         usedIds[picked.id] = true;
+        if (picked.factKey) usedFacts[picked.factKey] = true;
         if (picked.category) usedCats[picked.category] = true;
-        out[i] = { kind: kind, item: picked };
+        out[i] = { kind: kind, item: resolveItemVariant(kind, picked, rng) };
       } else {
         deferred.push(i);
       }
@@ -249,13 +322,14 @@
       var leftovers = [];
       MIX_KINDS.forEach(function (k) {
         (pools[k] || []).forEach(function (it) {
-          if (it && !usedIds[it.id]) leftovers.push({ kind: k, item: it });
+          if (it && !usedIds[it.id] && (!it.factKey || !usedFacts[it.factKey])) leftovers.push({ kind: k, item: it });
         });
       });
       for (var d = 0; d < deferred.length && leftovers.length; d++) {
         var next = leftovers.shift();
         usedIds[next.item.id] = true;
-        out[deferred[d]] = next;
+        if (next.item.factKey) usedFacts[next.item.factKey] = true;
+        out[deferred[d]] = { kind: next.kind, item: resolveItemVariant(next.kind, next.item, rng) };
       }
     }
     return out.filter(Boolean);
@@ -1595,6 +1669,8 @@
     migratePresetSelection: migratePresetSelection, presetOf: presetOf, resolvePreset: resolvePreset,
     bankForMixKind: bankForMixKind, bankItems: bankItems,
     patternForPreset: patternForPreset, countPattern: countPattern, presetCategories: presetCategories,
+    itemCategories: itemCategories, itemMatchesCategories: itemMatchesCategories,
+    resolveItemVariant: resolveItemVariant,
     buildPresetMix: buildPresetMix, buildMix: buildMix, dailyPresetMix: dailyPresetMix,
     dailyMix: dailyMix, practicePresetMix: practicePresetMix, practiceMix: practiceMix,
     presetPreview: presetPreview, modesForMix: modesForMix,

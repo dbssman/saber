@@ -9,6 +9,7 @@ const lib = require('./lib');
 const logic = require('../../public/logic.js');
 
 const DIMENSION_IDS = Object.keys(logic.DIMENSIONS);
+const CATEGORY_IDS = Object.keys(logic.CATEGORIES || {});
 
 const KINDS = lib.KINDS;
 const STATUSES = lib.STATUSES;
@@ -78,6 +79,68 @@ function validateItem(kind, item, errors, warnings) {
   }
 
   if (!nonEmptyString(item.category)) errors.push(tag + ': missing category');
+  else if (CATEGORY_IDS.length && CATEGORY_IDS.indexOf(item.category) === -1) {
+    errors.push(tag + ': unknown category ' + JSON.stringify(item.category));
+  }
+
+  if (item.categories !== undefined) {
+    if (!Array.isArray(item.categories) || item.categories.length === 0) {
+      errors.push(tag + ': categories must be a non-empty array of category ids');
+    } else {
+      const seenCats = new Set();
+      item.categories.forEach((c, ci) => {
+        if (!nonEmptyString(c)) {
+          errors.push(tag + ': categories[' + ci + '] must be a non-empty string');
+        } else {
+          if (CATEGORY_IDS.length && CATEGORY_IDS.indexOf(c) === -1) {
+            errors.push(tag + ': categories[' + ci + '] unknown category ' + JSON.stringify(c));
+          }
+          if (seenCats.has(c)) {
+            errors.push(tag + ': duplicate category ' + JSON.stringify(c) + ' in categories');
+          }
+          seenCats.add(c);
+        }
+      });
+      if (nonEmptyString(item.category) && !seenCats.has(item.category)) {
+        errors.push(tag + ': categories must include primary category ' + JSON.stringify(item.category));
+      }
+    }
+  }
+
+  if (item.factKey !== undefined && !nonEmptyString(item.factKey)) {
+    errors.push(tag + ': factKey must be a non-empty string when present');
+  }
+
+  if (item.variants !== undefined) {
+    if (!Array.isArray(item.variants)) {
+      errors.push(tag + ': variants must be an array of bilingual {en, es} prompts');
+    } else {
+      item.variants.forEach((v, vi) => {
+        const label = tag + ' variant[' + vi + ']';
+        checkBilingual(v, label, errors);
+        checkLengthWarnings(v, label, LIMITS.question, warnings);
+      });
+    }
+  }
+
+  if (item.reviewedBy !== undefined && !nonEmptyString(item.reviewedBy)) {
+    errors.push(tag + ': reviewedBy must be a non-empty string when present');
+  }
+  if (item.reviewedAt !== undefined && !isDateString(item.reviewedAt)) {
+    errors.push(tag + ': reviewedAt must be YYYY-MM-DD');
+  }
+  if (item.sourceAccessedAt !== undefined && !isDateString(item.sourceAccessedAt)) {
+    errors.push(tag + ': sourceAccessedAt must be YYYY-MM-DD');
+  }
+  if (item.sourceTitle !== undefined) {
+    checkBilingual(item.sourceTitle, tag + ' sourceTitle', errors);
+  }
+  if (item.asOf !== undefined && !nonEmptyString(item.asOf)) {
+    errors.push(tag + ': asOf must be a non-empty string when present');
+  }
+  if (item.reviewAfter !== undefined && item.reviewAfter !== null && !isDateString(item.reviewAfter)) {
+    errors.push(tag + ': reviewAfter must be YYYY-MM-DD or null');
+  }
 
   if (!STATUSES.includes(item.status)) {
     errors.push(tag + ': invalid status ' + JSON.stringify(item.status) + ' (expected one of ' + STATUSES.join(', ') + ')');
@@ -347,6 +410,7 @@ function validateBanks(banks, opts) {
   const report = {
     counts: {},
     categories: {},
+    allCategories: {},
     mcCorrect: { counts: [0, 0, 0, 0], total: 0 },
     nearDuplicates: []
   };
@@ -383,6 +447,8 @@ function validateBanks(banks, opts) {
     }
     const counts = { total: bank.items.length, published: 0, retired: 0, draft: 0, other: 0 };
     const cats = {};
+    const allCats = {};
+    const kindFactKeys = new Map();
     bank.items.forEach((item, idx) => {
       if (isPlainObject(item) && nonEmptyString(item.id)) {
         if (idOwners.has(item.id)) {
@@ -398,6 +464,18 @@ function validateBanks(banks, opts) {
       if (item.status === 'published') {
         counts.published += 1;
         if (nonEmptyString(item.category)) cats[item.category] = (cats[item.category] || 0) + 1;
+        const itemCatList = Array.isArray(item.categories) && item.categories.length
+          ? Array.from(new Set([item.category].concat(item.categories).filter(nonEmptyString)))
+          : (nonEmptyString(item.category) ? [item.category] : []);
+        itemCatList.forEach((c) => { allCats[c] = (allCats[c] || 0) + 1; });
+        if (nonEmptyString(item.factKey)) {
+          const fk = item.factKey.trim();
+          if (kindFactKeys.has(fk)) {
+            errors.push('duplicate factKey "' + fk + '" within ' + kind + ' (' + kindFactKeys.get(fk) + ' and ' + item.id + ')');
+          } else {
+            kindFactKeys.set(fk, item.id);
+          }
+        }
         publishedByKind[kind].push(item);
         if (kind === 'mc' && Number.isInteger(item.correct) && item.correct >= 0 && item.correct < 4) {
           report.mcCorrect.counts[item.correct] += 1;
@@ -409,6 +487,7 @@ function validateBanks(banks, opts) {
     });
     report.counts[kind] = counts;
     report.categories[kind] = cats;
+    report.allCategories[kind] = allCats;
 
     // Near-duplicate published questions within the same kind.
     const items = publishedByKind[kind];
@@ -442,11 +521,12 @@ function validateBanks(banks, opts) {
           const key = lang + ':' + norm;
           if (seenPrompts.has(key)) {
             const prev = seenPrompts.get(key);
-            if (prev.kind !== kind) {
+            const sameFactForm = nonEmptyString(item.factKey) && prev.factKey && prev.factKey === item.factKey.trim();
+            if (prev.kind !== kind && !sameFactForm) {
               warnings.push('cross-kind duplicate prompt (' + lang + '): ' + prev.id + ' and ' + item.id);
             }
           } else {
-            seenPrompts.set(key, { kind, id: item.id });
+            seenPrompts.set(key, { kind, id: item.id, factKey: nonEmptyString(item.factKey) ? item.factKey.trim() : null });
           }
         }
       }
@@ -454,9 +534,12 @@ function validateBanks(banks, opts) {
         const factKey = [item.category, item.answer, lib.normalizeText(item.unit.en)].join('|');
         if (seenNumericFacts.has(factKey)) {
           const prev = seenNumericFacts.get(factKey);
-          warnings.push('duplicate numeric fact across ' + prev.kind + '/' + kind + ': ' + prev.id + ' and ' + item.id);
+          const sameFactForm = nonEmptyString(item.factKey) && prev.factKey && prev.factKey === item.factKey.trim();
+          if (!sameFactForm) {
+            warnings.push('duplicate numeric fact across ' + prev.kind + '/' + kind + ': ' + prev.id + ' and ' + item.id);
+          }
         } else {
-          seenNumericFacts.set(factKey, { kind, id: item.id });
+          seenNumericFacts.set(factKey, { kind, id: item.id, factKey: nonEmptyString(item.factKey) ? item.factKey.trim() : null });
         }
       }
     }

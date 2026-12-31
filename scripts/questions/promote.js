@@ -13,7 +13,7 @@ const validator = require('./validate');
 const builder = require('./build');
 const generator = require('./generate');
 
-const KINDS = ['mc', 'magnitude'];
+const KINDS = lib.KINDS;
 
 function today() {
   return new Date().toISOString().slice(0, 10);
@@ -68,7 +68,7 @@ function promote(options) {
     }
   }
   if (!found && !errors.length) {
-    errors.push('draft not found: ' + id + ' (looked in ' + draftsDir + '/{mc,magnitude}.json)');
+    errors.push('draft not found: ' + id + ' (looked in ' + draftsDir + '/{' + KINDS.join(',') + '}.json)');
   }
   if (errors.length) return { ok: false, errors, warnings: [] };
 
@@ -116,7 +116,8 @@ function promote(options) {
   data.items.splice(idx, 1);
   lib.writeJson(file, data);
 
-  const itemsByKind = { mc: [], magnitude: [] };
+  const itemsByKind = {};
+  for (const k of KINDS) itemsByKind[k] = [];
   let seedValue = data.seed;
   for (const k of KINDS) {
     const d = readDraftFile(path.join(draftsDir, k + '.json'));
@@ -139,11 +140,65 @@ function promote(options) {
   return { ok: true, errors: [], warnings: validation.warnings, kind, item: published };
 }
 
+/** Promote all drafts across all kinds in one batch. */
+function promoteAll(options) {
+  const opts = options || {};
+  const draftsDir = path.resolve(opts.draftsDir || lib.DEFAULT_PATHS.drafts);
+  const bankDir = path.resolve(opts.bankDir || lib.DEFAULT_PATHS.bank);
+  const publicDir = path.resolve(opts.publicDir || lib.DEFAULT_PATHS.public);
+  const reviewer = opts.reviewer;
+  const date = opts.date || today();
+  if (!reviewer || !String(reviewer).trim()) return { ok: false, errors: ['--reviewer is required'], warnings: [], promoted: [] };
+  if (!isValidDate(date)) return { ok: false, errors: ['--date must be YYYY-MM-DD'], warnings: [], promoted: [] };
+
+  const ids = [];
+  for (const kind of KINDS) {
+    const d = readDraftFile(path.join(draftsDir, kind + '.json'));
+    if (d && Array.isArray(d.items)) {
+      d.items.forEach((it) => { if (it && it.id && it.status === 'draft') ids.push(it.id); });
+    }
+  }
+  if (!ids.length) return { ok: false, errors: ['no drafts found in ' + draftsDir], warnings: [], promoted: [] };
+
+  const promoted = [];
+  const warnings = [];
+  for (const id of ids) {
+    const res = promote({ id, reviewer, date, draftsDir, bankDir, publicDir, rebuild: false });
+    if (!res.ok) return { ok: false, errors: ['failed promoting ' + id + ': ' + res.errors.join('; ')], warnings, promoted };
+    promoted.push(res.item);
+    if (res.warnings && res.warnings.length) warnings.push.apply(warnings, res.warnings);
+  }
+  if (opts.rebuild !== false) {
+    const buildResult = builder.build({ bankDir, publicDir });
+    if (!buildResult.ok) {
+      return { ok: false, errors: ['promoted ' + promoted.length + ' items, but rebuild failed: ' + buildResult.errors.join('; ')], warnings, promoted };
+    }
+  }
+  return { ok: true, errors: [], warnings, promoted };
+}
+
 function main(argv) {
   const args = lib.parseArgs(argv || process.argv.slice(2));
   if (args.has('help')) {
-    process.stdout.write('Usage: node scripts/questions/promote.js --id <draft-id> --reviewer "<name>" [--date YYYY-MM-DD] ' +
+    process.stdout.write('Usage: node scripts/questions/promote.js (--id <draft-id> | --all) --reviewer "<name>" [--date YYYY-MM-DD] ' +
       '[--drafts content/drafts] [--bank content/bank] [--public public] [--no-build]\n');
+    return 0;
+  }
+  if (args.has('all')) {
+    const res = promoteAll({
+      reviewer: args.get('reviewer'),
+      date: args.get('date'),
+      draftsDir: args.get('drafts', lib.DEFAULT_PATHS.drafts),
+      bankDir: args.get('bank', lib.DEFAULT_PATHS.bank),
+      publicDir: args.get('public', lib.DEFAULT_PATHS.public),
+      rebuild: !args.has('no-build')
+    });
+    if (!res.ok) {
+      process.stderr.write('Batch promotion failed:\n');
+      res.errors.forEach((e) => process.stderr.write('  ✗ ' + e + '\n'));
+      return 1;
+    }
+    process.stdout.write('ok questions:promote --all — promoted ' + res.promoted.length + ' drafts to content/bank\n');
     return 0;
   }
   const res = promote({
@@ -170,4 +225,4 @@ if (require.main === module) {
   process.exitCode = main(process.argv.slice(2));
 }
 
-module.exports = { promote, main };
+module.exports = { promote, promoteAll, main };

@@ -194,25 +194,43 @@ function runtimeAnswer(a) {
 
 /** Strip editorial metadata to the exact runtime item shape the app expects. */
 function toRuntimeItem(kind, item) {
+  function attachShared(out) {
+    if (Array.isArray(item.categories) && item.categories.length) {
+      out.categories = item.categories.slice();
+    }
+    if (typeof item.factKey === 'string' && item.factKey.trim()) {
+      out.factKey = item.factKey.trim();
+    }
+    if (Array.isArray(item.variants) && item.variants.length) {
+      out.variants = item.variants.map(bilingual);
+    }
+    if (typeof item.source === 'string' && item.source.trim()) {
+      out.source = item.source.trim();
+    }
+    if (item.sourceTitle && typeof item.sourceTitle === 'object' && item.sourceTitle.en && item.sourceTitle.es) {
+      out.sourceTitle = bilingual(item.sourceTitle);
+    }
+    return out;
+  }
   if (kind === 'mc') {
-    return {
+    return attachShared({
       id: item.id,
       category: item.category,
       correct: item.correct,
       question: bilingual(item.question),
       options: item.options.map(bilingual),
       explain: bilingual(item.explain)
-    };
+    });
   }
   if (kind === 'multi') {
-    return {
+    return attachShared({
       id: item.id,
       category: item.category,
       correct: item.correct.slice(),
       question: bilingual(item.question),
       options: item.options.map(bilingual),
       explain: bilingual(item.explain)
-    };
+    });
   }
   if (kind === 'magnitude' || kind === 'numeric') {
     const out = {
@@ -225,10 +243,10 @@ function toRuntimeItem(kind, item) {
     out.question = bilingual(item.question);
     out.hint = bilingual(item.hint);
     out.explain = bilingual(item.explain);
-    return out;
+    return attachShared(out);
   }
   if (kind === 'sizing') {
-    return {
+    return attachShared({
       id: item.id,
       category: item.category,
       answer: item.answer,
@@ -238,15 +256,15 @@ function toRuntimeItem(kind, item) {
       question: bilingual(item.question),
       hint: bilingual(item.hint),
       explain: bilingual(item.explain)
-    };
+    });
   }
-  return {
+  return attachShared({
     id: item.id,
     category: item.category,
     prompt: bilingual(item.prompt),
     hint: bilingual(item.hint),
     answers: item.answers.map(runtimeAnswer)
-  };
+  });
 }
 
 /** Published items only, in bank order, projected to runtime shape. */
