@@ -2,7 +2,7 @@
   "name": "saber",
   "version": "1.5.0",
   "private": true,
-  "description": "Saber — bilingual daily trivia, Fermi estimates and name-one prompts (zero-dependency Node + vanilla JS)",
+  "description": "Saber — bilingual daily trivia, Fermi estimates and name-one prompts (vanilla JS + Node/PostgreSQL custom backend)",
   "scripts": {
     "start": "node src/server.js",
     "dev": "node src/server.js",
@@ -31,5 +31,11 @@
   },
   "engines": {
     "node": ">=22.13"
+  },
+  "dependencies": {
+    "pg": "^8.23.1"
+  },
+  "devDependencies": {
+    "pg-mem": "^3.0.14"
   }
 }

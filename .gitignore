@@ -3,6 +3,5 @@ shots/
 # Local environment files (never commit secrets; see .env.example)
 .env
 .env.local
-# Local custom-backend SQLite data
-.data/
-data/
+# Installed npm dependencies
+node_modules/

@@ -1,4 +1,4 @@
--- Saber custom backend — initial schema (SQLite, applied by src/db.js).
+-- Saber custom backend — initial schema (PostgreSQL, applied by src/db.js).
 -- All application data lives here: accounts, opaque sessions, OAuth
 -- transactions, synced progress/scores, suggestions, custom presets,
 -- tournaments, persistent group rooms and finished group-match scores.
@@ -79,7 +79,7 @@ CREATE TABLE IF NOT EXISTS user_settings (
 );
 
 CREATE TABLE IF NOT EXISTS question_suggestions (
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  id BIGSERIAL PRIMARY KEY,
   user_id TEXT REFERENCES users (id) ON DELETE SET NULL,
   prompt_id TEXT NOT NULL CHECK (length(prompt_id) BETWEEN 1 AND 40),
   suggestion TEXT NOT NULL CHECK (length(suggestion) BETWEEN 1 AND 200),
@@ -133,7 +133,7 @@ CREATE TABLE IF NOT EXISTS groups (
 CREATE INDEX IF NOT EXISTS groups_expires_at_idx ON groups (expires_at);
 
 CREATE TABLE IF NOT EXISTS group_matches (
-  id INTEGER PRIMARY KEY AUTOINCREMENT,
+  id BIGSERIAL PRIMARY KEY,
   code TEXT NOT NULL,
   session_id TEXT NOT NULL UNIQUE,
   preset TEXT NOT NULL,
