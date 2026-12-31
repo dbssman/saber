@@ -1,0 +1,4193 @@
+{
+  "version": 1,
+  "sourceId": "wikidata",
+  "snapshotName": "wikidata-elements",
+  "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fel+%3Fen+%3Fes+%3Fsymbol+%3Fnumber+%3Fmass+WHERE+%7B%0A++++%3Fel+wdt%3AP31+wd%3AQ11344%3B+wdt%3AP246+%3Fsymbol%3B+wdt%3AP1086+%3Fnumber%3B+rdfs%3Alabel+%3Fen%3B+rdfs%3Alabel+%3Fes.%0A++++FILTER%28lang%28%3Fen%29%3D%22en%22%29+FILTER%28lang%28%3Fes%29%3D%22es%22%29%0A++++OPTIONAL+%7B+%3Fel+wdt%3AP2067+%3Fmass.+%7D%0A++%7D&format=json",
+  "fetchedAt": "2026-12-31T00:00:00Z",
+  "license": "CC0-1.0",
+  "terms": "https://www.mediawiki.org/wiki/Wikidata:Data_access",
+  "contentType": "application/sparql-results+json;charset=utf-8",
+  "bytes": 96497,
+  "sha256": "266c44c85426a61ee75b36a806ab3fc7d6ce085c3775c4baa036540ffe1ce9b6",
+  "data": {
+    "head": {
+      "vars": [
+        "el",
+        "en",
+        "es",
+        "symbol",
+        "number",
+        "mass"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1809"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Pm"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "61"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "promethium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "prometio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "144.9127559"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q556"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "H"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "1"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "hydrogen"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "hidrógeno"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "1.008"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1819"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Sm"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "62"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "samarium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "samario"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "150.36"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1466"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ubu"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "121"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "unbiunium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Unbiunio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1801"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "La"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "57"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "lanthanum"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lantano"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "138.90547"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1896"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Fm"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "100"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "fermium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "fermio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "257.095"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q569"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Be"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "4"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "beryllium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "berilio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "9.0121831"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q618"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "B"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "5"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "boron"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "boro"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "10.81"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1882"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Bk"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "97"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "berkelium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "berkelio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "247.0703073"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1872"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Am"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "95"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "americium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "americio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "243"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1855"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Yb"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "70"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "ytterbium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "iterbio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "173.045"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1849"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Er"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "68"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "erbium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "erbio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "167.259"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1876"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Cm"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "96"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "curium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "curio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "247.07"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1846"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ho"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "67"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "holmium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "holmio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "164.930329"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1832"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Gd"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "64"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "gadolinium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "gadolinio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "157.249"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q560"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "He"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "2"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "helium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "helio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "4.002602"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q650"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "F"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "9"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "fluorine"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "flúor"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "18.998403162"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1898"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Md"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "101"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "mendelevium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "mendelevio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "258.0984315"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1888"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Cf"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "98"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "californium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "californio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "251.0795886"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1853"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Tm"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "69"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "thulium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tulio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "168.934219"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q654"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ne"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "10"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "neon"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "neón"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "20.1797"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1857"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Lu"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "71"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "lutetium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lutecio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "174.96669"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q629"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "O"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "8"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "oxygen"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "oxígeno"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "15.999"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q568"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Li"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "3"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "lithium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "litio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "6.94"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q627"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "N"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "7"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "nitrogen"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "nitrógeno"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "14.007"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1901"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "No"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "102"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "nobelium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "nobelio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "259.10103"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1838"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Tb"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "65"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "terbium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "terbio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "158.925354"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q428629"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Utu"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "131"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "untriunium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "untriunio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q428635"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Utb"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "132"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "untribium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "untribio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q428758"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ubt"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "123"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "unbitrium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Unbitrio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q548592"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ute"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "139"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "untriennium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "untrienio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q868375"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Uth"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "136"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "untrihexium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "untrihexio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1892"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Es"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "99"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "einsteinium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "einstenio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "252.08298"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q658"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Na"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "11"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "sodium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "sodio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "22.98976928"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q623"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "C"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "6"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "carbon"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "carbono"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "12.011"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1905"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Lr"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "103"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "lawrencium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lawrencio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "266.11983"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q428692"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ubs"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "127"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "unbiseptium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "unbiseptio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q428640"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ube"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "129"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "unbiennium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "unbiennio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q428648"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Utn"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "130"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "untrinilium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "untrinilio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q428685"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ubp"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "125"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "unbipentium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Unbipentio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q660"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Mg"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "12"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "magnesium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "magnesio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "24.305"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q677"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Fe"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "26"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "iron"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "hierro"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "55.845"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1843"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Dy"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "66"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "dysprosium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "disprosio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "162.5"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q869681"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Uto"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "138"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "untrioctium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "untrioctio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1366419"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Uts"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "137"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "untriseptium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "untriseptio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3029913"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Uqn"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "140"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "unquadnilium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "unquadnilio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q670"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Si"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "14"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "silicon"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "silicio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "28.085"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q428703"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ubo"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "128"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "unbioctium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "unbioctio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q428741"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ubq"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "124"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "unbiquadium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Unbiquadio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3551933"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Uqt"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "143"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "unquadtrium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "unquadtrium"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q663"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Al"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "13"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "aluminium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "aluminio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "26.9815384"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3551924"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Upt"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "153"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "unpenttrium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Unpenttrium"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q725"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Cr"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "24"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "chromium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "cromo"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "51.9961"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q7425"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ubb"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "122"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "unbibium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Unbibio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q54377"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ubh"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "126"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "unbihexium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "unbihexio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q722"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "V"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "23"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "vanadium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "vanadio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "50.9415"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3551935"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Uqu"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "141"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "unquadunium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Unquadunio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3552038"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Utp"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "135"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "untripentium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "untripentio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3552040"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Utq"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "134"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "untriquadium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "untriquadio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3552041"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Utt"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "133"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "untritrium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Untritrio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q696"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ar"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "18"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "argon"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "argón"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "39.95"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q708"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Pb"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "82"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "lead"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "plomo"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "207.2"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q671"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Fr"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "87"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "francium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "223.019736"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q753"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Cu"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "29"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "copper"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "cobre"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "63.546"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q682"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "S"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "16"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "sulfur"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "azufre"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "32.06"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q731"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Mn"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "25"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "manganese"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "manganeso"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "54.938043"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q703"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "K"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "19"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "potassium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "potasio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "39.0983"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q674"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "P"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "15"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "phosphorus"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "fósforo"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "30.973761998"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q740"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Co"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "27"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "cobalt"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "cobalto"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "58.933194"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q867"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ge"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "32"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "germanium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "germanio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "72.63"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q871"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "As"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "33"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "arsenic"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "arsénico"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "74.921595"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q688"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Cl"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "17"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "chlorine"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "cloro"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "35.45"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q743"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "W"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "74"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "tungsten"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "wolframio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "183.84"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q876"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Se"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "34"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "selenium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "selenio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "78.971"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q713"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Sc"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "21"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "scandium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "escandio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "44.955907"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q925"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Hg"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "80"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "mercury"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "mercurio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "200.592"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q877"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ir"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "77"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "iridium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "iridio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "192.217"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q706"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ca"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "20"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "calcium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "calcio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "40.078"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q737"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Re"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "75"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "rhenium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "renio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "186.207"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q879"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Br"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "35"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "bromine"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "bromo"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "79.904"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q716"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ti"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "22"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "titanium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "titanio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "47.867"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q758"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Zn"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "30"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "zinc"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "zinc"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "65.38"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q888"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Kr"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "36"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "krypton"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "kriptón"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "83.798"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q744"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ni"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "28"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "nickel"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "níquel"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "58.6934"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q880"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Pt"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "78"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "platinum"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "platino"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "195.084"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q942"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Bi"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "83"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "bismuth"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "bismuto"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "208.9804"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q938"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Sr"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "38"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "strontium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "estroncio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "87.62"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q861"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ga"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "31"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "gallium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "galio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "69.723"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q751"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Os"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "76"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "osmium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "osmio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "190.23"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1046"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Nb"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "41"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "niobium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "niobio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "92.90637"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1090"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ag"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "47"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "silver"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "plata"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "107.8682"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1087"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Rh"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "45"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "rhodium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rodio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "102.90549"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q932"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Tl"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "81"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "thallium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "talio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "204.38"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q941"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Y"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "39"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "yttrium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "itrio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "88.905838"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q895"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Rb"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "37"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "rubidium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rubidio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "85.4678"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q979"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Po"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "84"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "polonium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "polonio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "208.9824308"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1054"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Tc"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "43"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "technetium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tecnecio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "97.907"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1053"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Mo"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "42"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "molybdenum"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "molibdeno"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "95.95"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q999"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "At"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "85"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "astatine"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "ástato"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "209.9871479"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1089"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Pd"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "46"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "palladium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "paladio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "106.42"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q897"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Au"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "79"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "gold"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "oro"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "196.96657"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1091"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Cd"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "48"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "cadmium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "cadmio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "112.414"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1086"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ru"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "44"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "ruthenium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rutenio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "101.07"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1038"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Zr"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "40"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "zirconium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "circonio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "91.222"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1106"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Xe"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "54"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "xenon"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "xenón"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "131.293"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1094"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "In"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "49"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "indium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "indio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "114.818"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1121"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ac"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "89"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "actinium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "actinio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "227.028"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1096"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Sn"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "50"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "tin"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "estaño"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "118.71"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1098"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "U"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "92"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "uranium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "uranio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "238.02891"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1123"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ta"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "73"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "tantalum"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tántalo"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "180.94788"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1128"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ra"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "88"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "radium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "radio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "226.0254103"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1133"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Rn"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "86"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "radon"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "radón"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "222.0175782"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1108"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Cs"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "55"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "caesium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "cesio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "132.90545196"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1099"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Sb"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "51"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "antimony"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "antimonio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "121.76"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1139"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Uue"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "119"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "ununennium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "ununenio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1146"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ubn"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "120"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "unbinilium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Unbinilio"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1100"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Te"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "52"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "tellurium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "telurio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "127.6"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1102"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Pu"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "94"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "plutonium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "plutonio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "244.0642053"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1109"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Pa"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "91"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "protactinium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "protactinio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "231.03588"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1103"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "I"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "53"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "iodine"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "yodo"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "126.90447"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1234"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Sg"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "106"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "seaborgium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "seaborgio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "267.12436"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1278"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Cn"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "112"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "copernicium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "copernicio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "285.17712"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1226"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Rf"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "104"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "rutherfordium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rutherfordio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "267.12179"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1232"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Db"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "105"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "dubnium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dubnio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "268.12567"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1105"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Np"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "93"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "neptunium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "neptunio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "237.0481736"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1258"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Mt"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "109"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "meitnerium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "meitnerio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "278.15631"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1386"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Pr"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "59"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "praseodymium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "praseodimio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "140.90766"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1266"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ds"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "110"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "darmstadtium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "darmstatio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "281.16451"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1252"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Hs"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "108"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "hassium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "hasio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "271.13717"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1112"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ba"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "56"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "barium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "bario"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "137.327"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1301"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Nh"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "113"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "nihonium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "nihonio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "286.18221"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1388"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Nd"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "60"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "neodymium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "neodimio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "144.242"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1115"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Th"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "90"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "thorium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "torio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "232.0377"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1249"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Bh"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "107"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "bohrium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "bohrio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "270.13336"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1302"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Fl"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "114"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "flerovium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "flerovio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "289.191"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1272"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Rg"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "111"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "roentgenium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "roentgenio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "282.16912"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1119"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Hf"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "72"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "hafnium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "hafnio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "178.486"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1396"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Eu"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "63"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "europium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "europio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "151.964"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1306"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ts"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "117"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "tennessine"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "teneso"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "294.21046"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1303"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Mc"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "115"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "moscovium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "moscovio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "290.19598"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1304"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Lv"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "116"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "livermorium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "livermorio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "293.20449"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1307"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Og"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "118"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "oganesson"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "oganesón"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "294.21392"
+          }
+        },
+        {
+          "el": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1385"
+          },
+          "symbol": {
+            "type": "literal",
+            "value": "Ce"
+          },
+          "number": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "58"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "cerium"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "cerio"
+          },
+          "mass": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#decimal",
+            "type": "literal",
+            "value": "140.116"
+          }
+        }
+      ]
+    }
+  }
+}

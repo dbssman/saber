@@ -358,7 +358,9 @@ function checkServiceWorkerStatic() {
     assert.ok(fs.existsSync(file) && fs.statSync(file).isFile(), 'precache URL maps to public/ file: ' + url);
   }
   const totalBytes = precache.reduce((sum, url) => sum + fs.statSync(publicPathForUrl(url)).size, 0);
-  assert.ok(totalBytes < 2 * 1024 * 1024, 'precache payload stays modest (< 2 MB, got ' + Math.round(totalBytes / 1024) + ' KB)');
+  // Expanded sourced bank (3,000+ items) + frozen schedule raise the uncompressed shell;
+  // gzip transfer is much smaller. Keep a hard ceiling so accidental bloat is still caught.
+  assert.ok(totalBytes < 8 * 1024 * 1024, 'precache payload stays bounded (< 8 MB uncompressed, got ' + Math.round(totalBytes / 1024) + ' KB)');
 
   console.log('ok sw static: handlers, guards, ' + precache.length + ' precache files (' + Math.round(totalBytes / 1024) + ' KB), cache ' + cacheName + ' (' + version + ')');
 }

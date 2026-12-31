@@ -1,0 +1,4857 @@
+{
+  "version": 1,
+  "sourceId": "wikidata",
+  "snapshotName": "wikidata-history_peace",
+  "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3Fen+%3Fes+%3Fyear+%3Fsl+%3Fenwiki+%3Feswiki+WHERE+%7B%0A++++++%3Fitem+p%3AP166+%3Fst.+%3Fst+ps%3AP166+wd%3AQ35637%3B+pq%3AP585+%3Fd.%0A++++++BIND%28YEAR%28%3Fd%29+AS+%3Fyear%29%0A++++++%3Fitem+rdfs%3Alabel+%3Fen.+FILTER%28lang%28%3Fen%29%3D%22en%22%29%0A++++++%3Fitem+rdfs%3Alabel+%3Fes.+FILTER%28lang%28%3Fes%29%3D%22es%22%29%0A++++++OPTIONAL+%7B+%3Fitem+wikibase%3Asitelinks+%3Fsl.+%7D%0A++++++OPTIONAL+%7B+%3Fenwiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E.+%7D%0A++++++OPTIONAL+%7B+%3Feswiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fes.wikipedia.org%2F%3E.+%7D%0A++++%7D+ORDER+BY+%3Fyear+%3Fitem&format=json",
+  "fetchedAt": "2026-12-31T00:00:00Z",
+  "license": "CC0-1.0",
+  "terms": "https://www.mediawiki.org/wiki/Wikidata:Data_access",
+  "contentType": "application/sparql-results+json;charset=utf-8",
+  "bytes": 126621,
+  "sha256": "e3740d7ee1afa728a58914a969d8e65f7517b5c6523b22ee144a564393bde827",
+  "data": {
+    "head": {
+      "vars": [
+        "item",
+        "en",
+        "es",
+        "year",
+        "sl",
+        "enwiki",
+        "eswiki"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q180409"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Passy"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Fr%C3%A9d%C3%A9ric_Passy"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Frédéric Passy"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Frédéric Passy"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1901"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "76"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q12091"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Henry_Dunant"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Henry_Dunant"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Henry Dunant"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Henry Dunant"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1901"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "107"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q122368"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/%C3%89lie_Ducommun"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/%C3%89lie_Ducommun"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Élie Ducommun"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Élie Ducommun"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1902"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "70"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q179458"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Charles_Albert_Gobat"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Charles_Albert_Gobat"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Charles Albert Gobat"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Charles Albert Gobat"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1902"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "71"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q189841"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/William_Randal_Cremer"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Randal_Cremer"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Randal Cremer"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "William Randal Cremer"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1903"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "65"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q115095"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Instituto_de_Derecho_Internacional"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Institute_of_International_Law"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Institut de Droit International"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Instituto de Derecho Internacional"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1904"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "52"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q18456"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Bertha_von_Suttner"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Bertha_von_Suttner"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bertha von Suttner"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Bertha von Suttner"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1905"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "109"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q33866"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Theodore_Roosevelt"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Theodore_Roosevelt"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Theodore Roosevelt"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Theodore Roosevelt"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1906"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "196"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q12086"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ernesto_Teodoro_Moneta"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Ernesto_Teodoro_Moneta"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ernesto Teodoro Moneta"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ernesto Teodoro Moneta"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1907"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "64"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q191016"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Fredrik_Bajer"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Fredrik_Bajer"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Fredrik Bajer"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Fredrik Bajer"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1908"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "64"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q192618"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Klas_Pontus_Arnoldson"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Klas_Pontus_Arnoldson"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Klas Pontus Arnoldson"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Klas Pontus Arnoldson"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1908"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "64"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q202049"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Auguste_Beernaert"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Auguste_Beernaert"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Auguste Beernaert"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Auguste Beernaert"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1909"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "60"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q238731"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Paul_d%27Estournelles"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Paul_Henri_Balluet_d%27Estournelles_de_Constant"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Paul-Henri-Benjamin d'Estournelles de Constant"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Paul d'Estournelles"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1909"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "55"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q252420"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Oficina_Internacional_por_la_Paz"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/International_Peace_Bureau"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "International Peace Bureau"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Oficina Internacional por la Paz"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1910"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "54"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q216872"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Tobias_Michael_Carel_Asser"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Tobias_Asser"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tobias Asser"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Tobias Michael Carel Asser"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1911"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "57"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q78488"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Alfred_Hermann_Fried"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Alfred_Hermann_Fried"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Alfred Hermann Fried"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Alfred Hermann Fried"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1911"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "57"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q220619"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Elihu_Root"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Elihu_Root"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Elihu Root"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Elihu Root"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1912"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "60"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q190894"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Henri_La_Fontaine"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Henri_La_Fontaine"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Henri La Fontaine"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Henri La Fontaine"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1913"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "59"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5987345"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Comit%C3%A9_Internacional_de_la_Cruz_Roja"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/International_Committee_of_the_Red_Cross"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "International Committee of the Red Cross"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Comité Internacional de la Cruz Roja"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1917"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "79"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q34296"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Woodrow_Wilson"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Woodrow_Wilson"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Woodrow Wilson"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Woodrow Wilson"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1919"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "191"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q217706"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/L%C3%A9on_Bourgeois"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/L%C3%A9on_Bourgeois"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Léon Bourgeois"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Léon Bourgeois"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1920"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "62"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q206446"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Christian_Lange"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Christian_Lous_Lange"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Christian Lous Lange"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Christian Lange"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1921"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "56"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q53620"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Hjalmar_Branting"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Hjalmar_Branting"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Hjalmar Branting"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Hjalmar Branting"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1921"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "65"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q72292"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Fridtjof_Nansen"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Fridtjof_Nansen"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Fridtjof Nansen"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Fridtjof Nansen"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1922"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "113"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q184565"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Charles_G._Dawes"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Charles_G._Dawes"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Charles G. Dawes"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Charles G. Dawes"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1925"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "75"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q188999"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Austen_Chamberlain"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Austen_Chamberlain"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Austen Chamberlain"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Austen Chamberlain"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1925"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "70"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q103955"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Gustav_Stresemann"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Gustav_Stresemann"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Gustav Stresemann"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Gustav Stresemann"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1926"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "85"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q179888"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Aristide_Briand"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Aristide_Briand"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Aristide Briand"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Aristide Briand"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1926"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "76"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q273607"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ferdinand_Buisson"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Ferdinand_Buisson"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ferdinand Buisson"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ferdinand Buisson"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1927"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "55"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q76696"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ludwig_Quidde"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Ludwig_Quidde"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ludwig Quidde"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ludwig Quidde"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1927"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "53"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q193009"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Frank_Billings_Kellogg"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Frank_B._Kellogg"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Frank B. Kellogg"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Frank Billings Kellogg"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1929"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "58"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q159723"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Nathan_S%C3%B6derblom"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Nathan_S%C3%B6derblom"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Nathan Söderblom"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Nathan Söderblom"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1930"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "57"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q180989"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Jane_Addams"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Jane_Addams"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Jane Addams"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Jane Addams"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1931"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "101"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q271517"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Nicholas_Murray_Butler"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Nicholas_Murray_Butler"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Nicholas Murray Butler"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Nicholas Murray Butler"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1931"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "56"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q272224"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Norman_Angell"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Norman_Angell"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Norman Angell"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Norman Angell"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1933"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "63"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q208665"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Arthur_Henderson"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Arthur_Henderson"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arthur Henderson"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Arthur Henderson"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1934"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "55"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q76358"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Carl_von_Ossietzky"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Carl_von_Ossietzky"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Carl von Ossietzky"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Carl von Ossietzky"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1935"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "68"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q193672"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Carlos_Saavedra_Lamas"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Carlos_Saavedra_Lamas"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Carlos Saavedra Lamas"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Carlos Saavedra Lamas"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1936"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "57"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q12702"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Robert_Cecil"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Robert_Cecil,_Viscount_Cecil_of_Chelwood"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Robert Cecil"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Robert Cecil"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1937"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "58"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q743558"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Oficina_Internacional_Nansen_para_los_Refugiados"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Nansen_International_Office_for_Refugees"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Nansen International Office for Refugees"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Oficina Internacional Nansen para los Refugiados"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1938"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "44"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5987345"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Comit%C3%A9_Internacional_de_la_Cruz_Roja"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/International_Committee_of_the_Red_Cross"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "International Committee of the Red Cross"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Comité Internacional de la Cruz Roja"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1944"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "79"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q202979"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Cordell_Hull"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Cordell_Hull"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cordell Hull"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Cordell Hull"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1945"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "65"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q159726"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/John_Mott"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/John_Mott"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "John Mott"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "John Raleigh Mott"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1946"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "55"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q215139"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Emily_Greene_Balch"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Emily_Greene_Balch"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Emily Greene Balch"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Emily Greene Balch"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1946"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "85"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q464677"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/American_Friends_Service_Committee"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/American_Friends_Service_Committee"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "American Friends Service Committee"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "American Friends Service Committee"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1947"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "32"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q677499"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Quaker_Peace_and_Social_Witness"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Quaker_Peace_and_Social_Witness"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Quaker Peace and Social Witness"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Quaker Peace and Social Witness"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1947"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "31"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q315143"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/John_Boyd_Orr"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/John_Boyd_Orr"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "John Boyd Orr"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "John Boyd Orr"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1949"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "52"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q213500"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ralph_Bunche"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Ralph_Bunche"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ralph Bunche"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ralph Bunche"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1950"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "68"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q155415"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/L%C3%A9on_Jouhaux"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/L%C3%A9on_Jouhaux"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Léon Jouhaux"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Léon Jouhaux"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1951"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "52"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q49325"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Albert_Schweitzer"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Albert_Schweitzer"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Albert Schweitzer"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Albert Schweitzer"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1952"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "122"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q151414"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/George_Marshall"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/George_C._Marshall"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "George Marshall"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "George Marshall"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1953"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "105"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q132551"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Alto_Comisionado_de_las_Naciones_Unidas_para_los_Refugiados"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/United_Nations_High_Commissioner_for_Refugees"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Office of the United Nations High Commissioner for Refugees"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1954"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "87"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q128604"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Lester_B._Pearson"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Lester_B._Pearson"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Lester B. Pearson"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lester Bowles Pearson"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1957"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "80"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q158850"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Dominique_Pire"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Dominique_Pire"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dominique Pire"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Dominique Pire"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1958"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "55"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q211856"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Philip_J._Noel-Baker"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Philip_Noel-Baker"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Philip Noel-Baker, Baron Noel-Baker"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Philip J. Noel-Baker"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1959"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "60"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q212955"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Albert_John_Lutuli"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Albert_Luthuli"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Albert John Mvumbi Luthuli"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Albert John Lutuli"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1960"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "63"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1267"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Dag_Hammarskj%C3%B6ld"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Dag_Hammarskj%C3%B6ld"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dag Hammarskjöld"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Dag Hammarskjöld"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1961"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "125"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q48983"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Linus_Pauling"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Linus_Pauling"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Linus Pauling"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Linus Pauling"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1962"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "112"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1069175"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Federaci%C3%B3n_Internacional_de_Sociedades_de_la_Cruz_Roja_y_de_la_Media_Luna_Roja"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/International_Federation_of_Red_Cross_and_Red_Crescent_Societies"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "International Federation of Red Cross and Red Crescent Societies"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Federación Internacional de Sociedades de la Cruz Roja y de la Media Luna Roja"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1963"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "48"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5987345"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Comit%C3%A9_Internacional_de_la_Cruz_Roja"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/International_Committee_of_the_Red_Cross"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "International Committee of the Red Cross"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Comité Internacional de la Cruz Roja"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1963"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "79"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q7178"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Cruz_Roja"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/International_Red_Cross_and_Red_Crescent_Movement"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "International Red Cross and Red Crescent Movement"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Movimiento Internacional de la Cruz Roja y de la Media Luna Roja"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1963"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "143"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q8027"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Martin_Luther_King"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Martin_Luther_King_Jr."
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Martin Luther King Jr."
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Martin Luther King"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1964"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "255"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q740308"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Unicef"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/UNICEF"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "UNICEF"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Unicef"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1965"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "118"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q54129"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_Internacional_del_Trabajo"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/International_Labour_Organization"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "International Labour Organization"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Organización Internacional del Trabajo"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1969"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "96"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q154824"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Norman_Borlaug"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Norman_Borlaug"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Norman Borlaug"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Norman Borlaug"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1970"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "82"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q2514"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Willy_Brandt"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Willy_Brandt"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Willy Brandt"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Willy Brandt"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1971"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "124"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q233969"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/L%C3%AA_%C3%90%E1%BB%A9c_Th%E1%BB%8D"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/L%C3%AA_%C4%90%E1%BB%A9c_Th%E1%BB%8D"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Le Duc Tho"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lê Ðức Thọ"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1973"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "62"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q66107"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Henry_Kissinger"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Henry_Kissinger"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Henry Kissinger"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Henry Kissinger"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1973"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "145"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q179871"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Eisaku_Sat%C5%8D"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Eisaku_Sat%C5%8D"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Eisaku Satō"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Satō Eisaku"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1974"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "85"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q244395"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Se%C3%A1n_MacBride"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Se%C3%A1n_MacBride"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Seán MacBride"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Seán MacBride"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1974"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "54"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q997"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Andr%C3%A9i_S%C3%A1jarov"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Andrei_Sakharov"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Andrei Sakharov"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Andréi Sájarov"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1975"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "114"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q157655"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Mairead_Maguire"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Mairead_Maguire"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Mairead Maguire"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Mairead Corrigan"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1976"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "85"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q157690"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Betty_Williams"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Betty_Williams"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Betty Williams"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Betty Williams"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1976"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "80"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q42970"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Amnist%C3%ADa_Internacional"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Amnesty_International"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Amnesty International"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Amnistía Internacional"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1977"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "108"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q130873"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Men%C3%A1jem_Begu%C3%ADn"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Menachem_Begin"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Menachem Begin"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Menájem Beguín"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1978"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "98"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q42013"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Anwar_el-Sadat"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Anwar_Sadat"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Anwar Sadat"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Anwar el-Sadat"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1978"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "128"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q30547"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Teresa_de_Calcuta"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Mother_Teresa"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Mother Teresa"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Teresa de Calcuta"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1979"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "201"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q206505"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Adolfo_P%C3%A9rez_Esquivel"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Adolfo_P%C3%A9rez_Esquivel"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Adolfo Pérez Esquivel"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Adolfo Pérez Esquivel"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1980"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "62"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q132551"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Alto_Comisionado_de_las_Naciones_Unidas_para_los_Refugiados"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/United_Nations_High_Commissioner_for_Refugees"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Office of the United Nations High Commissioner for Refugees"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Oficina del Alto Comisionado de las Naciones Unidas para los Refugiados"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1981"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "87"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q152437"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Alva_Myrdal"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Alva_Myrdal"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Alva Myrdal"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Alva Myrdal"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1982"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "76"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q203843"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Alfonso_Garc%C3%ADa_Robles"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Alfonso_Garc%C3%ADa_Robles"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Alfonso García Robles"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Alfonso García Robles"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1982"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "56"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q444"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Lech_Wa%C5%82%C4%99sa"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Lech_Wa%C5%82%C4%99sa"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Lech Wałęsa"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lech Wałęsa"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1983"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "176"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q43033"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Desmond_Tutu"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Desmond_Tutu"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Desmond Tutu"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Desmond Tutu"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1984"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "121"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q245385"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Asociaci%C3%B3n_Internacional_de_M%C3%A9dicos_para_la_Prevenci%C3%B3n_de_la_Guerra_Nuclear"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/International_Physicians_for_the_Prevention_of_Nuclear_War"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "International Physicians for the Prevention of Nuclear War"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Asociación Internacional de Médicos para la Prevención de la Guerra Nuclear"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1985"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "45"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q18391"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Elie_Wiesel"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Elie_Wiesel"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Elie Wiesel"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Elie Wiesel"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1986"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "106"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q49344"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/%C3%93scar_Arias_S%C3%A1nchez"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/%C3%93scar_Arias"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Óscar Arias Sánchez"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Óscar Rafael de Jesús Arias Sánchez"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1987"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "78"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q219575"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Fuerzas_de_paz_de_las_Naciones_Unidas"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/United_Nations_peacekeeping"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "United Nations peacekeeping"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "fuerzas de paz de las Naciones Unidas"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1988"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "63"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q17293"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Tenzin_Gyatso"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/14th_Dalai_Lama"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tenzin Gyatso"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Tenzin Gyatso"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1989"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "170"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q30487"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Mija%C3%ADl_Gorbachov"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Mikhail_Gorbachev"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Mikhail Gorbachev"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Mijaíl Gorbachov"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1990"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "204"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q36740"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Aung_San_Suu_Kyi"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Aung_San_Suu_Kyi"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Aung San Suu Kyi"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Aung San Suu Kyi"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1991"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "173"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q188620"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Rigoberta_Mench%C3%BA"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Rigoberta_Mench%C3%BA"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Rigoberta Menchú"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Rigoberta Menchú"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1992"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "96"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q151813"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Frederik_de_Klerk"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/F._W._de_Klerk"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "F. W. de Klerk"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Frederik de Klerk"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1993"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "91"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q8023"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Nelson_Mandela"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Nelson_Mandela"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Nelson Mandela"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Nelson Mandela"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1993"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "299"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q34060"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Isaac_Rabin"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Yitzhak_Rabin"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Yitzhak Rabin"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Isaac Rabin"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1994"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "116"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q34211"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Yasir_Arafat"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Yasser_Arafat"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Yasser Arafat"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Yasir Arafat"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1994"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "155"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q57410"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Shimon_Peres"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Shimon_Peres"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Shimon Peres"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Shimon Peres"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1994"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "129"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q219982"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/J%C3%B3zef_Rotblat"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Joseph_Rotblat"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Joseph Rotblat"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Józef Rotblat"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1995"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "61"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q381282"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Conferencia_Pugwash"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Pugwash_Conferences_on_Science_and_World_Affairs"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Pugwash Conferences on Science and World Affairs"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Conferencia Pugwash"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1995"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "52"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q234001"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Carlos_Felipe_Ximenes_Belo"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Carlos_Filipe_Ximenes_Belo"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Carlos Filipe Ximenes Belo"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Carlos Felipe Ximenes Belo"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1996"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "65"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q11665"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Jos%C3%A9_Ramos-Horta"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Jos%C3%A9_Ramos-Horta"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "José Ramos-Horta"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "José Ramos-Horta"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1996"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "77"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q187052"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Human_Rights_Watch"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Human_Rights_Watch"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Human Rights Watch"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Human Rights Watch"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1997"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "82"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q211239"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Jody_Williams"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Jody_Williams"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Jody Williams"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Jody Williams"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1997"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "81"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q325523"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Campa%C3%B1a_Internacional_para_la_Prohibici%C3%B3n_de_las_Minas_Antipersona"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/International_Campaign_to_Ban_Landmines"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "International Campaign to Ban Landmines"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Campaña Internacional para la Prohibición de las Minas Antipersona"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1997"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "47"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q192556"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/David_Trimble"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/David_Trimble"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "David Trimble"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "David Trimble"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1998"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "64"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q193630"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/John_Hume"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/John_Hume"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "John Hume"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "John Hume"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1998"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "63"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q49330"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/M%C3%A9dicos_Sin_Fronteras"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/M%C3%A9decins_Sans_Fronti%C3%A8res"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Médecins Sans Frontières"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Médicos Sin Fronteras"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1999"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "88"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q45785"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Kim_Dae-jung"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Kim_Dae-jung"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Kim Dae-jung"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Kim Dae-Jung"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2000"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "97"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1065"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_de_las_Naciones_Unidas"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/United_Nations"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "United Nations"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Organización de las Naciones Unidas"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2001"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "339"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1254"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Kofi_Annan"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Kofi_Annan"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Kofi Annan"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Kofi Annan"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2001"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "178"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q23685"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Jimmy_Carter"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Jimmy_Carter"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Jimmy Carter"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Jimmy Carter"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2002"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "202"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131152"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Shirin_Ebadi"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Shirin_Ebadi"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Shirin Ebadi"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Shirin Ebadi"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2003"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "116"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q46795"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Wangari_Maathai"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Wangar%C4%A9_Maathai"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Wangari Muta Maathai"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Wangari Maathai"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2004"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "131"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q133308"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Mohamed_el-Baradei"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Mohamed_ElBaradei"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Mohamed ElBaradei"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Mohamed el-Baradei"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2005"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "87"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q41984"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Organismo_Internacional_de_Energ%C3%ADa_At%C3%B3mica"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/International_Atomic_Energy_Agency"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "International Atomic Energy Agency"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Organismo Internacional de Energía Atómica"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2005"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "111"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q188567"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Banco_Grameen"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Grameen_Bank"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Grameen Bank"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Banco Grameen"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2006"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "58"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q43969"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Muhammad_Yunus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Muhammad_Yunus"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Muhammad Yunus"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Muhammad Yunus"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2006"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "123"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q171183"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Grupo_Intergubernamental_de_Expertos_sobre_el_Cambio_Clim%C3%A1tico"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Intergovernmental_Panel_on_Climate_Change"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Intergovernmental Panel on Climate Change"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Grupo Intergubernamental de Expertos sobre el Cambio Climático"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2007"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "82"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q19673"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Al_Gore"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Al_Gore"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Al Gore"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Al Gore"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2007"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "136"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q29230"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Martti_Ahtisaari"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Martti_Ahtisaari"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Martti Ahtisaari"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Martti Ahtisaari"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2008"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "103"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q41617"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Liu_Xiaobo"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Liu_Xiaobo"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Liu Xiaobo"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Liu Xiaobo"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2010"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "117"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q104622"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Tawakkul_Karman"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Tawakkol_Karman"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tawakkol Karman"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Tawakkul Karman"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2011"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "96"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q107037"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Leymah_Gbowee"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Leymah_Gbowee"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Leymah Gbowee"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Leymah Gbowee"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2011"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "96"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q43179"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ellen_Johnson-Sirleaf"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Ellen_Johnson_Sirleaf"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ellen Johnson Sirleaf"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ellen Johnson-Sirleaf"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2011"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "133"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q458"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Uni%C3%B3n_Europea"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/European_Union"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "European Union"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Unión Europea"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2012"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "293"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q842490"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Organizaci%C3%B3n_para_la_Prohibici%C3%B3n_de_las_Armas_Qu%C3%ADmicas"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Organisation_for_the_Prohibition_of_Chemical_Weapons"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Organisation for the Prohibition of Chemical Weapons"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Organización para la Prohibición de Armas Químicas"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2013"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "70"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3442375"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Kailash_Satyarthi"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Kailash_Satyarthi"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Kailash Satyarthi"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Kailash Satyarthi"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2014"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "83"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q32732"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Malala_Yousafzai"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Malala_Yousafzai"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Malala Yousafzai"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Malala Yousafzai"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2014"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "159"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q21078159"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Cuarteto_para_el_Di%C3%A1logo_Nacional_Tunecino"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Tunisian_National_Dialogue_Quartet"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tunisian National Dialogue Quartet"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Cuarteto para el Diálogo Nacional en Túnez"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2015"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "61"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q57311"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Juan_Manuel_Santos"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Juan_Manuel_Santos"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Juan Manuel Santos"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Juan Manuel Santos"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2016"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "103"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q547940"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Campa%C3%B1a_Internacional_para_Abolir_las_Armas_Nucleares"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/International_Campaign_to_Abolish_Nuclear_Weapons"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "International Campaign to Abolish Nuclear Weapons"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "International Campaign to Abolish Nuclear Weapons"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2017"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "54"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1187542"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Denis_Mukwege"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Denis_Mukwege"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Denis Mukwege"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Denis Mukwege"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2018"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "79"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q22007112"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Nadia_Murad"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Nadia_Murad"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Nadia Murad"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Nadia Murad"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2018"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "105"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q50365049"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Abiy_Ahmed_Ali"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Abiy_Ahmed"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Abiy Ahmed"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Abiy Ahmed Ali"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2019"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "93"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q204344"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Programa_Mundial_de_Alimentos"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/World_Food_Programme"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "World Food Programme"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Programa Mundial de Alimentos"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2020"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "83"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1823418"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Dmitri_Mur%C3%A1tov"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Dmitry_Muratov"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dmitri Muratov"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Dmitri Murátov"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2021"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "68"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q6761526"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Ressa"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Maria_Ressa"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Maria Ressa"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "María Ressa"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2021"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "78"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q114452906"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Centro_para_las_Libertades_Civiles"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Center_for_Civil_Liberties_(human_rights_organization)"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Center for Civil Liberties"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Centro por las Libertades Civiles"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2022"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "48"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q118263"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Al%C3%A9s_Bialiatski"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Ales_Bialiatski"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ales Bialiatski"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ales Bialiatski"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2022"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "62"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q851563"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Memorial_(asociaci%C3%B3n)"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Memorial_(society)"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Memorial"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Memorial"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2022"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "58"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4967771"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Narges_Mohammadi"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Narges_Mohammadi"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Narges Mohammadi"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Narges Mohammadi"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2023"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "93"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1989908"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Nihon_Hidankyo"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Nihon_Hidankyo"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Japan Confederation of A- and H-Bomb Sufferers Organizations"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Nihon Hidankyō"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2024"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "62"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q439564"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Mar%C3%ADa_Corina_Machado"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Mar%C3%ADa_Corina_Machado"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "María Corina Machado"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "María Corina Machado"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2025"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "94"
+          }
+        }
+      ]
+    }
+  }
+}

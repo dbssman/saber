@@ -144,6 +144,8 @@ Do not use as the fact reference:
 | `variants` | `[{en,es}]` | optional | Alternate phrasings; scheduler picks and freezes the wording index |
 | `addedAt` | `YYYY-MM-DD` | **yes** | Entered the bank |
 | `retiredAt` / `retiredReason` | date / string | set on retire | Retirement effective date; old links keep resolving via legacy map |
+| `sharedSource` | boolean | shared authoritative tables | Marks items that intentionally cite the same authoritative table for >2 distinct facts (e.g. NIST, IANA tzdb, PubChem periodic table); `source-audit` reports these separately from unacknowledged URL reuse |
+| `provenance` | object | sourced-pipeline items | Pipeline version, dataset, fact id, template, cited source URLs + licences, generation date and automated cross-check method/result (`automated: true` records automated verification, not human review) |
 
 Run `npm run questions:sources` for the live audit (domains, Wikipedia share,
 metadata coverage, reused URLs, duplicate factKeys, expired `reviewAfter`,

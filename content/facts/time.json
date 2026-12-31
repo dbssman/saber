@@ -1,0 +1,925 @@
+{
+  "version": 1,
+  "dataset": "time",
+  "generatedAt": "2026-12-31",
+  "facts": [
+    {
+      "id": "time:Europe/Madrid:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Madrid",
+        "es": "Madrid"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 60,
+        "julyMinutes": 120
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=60/120 min vs Python zoneinfo=60/120 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Europe/London:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "London",
+        "es": "Londres"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 0,
+        "julyMinutes": 60
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=0/60 min vs Python zoneinfo=0/60 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Europe/Paris:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Paris",
+        "es": "París"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 60,
+        "julyMinutes": 120
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=60/120 min vs Python zoneinfo=60/120 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Europe/Berlin:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Berlin",
+        "es": "Berlín"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 60,
+        "julyMinutes": 120
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=60/120 min vs Python zoneinfo=60/120 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Europe/Rome:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Rome",
+        "es": "Roma"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 60,
+        "julyMinutes": 120
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=60/120 min vs Python zoneinfo=60/120 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Europe/Lisbon:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Lisbon",
+        "es": "Lisboa"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 0,
+        "julyMinutes": 60
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=0/60 min vs Python zoneinfo=0/60 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Europe/Moscow:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Moscow",
+        "es": "Moscú"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 180,
+        "julyMinutes": 180
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=180/180 min vs Python zoneinfo=180/180 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Europe/Istanbul:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Istanbul",
+        "es": "Estambul"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 180,
+        "julyMinutes": 180
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=180/180 min vs Python zoneinfo=180/180 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Europe/Athens:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Athens",
+        "es": "Atenas"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 120,
+        "julyMinutes": 180
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=120/180 min vs Python zoneinfo=120/180 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Europe/Dublin:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Dublin",
+        "es": "Dublín"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 0,
+        "julyMinutes": 60
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=0/60 min vs Python zoneinfo=0/60 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Atlantic/Reykjavik:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Reykjavik",
+        "es": "Reikiavik"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 0,
+        "julyMinutes": 0
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=0/0 min vs Python zoneinfo=0/0 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Africa/Cairo:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Cairo",
+        "es": "El Cairo"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 120,
+        "julyMinutes": 180
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=120/180 min vs Python zoneinfo=120/180 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Africa/Lagos:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Lagos",
+        "es": "Lagos"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 60,
+        "julyMinutes": 60
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=60/60 min vs Python zoneinfo=60/60 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Africa/Nairobi:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Nairobi",
+        "es": "Nairobi"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 180,
+        "julyMinutes": 180
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=180/180 min vs Python zoneinfo=180/180 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Africa/Johannesburg:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Johannesburg",
+        "es": "Johannesburgo"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 120,
+        "julyMinutes": 120
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=120/120 min vs Python zoneinfo=120/120 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Asia/Dubai:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Dubai",
+        "es": "Dubái"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 240,
+        "julyMinutes": 240
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=240/240 min vs Python zoneinfo=240/240 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Asia/Kolkata:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Mumbai",
+        "es": "Bombay"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 330,
+        "julyMinutes": 330
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=330/330 min vs Python zoneinfo=330/330 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Asia/Bangkok:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Bangkok",
+        "es": "Bangkok"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 420,
+        "julyMinutes": 420
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=420/420 min vs Python zoneinfo=420/420 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Asia/Singapore:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Singapore",
+        "es": "Singapur"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 480,
+        "julyMinutes": 480
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=480/480 min vs Python zoneinfo=480/480 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Asia/Shanghai:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Beijing",
+        "es": "Pekín"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 480,
+        "julyMinutes": 480
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=480/480 min vs Python zoneinfo=480/480 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Asia/Tokyo:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Tokyo",
+        "es": "Tokio"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 540,
+        "julyMinutes": 540
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=540/540 min vs Python zoneinfo=540/540 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Asia/Seoul:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Seoul",
+        "es": "Seúl"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 540,
+        "julyMinutes": 540
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=540/540 min vs Python zoneinfo=540/540 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Australia/Sydney:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Sydney",
+        "es": "Sídney"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 660,
+        "julyMinutes": 600
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=660/600 min vs Python zoneinfo=660/600 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Pacific/Auckland:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Auckland",
+        "es": "Auckland"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": 780,
+        "julyMinutes": 720
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=780/720 min vs Python zoneinfo=780/720 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:Pacific/Honolulu:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Honolulu",
+        "es": "Honolulú"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": -600,
+        "julyMinutes": -600
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=-600/-600 min vs Python zoneinfo=-600/-600 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:America/Anchorage:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Anchorage",
+        "es": "Anchorage"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": -540,
+        "julyMinutes": -480
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=-540/-480 min vs Python zoneinfo=-540/-480 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:America/Los_Angeles:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Los Angeles",
+        "es": "Los Ángeles"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": -480,
+        "julyMinutes": -420
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=-480/-420 min vs Python zoneinfo=-480/-420 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:America/New_York:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "New York",
+        "es": "Nueva York"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": -300,
+        "julyMinutes": -240
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=-300/-240 min vs Python zoneinfo=-300/-240 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:America/Mexico_City:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Mexico City",
+        "es": "Ciudad de México"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": -360,
+        "julyMinutes": -360
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=-360/-360 min vs Python zoneinfo=-360/-360 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:America/Bogota:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Bogotá",
+        "es": "Bogotá"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": -300,
+        "julyMinutes": -300
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=-300/-300 min vs Python zoneinfo=-300/-300 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:America/Lima:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Lima",
+        "es": "Lima"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": -300,
+        "julyMinutes": -300
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=-300/-300 min vs Python zoneinfo=-300/-300 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:America/Santiago:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Santiago",
+        "es": "Santiago de Chile"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": -180,
+        "julyMinutes": -240
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=-180/-240 min vs Python zoneinfo=-180/-240 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:America/Sao_Paulo:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "São Paulo",
+        "es": "São Paulo"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": -180,
+        "julyMinutes": -180
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=-180/-180 min vs Python zoneinfo=-180/-180 min"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "time:America/Argentina/Buenos_Aires:offsets",
+      "dataset": "time",
+      "category": "time",
+      "entity": {
+        "en": "Buenos Aires",
+        "es": "Buenos Aires"
+      },
+      "property": "iana-utc-offsets-2027",
+      "value": {
+        "januaryMinutes": -180,
+        "julyMinutes": -180
+      },
+      "sources": [
+        {
+          "sourceId": "iana_tzdb",
+          "url": "https://www.iana.org/time-zones",
+          "license": "Public domain (IANA tzdb)"
+        }
+      ],
+      "crossCheck": {
+        "method": "dual-tzdata-implementation",
+        "passed": true,
+        "detail": "ICU=-180/-180 min vs Python zoneinfo=-180/-180 min"
+      },
+      "accessedAt": "2026-12-31"
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 # Saber — question bank expansion, seeding and editorial plan
 
-Status: **investigation + plan** (expanded bank + pipeline implemented through 2026-12-31; see [`QUESTION_SOURCE_POLICY.md`](QUESTION_SOURCE_POLICY.md) and [`DAILY_ROTATION.md`](DAILY_ROTATION.md) §5).
+Status: **investigation + plan** (expanded bank + pipeline implemented through 2026-12-31; sourced pipeline at scale implemented 2026-12-31: bank **3,024 items**, see [`QUESTION_SOURCING_PIPELINE.md`](QUESTION_SOURCING_PIPELINE.md), [`QUESTION_SOURCE_POLICY.md`](QUESTION_SOURCE_POLICY.md) and [`DAILY_ROTATION.md`](DAILY_ROTATION.md) §5).
 Complements [`QUESTIONS_PIPELINE.md`](QUESTIONS_PIPELINE.md),
 [`DAILY_ROTATION.md`](DAILY_ROTATION.md) and [`FEATURE_EXPANSION.md`](FEATURE_EXPANSION.md).
 

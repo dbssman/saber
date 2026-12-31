@@ -1,0 +1,392 @@
+{
+  "version": 1,
+  "sourceId": "wikidata",
+  "snapshotName": "wikidata-species_amphibian",
+  "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemEn+%3FitemEs+%3Ftaxon+%3Fenwiki+%3Feswiki+WHERE+%7B%0A++++++%3Fitem+wdt%3AP31+wd%3AQ16521%3B+wdt%3AP105+wd%3AQ7432%3B+wdt%3AP171%2B+wd%3AQ10908%3B+wdt%3AP225+%3Ftaxon%3B+wikibase%3Asitelinks+%3Fsl.%0A++++++FILTER%28%3Fsl+%3E+45%29%0A++++++%3Fitem+rdfs%3Alabel+%3FitemEn.+FILTER%28lang%28%3FitemEn%29%3D%22en%22%29%0A++++++%3Fitem+rdfs%3Alabel+%3FitemEs.+FILTER%28lang%28%3FitemEs%29%3D%22es%22%29%0A++++++OPTIONAL+%7B+%3Fenwiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E.+%7D%0A++++++OPTIONAL+%7B+%3Feswiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fes.wikipedia.org%2F%3E.+%7D%0A++++%7D+ORDER+BY+%3Fitem+LIMIT+45&format=json",
+  "fetchedAt": "2026-12-31T00:00:00Z",
+  "license": "CC0-1.0",
+  "terms": "https://www.mediawiki.org/wiki/Wikidata:Data_access",
+  "contentType": "application/sparql-results+json;charset=utf-8",
+  "bytes": 8996,
+  "sha256": "3d8d163e9f0918074e71da979e690b0786547ade9826be60438c0affd879e70a",
+  "data": {
+    "head": {
+      "vars": [
+        "item",
+        "itemEn",
+        "itemEs",
+        "taxon",
+        "enwiki",
+        "eswiki"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q146375"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Bufo_bufo"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Common_toad"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Bufo bufo"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "common toad"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Bufo bufo"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q159404"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Aquarana_catesbeiana"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/American_bullfrog"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Rana catesbeiana"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Rana catesbeiana"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Rana catesbeiana"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q2142057"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Hyla_arborea"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/European_tree_frog"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Hyla arborea"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Hyla arborea"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Hyla arborea"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q215247"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Lissotriton_vulgaris"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Smooth_newt"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Lissotriton vulgaris"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Lissotriton vulgaris"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lissotriton vulgaris"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q243242"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Bufotes_viridis"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/European_green_toad"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Bufo viridis"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "European green toad"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Bufotes viridis"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q321087"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Rhinella_marina"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Cane_toad"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Rhinella marina"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cane toad"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Rhinella marina"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q337616"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Agalychnis_callidryas"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Agalychnis_callidryas"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Agalychnis callidryas"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "red-eyed tree frog"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Agalychnis callidryas"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q739887"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Conraua_goliath"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Goliath_frog"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Conraua goliath"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Goliath frog"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Conraua goliath"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q15856"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Proteus_anguinus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Olm"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Proteus anguinus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "olm"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Proteus anguinus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q22718"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ambystoma_mexicanum"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Axolotl"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Ambystoma mexicanum"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "axolotl"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ambystoma mexicanum"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q26395"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Salamandra_salamandra"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Fire_salamander"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Salamandra salamandra"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "fire salamander"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Salamandra salamandra"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q27465"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Rana_temporaria"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Common_frog"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Rana temporaria"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Common frog"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Rana temporaria"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q31694"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Pelophylax_esculentus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Edible_frog"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Pelophylax esculentus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "edible frog"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Pelophylax esculentus"
+          }
+        }
+      ]
+    }
+  }
+}

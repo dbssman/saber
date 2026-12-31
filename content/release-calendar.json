@@ -252,407 +252,1486 @@
     "2027-01-02": {
       "totalSlots": 32,
       "firstAppearances": [
-        "mc-01",
-        "rar-draft-50b319ff",
-        "num-07",
+        "mc-src-5a9fd208",
+        "mag-src-626e391b",
+        "mc-src-e40cd854",
+        "mc-src-977818d4",
+        "mag-src-69229dd3",
+        "rar-src-76baa8d5",
+        "mc-src-22aba60a",
+        "mc-src-aac27bdb",
+        "num-src-308cbf06",
+        "mag-src-e4765bed",
         "siz-draft-2f2e7bb8",
-        "mul-draft-4b1992f3",
-        "mul-draft-31d681cc",
-        "mul-draft-fab6234b",
-        "mul-05",
-        "rar-draft-440ed3ec",
-        "rar-draft-2736a74e",
-        "mag-22",
-        "rar-draft-dc28ba6a"
+        "mc-src-83e5c753",
+        "mul-src-f9c4f2e7",
+        "mc-src-e298f0fc",
+        "mul-src-6142e518",
+        "mc-src-6eb90132",
+        "mul-src-bc481986",
+        "mc-src-2dcecdf6",
+        "rar-src-49f4ef2d",
+        "mc-src-5c5236d5",
+        "rar-draft-50b319ff",
+        "mag-src-56b41147",
+        "rar-src-afc03fed",
+        "mc-src-1244316c",
+        "rar-src-9f29fd26",
+        "mag-src-9c451bd5"
       ]
     },
     "2027-01-03": {
       "totalSlots": 32,
       "firstAppearances": [
-        "mag-10",
-        "num-10",
+        "mc-src-3ffd8508",
+        "mc-src-b9ace6aa",
+        "mc-src-8f97852d",
+        "rar-src-b8e5fedb",
+        "mc-src-a72ba6c2",
+        "mc-src-5b319431",
+        "num-src-72b366c9",
+        "rar-draft-1415ed9b",
+        "mul-05",
+        "mag-src-38691b7d",
         "siz-06",
-        "mul-03",
-        "mul-draft-82dc681b",
-        "mul-draft-f275bb8c",
-        "rar-draft-a5e2294d",
-        "rar-draft-2665344d",
-        "mag-24"
+        "mc-src-fa955099",
+        "rar-draft-24ca9457",
+        "mc-src-a4ee0b2e",
+        "mul-src-f096ff4d",
+        "mc-src-77832540",
+        "mul-draft-fab6234b",
+        "mc-src-fa53bdba",
+        "mul-src-fb224ebd",
+        "mc-src-73ea7745",
+        "mul-13",
+        "rar-src-1cae0bb0",
+        "mc-src-03d1eb63",
+        "rar-src-48148ac7",
+        "mag-src-39ffb6e8",
+        "rar-src-0ba0b799",
+        "mc-src-5617b496",
+        "mag-src-af9284a5"
       ]
     },
     "2027-01-04": {
       "totalSlots": 32,
       "firstAppearances": [
-        "rar-draft-1415ed9b",
-        "num-draft-0c06db0e",
+        "mc-src-44a62ea5",
+        "mag-src-7e9b8dd8",
+        "mc-src-e47c51fc",
+        "mc-src-fd135dce",
+        "mag-src-200dcecb",
+        "mc-src-4915d1f0",
+        "mc-src-b48549fd",
+        "num-src-c52fefca",
         "mul-draft-ab45c59e",
-        "siz-draft-0bb158af",
-        "mul-04",
-        "mul-draft-9429586f",
-        "rar-draft-24ca9457",
-        "rar-03",
-        "mag-04",
-        "rar-draft-d307c357",
-        "mag-15"
+        "siz-draft-8ec30764",
+        "rar-draft-2665344d",
+        "mc-src-7ff096d7",
+        "mul-src-a9bb78f9",
+        "mc-src-6319e78c",
+        "mul-03",
+        "mc-src-edc5d181",
+        "mc-src-aeec19cf",
+        "mul-src-12635f3a",
+        "rar-src-928dd9f4",
+        "mc-src-44c7e9d3",
+        "rar-src-477b0d69",
+        "mag-src-dab9232d",
+        "mc-src-03339dab",
+        "rar-src-5ae25e89"
       ]
     },
     "2027-01-05": {
       "totalSlots": 32,
       "firstAppearances": [
-        "mag-draft-870cfd03",
-        "num-draft-3ffcc4a9",
+        "mc-src-fde9d1bf",
+        "mag-04",
+        "rar-src-7acae60e",
+        "mc-src-227ce76e",
+        "mc-src-32b2b63d",
+        "mag-src-9e043071",
+        "rar-src-1b14bf45",
+        "mc-src-96b6480c",
+        "mc-src-b1606dc5",
+        "num-src-aab10ad0",
+        "mul-src-0383c233",
+        "mag-src-bc360277",
         "siz-04",
-        "mul-draft-e7197029",
-        "mul-draft-8d1e0f12",
-        "mul-draft-0e2cdaac",
-        "rar-draft-c98a58c5"
+        "mc-src-0bf463eb",
+        "mc-src-f1aafaa9",
+        "mul-src-86d5c85d",
+        "mc-src-ee1ae2fc",
+        "mul-src-1ab6b829",
+        "mc-src-d54fe04a",
+        "mul-src-1f26c5d3",
+        "mc-src-99af5519",
+        "mul-draft-e27a1415",
+        "rar-src-90ef457d",
+        "mc-src-65dfd4e5",
+        "mag-src-50dcdb19",
+        "rar-src-336520e9",
+        "mc-src-14a99674",
+        "rar-src-704630d0",
+        "mag-src-1296211f"
       ]
     },
     "2027-01-06": {
       "totalSlots": 32,
       "firstAppearances": [
-        "mc-draft-d7690a67",
-        "num-02",
-        "siz-draft-ad829f21",
-        "mul-draft-5a665463",
+        "mc-src-7764b4c5",
+        "mag-src-4f450051",
+        "mc-src-27fd726d",
+        "mc-src-8b19c508",
+        "rar-src-2238cd99",
+        "mc-src-dd5f4d4c",
+        "mc-src-42840b5f",
+        "num-src-0f7a2b9b",
+        "rar-src-f972b7d1",
+        "mul-src-2677ea13",
+        "siz-src-a674be1d",
+        "mc-src-dcad5003",
+        "mc-src-0e0ac55b",
+        "mul-src-dce3ca66",
+        "mc-src-2c7c73ab",
+        "mul-src-90854c73",
+        "mc-src-c71927af",
+        "mul-src-2f4d8ab8",
+        "mc-src-6b095148",
         "mul-09",
-        "mul-draft-e27a1415",
-        "mul-13",
-        "rar-09",
-        "rar-draft-85576fc8"
+        "rar-src-d3c154ea",
+        "rar-src-4dd57725",
+        "mc-src-7cdaa4e8",
+        "rar-draft-d307c357",
+        "mag-22"
       ]
     },
     "2027-01-07": {
       "totalSlots": 32,
       "firstAppearances": [
-        "mag-01",
-        "num-draft-e1e9477f",
-        "mag-03",
-        "siz-draft-8ec30764",
-        "mc-04"
+        "mc-src-65085b6f",
+        "mag-src-3b47810e",
+        "mc-src-288257bb",
+        "mc-src-5ab253c0",
+        "rar-src-65f36698",
+        "mc-src-f38f9e87",
+        "mc-src-8279da82",
+        "num-src-40b56641",
+        "siz-draft-ad829f21",
+        "mc-src-2ef4ef39",
+        "mc-src-e71ccd82",
+        "mc-src-f035d413",
+        "mul-src-7be40d65",
+        "mc-src-6382400b",
+        "mul-draft-f275bb8c",
+        "mc-src-5cea9a81",
+        "mul-src-e70138ae",
+        "rar-src-aee243ff",
+        "mc-src-62c44c2f",
+        "mag-src-cc817694",
+        "mc-src-7c33aacb",
+        "rar-src-dbf0498a"
       ]
     },
     "2027-01-08": {
       "totalSlots": 32,
       "firstAppearances": [
-        "num-draft-0f10a662",
-        "siz-draft-d4d7051b"
+        "mc-src-d4a28e7e",
+        "mc-src-1128387b",
+        "mc-src-a09dc2f7",
+        "rar-src-23764665",
+        "mc-src-33890c18",
+        "mc-src-2d8d433a",
+        "num-src-4efb401b",
+        "mag-src-eb216bbf",
+        "siz-draft-0bb158af",
+        "mc-src-c76c67be",
+        "mc-src-ee374974",
+        "mul-src-a7ff739d",
+        "mc-src-d8670a2e",
+        "mul-src-d66dd690",
+        "mc-src-00477da6",
+        "mul-src-db1b50e0",
+        "mc-src-f6dfaa51",
+        "rar-src-dd55b563",
+        "mc-src-a298e092",
+        "mag-src-e1c093e0",
+        "mc-src-0b8a935b",
+        "rar-src-8e28c99c"
       ]
     },
     "2027-01-09": {
       "totalSlots": 32,
       "firstAppearances": [
-        "num-04",
-        "siz-draft-81781471"
+        "mc-src-9d8ee72b",
+        "mag-src-0ce6309a",
+        "mc-src-8d5180cd",
+        "mc-src-6f8aa6f0",
+        "rar-src-4a34b25d",
+        "mc-src-ffdfad2c",
+        "mc-src-37015b1d",
+        "num-src-ddde5af2",
+        "mul-src-f25ee6d4",
+        "mag-src-99f6e8e4",
+        "siz-draft-d4d7051b",
+        "mc-src-69b3527d",
+        "mc-src-8dc3fd94",
+        "mul-src-a6d4e9e0",
+        "mc-src-d9fc8300",
+        "mul-04",
+        "mc-src-0232ffbb",
+        "mul-src-8bf513b6",
+        "mc-src-f34bfdf2",
+        "rar-src-65c33e5c",
+        "mc-src-645e94c0",
+        "mag-src-8d286b7e",
+        "rar-draft-2736a74e",
+        "mc-src-71a15df5",
+        "mag-src-f8247655"
       ]
     },
     "2027-01-10": {
       "totalSlots": 32,
       "firstAppearances": [
-        "num-draft-93b6bb99",
-        "siz-draft-746fb5c7"
+        "mc-src-0856b185",
+        "mc-src-ae5370ab",
+        "mc-src-29ce24af",
+        "mag-draft-870cfd03",
+        "mc-src-cfc4b436",
+        "mc-src-1bf9edde",
+        "num-src-c12963a4",
+        "rar-src-cf75c227",
+        "siz-src-4cfab60d",
+        "mc-src-2c01f71f",
+        "mul-draft-82dc681b",
+        "mc-src-a448e1cb",
+        "mul-src-f4368975",
+        "mc-src-3141b12c",
+        "mul-draft-8d1e0f12",
+        "mul-src-c345f2ba",
+        "rar-09",
+        "mc-src-4ec2f7d9",
+        "mag-src-ae708e14",
+        "rar-src-b506e1fe",
+        "mc-src-dc179f54",
+        "rar-src-b75c87c5"
       ]
     },
     "2027-01-11": {
       "totalSlots": 32,
       "firstAppearances": [
-        "num-draft-4f6ceefa",
-        "siz-draft-7085312c"
+        "mc-src-0cc9ad56",
+        "mag-src-d0646e51",
+        "mc-src-fb389d38",
+        "mc-src-ecb42e71",
+        "mc-src-97702ec0",
+        "mc-src-0ac56dea",
+        "num-src-cf9d10e2",
+        "rar-src-74766f45",
+        "siz-draft-81781471",
+        "mc-src-0ade8082",
+        "mul-src-d6328874",
+        "mc-src-e7c47175",
+        "mul-src-41608dc1",
+        "mc-src-22967cd9",
+        "mul-draft-e7197029",
+        "mc-src-23021da4",
+        "mul-src-cf05e829",
+        "mc-src-a683ffda",
+        "rar-src-b39f5545",
+        "mc-src-b6ccbd4d",
+        "rar-src-2f33d0c7",
+        "mag-10"
       ]
     },
     "2027-01-12": {
       "totalSlots": 32,
       "firstAppearances": [
-        "num-draft-6d51c4b9",
-        "siz-01"
+        "mc-src-d108387e",
+        "mag-src-5cc119fa",
+        "mc-src-8189025c",
+        "mc-src-8b854b8a",
+        "mag-src-8f14ca93",
+        "rar-draft-440ed3ec",
+        "mc-src-b91c0fb8",
+        "mc-src-82e0b94c",
+        "num-src-fa371c2a",
+        "siz-src-7d4a784d",
+        "mc-src-bd5edbf4",
+        "mc-src-a3cc0f16",
+        "mc-src-d25ac08b",
+        "mul-draft-31d681cc",
+        "mc-src-68ddee5d",
+        "mc-src-d25eb0ec",
+        "mul-src-1ccd2848",
+        "rar-src-20cbe581",
+        "mc-src-c1273870",
+        "mag-src-b12d1d06",
+        "rar-draft-85576fc8",
+        "mag-src-3dd370cc"
       ]
     },
     "2027-01-13": {
       "totalSlots": 32,
       "firstAppearances": [
-        "num-09",
-        "siz-draft-0507e04e"
+        "mc-src-edd5a286",
+        "mag-src-cf464bfe",
+        "mc-src-c3711020",
+        "mc-src-84eed75a",
+        "mag-src-d3a535a0",
+        "mc-src-dfa9c511",
+        "mc-src-3ef9d654",
+        "num-src-22e86043",
+        "siz-src-cd8ee9e4",
+        "mc-src-764b3ca5",
+        "mc-src-72956933",
+        "mul-src-571d7f89",
+        "mc-src-f44cb31e",
+        "mul-draft-4b1992f3",
+        "mc-src-a058916a",
+        "mul-src-2fa681f8",
+        "mc-src-71a93f90",
+        "mul-src-1da104e3",
+        "rar-src-1329a206",
+        "mc-src-1531169b",
+        "rar-draft-a5e2294d",
+        "rar-draft-dc28ba6a",
+        "mag-15"
       ]
     },
     "2027-01-14": {
       "totalSlots": 32,
       "firstAppearances": [
-        "siz-draft-d3f4806e"
+        "mc-src-64c4ee62",
+        "mag-src-55828a8a",
+        "mc-src-f6e66cf0",
+        "mc-src-113950fb",
+        "mc-src-23cf9175",
+        "num-src-407e6a9d",
+        "siz-src-47e1fe90",
+        "mc-src-3de73d32",
+        "mc-src-54abeeba",
+        "mul-src-116c7582",
+        "mc-src-9ef912a1",
+        "mul-src-f53dd6c5",
+        "mc-src-c41e36d3",
+        "mul-src-13be12e3",
+        "mc-src-0786a131",
+        "mul-src-0a37507e",
+        "mc-src-4667277e",
+        "mag-src-af5c7c1e",
+        "rar-draft-c98a58c5",
+        "rar-03"
       ]
     },
     "2027-01-15": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-5ba36053",
+        "mc-src-6e012319",
+        "mc-src-92c4a4b5",
+        "mc-src-d85b0528",
+        "mc-src-bb5927a5",
+        "num-src-1f8067e1",
+        "siz-src-4a7ad10a",
+        "mc-src-4665eebd",
+        "mc-src-56f9a849",
+        "mul-src-0818db8f",
+        "mc-src-fa6bec00",
+        "mul-src-33137b6c",
+        "mc-src-2afb0ee3",
+        "mul-draft-5a665463",
+        "mul-src-3c8b2fd0",
+        "mc-src-6a9915d4",
+        "rar-src-20700d5a",
+        "mag-src-2e184c37",
+        "mc-src-94b41743",
+        "rar-src-2ec103ea",
+        "mag-01"
+      ]
     },
     "2027-01-16": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-78a145d4",
+        "mc-src-d61eadad",
+        "mc-src-c3a83653",
+        "mc-src-6fd2d9b5",
+        "num-src-b7621c51",
+        "siz-src-7f14f1ed",
+        "mc-src-3646dba3",
+        "mc-src-3454785a",
+        "mul-src-a9c94b0a",
+        "mc-src-27f2e704",
+        "mul-src-32f23ef2",
+        "mc-src-4e3eb16a",
+        "mul-src-9f5fda26",
+        "mc-src-f9c1ba0f",
+        "mul-src-9bc335b0",
+        "rar-src-68afd892",
+        "mc-src-753e8be5",
+        "rar-src-9d979e64",
+        "rar-src-2320f914",
+        "mc-src-9c9ff1bf",
+        "rar-src-d13fb6ae",
+        "mag-src-f609545e"
+      ]
     },
     "2027-01-17": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-a63506dc",
+        "mc-src-42c08087",
+        "mc-src-b4a889dc",
+        "mc-src-a3a819f4",
+        "mc-src-ceca2ed3",
+        "num-src-254d4cf6",
+        "siz-draft-d3f4806e",
+        "mc-src-0f5a1685",
+        "mul-src-5cc4e30d",
+        "mc-src-76ceac99",
+        "mul-src-e0cf9a2d",
+        "mul-src-8b279e8b",
+        "mc-src-eab1db58",
+        "mul-src-ec2328f4",
+        "rar-src-e1524930",
+        "mc-src-19edfd37",
+        "rar-src-00adb795",
+        "mag-src-1c18c70f",
+        "rar-src-af71fef7",
+        "mc-src-fc939219",
+        "rar-src-98f84410"
+      ]
     },
     "2027-01-18": {
       "totalSlots": 32,
       "firstAppearances": [
-        "num-draft-763f8c60"
+        "mc-src-bbd8a88f",
+        "mag-src-52bf48d1",
+        "mc-src-60e64670",
+        "mc-src-3da9fc05",
+        "mc-src-6b59ff95",
+        "num-src-a626e42e",
+        "siz-src-f5828b2d",
+        "mc-src-416615c9",
+        "mc-src-2f657e34",
+        "mul-src-0db3d942",
+        "mc-src-61e710ef",
+        "mul-draft-9429586f",
+        "mc-src-f5e946ff",
+        "mul-src-cf4044bd",
+        "mc-src-a78d9cfb",
+        "rar-src-6bd97917",
+        "mc-src-11458e26",
+        "mag-03",
+        "rar-src-6646ced9",
+        "mc-src-e283f1fe",
+        "rar-src-e16afd08",
+        "mag-src-eda835cf"
       ]
     },
     "2027-01-19": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-67863372",
+        "mc-src-ac00cad3",
+        "mc-src-9c4e4efd",
+        "mc-src-ff93fb42",
+        "mc-src-f0428e7d",
+        "num-src-a40cb005",
+        "siz-draft-0507e04e",
+        "mc-src-d3ecbbd5",
+        "mul-src-b7392c2c",
+        "mc-src-f5af919b",
+        "mul-draft-0e2cdaac",
+        "mc-src-83276824",
+        "mul-src-25709566",
+        "mul-src-5586a57a",
+        "rar-src-7d1cf4f8",
+        "mc-src-aa5adfef",
+        "rar-src-d4b2b261",
+        "mag-src-9b583235",
+        "rar-src-7a230515",
+        "rar-src-81922e52",
+        "mag-src-1f4fbdef"
+      ]
     },
     "2027-01-20": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-59210859",
+        "mag-src-06102503",
+        "mc-src-b7975181",
+        "mc-src-0ab2ea27",
+        "num-src-6cb227e9",
+        "siz-src-f9905297",
+        "mc-src-18b2a75a",
+        "mc-src-f71d80ce",
+        "mul-src-d3ba7f42",
+        "mc-src-295653d4",
+        "mc-src-3b962b28",
+        "mul-src-b31d334a",
+        "mc-src-d7ba49d9",
+        "mul-src-ffff2a87",
+        "mc-src-2fa540cf",
+        "rar-src-05767ed9",
+        "rar-src-b8d4bf77",
+        "rar-src-a3d66c20"
+      ]
     },
     "2027-01-21": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-bc2bdffa",
+        "mag-24",
+        "mc-src-379763db",
+        "mc-src-1a9cb75e",
+        "mc-src-e264f115",
+        "mc-src-2592975b",
+        "num-src-404f28df",
+        "siz-src-dd39a486",
+        "mc-src-b01d1d6e",
+        "mc-src-db1b86f9",
+        "mul-src-79497b01",
+        "mc-src-fa990a26",
+        "mul-src-8f0f3ee4",
+        "mc-src-3042941a",
+        "mul-src-0bbb1241",
+        "mc-src-051d4945",
+        "mul-src-5f1e3aac",
+        "rar-src-1a452f41",
+        "mc-src-3b6ae060",
+        "rar-src-acc74a50",
+        "mag-src-f271f62d",
+        "rar-src-f2fc7a5a",
+        "mc-src-d0c6d8df"
+      ]
     },
     "2027-01-22": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-f729cdbd",
+        "mc-src-f0381112",
+        "mc-src-6b5dd9b0",
+        "mc-src-d6bfb9ed",
+        "num-src-4d05f784",
+        "siz-draft-7085312c",
+        "mc-src-d2e21562",
+        "mul-src-f07af653",
+        "mul-src-9dfe670d",
+        "mc-src-ec9fc6cd",
+        "mul-src-5ac6c851",
+        "mul-src-0375a35a",
+        "mc-src-ac872109",
+        "mag-src-25d7b693",
+        "mag-src-cf4b1990"
+      ]
     },
     "2027-01-23": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-8cf8071d",
+        "mc-src-060839b2",
+        "mc-src-29a326a5",
+        "mag-src-e6b9d5c9",
+        "mc-src-3f11151e",
+        "mc-src-8f5623be",
+        "num-src-58de6323",
+        "siz-src-2ef26f62",
+        "mc-src-ac3b3715",
+        "mc-src-b2f936d6",
+        "mul-src-fe62a71f",
+        "mc-src-463a398e",
+        "mul-src-078839c3",
+        "mc-src-8a512107",
+        "mul-src-460aeffd",
+        "mc-src-adb59b73",
+        "mul-src-f0271f41",
+        "mc-src-a07cee54",
+        "mc-src-64a21062"
+      ]
     },
     "2027-01-24": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-02310b40",
+        "mag-src-1ed27e3a",
+        "mc-src-5adaee9b",
+        "mc-src-1d4b5359",
+        "num-src-d81190df",
+        "siz-src-3d7976ca",
+        "mc-src-66c3e668",
+        "mc-src-4399f029",
+        "mul-src-26bdba24",
+        "mc-src-44e4d193",
+        "mul-src-28d09d73",
+        "mul-src-1ee46653",
+        "mc-src-1aff6a0e",
+        "mul-src-229fb988",
+        "mc-src-33a67771"
+      ]
     },
     "2027-01-25": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-9af1b864",
+        "mag-src-505c3c09",
+        "mc-src-ba6b8cea",
+        "mc-src-9fe62d48",
+        "mc-src-8e1a1401",
+        "num-src-a4cfa718",
+        "siz-src-a2e23316",
+        "mc-src-5d354344",
+        "mul-src-9df4f351",
+        "mc-src-a2ec3dcb",
+        "mul-src-477848ad",
+        "mc-src-29775dea",
+        "mul-src-0b09d119",
+        "mc-src-35792ac6",
+        "mul-src-743909fb",
+        "mag-src-cf1c55ab",
+        "mc-src-cf04c33d",
+        "mag-src-9fd2c81f"
+      ]
     },
     "2027-01-26": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-531f339a",
+        "mag-src-4c641bce",
+        "mc-src-8f985cc3",
+        "mc-src-e8ab7a77",
+        "mc-src-72816f0d",
+        "num-src-bbc41b03",
+        "siz-src-d3f66347",
+        "mc-src-c2afbde3",
+        "mul-src-c4c78163",
+        "mc-src-238751c3",
+        "mul-src-94513fe6",
+        "mc-src-833792c1",
+        "mul-src-1a5c15fb",
+        "mul-src-cbf518d3",
+        "mc-src-27ba8eef",
+        "mc-src-0dc97310"
+      ]
     },
     "2027-01-27": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-1a4e9660",
+        "mc-src-54badf08",
+        "mc-src-711b7b10",
+        "mc-src-079b1f9d",
+        "mc-src-28309f20",
+        "num-src-2108c89e",
+        "mag-src-1903b415",
+        "siz-src-d6cbc92a",
+        "mc-src-80c869ca",
+        "mc-src-718e9b00",
+        "mc-src-df59f3b8",
+        "mc-src-16aee04c",
+        "mc-src-afac22c0",
+        "mc-src-c4f4cf3e",
+        "mag-src-bb6e2e80",
+        "mc-src-b07f4800",
+        "mag-src-b72eeaaa"
+      ]
     },
     "2027-01-28": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-1812adc7",
+        "mag-src-8f42e45f",
+        "mc-src-21a72ac9",
+        "mc-src-2607cd96",
+        "num-src-84446ccf",
+        "siz-src-f1fc8333",
+        "mc-src-7123ef71",
+        "mc-src-def08037",
+        "mc-src-f2ceec46",
+        "mc-src-80a4220f",
+        "mc-src-a1d5278a",
+        "mc-src-e765f3ac"
+      ]
     },
     "2027-01-29": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-9a04033c",
+        "mag-src-0a833671",
+        "mc-src-e437613a",
+        "mag-src-43976650",
+        "mc-src-8d376222",
+        "num-src-047c08fd",
+        "siz-src-b91a79d7",
+        "mc-src-d248a09f",
+        "mc-src-ef2f75b2",
+        "mc-src-715afac2",
+        "mc-src-8ced509d",
+        "mc-src-9c7aecc8",
+        "mag-src-9fb196cf"
+      ]
     },
     "2027-01-30": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-5d8b0a7d",
+        "mc-src-e17bb014",
+        "mag-src-fbc0ba62",
+        "mc-src-ec03c20f",
+        "num-src-020b1884",
+        "siz-src-2755cc2e",
+        "mc-src-04e0c609",
+        "mc-src-a8480973",
+        "mc-src-f9e53cf5",
+        "mc-src-c24fe6f1",
+        "mc-src-06cdda35",
+        "mc-src-8895909e"
+      ]
     },
     "2027-01-31": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-a1596fab",
+        "mc-src-3d60892f",
+        "mc-src-e6f0e831",
+        "mc-src-64d9f37a",
+        "mc-src-d441290f",
+        "num-src-ba2303a9",
+        "siz-src-743dc58b",
+        "mc-src-872a4948",
+        "mc-src-fc3e3c65",
+        "mc-src-fe67967c",
+        "mc-src-0c0878da",
+        "mag-src-4c104d7e"
+      ]
     },
     "2027-02-01": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-beb67df6",
+        "mag-src-f310d7fe",
+        "mc-src-5aeb08a8",
+        "mc-src-fd837529",
+        "mc-src-13df691a",
+        "mc-src-c11e099b",
+        "num-src-152ee9f6",
+        "siz-src-79137246",
+        "mc-src-320541c8",
+        "mc-src-0914ace3",
+        "mc-src-9978fd60",
+        "mc-src-5e411807",
+        "mc-src-27543f28",
+        "mc-src-71637486",
+        "mc-src-4ebdec96"
+      ]
     },
     "2027-02-02": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-77615eed",
+        "mc-src-651c8444",
+        "mc-src-1bf697d7",
+        "mc-src-14e134ef",
+        "num-src-33db0416",
+        "siz-src-a5d139c6",
+        "mc-src-7d27c151",
+        "mc-src-be35b30e",
+        "mc-src-e81ce649",
+        "mc-src-e4c8f605",
+        "mc-src-7405ae9f",
+        "mc-src-8e14656a"
+      ]
     },
     "2027-02-03": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-592d19f0",
+        "mag-src-f0a32571",
+        "mc-src-98c121f9",
+        "mc-src-a26c7173",
+        "mc-src-714c28a7",
+        "num-src-c0592beb",
+        "siz-src-1604dec3",
+        "mc-src-0a3f0ba0",
+        "mc-src-1b228306",
+        "mc-src-6ac68f50",
+        "mc-src-d3245cf1"
+      ]
     },
     "2027-02-04": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-dc448b84",
+        "mag-src-c993341e",
+        "mc-src-ba61bc62",
+        "mc-src-5befad4e",
+        "mc-04",
+        "mc-src-37910a34",
+        "num-src-55d0a1f8",
+        "siz-src-744bff8f",
+        "mc-src-0ac2ff64",
+        "mc-src-79162932",
+        "mc-src-24e435b1",
+        "mc-src-4650727e",
+        "mag-src-257aa91c",
+        "mc-src-7e192c81"
+      ]
     },
     "2027-02-05": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-9e4aaea8",
+        "mc-src-8c082962",
+        "mc-src-ba1ea9a4",
+        "mc-src-9aa21b09",
+        "mc-src-a695a0ae",
+        "num-src-abcbc867",
+        "siz-src-5e0c7b63",
+        "mc-src-815e2d24",
+        "mc-src-f49a89ae",
+        "mc-src-1524c303"
+      ]
     },
     "2027-02-06": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-f9c20e5c",
+        "mc-src-9d3d22c6",
+        "mc-src-fcb11091",
+        "num-src-6fa1d030",
+        "siz-src-4280b5f9",
+        "mc-src-b48ae36e",
+        "mc-src-a2086835",
+        "mc-src-da0ad732",
+        "mc-src-ec149d67",
+        "mc-src-8c693e9f",
+        "mc-src-b9b2c716"
+      ]
     },
     "2027-02-07": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-1ecf31d3",
+        "mc-src-836d8c9c",
+        "mc-src-117e5295",
+        "mc-src-f87468a7",
+        "num-src-b7658d15",
+        "siz-src-775a1b8d",
+        "mc-src-f22a9443",
+        "mc-src-02964597",
+        "mc-src-38fcb755",
+        "mc-src-e159e667",
+        "mc-src-cd9ae022"
+      ]
     },
     "2027-02-08": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-a97418d8",
+        "mc-src-d7dc7270",
+        "mc-src-22c2ada7",
+        "mag-src-e96b8633",
+        "mc-src-ac399518",
+        "mc-src-0a50fed6",
+        "num-src-4f3e6633",
+        "siz-src-f9497173",
+        "mc-src-3f580761",
+        "mc-src-985eb06c",
+        "mc-src-12b90a84",
+        "mc-src-6a5e861e",
+        "mc-src-a4039ec3",
+        "mag-src-94456e56"
+      ]
     },
     "2027-02-09": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-202476b7",
+        "mc-src-479e5e53",
+        "mc-src-46c2164c",
+        "num-src-be245ea4",
+        "siz-src-25e96da6",
+        "mc-src-845be1fd",
+        "mc-src-48403463",
+        "mc-src-8acc8cc6",
+        "mc-src-f2d4ce4b"
+      ]
     },
     "2027-02-10": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-d7ed3e77",
+        "mc-src-5e097bbe",
+        "mc-src-7e71cff1",
+        "mc-src-34b787d3",
+        "num-src-11166bb0",
+        "siz-src-68e4eac1",
+        "mc-src-969a0094",
+        "mc-src-0ec6c082",
+        "mc-src-29715053",
+        "mc-src-1fcb1d9d"
+      ]
     },
     "2027-02-11": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-010a546c",
+        "mc-src-f43dfeee",
+        "mc-src-e015592f",
+        "num-src-ad4c773a",
+        "siz-src-082a6a01",
+        "mc-src-12a7a6df",
+        "mc-src-5201b816",
+        "mc-src-cadcac15",
+        "mc-src-56773aa1"
+      ]
     },
     "2027-02-12": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-79259a5a",
+        "mc-src-12ba15f1",
+        "mc-src-fd68cbd7",
+        "mc-src-fb16898e",
+        "num-src-5faeec12",
+        "siz-src-8eddc616",
+        "mc-draft-d7690a67",
+        "mc-src-5b3ae744",
+        "mc-src-b15992b2",
+        "mc-src-57c247e9"
+      ]
     },
     "2027-02-13": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-8270a13a",
+        "num-src-4e1d02e8",
+        "siz-src-cd652803",
+        "mc-src-bea16845",
+        "mc-src-ec68249e",
+        "mc-src-bb5daaa6",
+        "mc-src-ee724e17",
+        "mc-src-d8b1b908"
+      ]
     },
     "2027-02-14": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-63a629ed",
+        "mc-src-72f86581",
+        "num-src-918e3968",
+        "siz-src-af935c4b",
+        "mc-src-453ed8c1",
+        "mc-src-91bfb439",
+        "mc-src-71f93d5b",
+        "mc-src-1c06ede9"
+      ]
     },
     "2027-02-15": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-7441736e",
+        "mc-src-222c9efd",
+        "mc-src-11bd42ba",
+        "num-src-b10ce6d5",
+        "siz-src-47491a97",
+        "mc-src-6c776d0b",
+        "mc-src-75562d50",
+        "mc-src-c6dca6b1",
+        "mc-src-f736acc6"
+      ]
     },
     "2027-02-16": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-0fc84a29",
+        "mc-src-b72f29f9",
+        "mc-src-b89ea9be",
+        "mc-src-7864188e",
+        "num-src-d902823e",
+        "siz-src-99b10969",
+        "mc-src-bc83bfd6",
+        "mc-src-235173a7",
+        "mc-src-de41dab3",
+        "mc-src-082dec90"
+      ]
     },
     "2027-02-17": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-60028140",
+        "mc-src-a2171d6e",
+        "mc-src-d05d533a",
+        "mc-src-4000d3c4",
+        "mc-src-d6b102c6",
+        "num-src-4c86be7a",
+        "siz-src-517e4824",
+        "mc-src-e44f01ad",
+        "mc-src-8d92b2e4",
+        "mc-src-82b3653b"
+      ]
     },
     "2027-02-18": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-b8a55e45",
+        "mc-src-f4210cb0",
+        "mc-src-98639d69",
+        "num-src-ccdc8320",
+        "siz-src-b0a731a2",
+        "mc-src-7fbc2eec",
+        "mc-src-e5707842",
+        "mc-src-4960c6c3",
+        "mc-src-30896ca6",
+        "mc-src-b9b94b5b",
+        "mc-src-6b8c65fd"
+      ]
     },
     "2027-02-19": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-e649a887",
+        "mc-src-fd4583e9",
+        "num-src-eb9c632d",
+        "siz-src-33acfe97",
+        "mc-src-f7e3dd9e",
+        "mc-src-b28c75b7",
+        "mc-src-e4c2e7ad",
+        "mc-src-dd8a3ff3"
+      ]
     },
     "2027-02-20": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-dc76c7a9",
+        "mc-src-d5f1607a",
+        "mc-src-5bf4f8ef",
+        "num-src-36f982d8",
+        "siz-01",
+        "mc-src-29edbb04",
+        "mc-src-722ac8a9"
+      ]
     },
     "2027-02-21": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-8760ad3f",
+        "mc-src-306cfc69",
+        "mc-src-17d60613",
+        "mc-src-87f6a3e3",
+        "num-src-cb8b6dfa",
+        "siz-draft-746fb5c7",
+        "mc-src-9dcfaa55",
+        "mc-src-20c1b688",
+        "mc-src-cd3c390d",
+        "mc-src-894015fa"
+      ]
     },
     "2027-02-22": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-23a9373a",
+        "mc-src-1a9dbf25",
+        "mc-src-fa8f0cac",
+        "mc-src-33c8fd47",
+        "num-src-761a6d0d",
+        "siz-src-96f6af26",
+        "mc-src-dc447d8c",
+        "mc-src-90357f89",
+        "mc-src-1e93d645",
+        "mc-src-8b47dbea",
+        "mc-src-2e8176d6",
+        "mc-src-535e3163"
+      ]
     },
     "2027-02-23": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-7ffe1964",
+        "mc-src-158fb8ff",
+        "mc-src-35187f71",
+        "mc-src-5725f0c3",
+        "mc-src-0ec2e754",
+        "num-src-126f45ba",
+        "siz-src-3712cdf4",
+        "mc-src-7e6a173d",
+        "mc-src-48322bc7",
+        "mc-src-adebfec0"
+      ]
     },
     "2027-02-24": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-b42157a3",
+        "mc-src-c7066061",
+        "num-src-c00b8ad1",
+        "siz-src-3dee71fe",
+        "mc-src-5af1320a",
+        "mc-src-1998058e",
+        "mc-src-2b260142"
+      ]
     },
     "2027-02-25": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-9ffe0b1e",
+        "mc-src-f9da3080",
+        "mc-src-be6556bc",
+        "mc-src-01721613",
+        "mc-src-6f3f68bc",
+        "num-src-ff6f8dfa",
+        "siz-src-fe330d1c",
+        "mc-src-abe00f33",
+        "mc-src-957ee20b",
+        "mc-src-64e66ce2"
+      ]
     },
     "2027-02-26": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-1c755ba9",
+        "mc-src-b3c1dcb3",
+        "mc-src-5d92d16a",
+        "mc-src-adbba39a",
+        "num-src-5d083fbe",
+        "siz-src-70941b69",
+        "mc-src-c41cb00c",
+        "mc-src-73db1ad4",
+        "mc-src-108bd74e"
+      ]
     },
     "2027-02-27": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-b06071b0",
+        "mc-src-8fe2a520",
+        "mc-src-6cfdcbf2",
+        "mc-src-5518c95a",
+        "num-src-bf632f9f",
+        "siz-src-358a0006",
+        "mc-src-7e376663",
+        "mc-src-815652a9",
+        "mc-src-a0682b03"
+      ]
     },
     "2027-02-28": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-fc45e331",
+        "mc-src-926a850a",
+        "mc-src-15fe7694",
+        "num-src-e5f04460",
+        "mc-src-f0894047",
+        "mc-src-93a80800",
+        "mc-src-a44001a9",
+        "mc-src-2d8d68d7",
+        "mc-src-a10d3e82",
+        "mc-src-99c259cc"
+      ]
     },
     "2027-03-01": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-2b78f7fc",
+        "mc-src-29f0e8df",
+        "mc-src-3e4bfc85",
+        "mc-src-da99e0a6",
+        "num-src-4fbfa6f5",
+        "mc-src-eb61068f",
+        "mc-src-643e72cb",
+        "mc-src-afce1ba3",
+        "mc-src-2c48a002"
+      ]
     },
     "2027-03-02": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-e402cb89",
+        "mc-src-479a23c2",
+        "num-src-95bdf0de",
+        "mc-src-44377df5",
+        "mc-src-2e555d34",
+        "mc-src-4a8401f6",
+        "mc-src-1d9b9f8f"
+      ]
     },
     "2027-03-03": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-179b5942",
+        "mc-src-979630e4",
+        "mc-src-d1e5c073",
+        "num-src-255e4b00",
+        "mc-src-6d019953",
+        "mc-src-0a320c19",
+        "mc-src-b9d0a9e0"
+      ]
     },
     "2027-03-04": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-9f1bbf7d",
+        "mc-src-1f57f722",
+        "mc-src-f772d578",
+        "num-src-8e77742f",
+        "mc-src-498c7368",
+        "mc-src-9d3a182a",
+        "mc-src-4258c6bc",
+        "mc-src-fbf1e047",
+        "mc-src-d250474c"
+      ]
     },
     "2027-03-05": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-eb29d236",
+        "mc-src-106ae169",
+        "mc-src-9ed55103",
+        "num-src-0025b538",
+        "mc-src-213abc96",
+        "mc-src-804872e5",
+        "mc-src-4054efc0",
+        "mc-src-c6f943a3",
+        "mc-src-3dbdcde4"
+      ]
     },
     "2027-03-06": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-58157beb",
+        "mc-src-367b8077",
+        "mc-src-8d147df6",
+        "mc-src-29d6f727",
+        "num-src-4937720c",
+        "mc-src-754ac954",
+        "mc-src-055470b2",
+        "mc-src-b3d0dc7e",
+        "mc-src-41fbf86f",
+        "mc-src-1857c733",
+        "mc-src-f6d58f2d"
+      ]
     },
     "2027-03-07": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-ac60b435",
+        "mc-src-c3fe3b1f",
+        "mc-src-13d7aff0",
+        "mc-src-048ce85f",
+        "num-src-3ce01535",
+        "mc-src-3768477c",
+        "mc-src-d0eeaa64"
+      ]
     },
     "2027-03-08": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-826f03f6",
+        "mc-src-1dd9a6e1",
+        "mc-src-23e57134",
+        "mc-src-cbed4059",
+        "num-src-ad6c5fc2",
+        "mc-src-5b1d2b63",
+        "mc-src-6abbc0a6"
+      ]
     },
     "2027-03-09": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-56502f06",
+        "mc-src-5a6d2f72",
+        "mc-src-a2996d35",
+        "mc-src-886d07d2",
+        "num-src-f715d75b",
+        "mc-src-dfadf859",
+        "mc-src-8d1ae630",
+        "mc-src-a74e7daa",
+        "mc-src-4950a414"
+      ]
     },
     "2027-03-10": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-02cbf887",
+        "mc-src-27740e11",
+        "mc-src-bdd76f12",
+        "mc-src-e4f4be20",
+        "mc-src-07289104",
+        "num-src-b35c9137",
+        "mc-src-ca72e1af",
+        "mc-src-7dfa6ee8",
+        "mc-src-abda9d30"
+      ]
     },
     "2027-03-11": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-dbea799b",
+        "mc-src-89b7835f",
+        "num-src-8f757f7f",
+        "mc-src-0b709840",
+        "mc-src-32922ad2",
+        "mc-src-01c6b26c",
+        "mc-src-6c56e961"
+      ]
     },
     "2027-03-12": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-55bd3dfd",
+        "mc-src-f643b534",
+        "mc-src-e99e7daa",
+        "mc-src-ade4a59f",
+        "mc-src-7ece57c7",
+        "num-src-fd774d38",
+        "mc-src-a9883f36",
+        "mc-src-96eb9e1a",
+        "mc-src-ad8de8ff",
+        "mc-src-0acbdbb0",
+        "mc-src-ddc64aa4",
+        "mc-src-c32d7247"
+      ]
     },
     "2027-03-13": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-03a10434",
+        "mc-src-3ca5a581",
+        "mc-src-2eab3ea9",
+        "mc-src-19ac1ed3",
+        "num-src-321421a7",
+        "mc-src-c7c2ebe9",
+        "mc-src-6119cc76",
+        "mc-src-a423c79c"
+      ]
     },
     "2027-03-14": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-be5852a6",
+        "mc-src-d86f635f",
+        "mc-src-ced69c28",
+        "mc-src-2a824325",
+        "num-src-786c048b",
+        "mc-src-20419d1c",
+        "mc-src-d09d390f",
+        "mc-src-15fc52cb"
+      ]
     },
     "2027-03-15": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-1e936488",
+        "mc-src-9461aa64",
+        "mc-src-8457dd04",
+        "mc-src-e231da94",
+        "num-src-c4071e56",
+        "mc-src-260fc3d0",
+        "mc-src-f63d9df2",
+        "mc-src-3a2f3358"
+      ]
     },
     "2027-03-16": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-7f8fbfe9",
+        "mc-src-66e0d012",
+        "mc-src-e7edd1d3",
+        "num-src-7edf23ff",
+        "mc-src-7a4bb99a",
+        "mc-src-9ab4d6ee",
+        "mc-src-c8eddf9e",
+        "mc-src-5b66594d"
+      ]
     },
     "2027-03-17": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-c287ff52",
+        "mc-src-06ed7a85",
+        "mc-src-56e67ea8",
+        "num-src-e3cb94e8",
+        "mc-src-1f80133a",
+        "mc-src-fc45c4be",
+        "mc-src-e2f4bc31",
+        "mc-src-c839c7c3"
+      ]
     },
     "2027-03-18": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-a47464ea",
+        "mc-src-dd4158de",
+        "mc-src-04016b51",
+        "mc-src-d96c13f6",
+        "num-src-b376e655",
+        "mc-src-823b7d09",
+        "mc-src-a98d1618",
+        "mc-src-4efa5dd0"
+      ]
     },
     "2027-03-19": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-2105c5cc",
+        "mc-src-669a305a",
+        "num-src-b828796b",
+        "mc-src-3c2921e0",
+        "mc-src-7868be6f"
+      ]
     },
     "2027-03-20": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-90db656a",
+        "mc-src-0c46f06d",
+        "mc-src-f041f827",
+        "num-src-9ea99453",
+        "mc-src-a253f929",
+        "mc-src-5e653022"
+      ]
     },
     "2027-03-21": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-098405b2",
+        "mc-src-acd8be2a",
+        "mc-src-fa511654",
+        "num-src-ac984db6",
+        "mc-src-e7fab724",
+        "mc-src-7f133fbc",
+        "mc-src-616c9b7e",
+        "mc-src-5c6ca111",
+        "mc-src-30ed5f05",
+        "mc-src-b12a2629",
+        "mc-src-d79bb018"
+      ]
     },
     "2027-03-22": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-3b4f96b1",
+        "mc-src-5fc27095",
+        "mc-src-065037a9",
+        "mc-src-00d3288b",
+        "num-src-4d79642e",
+        "mc-src-5c602398",
+        "mc-src-f127ecfe"
+      ]
     },
     "2027-03-23": {
       "totalSlots": 32,
-      "firstAppearances": []
+      "firstAppearances": [
+        "mc-src-958a38a6",
+        "mc-src-8278c603",
+        "num-src-49adb4b6",
+        "mc-src-085747e1",
+        "mc-src-d5a83ca8",
+        "mc-src-15228777",
+        "mc-src-62e6d77f",
+        "mc-src-300ab7c7"
+      ]
     }
   }
 }

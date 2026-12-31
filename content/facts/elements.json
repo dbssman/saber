@@ -1,0 +1,3783 @@
+{
+  "version": 1,
+  "dataset": "elements",
+  "generatedAt": "2026-12-31",
+  "facts": [
+    {
+      "id": "element:H:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Hydrogen",
+        "es": "Hidrógeno"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "H",
+        "atomicNumber": 1
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/1",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q556",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol H and atomic number 1"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:He:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Helium",
+        "es": "Helio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "He",
+        "atomicNumber": 2
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/2",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q560",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol He and atomic number 2"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Li:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Lithium",
+        "es": "Litio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Li",
+        "atomicNumber": 3
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/3",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q568",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Li and atomic number 3"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Be:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Beryllium",
+        "es": "Berilio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Be",
+        "atomicNumber": 4
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/4",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q569",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Be and atomic number 4"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:B:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Boron",
+        "es": "Boro"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "B",
+        "atomicNumber": 5
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/5",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q618",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol B and atomic number 5"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:C:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Carbon",
+        "es": "Carbono"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "C",
+        "atomicNumber": 6
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/6",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q623",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol C and atomic number 6"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:N:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Nitrogen",
+        "es": "Nitrógeno"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "N",
+        "atomicNumber": 7
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/7",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q627",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol N and atomic number 7"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:O:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Oxygen",
+        "es": "Oxígeno"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "O",
+        "atomicNumber": 8
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/8",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q629",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol O and atomic number 8"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:F:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Fluorine",
+        "es": "Flúor"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "F",
+        "atomicNumber": 9
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/9",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q650",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol F and atomic number 9"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ne:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Neon",
+        "es": "Neón"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ne",
+        "atomicNumber": 10
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/10",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q654",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ne and atomic number 10"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Na:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Sodium",
+        "es": "Sodio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Na",
+        "atomicNumber": 11
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/11",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q658",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Na and atomic number 11"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Mg:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Magnesium",
+        "es": "Magnesio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Mg",
+        "atomicNumber": 12
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/12",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q660",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Mg and atomic number 12"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Al:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Aluminum",
+        "es": "Aluminio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Al",
+        "atomicNumber": 13
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/13",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q663",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Al and atomic number 13"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Si:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Silicon",
+        "es": "Silicio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Si",
+        "atomicNumber": 14
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/14",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q670",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Si and atomic number 14"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:P:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Phosphorus",
+        "es": "Fósforo"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "P",
+        "atomicNumber": 15
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/15",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q674",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol P and atomic number 15"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:S:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Sulfur",
+        "es": "Azufre"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "S",
+        "atomicNumber": 16
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/16",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q682",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol S and atomic number 16"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Cl:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Chlorine",
+        "es": "Cloro"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Cl",
+        "atomicNumber": 17
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/17",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q688",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Cl and atomic number 17"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ar:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Argon",
+        "es": "Argón"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ar",
+        "atomicNumber": 18
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/18",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q696",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ar and atomic number 18"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:K:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Potassium",
+        "es": "Potasio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "K",
+        "atomicNumber": 19
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/19",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q703",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol K and atomic number 19"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ca:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Calcium",
+        "es": "Calcio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ca",
+        "atomicNumber": 20
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/20",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q706",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ca and atomic number 20"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Sc:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Scandium",
+        "es": "Escandio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Sc",
+        "atomicNumber": 21
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/21",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q713",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Sc and atomic number 21"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ti:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Titanium",
+        "es": "Titanio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ti",
+        "atomicNumber": 22
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/22",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q716",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ti and atomic number 22"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:V:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Vanadium",
+        "es": "Vanadio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "V",
+        "atomicNumber": 23
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/23",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q722",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol V and atomic number 23"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Cr:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Chromium",
+        "es": "Cromo"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Cr",
+        "atomicNumber": 24
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/24",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q725",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Cr and atomic number 24"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Mn:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Manganese",
+        "es": "Manganeso"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Mn",
+        "atomicNumber": 25
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/25",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q731",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Mn and atomic number 25"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Fe:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Iron",
+        "es": "Hierro"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Fe",
+        "atomicNumber": 26
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/26",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q677",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Fe and atomic number 26"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Co:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Cobalt",
+        "es": "Cobalto"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Co",
+        "atomicNumber": 27
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/27",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q740",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Co and atomic number 27"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ni:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Nickel",
+        "es": "Níquel"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ni",
+        "atomicNumber": 28
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/28",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q744",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ni and atomic number 28"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Cu:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Copper",
+        "es": "Cobre"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Cu",
+        "atomicNumber": 29
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/29",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q753",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Cu and atomic number 29"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Zn:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Zinc",
+        "es": "Zinc"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Zn",
+        "atomicNumber": 30
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/30",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q758",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Zn and atomic number 30"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ga:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Gallium",
+        "es": "Galio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ga",
+        "atomicNumber": 31
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/31",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q861",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ga and atomic number 31"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ge:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Germanium",
+        "es": "Germanio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ge",
+        "atomicNumber": 32
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/32",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q867",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ge and atomic number 32"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:As:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Arsenic",
+        "es": "Arsénico"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "As",
+        "atomicNumber": 33
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/33",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q871",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol As and atomic number 33"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Se:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Selenium",
+        "es": "Selenio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Se",
+        "atomicNumber": 34
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/34",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q876",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Se and atomic number 34"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Br:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Bromine",
+        "es": "Bromo"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Br",
+        "atomicNumber": 35
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/35",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q879",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Br and atomic number 35"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Kr:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Krypton",
+        "es": "Kriptón"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Kr",
+        "atomicNumber": 36
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/36",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q888",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Kr and atomic number 36"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Rb:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Rubidium",
+        "es": "Rubidio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Rb",
+        "atomicNumber": 37
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/37",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q895",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Rb and atomic number 37"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Sr:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Strontium",
+        "es": "Estroncio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Sr",
+        "atomicNumber": 38
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/38",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q938",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Sr and atomic number 38"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Y:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Yttrium",
+        "es": "Itrio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Y",
+        "atomicNumber": 39
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/39",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q941",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Y and atomic number 39"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Zr:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Zirconium",
+        "es": "Circonio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Zr",
+        "atomicNumber": 40
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/40",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1038",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Zr and atomic number 40"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Nb:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Niobium",
+        "es": "Niobio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Nb",
+        "atomicNumber": 41
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/41",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1046",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Nb and atomic number 41"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Mo:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Molybdenum",
+        "es": "Molibdeno"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Mo",
+        "atomicNumber": 42
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/42",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1053",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Mo and atomic number 42"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Tc:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Technetium",
+        "es": "Tecnecio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Tc",
+        "atomicNumber": 43
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/43",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1054",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Tc and atomic number 43"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ru:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Ruthenium",
+        "es": "Rutenio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ru",
+        "atomicNumber": 44
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/44",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1086",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ru and atomic number 44"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Rh:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Rhodium",
+        "es": "Rodio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Rh",
+        "atomicNumber": 45
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/45",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1087",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Rh and atomic number 45"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Pd:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Palladium",
+        "es": "Paladio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Pd",
+        "atomicNumber": 46
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/46",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1089",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Pd and atomic number 46"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ag:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Silver",
+        "es": "Plata"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ag",
+        "atomicNumber": 47
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/47",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1090",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ag and atomic number 47"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Cd:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Cadmium",
+        "es": "Cadmio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Cd",
+        "atomicNumber": 48
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/48",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1091",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Cd and atomic number 48"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:In:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Indium",
+        "es": "Indio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "In",
+        "atomicNumber": 49
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/49",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1094",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol In and atomic number 49"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Sn:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Tin",
+        "es": "Estaño"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Sn",
+        "atomicNumber": 50
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/50",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1096",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Sn and atomic number 50"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Sb:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Antimony",
+        "es": "Antimonio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Sb",
+        "atomicNumber": 51
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/51",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1099",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Sb and atomic number 51"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Te:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Tellurium",
+        "es": "Telurio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Te",
+        "atomicNumber": 52
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/52",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1100",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Te and atomic number 52"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:I:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Iodine",
+        "es": "Yodo"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "I",
+        "atomicNumber": 53
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/53",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1103",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol I and atomic number 53"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Xe:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Xenon",
+        "es": "Xenón"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Xe",
+        "atomicNumber": 54
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/54",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1106",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Xe and atomic number 54"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Cs:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Cesium",
+        "es": "Cesio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Cs",
+        "atomicNumber": 55
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/55",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1108",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Cs and atomic number 55"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ba:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Barium",
+        "es": "Bario"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ba",
+        "atomicNumber": 56
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/56",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1112",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ba and atomic number 56"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:La:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Lanthanum",
+        "es": "Lantano"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "La",
+        "atomicNumber": 57
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/57",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1801",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol La and atomic number 57"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ce:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Cerium",
+        "es": "Cerio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ce",
+        "atomicNumber": 58
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/58",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1385",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ce and atomic number 58"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Pr:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Praseodymium",
+        "es": "Praseodimio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Pr",
+        "atomicNumber": 59
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/59",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1386",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Pr and atomic number 59"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Nd:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Neodymium",
+        "es": "Neodimio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Nd",
+        "atomicNumber": 60
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/60",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1388",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Nd and atomic number 60"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Pm:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Promethium",
+        "es": "Prometio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Pm",
+        "atomicNumber": 61
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/61",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1809",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Pm and atomic number 61"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Sm:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Samarium",
+        "es": "Samario"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Sm",
+        "atomicNumber": 62
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/62",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1819",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Sm and atomic number 62"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Eu:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Europium",
+        "es": "Europio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Eu",
+        "atomicNumber": 63
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/63",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1396",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Eu and atomic number 63"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Gd:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Gadolinium",
+        "es": "Gadolinio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Gd",
+        "atomicNumber": 64
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/64",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1832",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Gd and atomic number 64"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Tb:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Terbium",
+        "es": "Terbio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Tb",
+        "atomicNumber": 65
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/65",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1838",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Tb and atomic number 65"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Dy:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Dysprosium",
+        "es": "Disprosio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Dy",
+        "atomicNumber": 66
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/66",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1843",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Dy and atomic number 66"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ho:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Holmium",
+        "es": "Holmio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ho",
+        "atomicNumber": 67
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/67",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1846",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ho and atomic number 67"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Er:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Erbium",
+        "es": "Erbio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Er",
+        "atomicNumber": 68
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/68",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1849",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Er and atomic number 68"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Tm:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Thulium",
+        "es": "Tulio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Tm",
+        "atomicNumber": 69
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/69",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1853",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Tm and atomic number 69"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Yb:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Ytterbium",
+        "es": "Iterbio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Yb",
+        "atomicNumber": 70
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/70",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1855",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Yb and atomic number 70"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Lu:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Lutetium",
+        "es": "Lutecio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Lu",
+        "atomicNumber": 71
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/71",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1857",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Lu and atomic number 71"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Hf:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Hafnium",
+        "es": "Hafnio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Hf",
+        "atomicNumber": 72
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/72",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1119",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Hf and atomic number 72"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ta:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Tantalum",
+        "es": "Tántalo"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ta",
+        "atomicNumber": 73
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/73",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1123",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ta and atomic number 73"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:W:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Tungsten",
+        "es": "Wolframio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "W",
+        "atomicNumber": 74
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/74",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q743",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol W and atomic number 74"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Re:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Rhenium",
+        "es": "Renio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Re",
+        "atomicNumber": 75
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/75",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q737",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Re and atomic number 75"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Os:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Osmium",
+        "es": "Osmio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Os",
+        "atomicNumber": 76
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/76",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q751",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Os and atomic number 76"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ir:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Iridium",
+        "es": "Iridio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ir",
+        "atomicNumber": 77
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/77",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q877",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ir and atomic number 77"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Pt:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Platinum",
+        "es": "Platino"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Pt",
+        "atomicNumber": 78
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/78",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q880",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Pt and atomic number 78"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Au:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Gold",
+        "es": "Oro"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Au",
+        "atomicNumber": 79
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/79",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q897",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Au and atomic number 79"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Hg:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Mercury",
+        "es": "Mercurio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Hg",
+        "atomicNumber": 80
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/80",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q925",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Hg and atomic number 80"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Tl:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Thallium",
+        "es": "Talio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Tl",
+        "atomicNumber": 81
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/81",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q932",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Tl and atomic number 81"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Pb:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Lead",
+        "es": "Plomo"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Pb",
+        "atomicNumber": 82
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/82",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q708",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Pb and atomic number 82"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Bi:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Bismuth",
+        "es": "Bismuto"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Bi",
+        "atomicNumber": 83
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/83",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q942",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Bi and atomic number 83"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Po:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Polonium",
+        "es": "Polonio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Po",
+        "atomicNumber": 84
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/84",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q979",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Po and atomic number 84"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:At:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Astatine",
+        "es": "Ástato"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "At",
+        "atomicNumber": 85
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/85",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q999",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol At and atomic number 85"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Rn:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Radon",
+        "es": "Radón"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Rn",
+        "atomicNumber": 86
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/86",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1133",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Rn and atomic number 86"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Fr:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Francium",
+        "es": "Francio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Fr",
+        "atomicNumber": 87
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/87",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q671",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Fr and atomic number 87"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ra:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Radium",
+        "es": "Radio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ra",
+        "atomicNumber": 88
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/88",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1128",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ra and atomic number 88"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ac:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Actinium",
+        "es": "Actinio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ac",
+        "atomicNumber": 89
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/89",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1121",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ac and atomic number 89"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Th:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Thorium",
+        "es": "Torio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Th",
+        "atomicNumber": 90
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/90",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1115",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Th and atomic number 90"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Pa:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Protactinium",
+        "es": "Protactinio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Pa",
+        "atomicNumber": 91
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/91",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1109",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Pa and atomic number 91"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:U:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Uranium",
+        "es": "Uranio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "U",
+        "atomicNumber": 92
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/92",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1098",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol U and atomic number 92"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Np:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Neptunium",
+        "es": "Neptunio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Np",
+        "atomicNumber": 93
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/93",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1105",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Np and atomic number 93"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Pu:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Plutonium",
+        "es": "Plutonio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Pu",
+        "atomicNumber": 94
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/94",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1102",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Pu and atomic number 94"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Am:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Americium",
+        "es": "Americio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Am",
+        "atomicNumber": 95
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/95",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1872",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Am and atomic number 95"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Cm:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Curium",
+        "es": "Curio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Cm",
+        "atomicNumber": 96
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/96",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1876",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Cm and atomic number 96"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Bk:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Berkelium",
+        "es": "Berkelio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Bk",
+        "atomicNumber": 97
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/97",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1882",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Bk and atomic number 97"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Cf:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Californium",
+        "es": "Californio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Cf",
+        "atomicNumber": 98
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/98",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1888",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Cf and atomic number 98"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Es:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Einsteinium",
+        "es": "Einstenio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Es",
+        "atomicNumber": 99
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/99",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1892",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Es and atomic number 99"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Fm:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Fermium",
+        "es": "Fermio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Fm",
+        "atomicNumber": 100
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/100",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1896",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Fm and atomic number 100"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Md:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Mendelevium",
+        "es": "Mendelevio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Md",
+        "atomicNumber": 101
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/101",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1898",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Md and atomic number 101"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:No:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Nobelium",
+        "es": "Nobelio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "No",
+        "atomicNumber": 102
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/102",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1901",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol No and atomic number 102"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Lr:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Lawrencium",
+        "es": "Lawrencio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Lr",
+        "atomicNumber": 103
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/103",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1905",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Lr and atomic number 103"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Rf:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Rutherfordium",
+        "es": "Rutherfordio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Rf",
+        "atomicNumber": 104
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/104",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1226",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Rf and atomic number 104"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Db:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Dubnium",
+        "es": "Dubnio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Db",
+        "atomicNumber": 105
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/105",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1232",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Db and atomic number 105"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Sg:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Seaborgium",
+        "es": "Seaborgio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Sg",
+        "atomicNumber": 106
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/106",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1234",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Sg and atomic number 106"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Bh:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Bohrium",
+        "es": "Bohrio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Bh",
+        "atomicNumber": 107
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/107",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1249",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Bh and atomic number 107"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Hs:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Hassium",
+        "es": "Hasio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Hs",
+        "atomicNumber": 108
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/108",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1252",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Hs and atomic number 108"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Mt:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Meitnerium",
+        "es": "Meitnerio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Mt",
+        "atomicNumber": 109
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/109",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1258",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Mt and atomic number 109"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ds:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Darmstadtium",
+        "es": "Darmstatio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ds",
+        "atomicNumber": 110
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/110",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1266",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ds and atomic number 110"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Rg:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Roentgenium",
+        "es": "Roentgenio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Rg",
+        "atomicNumber": 111
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/111",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1272",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Rg and atomic number 111"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Cn:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Copernicium",
+        "es": "Copernicio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Cn",
+        "atomicNumber": 112
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/112",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1278",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Cn and atomic number 112"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Nh:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Nihonium",
+        "es": "Nihonio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Nh",
+        "atomicNumber": 113
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/113",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1301",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Nh and atomic number 113"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Fl:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Flerovium",
+        "es": "Flerovio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Fl",
+        "atomicNumber": 114
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/114",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1302",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Fl and atomic number 114"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Mc:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Moscovium",
+        "es": "Moscovio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Mc",
+        "atomicNumber": 115
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/115",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1303",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Mc and atomic number 115"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Lv:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Livermorium",
+        "es": "Livermorio"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Lv",
+        "atomicNumber": 116
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/116",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1304",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Lv and atomic number 116"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Ts:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Tennessine",
+        "es": "Teneso"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Ts",
+        "atomicNumber": 117
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/117",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1306",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Ts and atomic number 117"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "element:Og:identity",
+      "dataset": "elements",
+      "category": "science",
+      "entity": {
+        "en": "Oganesson",
+        "es": "Oganesón"
+      },
+      "property": "symbol+atomic-number",
+      "value": {
+        "symbol": "Og",
+        "atomicNumber": 118
+      },
+      "sources": [
+        {
+          "sourceId": "pubchem_elements",
+          "url": "https://pubchem.ncbi.nlm.nih.gov/element/118",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1307",
+          "license": "CC0-1.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "exact-match",
+        "passed": true,
+        "detail": "PubChem and Wikidata agree on symbol Og and atomic number 118"
+      },
+      "accessedAt": "2026-12-31"
+    }
+  ]
+}

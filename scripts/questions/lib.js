@@ -33,18 +33,52 @@ function normalizeText(s) {
 }
 
 const STOP_WORDS = new Set([
+  // English function words (content-token near-duplicate detection)
   'the', 'and', 'for', 'from', 'that', 'this', 'with', 'you', 'your', 'are', 'was', 'were',
-  'which', 'what', 'who', 'how', 'why', 'when', 'where', 'does', 'did', 'have', 'has', 'into',
-  'el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas', 'de', 'del', 'al', 'que', 'cual',
-  'quien', 'como', 'cuando', 'donde', 'por', 'para', 'con', 'sin', 'sus', 'son', 'fue',
-  'era', 'este', 'esta', 'estos', 'estas', 'mas', 'pero', 'segun', 'cada', 'entre'
+  'which', 'what', 'who', 'whom', 'whose', 'how', 'why', 'when', 'where', 'does', 'did',
+  'have', 'has', 'had', 'into', 'a', 'an', 'is', 'be', 'been', 'being', 'of', 'in', 'on',
+  'at', 'to', 'by', 'or', 'as', 'it', 'its', 'can', 'could', 'will', 'would', 'should',
+  'may', 'might', 'must', 'not', 'no', 'than', 'then', 'there', 'here', 'also', 'over',
+  'under', 'about', 'after', 'before', 'between', 'during', 'through', 'above', 'below',
+  'each', 'every', 'some', 'any', 'all', 'more', 'most', 'other', 'such', 'only', 'own',
+  'same', 'so', 'too', 'very', 'just', 'now', 'up', 'down', 'out', 'off', 'again', 'further',
+  'once', 'do', 'done', 'these', 'those', 'their', 'them', 'they', 'we', 'our', 'us', 'he',
+  'she', 'his', 'her', 'him', 'one', 'two', 'many', 'much', 'approximately', 'exactly',
+  'identify', 'select', 'choose', 'won', 'win', 'wins', 'winning', 'took', 'take', 'takes',
+  'taken', 'received', 'receive', 'receives', 'given', 'gave', 'give', 'named', 'called',
+  'known', 'regarded', 'considered', 'held', 'hold', 'played', 'play', 'became', 'become',
+  'made', 'make', 'set', 'born', 'died', 'die', 'live', 'lived', 'located', 'found', 'lies',
+  'lie', 'belong', 'belongs', 'containing', 'contains', 'include', 'includes', 'including',
+  'features', 'feature', 'stands', 'stand', 'using', 'used', 'use', 'formed', 'forms', 'form',
+  'name', 'names', 'list', 'mention', 'give', 'like', 'such', 'e.g',
+  // Spanish function words
+  'el', 'la', 'los', 'las', 'un', 'una', 'unos', 'unas', 'de', 'del', 'al', 'a', 'en', 'y',
+  'o', 'u', 'e', 'que', 'cual', 'cuales', 'quien', 'quienes', 'como', 'cuando', 'donde',
+  'por', 'para', 'con', 'sin', 'sus', 'su', 'son', 'es', 'fue', 'era', 'ser', 'estar',
+  'esta', 'estan', 'este', 'estos', 'estas', 'eso', 'esa', 'esos', 'esas', 'mas', 'pero',
+  'segun', 'cada', 'entre', 'tiene', 'tienen', 'hay', 'se', 'lo', 'le', 'les', 'nos', 'te',
+  'me', 'si', 'no', 'ya', 'muy', 'tambien', 'tan', 'todo', 'toda', 'todos', 'todas', 'otro',
+  'otra', 'otros', 'otras', 'mismo', 'misma', 'desde', 'hasta', 'sobre', 'tras', 'ante',
+  'bajo', 'contra', 'hacia', 'durante', 'mediante', 'cuyo', 'cuya', 'cuyos', 'cuyas',
+  'cuantos', 'cuantas', 'cuanto', 'cuanta', 'aproximadamente', 'exactamente', 'elige',
+  'escoge', 'selecciona', 'gano', 'ganaron', 'gana', 'ganar', 'recibio', 'recibieron',
+  'recibe', 'recibir', 'toma', 'tomo', 'toman', 'tomar', 'nombrado', 'nombrada', 'llamo',
+  'llama', 'llamado', 'llamada', 'conocido', 'conocida', 'considera', 'considerado',
+  'celebra', 'celebraron', 'celebrar', 'jugo', 'jugaron', 'juega', 'jugar', 'hizo', 'hacen',
+  'hacer', 'nacio', 'nacieron', 'nacer', 'murio', 'murieron', 'vivir', 'vive', 'encuentra',
+  'encuentran', 'encontrar', 'forma', 'forman', 'pertenece', 'pertenecen', 'pertenecer',
+  'incluye', 'incluyen', 'incluir', 'contiene', 'contienen', 'contener', 'usa', 'usan',
+  'usar', 'utiliza', 'utilizan', 'utilizar', 'di', 'dime', 'nombra', 'menciona', 'nombre'
 ]);
 
 /** Content tokens used for near-duplicate detection. */
 function contentTokens(s) {
   const out = [];
   normalizeText(s).split(' ').forEach((w) => {
-    if (w.length >= 3 && !STOP_WORDS.has(w)) out.push(w);
+    // Keep short tokens too (chemical symbols like H/He, country codes, years)
+    // so template-generated questions that differ only by a symbol are not
+    // mistaken for near-duplicates.
+    if (w && !STOP_WORDS.has(w)) out.push(w);
   });
   return out;
 }

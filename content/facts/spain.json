@@ -1,0 +1,3189 @@
+{
+  "version": 1,
+  "dataset": "spain",
+  "generatedAt": "2026-12-31",
+  "facts": [
+    {
+      "id": "spain:province:Q24004403:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Asturias",
+        "es": "Asturias"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Oviedo City",
+        "es": "Oviedo"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q24004403",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Asturias",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Asturias",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": false,
+        "detail": "capital not confirmed in both extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q24004403:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Asturias",
+        "es": "Asturias"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Asturias",
+        "es": "Asturias"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q24004403",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Asturias",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Asturias",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Asturias"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q71080:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Salamanca",
+        "es": "Salamanca"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Salamanca",
+        "es": "Salamanca"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q71080",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Salamanca",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Salamanca",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Salamanca"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q71080:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Salamanca",
+        "es": "Salamanca"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Castile and León",
+        "es": "Castilla y León"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q71080",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Salamanca",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Salamanca",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Castile and León"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q71097:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Valladolid",
+        "es": "Valladolid"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Valladolid",
+        "es": "Valladolid"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q71097",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Valladolid",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Valladolid",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Valladolid"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q71097:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Valladolid",
+        "es": "Valladolid"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Castile and León",
+        "es": "Castilla y León"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q71097",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Valladolid",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Valladolid",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Castile and León"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q71113:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Zamora",
+        "es": "Zamora"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Zamora",
+        "es": "Zamora"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q71113",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Zamora",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Zamora",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Zamora"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q71113:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Zamora",
+        "es": "Zamora"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Castile and León",
+        "es": "Castilla y León"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q71113",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Zamora",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Zamora",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Castile and León"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q71140:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "León",
+        "es": "León"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "León",
+        "es": "León"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q71140",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Le%C3%B3n",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Le%C3%B3n",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention León"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q71140:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "León",
+        "es": "León"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Castile and León",
+        "es": "Castilla y León"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q71140",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Le%C3%B3n",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Le%C3%B3n",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Castile and León"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q81801:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Álava",
+        "es": "Álava"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Vitoria-Gasteiz",
+        "es": "Vitoria"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q81801",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%C3%81lava",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/%C3%81lava",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Vitoria-Gasteiz"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q81801:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Álava",
+        "es": "Álava"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Basque Country",
+        "es": "País Vasco"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q81801",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/%C3%81lava",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/%C3%81lava",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Basque Country"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q81803:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Badajoz",
+        "es": "Badajoz"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Badajoz",
+        "es": "Badajoz"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q81803",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Badajoz",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Badajoz",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Badajoz"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q81803:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Badajoz",
+        "es": "Badajoz"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Extremadura",
+        "es": "Extremadura"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q81803",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Badajoz",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Badajoz",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Extremadura"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q81949:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Barcelona",
+        "es": "Barcelona"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Barcelona",
+        "es": "Barcelona"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q81949",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Barcelona",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Barcelona",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Barcelona"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q81949:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Barcelona",
+        "es": "Barcelona"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Catalonia",
+        "es": "Cataluña"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q81949",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Barcelona",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Barcelona",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Catalonia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q81972:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Córdoba",
+        "es": "Córdoba"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Córdoba",
+        "es": "Córdoba"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q81972",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_C%C3%B3rdoba_(Spain)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_C%C3%B3rdoba_(Espa%C3%B1a)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Córdoba"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q81972:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Córdoba",
+        "es": "Córdoba"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Andalusia",
+        "es": "Andalucía"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q81972",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_C%C3%B3rdoba_(Spain)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_C%C3%B3rdoba_(Espa%C3%B1a)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Andalusia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q81977:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Cáceres",
+        "es": "Cáceres"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Cáceres",
+        "es": "Cáceres"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q81977",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_C%C3%A1ceres",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_C%C3%A1ceres",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Cáceres"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q81977:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Cáceres",
+        "es": "Cáceres"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Extremadura",
+        "es": "Extremadura"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q81977",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_C%C3%A1ceres",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_C%C3%A1ceres",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Extremadura"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q81978:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Cádiz",
+        "es": "Cádiz"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Cádiz",
+        "es": "Cádiz"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q81978",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_C%C3%A1diz",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_C%C3%A1diz",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Cádiz"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q81978:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Cádiz",
+        "es": "Cádiz"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Andalusia",
+        "es": "Andalucía"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q81978",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_C%C3%A1diz",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_C%C3%A1diz",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Andalusia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q82119:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "A Coruña",
+        "es": "La Coruña"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "A Coruña",
+        "es": "La Coruña"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q82119",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_A_Coru%C3%B1a",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_La_Coru%C3%B1a",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention A Coruña"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q82119:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "A Coruña",
+        "es": "La Coruña"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Galicia",
+        "es": "Galicia"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q82119",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_A_Coru%C3%B1a",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_La_Coru%C3%B1a",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Galicia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q82142:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Granada",
+        "es": "Granada"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Granada",
+        "es": "Granada"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q82142",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Granada",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Granada",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Granada"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q82142:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Granada",
+        "es": "Granada"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Andalusia",
+        "es": "Andalucía"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q82142",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Granada",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Granada",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Andalusia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q93366:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Biscay",
+        "es": "Vizcaya"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Bilbao",
+        "es": "Bilbao"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q93366",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Biscay",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Vizcaya",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Bilbao"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q93366:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Biscay",
+        "es": "Vizcaya"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Basque Country",
+        "es": "País Vasco"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q93366",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Biscay",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Vizcaya",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": false,
+        "detail": "community not confirmed in both extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95010:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Gipuzkoa",
+        "es": "Guipúzcoa"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "San Sebastián",
+        "es": "San Sebastián"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95010",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gipuzkoa",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Guip%C3%BAzcoa",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention San Sebastián"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95010:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Gipuzkoa",
+        "es": "Guipúzcoa"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Basque Country",
+        "es": "País Vasco"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95010",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gipuzkoa",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Guip%C3%BAzcoa",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Basque Country"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95015:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Huelva",
+        "es": "Huelva"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Huelva",
+        "es": "Huelva"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95015",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Huelva",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Huelva",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Huelva"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95015:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Huelva",
+        "es": "Huelva"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Andalusia",
+        "es": "Andalucía"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95015",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Huelva",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Huelva",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Andalusia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95025:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Jaén",
+        "es": "Jaén"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Jaén",
+        "es": "Jaén"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95025",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Ja%C3%A9n_(Spain)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Ja%C3%A9n_(Espa%C3%B1a)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Jaén"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95025:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Jaén",
+        "es": "Jaén"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Andalusia",
+        "es": "Andalucía"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95025",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Ja%C3%A9n_(Spain)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Ja%C3%A9n_(Espa%C3%B1a)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Andalusia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95027:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Lugo",
+        "es": "Lugo"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Lugo",
+        "es": "Lugo"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95027",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Lugo",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Lugo",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Lugo"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95027:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Lugo",
+        "es": "Lugo"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Galicia",
+        "es": "Galicia"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95027",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Lugo",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Lugo",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Galicia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95028:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Málaga",
+        "es": "Málaga"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Málaga",
+        "es": "Málaga"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95028",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_M%C3%A1laga",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_M%C3%A1laga",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Málaga"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95028:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Málaga",
+        "es": "Málaga"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Andalusia",
+        "es": "Andalucía"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95028",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_M%C3%A1laga",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_M%C3%A1laga",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Andalusia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95038:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Ourense",
+        "es": "Orense"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Ourense",
+        "es": "Orense"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95038",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Ourense",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Orense",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Ourense"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95038:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Ourense",
+        "es": "Orense"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Galicia",
+        "es": "Galicia"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95038",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Ourense",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Orense",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Galicia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95080:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Las Palmas",
+        "es": "Las Palmas"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Las Palmas",
+        "es": "Las Palmas de Gran Canaria"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95080",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Las_Palmas",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Las_Palmas",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Las Palmas"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95080:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Las Palmas",
+        "es": "Las Palmas"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Canary Islands",
+        "es": "Canarias"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95080",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Las_Palmas",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Las_Palmas",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Canary Islands"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95086:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Pontevedra",
+        "es": "Pontevedra"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Pontevedra city",
+        "es": "Ciudad de Pontevedra"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95086",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Pontevedra",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Pontevedra",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Pontevedra city"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95086:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Pontevedra",
+        "es": "Pontevedra"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Galicia",
+        "es": "Galicia"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95086",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Pontevedra",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Pontevedra",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Galicia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95088:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Seville",
+        "es": "Sevilla"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Seville",
+        "es": "Sevilla"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95088",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Seville",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Sevilla",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Seville"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q95088:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Seville",
+        "es": "Sevilla"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Andalusia",
+        "es": "Andalucía"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95088",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Seville",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Sevilla",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Andalusia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q98392:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Tarragona",
+        "es": "Tarragona"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Tarragona",
+        "es": "Tarragona"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q98392",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Tarragona",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Tarragona",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Tarragona"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q98392:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Tarragona",
+        "es": "Tarragona"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Catalonia",
+        "es": "Cataluña"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q98392",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Tarragona",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Tarragona",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Catalonia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q99976:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Santa Cruz de Tenerife",
+        "es": "Santa Cruz de Tenerife"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Santa Cruz de Tenerife",
+        "es": "Santa Cruz de Tenerife"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q99976",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Santa_Cruz_de_Tenerife",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Santa_Cruz_de_Tenerife",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Santa Cruz de Tenerife"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q99976:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Santa Cruz de Tenerife",
+        "es": "Santa Cruz de Tenerife"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Canary Islands",
+        "es": "Canarias"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q99976",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Santa_Cruz_de_Tenerife",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Santa_Cruz_de_Tenerife",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Canary Islands"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q13904:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Lleida",
+        "es": "Lérida"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Lleida",
+        "es": "Lérida"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q13904",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Lleida",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_L%C3%A9rida",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Lleida"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q13904:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Lleida",
+        "es": "Lérida"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Catalonia",
+        "es": "Cataluña"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q13904",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Lleida",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_L%C3%A9rida",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Catalonia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54888:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Cuenca",
+        "es": "Cuenca"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Cuenca",
+        "es": "Cuenca"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54888",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Cuenca",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Cuenca",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Cuenca"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54888:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Cuenca",
+        "es": "Cuenca"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Castilla–La Mancha",
+        "es": "Castilla-La Mancha"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54888",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Cuenca",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Cuenca",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Castilla–La Mancha"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54889:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Albacete",
+        "es": "Albacete"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Albacete",
+        "es": "Albacete"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54889",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Albacete",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Albacete",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Albacete"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54889:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Albacete",
+        "es": "Albacete"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Castilla–La Mancha",
+        "es": "Castilla-La Mancha"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54889",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Albacete",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Albacete",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": false,
+        "detail": "community not confirmed in both extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54925:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Guadalajara",
+        "es": "Guadalajara"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Guadalajara",
+        "es": "Guadalajara"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54925",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Guadalajara",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Guadalajara",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Guadalajara"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54925:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Guadalajara",
+        "es": "Guadalajara"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Castilla–La Mancha",
+        "es": "Castilla-La Mancha"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54925",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Guadalajara",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Guadalajara",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Castilla–La Mancha"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54929:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Toledo",
+        "es": "Toledo"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Toledo",
+        "es": "Toledo"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54929",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Toledo",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Toledo",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Toledo"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54929:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Toledo",
+        "es": "Toledo"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Castilla–La Mancha",
+        "es": "Castilla-La Mancha"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54929",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Toledo",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Toledo",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": false,
+        "detail": "community not confirmed in both extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54932:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Ciudad Real",
+        "es": "Ciudad Real"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Ciudad Real City",
+        "es": "Ciudad Real"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54932",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Ciudad_Real",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Ciudad_Real",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": false,
+        "detail": "capital not confirmed in both extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54932:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Ciudad Real",
+        "es": "Ciudad Real"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Castilla–La Mancha",
+        "es": "Castilla-La Mancha"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54932",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Ciudad_Real",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Ciudad_Real",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": false,
+        "detail": "community not confirmed in both extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54936:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Alicante",
+        "es": "Alicante"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Alicante",
+        "es": "Alicante"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54936",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Alicante",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Alicante",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Alicante"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54936:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Alicante",
+        "es": "Alicante"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Valencian Community",
+        "es": "Comunidad Valenciana"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54936",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Alicante",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Alicante",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Valencian Community"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54939:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Valencia",
+        "es": "Valencia"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Valencia",
+        "es": "Valencia"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54939",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Valencia",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Valencia",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Valencia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54939:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Valencia",
+        "es": "Valencia"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Valencian Community",
+        "es": "Comunidad Valenciana"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54939",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Valencia",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Valencia",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Valencian Community"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54942:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Castellón",
+        "es": "Castellón"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Castellón de la Plana",
+        "es": "Castellón de la Plana"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54942",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Castell%C3%B3n",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Castell%C3%B3n",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Castellón de la Plana"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54942:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Castellón",
+        "es": "Castellón"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Valencian Community",
+        "es": "Comunidad Valenciana"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54942",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Castell%C3%B3n",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Castell%C3%B3n",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Valencian Community"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54955:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Teruel",
+        "es": "Teruel"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Teruel City",
+        "es": "Ciudad de Teruel"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54955",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Teruel",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Teruel",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": false,
+        "detail": "capital not confirmed in both extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q54955:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Teruel",
+        "es": "Teruel"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Aragon",
+        "es": "Aragón"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q54955",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Teruel",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Teruel",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Aragon"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q55180:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Zaragoza",
+        "es": "Zaragoza"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Zaragoza",
+        "es": "Zaragoza"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55180",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Zaragoza",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Zaragoza",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Zaragoza"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q55180:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Zaragoza",
+        "es": "Zaragoza"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Aragon",
+        "es": "Aragón"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55180",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Zaragoza",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Zaragoza",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Aragon"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q55182:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Huesca",
+        "es": "Huesca"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Huesca",
+        "es": "Huesca"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55182",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Huesca",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Huesca",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Huesca"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q55182:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Huesca",
+        "es": "Huesca"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Aragon",
+        "es": "Aragón"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55182",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Huesca",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Huesca",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Aragon"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q55269:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Palencia",
+        "es": "Palencia"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Palencia",
+        "es": "Palencia"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55269",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Palencia",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Palencia",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Palencia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q55269:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Palencia",
+        "es": "Palencia"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Castile and León",
+        "es": "Castilla y León"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55269",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Palencia",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Palencia",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Castile and León"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q55271:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Burgos",
+        "es": "Burgos"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Burgos",
+        "es": "Burgos"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55271",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Burgos",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Burgos",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Burgos"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q55271:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Burgos",
+        "es": "Burgos"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Castile and León",
+        "es": "Castilla y León"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55271",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Burgos",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Burgos",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Castile and León"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q55276:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Soria",
+        "es": "Soria"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Soria",
+        "es": "Soria"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55276",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Soria",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Soria",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Soria"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q55276:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Soria",
+        "es": "Soria"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Castile and León",
+        "es": "Castilla y León"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55276",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Soria",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Soria",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": false,
+        "detail": "community not confirmed in both extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q55283:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Segovia",
+        "es": "Segovia"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Segovia",
+        "es": "Segovia"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55283",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Segovia",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Segovia",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Segovia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q55283:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Segovia",
+        "es": "Segovia"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Castile and León",
+        "es": "Castilla y León"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55283",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Segovia",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Segovia",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Castile and León"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q55288:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Ávila",
+        "es": "Ávila"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Ávila",
+        "es": "Ávila"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55288",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_%C3%81vila",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_%C3%81vila",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Ávila"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q55288:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Ávila",
+        "es": "Ávila"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Castile and León",
+        "es": "Castilla y León"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55288",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_%C3%81vila",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_%C3%81vila",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Castile and León"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q7194:capital",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Girona",
+        "es": "Gerona"
+      },
+      "property": "provincial-capital",
+      "value": {
+        "en": "Girona",
+        "es": "Gerona"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7194",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Girona",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Gerona",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Girona"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "spain:province:Q7194:community",
+      "dataset": "spain",
+      "category": "spain",
+      "entity": {
+        "en": "Girona",
+        "es": "Gerona"
+      },
+      "property": "autonomous-community",
+      "value": {
+        "en": "Catalonia",
+        "es": "Cataluña"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7194",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Province_of_Girona",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Provincia_de_Gerona",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts mention Catalonia"
+      },
+      "accessedAt": "2026-12-31"
+    }
+  ]
+}

@@ -5,7 +5,7 @@
 > - **Presets, question types & categories** (cleanly separated): game presets are category-agnostic recipes — Classic and Full mix on the home screen, with **More presets** for Trivia only, Naming and custom presets; the six question types are shown separately; the category picker (General + 13 topics) narrows any preset independently. Legacy `geo-trivia`/`geo-classic` ids/saves migrate to Classic/Trivia only + Geography.
 > - **Game modes** (opt-in, hot-seat, practice-style so streaks stay untouched): Turn-based duel (Trivial Pursuit style categories/wedges), Golden Bullet (sudden-death pot sections) and Answer grid (claim tiles from prompts with many valid answers; valid keeps the turn, a miss passes it).
 > - **Custom presets & tournaments:** create 8-prompt recipes (categories + type counts) and single quick-run or multi-day tournaments; persisted locally and synced to the custom backend (`user_presets`, `tournaments` tables) when signed in.
-> - **Content:** 254 published bilingual prompts (62 mc · 57 multi · 22 numeric · 35 magnitude · 22 sizing · 56 rarity), strict-validated. Full design/data model: [docs/FEATURE_EXPANSION.md](docs/FEATURE_EXPANSION.md). Tests: `tests/features.test.js` (`npm run test:features`).
+> - **Content:** 3,024 published bilingual prompts (2,076 mc · 136 multi · 530 numeric · 101 magnitude · 66 sizing · 115 rarity) across all 13 categories, strict-validated. Sourced pipeline design, licences and batch report: [docs/QUESTION_SOURCING_PIPELINE.md](docs/QUESTION_SOURCING_PIPELINE.md). Full design/data model: [docs/FEATURE_EXPANSION.md](docs/FEATURE_EXPANSION.md). Tests: `tests/features.test.js` (`npm run test:features`).
 
 A small, testable **web PoC** of the trivia concept — mixing three core formats in one 3-minute daily ritual, now with **live group sessions**, **optional Google accounts**, **synced progress/scores** and a **PostgreSQL-backed custom backend**:
 
@@ -70,9 +70,12 @@ Scripts: `npm run check`, `test:logic`, `test:features`, `test:units`, `test:ser
 
 ### Question pipeline
 
-The runtime bank `public/questions.js` (plus `public/questions.json`) is compiled from the JSON source bank in `content/bank/`. Curated seeds generate reviewable drafts in `content/drafts/` that only ship after human review and promotion.
+The runtime bank `public/questions.js` (plus `public/questions.json`) is compiled from the JSON source bank in `content/bank/`. Curated seeds generate reviewable drafts in `content/drafts/` that only ship after human review and promotion. The scalable sourced pipeline (`scripts/questions/pipeline/`) ingests registered primary/structured sources with licence checks, automated cross-checking, EN/ES parity and a human review queue for uncertain facts — see [docs/QUESTION_SOURCING_PIPELINE.md](docs/QUESTION_SOURCING_PIPELINE.md).
 
 ```bash
+npm run questions:pipeline      # sourced sources → verified facts → balanced questions + review queue
+npm run questions:pipeline:check# dry-run strict validation against committed snapshots
+npm run questions:review-queue -- --list
 npm run questions:validate      # schema, bilingual content, ids, balance + reports
 npm run questions:build         # compile content/bank → public/questions.{js,json}
 npm run questions:generate      # deterministic seed → draft generator + REVIEW.md
@@ -116,7 +119,7 @@ Create a named room, share the **6-character code** or invite link (`?group=CODE
 - **Accounts & sync (optional)** — custom backend Google login + HttpOnly cookie sessions (`public/auth.js`, dependency-free; active when `GOOGLE_CLIENT_ID` + `GOOGLE_CLIENT_SECRET` are configured), account modal EN/ES (avatar, sign-out, delete account), `GET/POST /api/sync` progress/scores/settings/presets/tournaments merge, `GET /api/auth/export`, `POST /api/suggestions` stored in PostgreSQL. Without Google credentials auth stays disabled and the app is local-only with zero console errors.
 - **PWA** — installable web app: `manifest.webmanifest`, VectorCraft logo + generated favicon/icon set, offline service worker (`public/sw.js` precaches app shell incl. `groups.js`, network-first navigation with cached `index.html` fallback, SWR static assets, `/api/health` offline JSON, network-only other APIs), unobtrusive light high-contrast update card (hidden during play/group sessions/modals; **Not now** snoozes 12 h; **Update now** applies + reloads once), install/iOS hint, offline pill, EN/ES copy. See [docs/PWA.md](docs/PWA.md).
 - **Live groups** — see above.
-- **Content** — 254 published bilingual prompts (62 single-choice · 57 multiple-correct · 22 numeric · 35 estimate · 22 sizing · 56 name-one) with aliases/synonyms and sources, compiled from `content/bank/`.
+- **Content** — 3,024 published bilingual prompts (2,076 single-choice · 136 multiple-correct · 530 numeric · 101 estimate · 66 sizing · 115 name-one) with aliases/synonyms and sources, compiled from `content/bank/`; 2,770 sourced and dual-source/corroboration verified via `scripts/questions/pipeline/` (246 uncertain facts held in the human review queue).
 
 ## Architecture (files)
 
@@ -166,7 +169,7 @@ URLs are unchanged: `public/index.html` is served at `/`, and `public/<file>` at
 - Live groups rooms persist in PostgreSQL (12 h TTL) and finished match snapshots are retained in `group_matches`; rooms still expire after inactivity, with no accounts/kick/host-transfer/chat and ~1.5 s poll latency. Because room state is cached in-process, live groups currently require a single app replica; the in-memory suggestions rate limiter is also per instance.
 - Curated name-one lists: missing valid answers score 0 → suggestion button + tappable suggestions mitigate; moderation of stored suggestions is out-of-band (status defaults `pending`).
 - Facts and funny copy are curated for the PoC; verify sources before production.
-- Two languages, 254 prompts; new kinds (`multi`, `numeric`, `sizing`) are solo/game-mode only in live rooms; rooms stay on Classic/Naming until room UI renders them.
+- Two languages, 3,024 prompts; new kinds (`multi`, `numeric`, `sizing`) are solo/game-mode only in live rooms; rooms stay on Classic/Naming until room UI renders them.
 - No sound/haptics; accessibility basics only (big targets, `focus-visible`, reduced-motion, aria-live root, localized labels).
 
 ## Product direction

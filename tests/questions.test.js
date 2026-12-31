@@ -520,6 +520,14 @@ try {
     const tmp = makeTmp('promote');
     copyDir(BANK_DIR, path.join(tmp, 'bank'));
     copyDir(DRAFTS_DIR, path.join(tmp, 'drafts'));
+    // Use the legacy baseline for the promote fixture so the demo draft cannot
+    // collide with a sourced-bank item (the expanded bank intentionally rejects
+    // near-duplicate prompts at promotion time).
+    const tmpBanks = readBanksFrom(path.join(tmp, 'bank'));
+    for (const kind of lib.KINDS) {
+      tmpBanks[kind].items = tmpBanks[kind].items.filter((it) => !it.provenance);
+      lib.writeJson(lib.bankFile(path.join(tmp, 'bank'), kind), tmpBanks[kind]);
+    }
     fs.mkdirSync(path.join(tmp, 'public'), { recursive: true });
     fs.copyFileSync(path.join(PUBLIC_DIR, 'questions.js'), path.join(tmp, 'public', 'questions.js'));
     fs.copyFileSync(path.join(PUBLIC_DIR, 'questions.json'), path.join(tmp, 'public', 'questions.json'));

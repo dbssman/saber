@@ -1,0 +1,169 @@
+{
+  "version": 1,
+  "generatedAt": "2026-12-31",
+  "pipelineVersion": "sourced-v1",
+  "datasets": {
+    "countries": {
+      "facts": 971,
+      "candidates": 1067,
+      "uncertain": 18,
+      "ms": 935
+    },
+    "elements": {
+      "facts": 118,
+      "candidates": 625,
+      "uncertain": 0,
+      "ms": 71
+    },
+    "space": {
+      "facts": 10,
+      "candidates": 49,
+      "uncertain": 0,
+      "ms": 8
+    },
+    "species": {
+      "facts": 40,
+      "candidates": 57,
+      "uncertain": 13,
+      "ms": 10
+    },
+    "heritage": {
+      "facts": 448,
+      "candidates": 382,
+      "uncertain": 101,
+      "ms": 31
+    },
+    "film": {
+      "facts": 129,
+      "candidates": 252,
+      "uncertain": 41,
+      "ms": 13
+    },
+    "sport": {
+      "facts": 62,
+      "candidates": 116,
+      "uncertain": 1,
+      "ms": 13
+    },
+    "music": {
+      "facts": 204,
+      "candidates": 152,
+      "uncertain": 63,
+      "ms": 20
+    },
+    "history": {
+      "facts": 257,
+      "candidates": 563,
+      "uncertain": 31,
+      "ms": 29
+    },
+    "spain": {
+      "facts": 86,
+      "candidates": 87,
+      "uncertain": 8,
+      "ms": 10
+    },
+    "time": {
+      "facts": 34,
+      "candidates": 98,
+      "uncertain": 0,
+      "ms": 3
+    },
+    "everyday": {
+      "facts": 32,
+      "candidates": 33,
+      "uncertain": 0,
+      "ms": 4
+    }
+  },
+  "facts": 2391,
+  "candidatesGenerated": 3481,
+  "candidatesValid": 2881,
+  "selected": 2770,
+  "selectedByKind": {
+    "mc": 2014,
+    "multi": 79,
+    "numeric": 508,
+    "magnitude": 66,
+    "sizing": 44,
+    "rarity": 59
+  },
+  "selectedByKindCategory": {
+    "mc": {
+      "landmark": 109,
+      "world": 542,
+      "time": 63,
+      "biology": 51,
+      "space": 6,
+      "music": 140,
+      "history": 384,
+      "geography": 297,
+      "spain": 78,
+      "film": 66,
+      "sport": 57,
+      "science": 221
+    },
+    "multi": {
+      "sport": 1,
+      "landmark": 5,
+      "film": 1,
+      "world": 1,
+      "biology": 2,
+      "music": 10,
+      "science": 41,
+      "spain": 6,
+      "history": 2,
+      "space": 4,
+      "geography": 6
+    },
+    "numeric": {
+      "film": 56,
+      "everyday": 30,
+      "time": 5,
+      "history": 85,
+      "science": 118,
+      "space": 17,
+      "geography": 177,
+      "sport": 20
+    },
+    "magnitude": {
+      "geography": 25,
+      "science": 31,
+      "space": 10
+    },
+    "sizing": {
+      "science": 21,
+      "space": 8,
+      "geography": 15
+    },
+    "rarity": {
+      "everyday": 1,
+      "sport": 3,
+      "space": 1,
+      "film": 10,
+      "music": 1,
+      "history": 27,
+      "geography": 10,
+      "science": 2,
+      "spain": 2,
+      "world": 2
+    }
+  },
+  "dropped": {
+    "invalid": 2,
+    "nearDup": 521,
+    "duplicate": 77,
+    "reasons": {
+      "near-duplicate": 521,
+      "duplicate-numeric-fact-signature": 48,
+      "duplicate-id": 29,
+      "mc mc-src-4ec672b4: question.es contains \"!\" without opening \"¡\"": 1,
+      "mc mc-src-4a1513b0 option[0]: expected bilingual object {en, es}": 1
+    }
+  },
+  "validation": {
+    "ok": true,
+    "errors": [],
+    "warnings": 0
+  }
+}

@@ -1,0 +1,2406 @@
+{
+  "version": 1,
+  "sourceId": "wikidata",
+  "snapshotName": "wikidata-spain_provinces",
+  "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3Fen+%3Fes+%3FcapEn+%3FcapEs+%3Fcom+%3FcomEn+%3FcomEs+%3Fsl+%3Fenwiki+%3Feswiki+WHERE+%7B%0A++++%3Fitem+wdt%3AP31+wd%3AQ162620%3B+wdt%3AP36+%3Fcap%3B+wdt%3AP131+%3Fcom.%0A++++%3Fcom+wdt%3AP31+wd%3AQ10742.%0A++++%3Fitem+rdfs%3Alabel+%3Fen.+FILTER%28lang%28%3Fen%29%3D%22en%22%29%0A++++%3Fitem+rdfs%3Alabel+%3Fes.+FILTER%28lang%28%3Fes%29%3D%22es%22%29%0A++++%3Fcap+rdfs%3Alabel+%3FcapEn.+FILTER%28lang%28%3FcapEn%29%3D%22en%22%29%0A++++%3Fcap+rdfs%3Alabel+%3FcapEs.+FILTER%28lang%28%3FcapEs%29%3D%22es%22%29%0A++++%3Fcom+rdfs%3Alabel+%3FcomEn.+FILTER%28lang%28%3FcomEn%29%3D%22en%22%29%0A++++%3Fcom+rdfs%3Alabel+%3FcomEs.+FILTER%28lang%28%3FcomEs%29%3D%22es%22%29%0A++++OPTIONAL+%7B+%3Fitem+wikibase%3Asitelinks+%3Fsl.+%7D%0A++++OPTIONAL+%7B+%3Fenwiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E.+%7D%0A++++OPTIONAL+%7B+%3Feswiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fes.wikipedia.org%2F%3E.+%7D%0A++%7D+ORDER+BY+%3Fitem&format=json",
+  "fetchedAt": "2026-12-31T00:00:00Z",
+  "license": "CC0-1.0",
+  "terms": "https://www.mediawiki.org/wiki/Wikidata:Data_access",
+  "contentType": "application/sparql-results+json;charset=utf-8",
+  "bytes": 58324,
+  "sha256": "d7c8227d431b87c9f194858894d1535ff551cfa60a930725c77eac7d9e9187e4",
+  "data": {
+    "head": {
+      "vars": [
+        "item",
+        "en",
+        "es",
+        "capEn",
+        "capEs",
+        "com",
+        "comEn",
+        "comEs",
+        "sl",
+        "enwiki",
+        "eswiki"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q24004403"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Asturias"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Asturias"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3934"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Province of Asturias"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Asturias"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Oviedo City"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Oviedo"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Asturias"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Asturias"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "6"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q24004405"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Madrid"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5756"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Madrid Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Provincia de Madrid"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Madrid"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Madrid"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Community of Madrid"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Comunidad de Madrid"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "8"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q31920747"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3946"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cantabria Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Cantabria"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Santander City"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Santander"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cantabria"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Cantabria"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q71080"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Salamanca"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Salamanca"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5739"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Province of Salamanca"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Salamanca"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Salamanca"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Salamanca"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castile and León"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castilla y León"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "81"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q71097"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Valladolid"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Valladolid"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5739"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Valladolid Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Valladolid"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Valladolid"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Valladolid"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castile and León"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castilla y León"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "82"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q71113"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Zamora"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Zamora"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5739"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Zamora Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Zamora"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Zamora"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Zamora"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castile and León"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castilla y León"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "82"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q71140"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Le%C3%B3n"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Le%C3%B3n"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5739"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "León Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de León"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "León"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "León"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castile and León"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castilla y León"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "83"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q81801"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/%C3%81lava"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/%C3%81lava"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3995"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Álava"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Álava"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Vitoria-Gasteiz"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Vitoria"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Basque Country"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "País Vasco"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "91"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q81803"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Badajoz"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Badajoz"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5777"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Province of Badajoz"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Badajoz"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Badajoz"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Badajoz"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Extremadura"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Extremadura"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "83"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q81949"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Barcelona"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Barcelona"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5705"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Barcelona Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Barcelona"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Barcelona"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Barcelona"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Catalonia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Cataluña"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "93"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q81972"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_C%C3%B3rdoba_(Espa%C3%B1a)"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_C%C3%B3rdoba_(Spain)"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5783"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Córdoba Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Córdoba"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Córdoba"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Córdoba"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Andalusia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Andalucía"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "88"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q81977"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_C%C3%A1ceres"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_C%C3%A1ceres"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5777"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cáceres Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Cáceres"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cáceres"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Cáceres"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Extremadura"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Extremadura"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "81"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q81978"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_C%C3%A1diz"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_C%C3%A1diz"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5783"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cádiz Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Cádiz"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cádiz"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Cádiz"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Andalusia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Andalucía"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "88"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q82119"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_La_Coru%C3%B1a"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_A_Coru%C3%B1a"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3908"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "A Coruña Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de La Coruña"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "A Coruña"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "La Coruña"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Galicia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Galicia"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "85"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q82142"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Granada"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Granada"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5783"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Province of Granada"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Granada"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Granada"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Granada"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Andalusia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Andalucía"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "93"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q93366"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Vizcaya"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Biscay"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3995"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Biscay"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Vizcaya"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bilbao"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Bilbao"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Basque Country"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "País Vasco"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "89"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q95010"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Guip%C3%BAzcoa"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Gipuzkoa"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3995"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Gipuzkoa"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Guipúzcoa"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "San Sebastián"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "San Sebastián"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Basque Country"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "País Vasco"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "81"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q95015"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Huelva"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Huelva"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5783"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Province of Huelva"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Huelva"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Huelva"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Huelva"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Andalusia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Andalucía"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "86"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q95025"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Ja%C3%A9n_(Espa%C3%B1a)"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Ja%C3%A9n_(Spain)"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5783"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Jaén Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Jaén"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Jaén"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Jaén"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Andalusia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Andalucía"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "85"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q95027"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Lugo"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Lugo"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3908"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Lugo Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Lugo"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Lugo"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lugo"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Galicia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Galicia"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "84"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q95028"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_M%C3%A1laga"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_M%C3%A1laga"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5783"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Málaga Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Málaga"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Málaga"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Málaga"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Andalusia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Andalucía"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "85"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q95038"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Orense"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Ourense"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3908"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ourense"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Orense"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ourense"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Orense"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Galicia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Galicia"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "79"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q95080"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Las_Palmas"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Las_Palmas"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5813"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Las Palmas"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Las Palmas"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Las Palmas"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Las Palmas de Gran Canaria"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Canary Islands"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Canarias"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "67"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q95086"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Pontevedra"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Pontevedra"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q3908"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Pontevedra Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Pontevedra"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Pontevedra city"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ciudad de Pontevedra"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Galicia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Galicia"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "77"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q95088"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Sevilla"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Seville"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5783"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Province of Seville"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Sevilla"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Seville"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Sevilla"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Andalusia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Andalucía"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "86"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q98392"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Tarragona"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Tarragona"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5705"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Province of Tarragona"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Tarragona"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tarragona"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Tarragona"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Catalonia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Cataluña"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "84"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q99976"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Santa_Cruz_de_Tenerife"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Santa_Cruz_de_Tenerife"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5813"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Santa Cruz de Tenerife Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Santa Cruz de Tenerife"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Santa Cruz de Tenerife"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Santa Cruz de Tenerife"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Canary Islands"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Canarias"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "73"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13904"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_L%C3%A9rida"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Lleida"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5705"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Province of Lleida"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Lérida"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Lleida"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lérida"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Catalonia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Cataluña"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "85"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q54888"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Cuenca"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Cuenca"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5748"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cuenca Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Cuenca"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cuenca"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Cuenca"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castilla–La Mancha"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castilla-La Mancha"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "76"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q54889"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Albacete"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Albacete"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5748"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Albacete Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Albacete"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Albacete"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Albacete"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castilla–La Mancha"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castilla-La Mancha"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "82"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q54925"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Guadalajara"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Guadalajara"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5748"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Guadalajara Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Guadalajara"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Guadalajara"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Guadalajara"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castilla–La Mancha"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castilla-La Mancha"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "77"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q54929"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Toledo"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Toledo"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5748"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Toledo Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Toledo"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Toledo"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Toledo"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castilla–La Mancha"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castilla-La Mancha"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "84"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q54932"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Ciudad_Real"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Ciudad_Real"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5748"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Province of Ciudad Real"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Ciudad Real"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ciudad Real City"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ciudad Real"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castilla–La Mancha"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castilla-La Mancha"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "73"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q54936"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Alicante"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Alicante"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5720"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Province of Alicante"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Alicante"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Alicante"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Alicante"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Valencian Community"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Comunidad Valenciana"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "85"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q54939"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Valencia"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Valencia"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5720"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Province of Valencia"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Valencia"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Valencia"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Valencia"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Valencian Community"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Comunidad Valenciana"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "88"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q54942"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Castell%C3%B3n"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Castell%C3%B3n"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5720"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castellón"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Castellón"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castellón de la Plana"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castellón de la Plana"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Valencian Community"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Comunidad Valenciana"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "78"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q54955"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Teruel"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Teruel"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4040"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Teruel Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Teruel"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Teruel City"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ciudad de Teruel"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Aragon"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Aragón"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "78"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q55180"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Zaragoza"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Zaragoza"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4040"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Zaragoza Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Zaragoza"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Zaragoza"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Zaragoza"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Aragon"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Aragón"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "82"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q55182"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Huesca"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Huesca"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4040"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Huesca Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Huesca"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Huesca"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Huesca"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Aragon"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Aragón"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "83"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q55269"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Palencia"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Palencia"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5739"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Palencia Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Palencia"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Palencia"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Palencia"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castile and León"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castilla y León"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "79"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q55271"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Burgos"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Burgos"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5739"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Province of Burgos"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Burgos"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Burgos"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Burgos"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castile and León"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castilla y León"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "82"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q55276"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Soria"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Soria"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5739"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Soria Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Soria"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Soria"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Soria"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castile and León"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castilla y León"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "95"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q55283"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Segovia"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Segovia"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5739"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Segovia Province"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Segovia"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Segovia"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Segovia"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castile and León"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castilla y León"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "85"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q55288"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_%C3%81vila"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_%C3%81vila"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5739"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Province of Ávila"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Ávila"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ávila"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ávila"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Castile and León"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Castilla y León"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "84"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q7194"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Provincia_de_Gerona"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Province_of_Girona"
+          },
+          "com": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5705"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Girona"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "provincia de Gerona"
+          },
+          "capEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Girona"
+          },
+          "capEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Gerona"
+          },
+          "comEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Catalonia"
+          },
+          "comEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Cataluña"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "86"
+          }
+        }
+      ]
+    }
+  }
+}

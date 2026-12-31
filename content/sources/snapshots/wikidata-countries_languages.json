@@ -1,0 +1,5673 @@
+{
+  "version": 1,
+  "sourceId": "wikidata",
+  "snapshotName": "wikidata-countries_languages",
+  "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fiso3+%3FlangEn+%3FlangEs+WHERE+%7B%0A++++%3Fcountry+wdt%3AP31+wd%3AQ6256%3B+wdt%3AP297+%3Fiso3%3B+wdt%3AP37+%3Flang.%0A++++%3Flang+rdfs%3Alabel+%3FlangEn%3B+rdfs%3Alabel+%3FlangEs.%0A++++FILTER%28lang%28%3FlangEn%29%3D%22en%22%29+FILTER%28lang%28%3FlangEs%29%3D%22es%22%29%0A++%7D&format=json",
+  "fetchedAt": "2026-12-31T00:00:00Z",
+  "license": "CC0-1.0",
+  "terms": "https://www.mediawiki.org/wiki/Wikidata:Data_access",
+  "contentType": "application/sparql-results+json;charset=utf-8",
+  "bytes": 109310,
+  "sha256": "d20eaa94cb3e8f9b35aac0b54d40e3ab092f68919f98eea9a3805f57862f4cb1",
+  "data": {
+    "head": {
+      "vars": [
+        "iso3",
+        "langEn",
+        "langEs"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NU"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TD"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "VU"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NL"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dutch"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "neerlandés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LU"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CH"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "FR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MC"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NU"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Niuean"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Idioma niuano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PS"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GT"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "HN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "DO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SV"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NI"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "HT"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CF"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BJ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BI"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CD"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "DJ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GQ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CI"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MU"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "RW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SC"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "French"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "francés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CL"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LI"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "German"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "alemán"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "German"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "alemán"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LU"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "German"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "alemán"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CH"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "German"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "alemán"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AT"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "German"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "alemán"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "DE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "German"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "alemán"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IS"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Icelandic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "islandés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "VE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PY"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "EC"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Hindi"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "hindi"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Turkish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "turco"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CY"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Turkish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "turco"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IT"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Italian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "italiano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CH"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Italian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "italiano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "VA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Italian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "italiano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Italian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "italiano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AU"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TV"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "WS"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SB"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "VU"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "FM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MH"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KI"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "FJ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GY"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PK"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Urdu"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "urdu"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "VA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Latin"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "latín"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GQ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PL"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Polish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "polaco"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LS"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MU"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "UG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "RW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SC"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SL"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SD"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SX"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CK"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ES"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "US"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MX"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CU"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spanish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "español"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SS"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BI"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ER"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TT"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "VC"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LC"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "JM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GD"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BS"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "DM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PK"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PH"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "FI"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Finnish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "finés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GH"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GB"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MT"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BB"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Portuguese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "portugués"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LK"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tamil"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tamil"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Aymara"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "aymara"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Aymara"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "aymara"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Persian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "persa"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PT"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Portuguese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "portugués"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Portuguese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "portugués"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Korean"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "coreano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "British English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "inglés británico"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Japanese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "japonés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "JP"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Japanese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "japonés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TL"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Portuguese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "portugués"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Quechua"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lenguas quechuas"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Quechua"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lenguas quechuas"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Swahili"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "suajili"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KH"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Khmer"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "camboyano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KP"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Korean"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "coreano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Armenian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "armenio"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dutch"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "neerlandés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dutch"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "neerlandés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Lao"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lao"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GQ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Portuguese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "portugués"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Portuguese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "portugués"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CV"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Portuguese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "portugués"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Portuguese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "portugués"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ST"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Portuguese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "portugués"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "HR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Croatian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "croata"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Croatian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "croata"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dutch"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "neerlandés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dutch"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "neerlandés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SX"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dutch"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "neerlandés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "VN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Vietnamese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "vietnamita"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "UG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Swahili"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "suajili"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "RW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Swahili"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "suajili"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Turkmen"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "turcomano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AF"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Turkmen"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "turcomano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "UZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Uzbek"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "uzbeko"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Burmese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "idioma birmano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MY"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Malay"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "malayo"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Malay"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "malayo"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Malay"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "malayo"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Swahili"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "suajili"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Mongolian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "mongol"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TH"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Thai"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tailandés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AD"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Catalan"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "catalán"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tamil"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tamil"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Kyrgyz"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "kirguís"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TJ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tajik"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tayiko"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "RU"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Russian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "ruso"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BY"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Russian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "ruso"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Russian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "ruso"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "RS"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Serbian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "serbio"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IL"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Hebrew"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "hebreo"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AF"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Uzbek"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "uzbeko"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Nauruan"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "nauruano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Malagasy"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "malgache"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "DZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BH"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TD"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MD"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Romanian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rumano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "RO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Romanian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rumano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "XK"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Albanian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "albanés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "DJ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ER"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LY"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SD"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MK"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Albanian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "albanés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AL"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Albanian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "albanés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BD"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bangla"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "bengalí"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bulgarian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "búlgaro"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "UA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ukrainian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "ucraniano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ndau"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ndau"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "XK"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Serbian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "serbio"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Xhosa"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "xhosa"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Somali"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "somalí"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LK"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Sinhala"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "cingalés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ME"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Montenegrin"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "montenegrino"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "FI"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Swedish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "sueco"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Swedish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "sueco"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Georgian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "georgiano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Hiri Motu"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Hiri motu"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "FJ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Fijian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "fiyiano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "DK"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Danish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "danés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tongan"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tongano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Palauan"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "palauano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IQ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "YE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "JO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LB"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "OM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "QA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SY"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AF"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "UZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Karakalpak"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Idioma karakalpako"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "WS"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Samoan"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "samoano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BF"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dioula"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "diula"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tok Pisin"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tok pisin"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TL"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tetum"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Idioma tetun"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BF"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bissa"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "bissa"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Comorian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "comorense"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TV"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tuvaluan"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tuvaluano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Czech"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "checo"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KP"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "North Korean standard language"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "norcoreano estándar"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KI"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Gilbertese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "gilbertino"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Chewa"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "chichewa"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SK"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Slovak"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "eslovaco"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BI"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Kirundi"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "kirundi"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tumbuka"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Idioma tumbuka"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LU"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Luxembourgish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "luxemburgués"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PH"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Filipino"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "idioma filipino"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "VU"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bislama"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Bislama"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MV"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Maldivian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "maldivo"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MH"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Marshallese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "marshalés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Southern Ndebele"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "ndebele del Sur"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "New Zealand Sign Language"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lengua de señas neozelandesa"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Māori"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "maorí"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BY"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Belarusian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "bielorruso"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "FJ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Fiji Hindi"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "hindi de Fiyi"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LV"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Latvian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "letón"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "HU"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Hungarian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "húngaro"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "RW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Kinyarwanda"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "kiñaruanda"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "EC"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Shuar"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "shuar"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Standard Chinese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "mandarín estándar"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "EC"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Northern Quichua"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "quichua norteño"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Wolof"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "wólof"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ML"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Fula"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "fula"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Papiamento"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "papiamento"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Papiamento"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "papiamento"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Badyara"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Badyara"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SL"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Krio"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Criollo sierraleonés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CV"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cape Verdean Creole"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "criollo caboverdiano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "VE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Venezuelan Sign Language"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lengua de señas venezolana"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "South African Sign Language"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lenguaje de Signos Sudafricano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Papua New Guinean Sign Language"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lengua de signos de Papúa Nueva Guinea"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Balanta"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lenguaje Balanta"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PY"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Guarani"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "guaraní"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Guarani"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "guaraní"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SC"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Seychellois Creole"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "criollo seychelense"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ER"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tigrinya"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "idioma tigriña"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LS"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Sesotho"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "sesotho"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Swazi"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "suazi"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BT"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dzongkha"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "idioma dzongkha"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Shona"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "shona"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Greek"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "griego"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ID"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Indonesian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "indonesio"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IQ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Kurdish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "kurdo"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "EG"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "árabe"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Irish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "irlandés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CF"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Sango"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "idioma sango"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Northern Ndebele"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "ndebele del norte"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BF"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Mooré"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "mossi"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Venda"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "venda"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ML"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bambara"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "bambara"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Chewa"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "chichewa"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tonga"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "chitonga"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tswana"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "setsuana"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Sesotho"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "sesotho"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LT"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Lithuanian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lituano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "EE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Estonian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "estonio"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CK"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cook Islands Maori"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Idioma rarotongano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NE"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Hausa"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "hausa"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Khoisan"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lenguas joisanas"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Azerbaijani"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "azerí"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bosnian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "bosnio"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ML"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Senufo"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lenguas senufo"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NP"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Nepali"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "nepalí"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MK"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Macedonian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "macedonio"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "HT"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Haitian Creole"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "criollo haitiano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bokmål"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "bokmål"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Nynorsk"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "nynorsk"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AF"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Balochi"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "baluchi"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tsonga"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tsonga"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Kazakh"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "kazajo"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "JM"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Jamaican Patois"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "criollo jamaicano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "US"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Samoan"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "samoano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Zulu"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "zulú"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AF"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Pashto"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "pastún"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ML"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dogon"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lenguas dogón"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AF"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Pamir"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lenguas pamir"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PH"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Taglish"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Taglish"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Sesotho"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "sesotho"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Swazi"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "suazi"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AF"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Nuristani"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lenguas nuristaníes"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AF"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dari"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dari"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ML"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Songhay"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lenguas songhay"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tswana"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "setsuana"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tsonga"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tsonga"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SI"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Slovene"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "esloveno"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MT"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Maltese"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "maltés"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MX"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Nahuatl"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "náhuatl"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Serbian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "serbio"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "US"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Carolinian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "carolinio"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CY"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Modern Greek"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "griego"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KR"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Korean Sign Language"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lengua de señas coreana"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GD"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Grenadian Creole English"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Inglés criollo granadino"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ML"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tamasheq"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Idioma tamashek"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Standard Moroccan Tamazight"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Amazig estándar marroquí"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MX"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Yucatec Maya"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "maya"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Afrikaans"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "afrikáans"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ET"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Amharic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "amhárico"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AT"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Austrian Sign Language"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lengua austríaca de signos"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NO"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Sámi"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lenguas sami"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CH"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Romansh"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "romanche"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "US"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Hawaiian"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "hawaiano"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Xhosa"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "xhosa"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Venda"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "venda"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AZ"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Azerbaijani Sign Language"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lengua de signos azerbaiyana"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CN"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Putonghua"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "putonghua"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "US"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Chamorro"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "idioma chamorro"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ML"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Soninke"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Idioma soninké"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AF"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Pashayi"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Pashayi"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ML"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Hassaniya Arabic"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "hassanía"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZA"
+          },
+          "langEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Northern Sotho"
+          },
+          "langEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "idioma sotho septentrional"
+          }
+        }
+      ]
+    }
+  }
+}

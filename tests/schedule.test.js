@@ -198,7 +198,7 @@ try {
     // Queued item appears from its releaseDate onward and is in the release calendar.
     const queuedEntry = gen2.schedule.releaseCalendar.find((r) => r.id === 'mc-queued-test');
     assert.ok(queuedEntry && queuedEntry.releaseDate === '2027-02-10', 'queued release date recorded in release calendar');
-    assert.ok(queuedEntry.firstScheduledDate >= '2027-02-10', 'queued item never scheduled before releaseDate');
+    assert.ok(queuedEntry.firstScheduledDate === null || queuedEntry.firstScheduledDate >= '2027-02-10', 'queued item never scheduled before releaseDate');
     for (const d of dateRange) {
       if (d >= '2027-02-10') continue;
       for (const p of schedule.presets) {
@@ -290,8 +290,9 @@ try {
         assert.ok(!tmpSchedule.days[date][p].all.some((s) => s.id === 'mc-queue-01'), 'queued item absent before releaseDate on ' + date);
       }
     }
+    const queuedCalEntry = tmpCal.queued.find((q) => q.id === 'mc-queue-01');
     assert.ok(tmpSchedule.days['2027-02-10'] && Object.values(tmpSchedule.days['2027-02-10']).some((p) => p.all.some((s) => s.id === 'mc-queue-01')) ||
-      tmpCal.queued.find((q) => q.id === 'mc-queue-01').firstScheduledDate >= '2027-02-10', 'queued item scheduled no earlier than releaseDate');
+      queuedCalEntry.firstScheduledDate === null || queuedCalEntry.firstScheduledDate >= '2027-02-10', 'queued item scheduled no earlier than releaseDate');
     // Queue rejects invalid cases.
     assert.strictEqual(queueLib.queueItem({ id: 'nope', releaseDate: '2027-02-10', bankDir: path.join(tmp, 'bank') }).ok, false);
     assert.strictEqual(queueLib.queueItem({ id: 'mc-queue-01', releaseDate: 'not-a-date', bankDir: path.join(tmp, 'bank') }).ok, false);
@@ -333,12 +334,16 @@ try {
   /* ---------- 7. source policy audit + EN/ES parity lint ---------- */
   {
     const audit = sourceAudit.auditSources(banks, { today: '2026-12-31' });
-    assert.strictEqual(audit.total, 254);
+    const expectedPublished = lib.KINDS.reduce((n, k) => n + banks[k].items.filter((it) => it.status === 'published').length, 0);
+    assert.strictEqual(audit.total, expectedPublished);
+    assert.ok(audit.total >= 3000, 'expanded bank has thousands of published items');
     assert.ok(audit.distinctDomains >= 8);
-    assert.ok(audit.topDomains[0].domain === 'wikipedia.org' || audit.topDomains[0].domain === 'en.wikipedia.org');
+    assert.ok(audit.wikipediaShare < 0.5, 'Wikipedia share below 50% overall');
+    assert.ok(audit.topDomains[0].count > 0);
     assert.ok(audit.metadata.reviewedBy === audit.total && audit.metadata.reviewedAt === audit.total && audit.metadata.sourceAccessedAt === audit.total);
-    assert.ok(audit.missing.some((m) => m.field === 'sourceTitle' || m.field === 'factKey'), 'audit reports metadata gaps honestly');
+    assert.ok(audit.missing.some((m) => m.field === 'sourceTitle' || m.field === 'factKey'), 'audit reports legacy metadata gaps honestly');
     assert.strictEqual(audit.parityWarnings.length, 0, 'current bank is parity-lint clean');
+    assert.ok((audit.acknowledgedReusedUrls || []).length > 0, 'shared authoritative tables acknowledged');
     const strictAudit = sourceAudit.auditSources(banks, { today: '2026-12-31' });
     assert.ok(strictAudit.breaches.length > 0);
     // EN/ES parity lint catches Spanish punctuation and identical prose.

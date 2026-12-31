@@ -1111,6 +1111,4984 @@
         "es": "Britannica — Frecuencia respiratoria"
       },
       "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mag-src-f310d7fe",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/AFG/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Afghanistan: surface area",
+        "es": "Banco Mundial — Afganistán: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:AFG:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:AFG:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/AFG/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 653000,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Afghanistan?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Afganistán?"
+      },
+      "hint": {
+        "en": "Between 200 thousand and 2 million.",
+        "es": "Entre 200 mil y 2 millones."
+      },
+      "explain": {
+        "en": "The World Bank gives Afghanistan a surface area of about 653,000 km² (2024).",
+        "es": "El Banco Mundial atribuye a Afganistán una superficie de unos 653.000 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-9e043071",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Titanium: atomic mass",
+        "es": "PubChem — Titanio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Ti:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Ti:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/22",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q716",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q716",
+      "sharedSource": true,
+      "answer": 47.867,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Titanium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Titanio en u?"
+      },
+      "hint": {
+        "en": "Between 24 and 96 u.",
+        "es": "Entre 24 y 96 u."
+      },
+      "explain": {
+        "en": "Titanium has a standard atomic weight of about 47.867 u (PubChem/Wikidata).",
+        "es": "Titanio tiene un peso atómico estándar de unos 47,867 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-50dcdb19",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/SLE/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Sierra Leone: surface area",
+        "es": "Banco Mundial — Sierra Leone: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:SLE:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:SLE:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/SLE/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 72300,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Sierra Leone?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Sierra Leone?"
+      },
+      "hint": {
+        "en": "Between 20 thousand and 200 thousand.",
+        "es": "Entre 20 mil y 200 mil."
+      },
+      "explain": {
+        "en": "The World Bank gives Sierra Leone a surface area of about 72,300 km² (2024).",
+        "es": "El Banco Mundial atribuye a Sierra Leone una superficie de unos 72.300 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-f8247655",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — Neptune",
+        "es": "NASA NSSDC — Neptuno"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "space:neptune:diameter",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "space:neptune:physical",
+        "template": "diameter",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 49528,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "Roughly how many kilometres across is Neptune?",
+        "es": "¿Cuántos kilómetros de diámetro tiene aproximadamente Neptuno?"
+      },
+      "hint": {
+        "en": "Between 25,000 and 99,000.",
+        "es": "Entre 25.000 y 99.000."
+      },
+      "explain": {
+        "en": "Neptune has a diameter of about 49,528 km.",
+        "es": "Neptuno tiene un diámetro de unos 49.528 km."
+      }
+    },
+    {
+      "id": "mag-src-ae708e14",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Cerium: atomic mass",
+        "es": "PubChem — Cerio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Ce:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Ce:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/58",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1385",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1385",
+      "sharedSource": true,
+      "answer": 140.116,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Cerium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Cerio en u?"
+      },
+      "hint": {
+        "en": "Between 70 and 280 u.",
+        "es": "Entre 70 y 280 u."
+      },
+      "explain": {
+        "en": "Cerium has a standard atomic weight of about 140.116 u (PubChem/Wikidata).",
+        "es": "Cerio tiene un peso atómico estándar de unos 140,116 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-d3a535a0",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/BFA/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Burkina Faso: surface area",
+        "es": "Banco Mundial — Burkina Faso: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:BFA:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:BFA:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/BFA/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 274000,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Burkina Faso?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Burkina Faso?"
+      },
+      "hint": {
+        "en": "Between 100 thousand and 1 million.",
+        "es": "Entre 100 mil y 1 millones."
+      },
+      "explain": {
+        "en": "The World Bank gives Burkina Faso a surface area of about 274,000 km² (2024).",
+        "es": "El Banco Mundial atribuye a Burkina Faso una superficie de unos 274.000 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-69229dd3",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — Mercury",
+        "es": "NASA NSSDC — Mercurio"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "space:mercury:diameter",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "space:mercury:physical",
+        "template": "diameter",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 4879,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "Roughly how many kilometres across is Mercury?",
+        "es": "¿Cuántos kilómetros de diámetro tiene aproximadamente Mercurio?"
+      },
+      "hint": {
+        "en": "Between 2,400 and 9,800.",
+        "es": "Entre 2.400 y 9.800."
+      },
+      "explain": {
+        "en": "Mercury has a diameter of about 4,879 km.",
+        "es": "Mercurio tiene un diámetro de unos 4.879 km."
+      }
+    },
+    {
+      "id": "mag-src-7e9b8dd8",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Samarium: atomic mass",
+        "es": "PubChem — Samario: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Sm:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Sm:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/62",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1819",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1819",
+      "sharedSource": true,
+      "answer": 150.4,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Samarium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Samario en u?"
+      },
+      "hint": {
+        "en": "Between 75 and 300 u.",
+        "es": "Entre 75 y 300 u."
+      },
+      "explain": {
+        "en": "Samarium has a standard atomic weight of about 150.400 u (PubChem/Wikidata).",
+        "es": "Samario tiene un peso atómico estándar de unos 150,400 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-b12d1d06",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/TLS/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Timor-Leste: surface area",
+        "es": "Banco Mundial — Timor Oriental: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:TLS:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:TLS:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/TLS/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 14900,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Timor-Leste?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Timor Oriental?"
+      },
+      "hint": {
+        "en": "Between 5 thousand and 50 thousand.",
+        "es": "Entre 5 mil y 50 mil."
+      },
+      "explain": {
+        "en": "The World Bank gives Timor-Leste a surface area of about 14,900 km² (2024).",
+        "es": "El Banco Mundial atribuye a Timor Oriental una superficie de unos 14.900 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-dab9232d",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — Earth",
+        "es": "NASA NSSDC — Tierra"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "space:earth:diameter",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "space:earth:physical",
+        "template": "diameter",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 12756,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "Roughly how many kilometres across is Earth?",
+        "es": "¿Cuántos kilómetros de diámetro tiene aproximadamente Tierra?"
+      },
+      "hint": {
+        "en": "Between 6,400 and 26,000.",
+        "es": "Entre 6.400 y 26.000."
+      },
+      "explain": {
+        "en": "Earth has a diameter of about 12,756 km.",
+        "es": "Tierra tiene un diámetro de unos 12.756 km."
+      }
+    },
+    {
+      "id": "mag-src-0a833671",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Platinum: atomic mass",
+        "es": "PubChem — Platino: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Pt:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Pt:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/78",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q880",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q880",
+      "sharedSource": true,
+      "answer": 195.08,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Platinum in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Platino en u?"
+      },
+      "hint": {
+        "en": "Between 98 and 390 u.",
+        "es": "Entre 98 y 390 u."
+      },
+      "explain": {
+        "en": "Platinum has a standard atomic weight of about 195.080 u (PubChem/Wikidata).",
+        "es": "Platino tiene un peso atómico estándar de unos 195,080 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-cf1c55ab",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/CAF/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Central African Republic: surface area",
+        "es": "Banco Mundial — República Centroafricana: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:CAF:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:CAF:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/CAF/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 623000,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Central African Republic?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente República Centroafricana?"
+      },
+      "hint": {
+        "en": "Between 200 thousand and 2 million.",
+        "es": "Entre 200 mil y 2 millones."
+      },
+      "explain": {
+        "en": "The World Bank gives Central African Republic a surface area of about 623,000 km² (2024).",
+        "es": "El Banco Mundial atribuye a República Centroafricana una superficie de unos 623.000 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-e4765bed",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — Uranus",
+        "es": "NASA NSSDC — Urano"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "space:uranus:diameter",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "space:uranus:physical",
+        "template": "diameter",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 51118,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "Roughly how many kilometres across is Uranus?",
+        "es": "¿Cuántos kilómetros de diámetro tiene aproximadamente Urano?"
+      },
+      "hint": {
+        "en": "Between 26,000 and 100,000.",
+        "es": "Entre 26.000 y 100.000."
+      },
+      "explain": {
+        "en": "Uranus has a diameter of about 51,118 km.",
+        "es": "Urano tiene un diámetro de unos 51.118 km."
+      }
+    },
+    {
+      "id": "mag-src-94456e56",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Boron: atomic mass",
+        "es": "PubChem — Boro: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:B:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:B:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/5",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q618",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q618",
+      "sharedSource": true,
+      "answer": 10.81,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Boron in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Boro en u?"
+      },
+      "hint": {
+        "en": "Between 5.4 and 22 u.",
+        "es": "Entre 5,4 y 22 u."
+      },
+      "explain": {
+        "en": "Boron has a standard atomic weight of about 10.810 u (PubChem/Wikidata).",
+        "es": "Boro tiene un peso atómico estándar de unos 10,810 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-2e184c37",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/MKD/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — North Macedonia: surface area",
+        "es": "Banco Mundial — Macedonia del Norte: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:MKD:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:MKD:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/MKD/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 25700,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of North Macedonia?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Macedonia del Norte?"
+      },
+      "hint": {
+        "en": "Between 10 thousand and 100 thousand.",
+        "es": "Entre 10 mil y 100 mil."
+      },
+      "explain": {
+        "en": "The World Bank gives North Macedonia a surface area of about 25,700 km² (2024).",
+        "es": "El Banco Mundial atribuye a Macedonia del Norte una superficie de unos 25.700 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-9c451bd5",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — Pluto",
+        "es": "NASA NSSDC — Plutón"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "space:pluto:diameter",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "space:pluto:physical",
+        "template": "diameter",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 2376,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "Roughly how many kilometres across is Pluto?",
+        "es": "¿Cuántos kilómetros de diámetro tiene aproximadamente Plutón?"
+      },
+      "hint": {
+        "en": "Between 1,200 and 4,800.",
+        "es": "Entre 1.200 y 4.800."
+      },
+      "explain": {
+        "en": "Pluto has a diameter of about 2,376 km.",
+        "es": "Plutón tiene un diámetro de unos 2.376 km."
+      }
+    },
+    {
+      "id": "mag-src-626e391b",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Yttrium: atomic mass",
+        "es": "PubChem — Itrio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Y:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Y:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/39",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q941",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q941",
+      "sharedSource": true,
+      "answer": 88.906,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Yttrium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Itrio en u?"
+      },
+      "hint": {
+        "en": "Between 44 and 180 u.",
+        "es": "Entre 44 y 180 u."
+      },
+      "explain": {
+        "en": "Yttrium has a standard atomic weight of about 88.906 u (PubChem/Wikidata).",
+        "es": "Itrio tiene un peso atómico estándar de unos 88,906 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-c993341e",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/CPV/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Cape Verde: surface area",
+        "es": "Banco Mundial — Cabo Verde: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:CPV:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:CPV:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/CPV/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 4030,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Cape Verde?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Cabo Verde?"
+      },
+      "hint": {
+        "en": "Between 1 thousand and 10 thousand.",
+        "es": "Entre 1 mil y 10 mil."
+      },
+      "explain": {
+        "en": "The World Bank gives Cape Verde a surface area of about 4,030 km² (2024).",
+        "es": "El Banco Mundial atribuye a Cabo Verde una superficie de unos 4.030 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-af9284a5",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — Saturn",
+        "es": "NASA NSSDC — Saturno"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "space:saturn:diameter",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "space:saturn:physical",
+        "template": "diameter",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 120536,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "Roughly how many kilometres across is Saturn?",
+        "es": "¿Cuántos kilómetros de diámetro tiene aproximadamente Saturno?"
+      },
+      "hint": {
+        "en": "Between 60,000 and 240,000.",
+        "es": "Entre 60.000 y 240.000."
+      },
+      "explain": {
+        "en": "Saturn has a diameter of about 120,536 km.",
+        "es": "Saturno tiene un diámetro de unos 120.536 km."
+      }
+    },
+    {
+      "id": "mag-src-56b41147",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Radium: atomic mass",
+        "es": "PubChem — Radio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Ra:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Ra:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/88",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1128",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1128",
+      "sharedSource": true,
+      "answer": 226.025,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Radium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Radio en u?"
+      },
+      "hint": {
+        "en": "Between 110 and 450 u.",
+        "es": "Entre 110 y 450 u."
+      },
+      "explain": {
+        "en": "Radium has a standard atomic weight of about 226.025 u (PubChem/Wikidata).",
+        "es": "Radio tiene un peso atómico estándar de unos 226,025 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-99f6e8e4",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/SMR/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — San Marino: surface area",
+        "es": "Banco Mundial — San Marino: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:SMR:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:SMR:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/SMR/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 61.2,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of San Marino?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente San Marino?"
+      },
+      "hint": {
+        "en": "Between 20 and 200.",
+        "es": "Entre 20 y 200."
+      },
+      "explain": {
+        "en": "The World Bank gives San Marino a surface area of about 61 km² (2024).",
+        "es": "El Banco Mundial atribuye a San Marino una superficie de unos 61 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-38691b7d",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — the Moon",
+        "es": "NASA NSSDC — la Luna"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "space:moon:diameter",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "space:moon:physical",
+        "template": "diameter",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 3475,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "Roughly how many kilometres across is the Moon?",
+        "es": "¿Cuántos kilómetros de diámetro tiene aproximadamente la Luna?"
+      },
+      "hint": {
+        "en": "Between 1,700 and 7,000.",
+        "es": "Entre 1.700 y 7.000."
+      },
+      "explain": {
+        "en": "the Moon has a diameter of about 3,475 km.",
+        "es": "la Luna tiene un diámetro de unos 3.475 km."
+      }
+    },
+    {
+      "id": "mag-src-52bf48d1",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Selenium: atomic mass",
+        "es": "PubChem — Selenio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Se:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Se:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/34",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q876",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q876",
+      "sharedSource": true,
+      "answer": 78.97,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Selenium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Selenio en u?"
+      },
+      "hint": {
+        "en": "Between 39 and 160 u.",
+        "es": "Entre 39 y 160 u."
+      },
+      "explain": {
+        "en": "Selenium has a standard atomic weight of about 78.970 u (PubChem/Wikidata).",
+        "es": "Selenio tiene un peso atómico estándar de unos 78,970 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-25d7b693",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/KNA/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Saint Kitts and Nevis: surface area",
+        "es": "Banco Mundial — San Cristóbal y Nieves: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:KNA:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:KNA:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/KNA/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 261,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Saint Kitts and Nevis?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente San Cristóbal y Nieves?"
+      },
+      "hint": {
+        "en": "Between 100 and 1 thousand.",
+        "es": "Entre 100 y 1 mil."
+      },
+      "explain": {
+        "en": "The World Bank gives Saint Kitts and Nevis a surface area of about 261 km² (2024).",
+        "es": "El Banco Mundial atribuye a San Cristóbal y Nieves una superficie de unos 261 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-f609545e",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — Jupiter",
+        "es": "NASA NSSDC — Júpiter"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "space:jupiter:diameter",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "space:jupiter:physical",
+        "template": "diameter",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 142984,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "Roughly how many kilometres across is Jupiter?",
+        "es": "¿Cuántos kilómetros de diámetro tiene aproximadamente Júpiter?"
+      },
+      "hint": {
+        "en": "Between 71,000 and 290,000.",
+        "es": "Entre 71.000 y 290.000."
+      },
+      "explain": {
+        "en": "Jupiter has a diameter of about 142,984 km.",
+        "es": "Júpiter tiene un diámetro de unos 142.984 km."
+      }
+    },
+    {
+      "id": "mag-src-e1c093e0",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Meitnerium: atomic mass",
+        "es": "PubChem — Meitnerio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Mt:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Mt:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/109",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1258",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1258",
+      "sharedSource": true,
+      "answer": 278.157,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Meitnerium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Meitnerio en u?"
+      },
+      "hint": {
+        "en": "Between 140 and 560 u.",
+        "es": "Entre 140 y 560 u."
+      },
+      "explain": {
+        "en": "Meitnerium has a standard atomic weight of about 278.157 u (PubChem/Wikidata).",
+        "es": "Meitnerio tiene un peso atómico estándar de unos 278,157 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-f0a32571",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/GBR/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — United Kingdom: surface area",
+        "es": "Banco Mundial — Reino Unido: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:GBR:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:GBR:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/GBR/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 244000,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of United Kingdom?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Reino Unido?"
+      },
+      "hint": {
+        "en": "Between 100 thousand and 1 million.",
+        "es": "Entre 100 mil y 1 millones."
+      },
+      "explain": {
+        "en": "The World Bank gives United Kingdom a surface area of about 244,000 km² (2024).",
+        "es": "El Banco Mundial atribuye a Reino Unido una superficie de unos 244.000 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-5cc119fa",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — Venus",
+        "es": "NASA NSSDC — Venus"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "space:venus:diameter",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "space:venus:physical",
+        "template": "diameter",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 12104,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "Roughly how many kilometres across is Venus?",
+        "es": "¿Cuántos kilómetros de diámetro tiene aproximadamente Venus?"
+      },
+      "hint": {
+        "en": "Between 6,100 and 24,000.",
+        "es": "Entre 6.100 y 24.000."
+      },
+      "explain": {
+        "en": "Venus has a diameter of about 12,104 km.",
+        "es": "Venus tiene un diámetro de unos 12.104 km."
+      }
+    },
+    {
+      "id": "mag-src-1f4fbdef",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Promethium: atomic mass",
+        "es": "PubChem — Prometio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Pm:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Pm:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/61",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1809",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1809",
+      "sharedSource": true,
+      "answer": 144.913,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Promethium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Prometio en u?"
+      },
+      "hint": {
+        "en": "Between 72 and 290 u.",
+        "es": "Entre 72 y 290 u."
+      },
+      "explain": {
+        "en": "Promethium has a standard atomic weight of about 144.913 u (PubChem/Wikidata).",
+        "es": "Prometio tiene un peso atómico estándar de unos 144,913 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-f271f62d",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/LCA/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Saint Lucia: surface area",
+        "es": "Banco Mundial — Santa Lucía: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:LCA:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:LCA:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/LCA/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 616,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Saint Lucia?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Santa Lucía?"
+      },
+      "hint": {
+        "en": "Between 200 and 2 thousand.",
+        "es": "Entre 200 y 2 mil."
+      },
+      "explain": {
+        "en": "The World Bank gives Saint Lucia a surface area of about 616 km² (2024).",
+        "es": "El Banco Mundial atribuye a Santa Lucía una superficie de unos 616 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-1296211f",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — Mars",
+        "es": "NASA NSSDC — Marte"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "space:mars:diameter",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "space:mars:physical",
+        "template": "diameter",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 6792,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "Roughly how many kilometres across is Mars?",
+        "es": "¿Cuántos kilómetros de diámetro tiene aproximadamente Marte?"
+      },
+      "hint": {
+        "en": "Between 3,400 and 14,000.",
+        "es": "Entre 3.400 y 14.000."
+      },
+      "explain": {
+        "en": "Mars has a diameter of about 6,792 km.",
+        "es": "Marte tiene un diámetro de unos 6.792 km."
+      }
+    },
+    {
+      "id": "mag-src-4c104d7e",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Holmium: atomic mass",
+        "es": "PubChem — Holmio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Ho:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Ho:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/67",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1846",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1846",
+      "sharedSource": true,
+      "answer": 164.93,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Holmium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Holmio en u?"
+      },
+      "hint": {
+        "en": "Between 82 and 330 u.",
+        "es": "Entre 82 y 330 u."
+      },
+      "explain": {
+        "en": "Holmium has a standard atomic weight of about 164.930 u (PubChem/Wikidata).",
+        "es": "Holmio tiene un peso atómico estándar de unos 164,930 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-4f450051",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/TTO/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Trinidad and Tobago: surface area",
+        "es": "Banco Mundial — Trinidad y Tobago: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:TTO:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:TTO:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/TTO/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 5130,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Trinidad and Tobago?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Trinidad y Tobago?"
+      },
+      "hint": {
+        "en": "Between 2 thousand and 20 thousand.",
+        "es": "Entre 2 mil y 20 mil."
+      },
+      "explain": {
+        "en": "The World Bank gives Trinidad and Tobago a surface area of about 5,130 km² (2024).",
+        "es": "El Banco Mundial atribuye a Trinidad y Tobago una superficie de unos 5.130 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-55828a8a",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Radon: atomic mass",
+        "es": "PubChem — Radón: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Rn:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Rn:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/86",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1133",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1133",
+      "sharedSource": true,
+      "answer": 222.018,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Radon in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Radón en u?"
+      },
+      "hint": {
+        "en": "Between 110 and 440 u.",
+        "es": "Entre 110 y 440 u."
+      },
+      "explain": {
+        "en": "Radon has a standard atomic weight of about 222.018 u (PubChem/Wikidata).",
+        "es": "Radón tiene un peso atómico estándar de unos 222,018 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-fbc0ba62",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/MHL/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Marshall Islands: surface area",
+        "es": "Banco Mundial — Islas Marshall: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:MHL:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:MHL:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/MHL/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 181,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Marshall Islands?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Islas Marshall?"
+      },
+      "hint": {
+        "en": "Between 50 and 500.",
+        "es": "Entre 50 y 500."
+      },
+      "explain": {
+        "en": "The World Bank gives Marshall Islands a surface area of about 181 km² (2024).",
+        "es": "El Banco Mundial atribuye a Islas Marshall una superficie de unos 181 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-0ce6309a",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Francium: atomic mass",
+        "es": "PubChem — Francio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Fr:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Fr:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/87",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q671",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q671",
+      "sharedSource": true,
+      "answer": 223.02,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Francium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Francio en u?"
+      },
+      "hint": {
+        "en": "Between 110 and 450 u.",
+        "es": "Entre 110 y 450 u."
+      },
+      "explain": {
+        "en": "Francium has a standard atomic weight of about 223.020 u (PubChem/Wikidata).",
+        "es": "Francio tiene un peso atómico estándar de unos 223,020 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-200dcecb",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/COD/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — DR Congo: surface area",
+        "es": "Banco Mundial — Congo (Rep. Dem.): superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:COD:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:COD:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/COD/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 2350000,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of DR Congo?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Congo (Rep. Dem.)?"
+      },
+      "hint": {
+        "en": "Between 1 million and 10 million.",
+        "es": "Entre 1 millones y 10 millones."
+      },
+      "explain": {
+        "en": "The World Bank gives DR Congo a surface area of about 2,350,000 km² (2024).",
+        "es": "El Banco Mundial atribuye a Congo (Rep. Dem.) una superficie de unos 2.350.000 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-39ffb6e8",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Barium: atomic mass",
+        "es": "PubChem — Bario: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Ba:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Ba:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/56",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1112",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1112",
+      "sharedSource": true,
+      "answer": 137.33,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Barium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Bario en u?"
+      },
+      "hint": {
+        "en": "Between 69 and 270 u.",
+        "es": "Entre 69 y 270 u."
+      },
+      "explain": {
+        "en": "Barium has a standard atomic weight of about 137.330 u (PubChem/Wikidata).",
+        "es": "Bario tiene un peso atómico estándar de unos 137,330 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-cc817694",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/KOR/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — South Korea: surface area",
+        "es": "Banco Mundial — Corea del Sur: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:KOR:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:KOR:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/KOR/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 100000,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of South Korea?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Corea del Sur?"
+      },
+      "hint": {
+        "en": "Between 20 thousand and 500 thousand.",
+        "es": "Entre 20 mil y 500 mil."
+      },
+      "explain": {
+        "en": "The World Bank gives South Korea a surface area of about 100,000 km² (2024).",
+        "es": "El Banco Mundial atribuye a Corea del Sur una superficie de unos 100.000 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-9fb196cf",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Krypton: atomic mass",
+        "es": "PubChem — Kriptón: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Kr:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Kr:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/36",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q888",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q888",
+      "sharedSource": true,
+      "answer": 83.8,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Krypton in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Kriptón en u?"
+      },
+      "hint": {
+        "en": "Between 42 and 170 u.",
+        "es": "Entre 42 y 170 u."
+      },
+      "explain": {
+        "en": "Krypton has a standard atomic weight of about 83.800 u (PubChem/Wikidata).",
+        "es": "Kriptón tiene un peso atómico estándar de unos 83,800 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-43976650",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/PNG/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Papua New Guinea: surface area",
+        "es": "Banco Mundial — Papúa Nueva Guinea: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:PNG:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:PNG:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/PNG/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 463000,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Papua New Guinea?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Papúa Nueva Guinea?"
+      },
+      "hint": {
+        "en": "Between 200 thousand and 2 million.",
+        "es": "Entre 200 mil y 2 millones."
+      },
+      "explain": {
+        "en": "The World Bank gives Papua New Guinea a surface area of about 463,000 km² (2024).",
+        "es": "El Banco Mundial atribuye a Papúa Nueva Guinea una superficie de unos 463.000 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-06102503",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Sulfur: atomic mass",
+        "es": "PubChem — Azufre: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:S:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:S:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/16",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q682",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q682",
+      "sharedSource": true,
+      "answer": 32.07,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Sulfur in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Azufre en u?"
+      },
+      "hint": {
+        "en": "Between 16 and 64 u.",
+        "es": "Entre 16 y 64 u."
+      },
+      "explain": {
+        "en": "Sulfur has a standard atomic weight of about 32.070 u (PubChem/Wikidata).",
+        "es": "Azufre tiene un peso atómico estándar de unos 32,070 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-b72eeaaa",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/NZL/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — New Zealand: surface area",
+        "es": "Banco Mundial — Nueva Zelanda: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:NZL:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:NZL:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/NZL/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 268000,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of New Zealand?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Nueva Zelanda?"
+      },
+      "hint": {
+        "en": "Between 100 thousand and 1 million.",
+        "es": "Entre 100 mil y 1 millones."
+      },
+      "explain": {
+        "en": "The World Bank gives New Zealand a surface area of about 268,000 km² (2024).",
+        "es": "El Banco Mundial atribuye a Nueva Zelanda una superficie de unos 268.000 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-bb6e2e80",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Uranium: atomic mass",
+        "es": "PubChem — Uranio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:U:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:U:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/92",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1098",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1098",
+      "sharedSource": true,
+      "answer": 238.029,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Uranium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Uranio en u?"
+      },
+      "hint": {
+        "en": "Between 120 and 480 u.",
+        "es": "Entre 120 y 480 u."
+      },
+      "explain": {
+        "en": "Uranium has a standard atomic weight of about 238.029 u (PubChem/Wikidata).",
+        "es": "Uranio tiene un peso atómico estándar de unos 238,029 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-9b583235",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/ATG/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Antigua and Barbuda: surface area",
+        "es": "Banco Mundial — Antigua y Barbuda: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:ATG:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:ATG:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/ATG/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 440,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Antigua and Barbuda?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Antigua y Barbuda?"
+      },
+      "hint": {
+        "en": "Between 100 and 1 thousand.",
+        "es": "Entre 100 y 1 mil."
+      },
+      "explain": {
+        "en": "The World Bank gives Antigua and Barbuda a surface area of about 440 km² (2024).",
+        "es": "El Banco Mundial atribuye a Antigua y Barbuda una superficie de unos 440 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-1903b415",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Darmstadtium: atomic mass",
+        "es": "PubChem — Darmstatio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Ds:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Ds:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/110",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1266",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1266",
+      "sharedSource": true,
+      "answer": 282.166,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Darmstadtium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Darmstatio en u?"
+      },
+      "hint": {
+        "en": "Between 140 and 560 u.",
+        "es": "Entre 140 y 560 u."
+      },
+      "explain": {
+        "en": "Darmstadtium has a standard atomic weight of about 282.166 u (PubChem/Wikidata).",
+        "es": "Darmstatio tiene un peso atómico estándar de unos 282,166 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-eb216bbf",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/LKA/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Sri Lanka: surface area",
+        "es": "Banco Mundial — Sri Lanka: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:LKA:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:LKA:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/LKA/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 65600,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Sri Lanka?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Sri Lanka?"
+      },
+      "hint": {
+        "en": "Between 20 thousand and 200 thousand.",
+        "es": "Entre 20 mil y 200 mil."
+      },
+      "explain": {
+        "en": "The World Bank gives Sri Lanka a surface area of about 65,600 km² (2024).",
+        "es": "El Banco Mundial atribuye a Sri Lanka una superficie de unos 65.600 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-8f42e45f",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Mendelevium: atomic mass",
+        "es": "PubChem — Mendelevio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Md:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Md:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/101",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1898",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1898",
+      "sharedSource": true,
+      "answer": 258.098,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Mendelevium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Mendelevio en u?"
+      },
+      "hint": {
+        "en": "Between 130 and 520 u.",
+        "es": "Entre 130 y 520 u."
+      },
+      "explain": {
+        "en": "Mendelevium has a standard atomic weight of about 258.098 u (PubChem/Wikidata).",
+        "es": "Mendelevio tiene un peso atómico estándar de unos 258,098 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-af5c7c1e",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/CRI/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Costa Rica: surface area",
+        "es": "Banco Mundial — Costa Rica: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:CRI:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:CRI:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/CRI/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 51100,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Costa Rica?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Costa Rica?"
+      },
+      "hint": {
+        "en": "Between 20 thousand and 200 thousand.",
+        "es": "Entre 20 mil y 200 mil."
+      },
+      "explain": {
+        "en": "The World Bank gives Costa Rica a surface area of about 51,100 km² (2024).",
+        "es": "El Banco Mundial atribuye a Costa Rica una superficie de unos 51.100 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-4c641bce",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Iridium: atomic mass",
+        "es": "PubChem — Iridio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Ir:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Ir:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/77",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q877",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q877",
+      "sharedSource": true,
+      "answer": 192.22,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Iridium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Iridio en u?"
+      },
+      "hint": {
+        "en": "Between 96 and 380 u.",
+        "es": "Entre 96 y 380 u."
+      },
+      "explain": {
+        "en": "Iridium has a standard atomic weight of about 192.220 u (PubChem/Wikidata).",
+        "es": "Iridio tiene un peso atómico estándar de unos 192,220 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-9fd2c81f",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/CIV/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Ivory Coast: surface area",
+        "es": "Banco Mundial — Costa de Marfil: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:CIV:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:CIV:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/CIV/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 322000,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Ivory Coast?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Costa de Marfil?"
+      },
+      "hint": {
+        "en": "Between 100 thousand and 1 million.",
+        "es": "Entre 100 mil y 1 millones."
+      },
+      "explain": {
+        "en": "The World Bank gives Ivory Coast a surface area of about 322,000 km² (2024).",
+        "es": "El Banco Mundial atribuye a Costa de Marfil una superficie de unos 322.000 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-cf4b1990",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Ruthenium: atomic mass",
+        "es": "PubChem — Rutenio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Ru:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Ru:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/44",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1086",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1086",
+      "sharedSource": true,
+      "answer": 101.1,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Ruthenium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Rutenio en u?"
+      },
+      "hint": {
+        "en": "Between 51 and 200 u.",
+        "es": "Entre 51 y 200 u."
+      },
+      "explain": {
+        "en": "Ruthenium has a standard atomic weight of about 101.100 u (PubChem/Wikidata).",
+        "es": "Rutenio tiene un peso atómico estándar de unos 101,100 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-505c3c09",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/VCT/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Saint Vincent and the Grenadines: surface area",
+        "es": "Banco Mundial — San Vicente y Granadinas: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:VCT:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:VCT:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/VCT/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 389,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Saint Vincent and the Grenadines?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente San Vicente y Granadinas?"
+      },
+      "hint": {
+        "en": "Between 100 and 1 thousand.",
+        "es": "Entre 100 y 1 mil."
+      },
+      "explain": {
+        "en": "The World Bank gives Saint Vincent and the Grenadines a surface area of about 389 km² (2024).",
+        "es": "El Banco Mundial atribuye a San Vicente y Granadinas una superficie de unos 389 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-1c18c70f",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Thorium: atomic mass",
+        "es": "PubChem — Torio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Th:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Th:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/90",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1115",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1115",
+      "sharedSource": true,
+      "answer": 232.038,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Thorium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Torio en u?"
+      },
+      "hint": {
+        "en": "Between 120 and 460 u.",
+        "es": "Entre 120 y 460 u."
+      },
+      "explain": {
+        "en": "Thorium has a standard atomic weight of about 232.038 u (PubChem/Wikidata).",
+        "es": "Torio tiene un peso atómico estándar de unos 232,038 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-bc360277",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/SAU/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Saudi Arabia: surface area",
+        "es": "Banco Mundial — Arabia Saudí: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:SAU:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:SAU:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/SAU/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 2150000,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Saudi Arabia?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Arabia Saudí?"
+      },
+      "hint": {
+        "en": "Between 500 thousand and 5 million.",
+        "es": "Entre 500 mil y 5 millones."
+      },
+      "explain": {
+        "en": "The World Bank gives Saudi Arabia a surface area of about 2,150,000 km² (2024).",
+        "es": "El Banco Mundial atribuye a Arabia Saudí una superficie de unos 2.150.000 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-8f14ca93",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Ytterbium: atomic mass",
+        "es": "PubChem — Iterbio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Yb:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Yb:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/70",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1855",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1855",
+      "sharedSource": true,
+      "answer": 173.05,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Ytterbium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Iterbio en u?"
+      },
+      "hint": {
+        "en": "Between 87 and 350 u.",
+        "es": "Entre 87 y 350 u."
+      },
+      "explain": {
+        "en": "Ytterbium has a standard atomic weight of about 173.050 u (PubChem/Wikidata).",
+        "es": "Iterbio tiene un peso atómico estándar de unos 173,050 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-3b47810e",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/STP/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — São Tomé and Príncipe: surface area",
+        "es": "Banco Mundial — Santo Tomé y Príncipe: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:STP:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:STP:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/STP/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 960,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of São Tomé and Príncipe?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Santo Tomé y Príncipe?"
+      },
+      "hint": {
+        "en": "Between 200 and 5 thousand.",
+        "es": "Entre 200 y 5 mil."
+      },
+      "explain": {
+        "en": "The World Bank gives São Tomé and Príncipe a surface area of about 960 km² (2024).",
+        "es": "El Banco Mundial atribuye a Santo Tomé y Príncipe una superficie de unos 960 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-e6b9d5c9",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Lithium: atomic mass",
+        "es": "PubChem — Litio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Li:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Li:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/3",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q568",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q568",
+      "sharedSource": true,
+      "answer": 7,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Lithium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Litio en u?"
+      },
+      "hint": {
+        "en": "Between 3.5 and 14 u.",
+        "es": "Entre 3,5 y 14 u."
+      },
+      "explain": {
+        "en": "Lithium has a standard atomic weight of about 7.000 u (PubChem/Wikidata).",
+        "es": "Litio tiene un peso atómico estándar de unos 7,000 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-257aa91c",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/GNQ/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — Equatorial Guinea: surface area",
+        "es": "Banco Mundial — Guinea Ecuatorial: superficie"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "country:GNQ:area:2024",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "country:GNQ:area",
+        "template": "area-2024",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/GNQ/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 28100,
+      "unit": {
+        "en": "km²",
+        "es": "km²"
+      },
+      "dimension": "area",
+      "question": {
+        "en": "Roughly how many square kilometres is the area of Equatorial Guinea?",
+        "es": "¿Cuántos kilómetros cuadrados tiene aproximadamente Guinea Ecuatorial?"
+      },
+      "hint": {
+        "en": "Between 10 thousand and 100 thousand.",
+        "es": "Entre 10 mil y 100 mil."
+      },
+      "explain": {
+        "en": "The World Bank gives Equatorial Guinea a surface area of about 28,100 km² (2024).",
+        "es": "El Banco Mundial atribuye a Guinea Ecuatorial una superficie de unos 28.100 km² (2024)."
+      }
+    },
+    {
+      "id": "mag-src-e96b8633",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Helium: atomic mass",
+        "es": "PubChem — Helio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:He:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:He:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/2",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q560",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q560",
+      "sharedSource": true,
+      "answer": 4.003,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Helium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Helio en u?"
+      },
+      "hint": {
+        "en": "Between 2 and 8 u.",
+        "es": "Entre 2 y 8 u."
+      },
+      "explain": {
+        "en": "Helium has a standard atomic weight of about 4.003 u (PubChem/Wikidata).",
+        "es": "Helio tiene un peso atómico estándar de unos 4,003 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-cf464bfe",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Oganesson: atomic mass",
+        "es": "PubChem — Oganesón: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Og:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Og:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/118",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1307",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1307",
+      "sharedSource": true,
+      "answer": 295.216,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Oganesson in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Oganesón en u?"
+      },
+      "hint": {
+        "en": "Between 150 and 590 u.",
+        "es": "Entre 150 y 590 u."
+      },
+      "explain": {
+        "en": "Oganesson has a standard atomic weight of about 295.216 u (PubChem/Wikidata).",
+        "es": "Oganesón tiene un peso atómico estándar de unos 295,216 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-eda835cf",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Bromine: atomic mass",
+        "es": "PubChem — Bromo: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Br:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Br:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/35",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q879",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q879",
+      "sharedSource": true,
+      "answer": 79.9,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Bromine in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Bromo en u?"
+      },
+      "hint": {
+        "en": "Between 40 and 160 u.",
+        "es": "Entre 40 y 160 u."
+      },
+      "explain": {
+        "en": "Bromine has a standard atomic weight of about 79.900 u (PubChem/Wikidata).",
+        "es": "Bromo tiene un peso atómico estándar de unos 79,900 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-d0646e51",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Gadolinium: atomic mass",
+        "es": "PubChem — Gadolinio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Gd:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Gd:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/64",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1832",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1832",
+      "sharedSource": true,
+      "answer": 157.25,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Gadolinium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Gadolinio en u?"
+      },
+      "hint": {
+        "en": "Between 79 and 310 u.",
+        "es": "Entre 79 y 310 u."
+      },
+      "explain": {
+        "en": "Gadolinium has a standard atomic weight of about 157.250 u (PubChem/Wikidata).",
+        "es": "Gadolinio tiene un peso atómico estándar de unos 157,250 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-8d286b7e",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Aluminum: atomic mass",
+        "es": "PubChem — Aluminio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Al:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Al:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/13",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q663",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q663",
+      "sharedSource": true,
+      "answer": 26.982,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Aluminum in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Aluminio en u?"
+      },
+      "hint": {
+        "en": "Between 13 and 54 u.",
+        "es": "Entre 13 y 54 u."
+      },
+      "explain": {
+        "en": "Aluminum has a standard atomic weight of about 26.982 u (PubChem/Wikidata).",
+        "es": "Aluminio tiene un peso atómico estándar de unos 26,982 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-3dd370cc",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Thulium: atomic mass",
+        "es": "PubChem — Tulio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Tm:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Tm:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/69",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1853",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q1853",
+      "sharedSource": true,
+      "answer": 168.934,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Thulium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Tulio en u?"
+      },
+      "hint": {
+        "en": "Between 84 and 340 u.",
+        "es": "Entre 84 y 340 u."
+      },
+      "explain": {
+        "en": "Thulium has a standard atomic weight of about 168.934 u (PubChem/Wikidata).",
+        "es": "Tulio tiene un peso atómico estándar de unos 168,934 u (PubChem/Wikidata)."
+      }
+    },
+    {
+      "id": "mag-src-1ed27e3a",
+      "category": "science",
+      "status": "published",
+      "source": "https://pubchem.ncbi.nlm.nih.gov/periodic-table/",
+      "sourceTitle": {
+        "en": "PubChem — Rhenium: atomic mass",
+        "es": "PubChem — Renio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "element:Re:atomic-mass",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "element:Re:identity",
+        "template": "atomic-mass",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/75",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q737",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://www.wikidata.org/wiki/Q737",
+      "sharedSource": true,
+      "answer": 186.207,
+      "unit": {
+        "en": "u",
+        "es": "u"
+      },
+      "question": {
+        "en": "Roughly what is the atomic mass of Rhenium in u?",
+        "es": "¿Cuál es aproximadamente la masa atómica de Renio en u?"
+      },
+      "hint": {
+        "en": "Between 93 and 370 u.",
+        "es": "Entre 93 y 370 u."
+      },
+      "explain": {
+        "en": "Rhenium has a standard atomic weight of about 186.207 u (PubChem/Wikidata).",
+        "es": "Renio tiene un peso atómico estándar de unos 186,207 u (PubChem/Wikidata)."
+      }
     }
   ]
 }

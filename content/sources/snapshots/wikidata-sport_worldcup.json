@@ -1,0 +1,1159 @@
+{
+  "version": 1,
+  "sourceId": "wikidata",
+  "snapshotName": "wikidata-sport_worldcup",
+  "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FedEn+%3FedEs+%3Fyear+%3FwinnerEn+%3FwinnerEs+%3FcountryEn+%3FcountryEs+%3Fenwiki+%3Feswiki+WHERE+%7B%0A++++%3Fitem+wdt%3AP3450+wd%3AQ19317%3B+wdt%3AP1346+%3Fwinner.%0A++++%3Fitem+rdfs%3Alabel+%3FedEn.+FILTER%28lang%28%3FedEn%29%3D%22en%22%29%0A++++%3Fitem+rdfs%3Alabel+%3FedEs.+FILTER%28lang%28%3FedEs%29%3D%22es%22%29%0A++++OPTIONAL+%7B+%3Fitem+wdt%3AP585+%3Fdate.+BIND%28YEAR%28%3Fdate%29+AS+%3Fyear%29+%7D%0A++++OPTIONAL+%7B+%3Fwinner+wdt%3AP17+%3Fcountry.+%3Fcountry+rdfs%3Alabel+%3FcountryEn.+FILTER%28lang%28%3FcountryEn%29%3D%22en%22%29+%3Fcountry+rdfs%3Alabel+%3FcountryEs.+FILTER%28lang%28%3FcountryEs%29%3D%22es%22%29+%7D%0A++++%3Fwinner+rdfs%3Alabel+%3FwinnerEn.+FILTER%28lang%28%3FwinnerEn%29%3D%22en%22%29%0A++++%3Fwinner+rdfs%3Alabel+%3FwinnerEs.+FILTER%28lang%28%3FwinnerEs%29%3D%22es%22%29%0A++++OPTIONAL+%7B+%3Fenwiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E.+%7D%0A++++OPTIONAL+%7B+%3Feswiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fes.wikipedia.org%2F%3E.+%7D%0A++%7D+ORDER+BY+%3Fyear&format=json",
+  "fetchedAt": "2026-12-31T00:00:00Z",
+  "license": "CC0-1.0",
+  "terms": "https://www.mediawiki.org/wiki/Wikidata:Data_access",
+  "contentType": "application/sparql-results+json;charset=utf-8",
+  "bytes": 29787,
+  "sha256": "a0932cb088c5aa8cc86e094f567f99ca8b799f0e5db86d072d7971b58ba0ba51",
+  "data": {
+    "head": {
+      "vars": [
+        "item",
+        "edEn",
+        "edEs",
+        "year",
+        "winnerEn",
+        "winnerEs",
+        "countryEn",
+        "countryEs",
+        "enwiki",
+        "eswiki"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q48432"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1930"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Uruguay"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Uruguay"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1930"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1930 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1930"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Uruguay men's national football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Uruguay"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1477177"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1934"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Italy"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Italia"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1934"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1934 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1934"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Italy men's national association football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Italia"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131591"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1938"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Italy"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Italia"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1938"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1938 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1938"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Italy men's national association football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Italia"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q132515"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1950"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Uruguay"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Uruguay"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1950"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1950 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1950"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Uruguay men's national football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Uruguay"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131075"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1954"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Germany"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Alemania"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1954"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1954 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1954"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Germany men's national association football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Alemania"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q132533"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1958"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Brazil"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Brasil"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1958"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1958 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1958"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Brazil men's national football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Brasil"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q160813"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1962"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Brazil"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Brasil"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1962"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1962 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1962"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Brazil men's national football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Brasil"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q134202"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1966"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "United Kingdom"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Reino Unido"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1966"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1966 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1966"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "England men's national association football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "selección de fútbol de Inglaterra"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q132664"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1970"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Brazil"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Brasil"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1970"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1970 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1970"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Brazil men's national football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Brasil"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q166121"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1974"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Germany"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Alemania"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1974"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1974 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1974"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Germany men's national association football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Alemania"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q46943"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1978"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Argentina"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Argentina"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1978"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1978 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1978"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Argentina national football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "selección de fútbol de Argentina"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q46934"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1982"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Italy"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Italia"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1982"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1982 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1982"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Italy men's national association football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Italia"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q46938"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1986"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Argentina"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Argentina"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1986"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1986 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1986"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Argentina national football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "selección de fútbol de Argentina"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q132529"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1990"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Germany"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Alemania"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1990"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1990 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1990"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Germany men's national association football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Alemania"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q101751"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1994"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Brazil"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Brasil"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1994"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1994 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1994"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Brazil men's national football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Brasil"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q101730"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1998"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "France"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Francia"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1998"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "1998 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 1998"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "France men's national association football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "selección de fútbol de Francia"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q47735"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2002"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Brazil"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Brasil"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2002"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "2002 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 2002"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Brazil men's national football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Brasil"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q37285"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2006"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Italy"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Italia"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2006"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "2006 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 2006"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Italy men's national association football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Italia"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q176883"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2010"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spain"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "España"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2010"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "2010 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 2010"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spain men's national football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "selección de fútbol de España"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q79859"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2014"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Germany"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Alemania"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2014"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "2014 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 2014"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Germany men's national association football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Selección de fútbol de Alemania"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q170645"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2018"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "France"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Francia"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2018"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "2018 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 2018"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "France men's national association football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "selección de fútbol de Francia"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q284163"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Argentina"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Argentina"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2022"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "2022 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 2022"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Argentina national football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "selección de fútbol de Argentina"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q5020214"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2026"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup"
+          },
+          "countryEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spain"
+          },
+          "countryEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "España"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2026"
+          },
+          "edEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "2026 FIFA World Cup"
+          },
+          "edEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Copa Mundial de Fútbol de 2026"
+          },
+          "winnerEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spain men's national football team"
+          },
+          "winnerEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "selección de fútbol de España"
+          }
+        }
+      ]
+    }
+  }
+}

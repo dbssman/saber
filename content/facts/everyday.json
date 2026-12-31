@@ -1,0 +1,935 @@
+{
+  "version": 1,
+  "dataset": "everyday",
+  "generatedAt": "2026-12-31",
+  "facts": [
+    {
+      "id": "everyday:conversion:mile-km",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one mile",
+        "es": "una milla"
+      },
+      "property": "conversion-to-kilometres",
+      "value": 1.609344,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 1.609344 vs derived 1.609344 (international mile = 1760 × 0.9144 m = 1609.344 m)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:nautical-mile-m",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one nautical mile",
+        "es": "una milla náutica"
+      },
+      "property": "conversion-to-metres",
+      "value": 1852,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 1852 vs derived 1852 (international nautical mile = 1852 m exactly)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:yard-m",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one yard",
+        "es": "una yarda"
+      },
+      "property": "conversion-to-metres",
+      "value": 0.9144,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 0.9144 vs derived 0.9144 (1 yard = 3 × 0.3048 m)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:foot-cm",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one foot",
+        "es": "un pie"
+      },
+      "property": "conversion-to-centimetres",
+      "value": 30.48,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 30.48 vs derived 30.48 (1 ft = 12 × 2.54 cm)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:inch-mm",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one inch",
+        "es": "una pulgada"
+      },
+      "property": "conversion-to-millimetres",
+      "value": 25.4,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 25.4 vs derived 25.4 (1 inch = 2.54 cm = 25.4 mm exactly)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:pound-kg",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one pound",
+        "es": "una libra"
+      },
+      "property": "conversion-to-kilograms",
+      "value": 0.45359237,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 0.45359237 vs derived 0.45359237 (international avoirdupois pound = 0.45359237 kg exactly)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:ounce-g",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one ounce",
+        "es": "una onza"
+      },
+      "property": "conversion-to-grams",
+      "value": 28.349523125,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 28.349523125 vs derived 28.349523125 (1 oz = 0.45359237 kg / 16 = 28.349523125 g)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:stone-kg",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one stone",
+        "es": "un stone"
+      },
+      "property": "conversion-to-kilograms",
+      "value": 6.35029318,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 6.35029318 vs derived 6.35029318 (1 stone = 14 lb = 14 × 0.45359237 kg)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:tonne-kg",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one tonne",
+        "es": "una tonelada"
+      },
+      "property": "conversion-to-kilograms",
+      "value": 1000,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 1000 vs derived 1000 (SI prefix kilo- = 10³)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:us-gallon-l",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one US gallon",
+        "es": "un galón estadounidense"
+      },
+      "property": "conversion-to-litres",
+      "value": 3.785411784,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 3.785411784 vs derived 3.785411784 (US gallon = 231 in³ = 231 × (2.54 cm)³ = 3.785411784 L)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:litre-ml",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one litre",
+        "es": "un litro"
+      },
+      "property": "conversion-to-millilitres",
+      "value": 1000,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 1000 vs derived 1000 (SI prefix milli- = 10⁻³)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:us-cup-ml",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one US cup",
+        "es": "una taza estadounidense"
+      },
+      "property": "conversion-to-millilitres",
+      "value": 236.5882365,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 236.5882365 vs derived 236.5882365 (US cup = US gallon / 16 = 236.5882365 mL)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:imperial-pint-ml",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one imperial pint",
+        "es": "una pinta imperial"
+      },
+      "property": "conversion-to-millilitres",
+      "value": 568.26125,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 568.26125 vs derived 568.26125 (imperial pint = 4.54609 L / 8 = 568.26125 mL)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:cubic-metre-l",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one cubic metre",
+        "es": "un metro cúbico"
+      },
+      "property": "conversion-to-litres",
+      "value": 1000,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 1000 vs derived 1000 (1 m³ = (10 dm)³ = 1000 L)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:hectare-m2",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one hectare",
+        "es": "una hectárea"
+      },
+      "property": "conversion-to-m²",
+      "value": 10000,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 10000 vs derived 10000 (1 ha = 100 a = 10 000 m²)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:acre-m2",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one acre",
+        "es": "un acre"
+      },
+      "property": "conversion-to-m²",
+      "value": 4046.8564224,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 4046.8564224 vs derived 4046.8564224 (1 acre = 4840 yd² = 4046.8564224 m²)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:sq-km-hectare",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one square kilometre",
+        "es": "un kilómetro cuadrado"
+      },
+      "property": "conversion-to-hectares",
+      "value": 100,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 100 vs derived 100 (1 km² = 100 ha)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:sq-mile-sq-km",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one square mile",
+        "es": "una milla cuadrada"
+      },
+      "property": "conversion-to-km²",
+      "value": 2.589988110336,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 2.589988110336 vs derived 2.589988110336 (1 mi² = (1.609344 km)²)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:knot-kmh",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one knot",
+        "es": "un nudo"
+      },
+      "property": "conversion-to-km/h",
+      "value": 1.852,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 1.852 vs derived 1.852 (1 kn = 1 nautical mile per hour = 1.852 km/h)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:mph-kmh",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one mile per hour",
+        "es": "una milla por hora"
+      },
+      "property": "conversion-to-km/h",
+      "value": 1.609344,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 1.609344 vs derived 1.609344 (1 mph = 1.609344 km/h)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:ms-kmh",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one metre per second",
+        "es": "un metro por segundo"
+      },
+      "property": "conversion-to-km/h",
+      "value": 3.6,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 3.6 vs derived 3.6 (1 m/s = 3600 m/h = 3.6 km/h)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:day-hours",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one day",
+        "es": "un día"
+      },
+      "property": "conversion-to-hours",
+      "value": 24,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 24 vs derived 24 (1 day = 24 h)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:week-days",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one week",
+        "es": "una semana"
+      },
+      "property": "conversion-to-days",
+      "value": 7,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 7 vs derived 7 (1 week = 7 days)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:hour-minutes",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one hour",
+        "es": "una hora"
+      },
+      "property": "conversion-to-minutes",
+      "value": 60,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 60 vs derived 60 (1 h = 60 min)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:minute-seconds",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one minute",
+        "es": "un minuto"
+      },
+      "property": "conversion-to-seconds",
+      "value": 60,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 60 vs derived 60 (1 min = 60 s)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:kilobyte-bytes",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one kilobyte",
+        "es": "un kilobyte"
+      },
+      "property": "conversion-to-bytes",
+      "value": 1000,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 1000 vs derived 1000 (SI decimal prefix kilo- = 10³)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:megabyte-bytes",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one megabyte",
+        "es": "un megabyte"
+      },
+      "property": "conversion-to-bytes",
+      "value": 1000000,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 1000000 vs derived 1000000 (SI decimal prefix mega- = 10⁶)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:bar-pa",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one bar",
+        "es": "un bar"
+      },
+      "property": "conversion-to-pascals",
+      "value": 100000,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 100000 vs derived 100000 (1 bar = 10⁵ Pa)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:atm-pa",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one standard atmosphere",
+        "es": "una atmósfera estándar"
+      },
+      "property": "conversion-to-pascals",
+      "value": 101325,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 101325 vs derived 101325 (1 atm = 101 325 Pa exactly)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:calorie-j",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one thermochemical calorie",
+        "es": "una caloría termoquímica"
+      },
+      "property": "conversion-to-joules",
+      "value": 4.184,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 4.184 vs derived 4.184 (1 cal_th = 4.184 J exactly)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:kwh-mj",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one kilowatt-hour",
+        "es": "un kilovatio-hora"
+      },
+      "property": "conversion-to-megajoules",
+      "value": 3.6,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 3.6 vs derived 3.6 (1 kW·h = 1000 W × 3600 s = 3.6 MJ)"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "everyday:conversion:horsepower-w",
+      "dataset": "everyday",
+      "category": "everyday",
+      "entity": {
+        "en": "one mechanical horsepower",
+        "es": "un caballo de vapor mecánico"
+      },
+      "property": "conversion-to-watts",
+      "value": 745.6998715822702,
+      "sources": [
+        {
+          "sourceId": "nist_sp811",
+          "url": "https://www.nist.gov/pml/special-publication-811",
+          "license": "Public domain (US Gov)"
+        },
+        {
+          "sourceId": "bipm_si",
+          "url": "https://www.bipm.org/en/publications/si-brochure",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "two-reference-exact",
+        "passed": true,
+        "detail": "NIST SP 811 value 745.6998715822702 vs derived 745.6998715822702 (1 hp = 550 ft·lbf/s = 745.6998715822702 W)"
+      },
+      "accessedAt": "2026-12-31"
+    }
+  ]
+}

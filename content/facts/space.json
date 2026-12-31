@@ -1,0 +1,337 @@
+{
+  "version": 1,
+  "dataset": "space",
+  "generatedAt": "2026-12-31",
+  "facts": [
+    {
+      "id": "space:mercury:physical",
+      "dataset": "space",
+      "category": "space",
+      "entity": {
+        "en": "Mercury",
+        "es": "Mercurio"
+      },
+      "property": "diameter+mass+orbital-period",
+      "value": {
+        "diameterKm": 4879,
+        "massE24": 0.33,
+        "orbitalPeriodDays": 88
+      },
+      "sources": [
+        {
+          "sourceId": "nasa_factsheet",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+          "license": "Public domain (NASA)"
+        },
+        {
+          "sourceId": "jpl_horizons",
+          "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+          "license": "Public domain (NASA/JPL)"
+        }
+      ],
+      "crossCheck": {
+        "method": "nasa-factsheet-vs-jpl-horizons",
+        "passed": true,
+        "detail": "diameter 4879 vs 4879; mass 0.33 vs 0.330; period 88 vs 88.0"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "space:venus:physical",
+      "dataset": "space",
+      "category": "space",
+      "entity": {
+        "en": "Venus",
+        "es": "Venus"
+      },
+      "property": "diameter+mass+orbital-period",
+      "value": {
+        "diameterKm": 12104,
+        "massE24": 4.87,
+        "orbitalPeriodDays": 224.7
+      },
+      "sources": [
+        {
+          "sourceId": "nasa_factsheet",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+          "license": "Public domain (NASA)"
+        },
+        {
+          "sourceId": "jpl_horizons",
+          "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+          "license": "Public domain (NASA/JPL)"
+        }
+      ],
+      "crossCheck": {
+        "method": "nasa-factsheet-vs-jpl-horizons",
+        "passed": true,
+        "detail": "diameter 12104 vs 12104; mass 4.87 vs 4.869; period 224.7 vs n/a"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "space:earth:physical",
+      "dataset": "space",
+      "category": "space",
+      "entity": {
+        "en": "Earth",
+        "es": "Tierra"
+      },
+      "property": "diameter+mass+orbital-period",
+      "value": {
+        "diameterKm": 12756,
+        "massE24": 5.97,
+        "orbitalPeriodDays": 365.2
+      },
+      "sources": [
+        {
+          "sourceId": "nasa_factsheet",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+          "license": "Public domain (NASA)"
+        },
+        {
+          "sourceId": "jpl_horizons",
+          "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+          "license": "Public domain (NASA/JPL)"
+        }
+      ],
+      "crossCheck": {
+        "method": "nasa-factsheet-vs-jpl-horizons",
+        "passed": true,
+        "detail": "diameter 12756 vs 12742; mass 5.97 vs 5.972; period 365.2 vs 365.3"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "space:moon:physical",
+      "dataset": "space",
+      "category": "space",
+      "entity": {
+        "en": "the Moon",
+        "es": "la Luna"
+      },
+      "property": "diameter+mass+orbital-period",
+      "value": {
+        "diameterKm": 3475,
+        "massE24": 0.073,
+        "orbitalPeriodDays": 27.3
+      },
+      "sources": [
+        {
+          "sourceId": "nasa_factsheet",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+          "license": "Public domain (NASA)"
+        },
+        {
+          "sourceId": "jpl_horizons",
+          "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+          "license": "Public domain (NASA/JPL)"
+        }
+      ],
+      "crossCheck": {
+        "method": "nasa-factsheet-vs-jpl-horizons",
+        "passed": true,
+        "detail": "diameter 3475 vs 3475; mass 0.073 vs 0.073; period 27.3 vs 27.3"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "space:mars:physical",
+      "dataset": "space",
+      "category": "space",
+      "entity": {
+        "en": "Mars",
+        "es": "Marte"
+      },
+      "property": "diameter+mass+orbital-period",
+      "value": {
+        "diameterKm": 6792,
+        "massE24": 0.642,
+        "orbitalPeriodDays": 687
+      },
+      "sources": [
+        {
+          "sourceId": "nasa_factsheet",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+          "license": "Public domain (NASA)"
+        },
+        {
+          "sourceId": "jpl_horizons",
+          "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+          "license": "Public domain (NASA/JPL)"
+        }
+      ],
+      "crossCheck": {
+        "method": "nasa-factsheet-vs-jpl-horizons",
+        "passed": true,
+        "detail": "diameter 6792 vs 6780; mass 0.642 vs 0.642; period 687 vs 687.0"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "space:jupiter:physical",
+      "dataset": "space",
+      "category": "space",
+      "entity": {
+        "en": "Jupiter",
+        "es": "Júpiter"
+      },
+      "property": "diameter+mass+orbital-period",
+      "value": {
+        "diameterKm": 142984,
+        "massE24": 1898,
+        "orbitalPeriodDays": 4331
+      },
+      "sources": [
+        {
+          "sourceId": "nasa_factsheet",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+          "license": "Public domain (NASA)"
+        },
+        {
+          "sourceId": "jpl_horizons",
+          "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+          "license": "Public domain (NASA/JPL)"
+        }
+      ],
+      "crossCheck": {
+        "method": "nasa-factsheet-vs-jpl-horizons",
+        "passed": true,
+        "detail": "diameter 142984 vs 139822; mass 1898 vs 1898.190; period 4331 vs 4332.6"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "space:saturn:physical",
+      "dataset": "space",
+      "category": "space",
+      "entity": {
+        "en": "Saturn",
+        "es": "Saturno"
+      },
+      "property": "diameter+mass+orbital-period",
+      "value": {
+        "diameterKm": 120536,
+        "massE24": 568,
+        "orbitalPeriodDays": 10747
+      },
+      "sources": [
+        {
+          "sourceId": "nasa_factsheet",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+          "license": "Public domain (NASA)"
+        },
+        {
+          "sourceId": "jpl_horizons",
+          "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+          "license": "Public domain (NASA/JPL)"
+        }
+      ],
+      "crossCheck": {
+        "method": "nasa-factsheet-vs-jpl-horizons",
+        "passed": true,
+        "detail": "diameter 120536 vs 116464; mass 568 vs 568.340; period 10747 vs 10755.7"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "space:uranus:physical",
+      "dataset": "space",
+      "category": "space",
+      "entity": {
+        "en": "Uranus",
+        "es": "Urano"
+      },
+      "property": "diameter+mass+orbital-period",
+      "value": {
+        "diameterKm": 51118,
+        "massE24": 86.8,
+        "orbitalPeriodDays": 30589
+      },
+      "sources": [
+        {
+          "sourceId": "nasa_factsheet",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+          "license": "Public domain (NASA)"
+        },
+        {
+          "sourceId": "jpl_horizons",
+          "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+          "license": "Public domain (NASA/JPL)"
+        }
+      ],
+      "crossCheck": {
+        "method": "nasa-factsheet-vs-jpl-horizons",
+        "passed": true,
+        "detail": "diameter 51118 vs 50724; mass 86.8 vs 86.813; period 30589 vs 30685.4"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "space:neptune:physical",
+      "dataset": "space",
+      "category": "space",
+      "entity": {
+        "en": "Neptune",
+        "es": "Neptuno"
+      },
+      "property": "diameter+mass+orbital-period",
+      "value": {
+        "diameterKm": 49528,
+        "massE24": 102,
+        "orbitalPeriodDays": 59800
+      },
+      "sources": [
+        {
+          "sourceId": "nasa_factsheet",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+          "license": "Public domain (NASA)"
+        },
+        {
+          "sourceId": "jpl_horizons",
+          "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+          "license": "Public domain (NASA/JPL)"
+        }
+      ],
+      "crossCheck": {
+        "method": "nasa-factsheet-vs-jpl-horizons",
+        "passed": true,
+        "detail": "diameter 49528 vs 49248; mass 102 vs 102.409; period 59800 vs 60189.0"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "space:pluto:physical",
+      "dataset": "space",
+      "category": "space",
+      "entity": {
+        "en": "Pluto",
+        "es": "Plutón"
+      },
+      "property": "diameter+mass+orbital-period",
+      "value": {
+        "diameterKm": 2376,
+        "massE24": 0.013,
+        "orbitalPeriodDays": 90560
+      },
+      "sources": [
+        {
+          "sourceId": "nasa_factsheet",
+          "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+          "license": "Public domain (NASA)"
+        },
+        {
+          "sourceId": "jpl_horizons",
+          "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+          "license": "Public domain (NASA/JPL)"
+        }
+      ],
+      "crossCheck": {
+        "method": "nasa-factsheet-vs-jpl-horizons",
+        "passed": true,
+        "detail": "diameter 2376 vs 2377; mass 0.013 vs 0.013; period 90560 vs 91162.5"
+      },
+      "accessedAt": "2026-12-31"
+    }
+  ]
+}

@@ -1,0 +1,2115 @@
+{
+  "version": 1,
+  "dataset": "sport",
+  "generatedAt": "2026-12-31",
+  "facts": [
+    {
+      "id": "sport:worldcup:1930",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Uruguay",
+        "es": "Uruguay"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1930,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q48432",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1930_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1930",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Uruguay won the 1930 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1934",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Italy",
+        "es": "Italia"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1934,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1477177",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1934_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1934",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Italy won the 1934 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1938",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Italy",
+        "es": "Italia"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1938,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131591",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1938_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1938",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Italy won the 1938 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1950",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Uruguay",
+        "es": "Uruguay"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1950,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q132515",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1950_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1950",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Uruguay won the 1950 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1954",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Germany",
+        "es": "Alemania"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1954,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131075",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1954_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1954",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Germany won the 1954 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1958",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Brazil",
+        "es": "Brasil"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1958,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q132533",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1958_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1958",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Brazil won the 1958 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1962",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Brazil",
+        "es": "Brasil"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1962,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q160813",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1962_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1962",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Brazil won the 1962 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1966",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "United Kingdom",
+        "es": "Reino Unido"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1966,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q134202",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1966_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1966",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm United Kingdom won the 1966 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1970",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Brazil",
+        "es": "Brasil"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1970,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q132664",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1970_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1970",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Brazil won the 1970 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1974",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Germany",
+        "es": "Alemania"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1974,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q166121",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1974_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1974",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Germany won the 1974 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1978",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Argentina",
+        "es": "Argentina"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1978,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q46943",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1978_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1978",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Argentina won the 1978 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1982",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Italy",
+        "es": "Italia"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1982,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q46934",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1982_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1982",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Italy won the 1982 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1986",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Argentina",
+        "es": "Argentina"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1986,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q46938",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1986_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1986",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Argentina won the 1986 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1990",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Germany",
+        "es": "Alemania"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1990,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q132529",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1990_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1990",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Germany won the 1990 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1994",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Brazil",
+        "es": "Brasil"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1994,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q101751",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1994_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1994",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Brazil won the 1994 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:1998",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "France",
+        "es": "Francia"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 1998,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q101730",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/1998_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_1998",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm France won the 1998 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:2002",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Brazil",
+        "es": "Brasil"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 2002,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q47735",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2002_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2002",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Brazil won the 2002 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:2006",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Italy",
+        "es": "Italia"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 2006,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q37285",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2006_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2006",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Italy won the 2006 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:2010",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Spain",
+        "es": "España"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 2010,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q176883",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2010_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2010",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Spain won the 2010 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:2014",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Germany",
+        "es": "Alemania"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 2014,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q79859",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2014_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2014",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Germany won the 2014 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:2018",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "France",
+        "es": "Francia"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 2018,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q170645",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2018_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2018",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm France won the 2018 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:2022",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Argentina",
+        "es": "Argentina"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 2022,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q284163",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2022_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2022",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Argentina won the 2022 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:worldcup:2026",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Spain",
+        "es": "España"
+      },
+      "property": "fifa-world-cup-winner",
+      "value": 2026,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q5020214",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/2026_FIFA_World_Cup",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Copa_Mundial_de_F%C3%BAtbol_de_2026",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Spain won the 2026 World Cup"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q164546:1957",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Alfredo Di Stéfano",
+        "es": "Alfredo Di Stéfano"
+      },
+      "property": "ballon-dor",
+      "value": 1957,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q164546",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q123118:1958",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Raymond Kopa",
+        "es": "Raymond Kopa"
+      },
+      "property": "ballon-dor",
+      "value": 1958,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q123118",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Raymond_Kopa",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Raymond_Kopa",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q164546:1959",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Alfredo Di Stéfano",
+        "es": "Alfredo Di Stéfano"
+      },
+      "property": "ballon-dor",
+      "value": 1959,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q164546",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q220700:1961",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Omar Sívori",
+        "es": "Omar Sívori"
+      },
+      "property": "ballon-dor",
+      "value": 1961,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q220700",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Omar_S%C3%ADvori",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Omar_S%C3%ADvori",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q171583:1966",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Bobby Charlton",
+        "es": "Bobby Charlton"
+      },
+      "property": "ballon-dor",
+      "value": 1966,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q171583",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bobby_Charlton",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Bobby_Charlton",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q201534:1967",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Flórián Albert",
+        "es": "Flórián Albert"
+      },
+      "property": "ballon-dor",
+      "value": 1967,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q201534",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fl%C3%B3ri%C3%A1n_Albert",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Fl%C3%B3ri%C3%A1n_Albert",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": false,
+        "detail": "Ballon d'Or not confirmed in both extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q17163:1971",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Johan Cruyff",
+        "es": "Johan Cruyff"
+      },
+      "property": "ballon-dor",
+      "value": 1971,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q17163",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Johan_Cruyff",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Johan_Cruyff",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q17163:1973",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Johan Cruyff",
+        "es": "Johan Cruyff"
+      },
+      "property": "ballon-dor",
+      "value": 1973,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q17163",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Johan_Cruyff",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Johan_Cruyff",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q17163:1974",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Johan Cruyff",
+        "es": "Johan Cruyff"
+      },
+      "property": "ballon-dor",
+      "value": 1974,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q17163",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Johan_Cruyff",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Johan_Cruyff",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q186691:1975",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Oleh Blokhin",
+        "es": "Oleh Blojín"
+      },
+      "property": "ballon-dor",
+      "value": 1975,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q186691",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Oleg_Blokhin",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Oleh_Bloj%C3%ADn",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q152871:1980",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Karl-Heinz Rummenigge",
+        "es": "Karl-Heinz Rummenigge"
+      },
+      "property": "ballon-dor",
+      "value": 1980,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q152871",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl-Heinz_Rummenigge",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Karl-Heinz_Rummenigge",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q152871:1981",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Karl-Heinz Rummenigge",
+        "es": "Karl-Heinz Rummenigge"
+      },
+      "property": "ballon-dor",
+      "value": 1981,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q152871",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karl-Heinz_Rummenigge",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Karl-Heinz_Rummenigge",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q4261:1983",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Michel Platini",
+        "es": "Michel Platini"
+      },
+      "property": "ballon-dor",
+      "value": 1983,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4261",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michel_Platini",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Michel_Platini",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q4261:1984",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Michel Platini",
+        "es": "Michel Platini"
+      },
+      "property": "ballon-dor",
+      "value": 1984,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4261",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michel_Platini",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Michel_Platini",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q4261:1985",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Michel Platini",
+        "es": "Michel Platini"
+      },
+      "property": "ballon-dor",
+      "value": 1985,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4261",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michel_Platini",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Michel_Platini",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q173972:1987",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Ruud Gullit",
+        "es": "Ruud Gullit"
+      },
+      "property": "ballon-dor",
+      "value": 1987,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q173972",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ruud_Gullit",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Ruud_Gullit",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q483629:1988",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Marco van Basten",
+        "es": "Marco van Basten"
+      },
+      "property": "ballon-dor",
+      "value": 1988,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q483629",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marco_van_Basten",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Marco_van_Basten",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q483629:1989",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Marco van Basten",
+        "es": "Marco van Basten"
+      },
+      "property": "ballon-dor",
+      "value": 1989,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q483629",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marco_van_Basten",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Marco_van_Basten",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q13494:1991",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Jean-Pierre Papin",
+        "es": "Jean-Pierre Papin"
+      },
+      "property": "ballon-dor",
+      "value": 1991,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q13494",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jean-Pierre_Papin",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Jean-Pierre_Papin",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q483629:1992",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Marco van Basten",
+        "es": "Marco van Basten"
+      },
+      "property": "ballon-dor",
+      "value": 1992,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q483629",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marco_van_Basten",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Marco_van_Basten",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q67964:1993",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Roberto Baggio",
+        "es": "Roberto Baggio"
+      },
+      "property": "ballon-dor",
+      "value": 1993,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q67964",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Roberto_Baggio",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Roberto_Baggio",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q187125:1994",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Hristo Stoichkov",
+        "es": "Hristo Stoichkov"
+      },
+      "property": "ballon-dor",
+      "value": 1994,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q187125",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hristo_Stoichkov",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Hristo_Stoichkov",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q57183:1996",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Matthias Sammer",
+        "es": "Matthias Sammer"
+      },
+      "property": "ballon-dor",
+      "value": 1996,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q57183",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Matthias_Sammer",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Matthias_Sammer",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q529207:1997",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Ronaldo",
+        "es": "Ronaldo"
+      },
+      "property": "ballon-dor",
+      "value": 1997,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q529207",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Ronaldo",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q1835:1998",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Zinedine Zidane",
+        "es": "Zinedine Zidane"
+      },
+      "property": "ballon-dor",
+      "value": 1998,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1835",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Zinedine_Zidane",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Zinedine_Zidane",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q483577:1999",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Rivaldo",
+        "es": "Rivaldo"
+      },
+      "property": "ballon-dor",
+      "value": 1999,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q483577",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rivaldo",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Rivaldo",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q483145:2000",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Luís Figo",
+        "es": "Luís Figo"
+      },
+      "property": "ballon-dor",
+      "value": 2000,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q483145",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Figo",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Lu%C3%ADs_Figo",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q128829:2001",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Michael Owen",
+        "es": "Michael Owen"
+      },
+      "property": "ballon-dor",
+      "value": 2001,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q128829",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michael_Owen",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Michael_Owen",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q529207:2002",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Ronaldo",
+        "es": "Ronaldo"
+      },
+      "property": "ballon-dor",
+      "value": 2002,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q529207",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Ronaldo",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q171295:2003",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Pavel Nedvěd",
+        "es": "Pavel Nedvěd"
+      },
+      "property": "ballon-dor",
+      "value": 2003,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q171295",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Pavel_Nedv%C4%9Bd",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Pavel_Nedv%C4%9Bd",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q41244:2004",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Andriy Shevchenko",
+        "es": "Andriy Shevchenko"
+      },
+      "property": "ballon-dor",
+      "value": 2004,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q41244",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Andriy_Shevchenko",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Andriy_Shevchenko",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q39444:2005",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Ronaldinho",
+        "es": "Ronaldinho"
+      },
+      "property": "ballon-dor",
+      "value": 2005,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q39444",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ronaldinho",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Ronaldinho",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q102027:2006",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Fabio Cannavaro",
+        "es": "Fabio Cannavaro"
+      },
+      "property": "ballon-dor",
+      "value": 2006,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q102027",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fabio_Cannavaro",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Fabio_Cannavaro",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q531814:2007",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Kaká",
+        "es": "Kaká"
+      },
+      "property": "ballon-dor",
+      "value": 2007,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q531814",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kak%C3%A1",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Kak%C3%A1",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q1912:2022",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Karim Benzema",
+        "es": "Karim Benzema"
+      },
+      "property": "ballon-dor",
+      "value": 2022,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1912",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Karim_Benzema",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Karim_Benzema",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q20994118:2024",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Rodri",
+        "es": "Rodri Hernández"
+      },
+      "property": "ballon-dor",
+      "value": 2024,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q20994118",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rodri",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Rodri_Hern%C3%A1ndez",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q27995553:2024",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Aitana Bonmatí",
+        "es": "Aitana Bonmatí"
+      },
+      "property": "ballon-dor",
+      "value": 2024,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q27995553",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Aitana_Bonmat%C3%AD",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q20851003:2025",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Ousmane Dembélé",
+        "es": "Ousmane Dembélé"
+      },
+      "property": "ballon-dor",
+      "value": 2025,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q20851003",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "sport:ballon:Q969725:2026",
+      "dataset": "sport",
+      "category": "sport",
+      "entity": {
+        "en": "Harry Kane",
+        "es": "Harry Kane"
+      },
+      "property": "ballon-dor",
+      "value": 2026,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q969725",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Harry_Kane",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Harry_Kane",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-mention",
+        "passed": true,
+        "detail": "EN/ES Wikipedia extracts confirm Ballon d'Or"
+      },
+      "accessedAt": "2026-12-31"
+    }
+  ]
+}

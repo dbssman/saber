@@ -795,6 +795,3507 @@
         "es": "Britannica — Elefante africano"
       },
       "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "siz-src-79137246",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1109",
+      "sourceTitle": {
+        "en": "Wikidata — Protactinium / Palladium: atomic mass",
+        "es": "Wikidata — Protactinio / Paladio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Pa-Pd",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Pa-Pd",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1109",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/91",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/46",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/46",
+      "answer": 2.17,
+      "min": 0.72,
+      "max": 6.51,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Protactinium than Palladium?",
+        "es": "¿Cuántas veces más pesado es Protactinio que Paladio?"
+      },
+      "hint": {
+        "en": "Between 0.72× and 6.51×.",
+        "es": "Entre 0,72 y 6,51 veces."
+      },
+      "explain": {
+        "en": "Protactinium has an atomic mass of about 231.04 u and Palladium about 106.42 u, so roughly 2.17 times heavier.",
+        "es": "Protactinio tiene una masa atómica de unos 231,04 u y Paladio unos 106,42 u: unas 2,17 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-dd39a486",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — mass",
+        "es": "NASA NSSDC — masa planetaria"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:space:mass:uranus-mercury",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "sizing:space:mass:uranus-mercury",
+        "template": "mass-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 263,
+      "min": 87.7,
+      "max": 789,
+      "unit": {
+        "en": "× more massive",
+        "es": "× más masivo"
+      },
+      "question": {
+        "en": "About how many times more massive is Uranus than Mercury?",
+        "es": "¿Cuántas veces más masivo es Urano que Mercurio?"
+      },
+      "hint": {
+        "en": "Between 87.7× and 789×.",
+        "es": "Entre 87,7 y 789 veces."
+      },
+      "explain": {
+        "en": "Uranus has about 8,680 × 10²² kg versus Mercury at 33.0 × 10²² kg, about 263 times.",
+        "es": "Urano tiene unos 8.680 × 10²² kg frente a Mercurio con 33,0 × 10²² kg: unas 263 veces."
+      }
+    },
+    {
+      "id": "siz-src-d6cbc92a",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1096",
+      "sourceTitle": {
+        "en": "Wikidata — Tin / Carbon: atomic mass",
+        "es": "Wikidata — Estaño / Carbono: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Sn-C",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Sn-C",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1096",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/50",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/6",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/6",
+      "answer": 9.88,
+      "min": 3.29,
+      "max": 29.64,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Tin than Carbon?",
+        "es": "¿Cuántas veces más pesado es Estaño que Carbono?"
+      },
+      "hint": {
+        "en": "Between 3.29× and 29.64×.",
+        "es": "Entre 3,29 y 29,64 veces."
+      },
+      "explain": {
+        "en": "Tin has an atomic mass of about 118.71 u and Carbon about 12.01 u, so roughly 9.88 times heavier.",
+        "es": "Estaño tiene una masa atómica de unos 118,71 u y Carbono unos 12,01 u: unas 9,88 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-a674be1d",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — mass",
+        "es": "NASA NSSDC — masa planetaria"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:space:mass:earth-mars",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "sizing:space:mass:earth-mars",
+        "template": "mass-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 9.3,
+      "min": 3.1,
+      "max": 27.9,
+      "unit": {
+        "en": "× more massive",
+        "es": "× más masivo"
+      },
+      "question": {
+        "en": "About how many times more massive is Earth than Mars?",
+        "es": "¿Cuántas veces más masivo es Tierra que Marte?"
+      },
+      "hint": {
+        "en": "Between 3.1× and 27.9×.",
+        "es": "Entre 3,1 y 27,9 veces."
+      },
+      "explain": {
+        "en": "Earth has about 597 × 10²² kg versus Mars at 64.2 × 10²² kg, about 9.3 times.",
+        "es": "Tierra tiene unos 597 × 10²² kg frente a Marte con 64,2 × 10²² kg: unas 9,3 veces."
+      }
+    },
+    {
+      "id": "siz-src-7d4a784d",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1128",
+      "sourceTitle": {
+        "en": "Wikidata — Radium / Argon: atomic mass",
+        "es": "Wikidata — Radio / Argón: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Ra-Ar",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Ra-Ar",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1128",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/88",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/18",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/18",
+      "answer": 5.66,
+      "min": 1.89,
+      "max": 16.98,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Radium than Argon?",
+        "es": "¿Cuántas veces más pesado es Radio que Argón?"
+      },
+      "hint": {
+        "en": "Between 1.89× and 16.98×.",
+        "es": "Entre 1,89 y 16,98 veces."
+      },
+      "explain": {
+        "en": "Radium has an atomic mass of about 226.03 u and Argon about 39.90 u, so roughly 5.66 times heavier.",
+        "es": "Radio tiene una masa atómica de unos 226,03 u y Argón unos 39,90 u: unas 5,66 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-fe330d1c",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/VUT/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:VUT-WSM",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:VUT-WSM",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/VUT/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 4.3,
+      "min": 1.1,
+      "max": 17.2,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is Vanuatu than Samoa?",
+        "es": "En superficie, ¿cuántas veces más grande es Vanuatu que Samoa?"
+      },
+      "hint": {
+        "en": "Between 1.1× and 17.2×.",
+        "es": "Entre 1,1 y 17,2 veces."
+      },
+      "explain": {
+        "en": "Vanuatu covers about 12,189 km² versus Samoa at 2,840 km², roughly 4,3 times.",
+        "es": "Vanuatu mide unos 12.189 km² frente a Samoa con 2.840 km²: unas 4,3 veces."
+      }
+    },
+    {
+      "id": "siz-src-4cfab60d",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — mass",
+        "es": "NASA NSSDC — masa planetaria"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:space:mass:jupiter-neptune",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "sizing:space:mass:jupiter-neptune",
+        "template": "mass-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 18.6,
+      "min": 6.2,
+      "max": 55.8,
+      "unit": {
+        "en": "× more massive",
+        "es": "× más masivo"
+      },
+      "question": {
+        "en": "About how many times more massive is Jupiter than Neptune?",
+        "es": "¿Cuántas veces más masivo es Júpiter que Neptuno?"
+      },
+      "hint": {
+        "en": "Between 6.2× and 55.8×.",
+        "es": "Entre 6,2 y 55,8 veces."
+      },
+      "explain": {
+        "en": "Jupiter has about 189,800 × 10²² kg versus Neptune at 10,200.0 × 10²² kg, about 18.6 times.",
+        "es": "Júpiter tiene unos 189.800 × 10²² kg frente a Neptuno con 10.200,0 × 10²² kg: unas 18,6 veces."
+      }
+    },
+    {
+      "id": "siz-src-775a1b8d",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1898",
+      "sourceTitle": {
+        "en": "Wikidata — Mendelevium / Carbon: atomic mass",
+        "es": "Wikidata — Mendelevio / Carbono: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Md-C",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Md-C",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1898",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/101",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/6",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/6",
+      "answer": 21.49,
+      "min": 7.16,
+      "max": 64.47,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Mendelevium than Carbon?",
+        "es": "¿Cuántas veces más pesado es Mendelevio que Carbono?"
+      },
+      "hint": {
+        "en": "Between 7.16× and 64.47×.",
+        "es": "Entre 7,16 y 64,47 veces."
+      },
+      "explain": {
+        "en": "Mendelevium has an atomic mass of about 258.10 u and Carbon about 12.01 u, so roughly 21.49 times heavier.",
+        "es": "Mendelevio tiene una masa atómica de unos 258,10 u y Carbono unos 12,01 u: unas 21,49 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-a2e23316",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/JAM/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:JAM-TTO",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:JAM-TTO",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/JAM/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 2.1,
+      "min": 0.5,
+      "max": 8.4,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is Jamaica than Trinidad and Tobago?",
+        "es": "En superficie, ¿cuántas veces más grande es Jamaica que Trinidad y Tobago?"
+      },
+      "hint": {
+        "en": "Between 0.5× and 8.4×.",
+        "es": "Entre 0,5 y 8,4 veces."
+      },
+      "explain": {
+        "en": "Jamaica covers about 10,991 km² versus Trinidad and Tobago at 5,128 km², roughly 2,1 times.",
+        "es": "Jamaica mide unos 10.991 km² frente a Trinidad y Tobago con 5.128 km²: unas 2,1 veces."
+      }
+    },
+    {
+      "id": "siz-src-3d7976ca",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — mass",
+        "es": "NASA NSSDC — masa planetaria"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:space:mass:saturn-mars",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "sizing:space:mass:saturn-mars",
+        "template": "mass-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 884.7,
+      "min": 294.9,
+      "max": 2654.1,
+      "unit": {
+        "en": "× more massive",
+        "es": "× más masivo"
+      },
+      "question": {
+        "en": "About how many times more massive is Saturn than Mars?",
+        "es": "¿Cuántas veces más masivo es Saturno que Marte?"
+      },
+      "hint": {
+        "en": "Between 294.9× and 2654.1×.",
+        "es": "Entre 294,9 y 2654,1 veces."
+      },
+      "explain": {
+        "en": "Saturn has about 56,800 × 10²² kg versus Mars at 64.2 × 10²² kg, about 884.7 times.",
+        "es": "Saturno tiene unos 56.800 × 10²² kg frente a Marte con 64,2 × 10²² kg: unas 884,7 veces."
+      }
+    },
+    {
+      "id": "siz-src-517e4824",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q895",
+      "sourceTitle": {
+        "en": "Wikidata — Rubidium / Argon: atomic mass",
+        "es": "Wikidata — Rubidio / Argón: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Rb-Ar",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Rb-Ar",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q895",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/37",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/18",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/18",
+      "answer": 2.14,
+      "min": 0.71,
+      "max": 6.42,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Rubidium than Argon?",
+        "es": "¿Cuántas veces más pesado es Rubidio que Argón?"
+      },
+      "hint": {
+        "en": "Between 0.71× and 6.42×.",
+        "es": "Entre 0,71 y 6,42 veces."
+      },
+      "explain": {
+        "en": "Rubidium has an atomic mass of about 85.47 u and Argon about 39.90 u, so roughly 2.14 times heavier.",
+        "es": "Rubidio tiene una masa atómica de unos 85,47 u y Argón unos 39,90 u: unas 2,14 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-744bff8f",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/CHL/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:CHL-PRY",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:CHL-PRY",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/CHL/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 1.9,
+      "min": 0.5,
+      "max": 7.6,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is Chile than Paraguay?",
+        "es": "En superficie, ¿cuántas veces más grande es Chile que Paraguay?"
+      },
+      "hint": {
+        "en": "Between 0.5× and 7.6×.",
+        "es": "Entre 0,5 y 7,6 veces."
+      },
+      "explain": {
+        "en": "Chile covers about 756,556 km² versus Paraguay at 406,752 km², roughly 1,9 times.",
+        "es": "Chile mide unos 756.556 km² frente a Paraguay con 406.752 km²: unas 1,9 veces."
+      }
+    },
+    {
+      "id": "siz-src-f5828b2d",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — mass",
+        "es": "NASA NSSDC — masa planetaria"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:space:mass:mars-pluto",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "sizing:space:mass:mars-pluto",
+        "template": "mass-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 49.4,
+      "min": 16.5,
+      "max": 148.2,
+      "unit": {
+        "en": "× more massive",
+        "es": "× más masivo"
+      },
+      "question": {
+        "en": "About how many times more massive is Mars than Pluto?",
+        "es": "¿Cuántas veces más masivo es Marte que Plutón?"
+      },
+      "hint": {
+        "en": "Between 16.5× and 148.2×.",
+        "es": "Entre 16,5 y 148,2 veces."
+      },
+      "explain": {
+        "en": "Mars has about 64 × 10²² kg versus Pluto at 1.3 × 10²² kg, about 49.4 times.",
+        "es": "Marte tiene unos 64 × 10²² kg frente a Plutón con 1,3 × 10²² kg: unas 49,4 veces."
+      }
+    },
+    {
+      "id": "siz-src-743dc58b",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1252",
+      "sourceTitle": {
+        "en": "Wikidata — Hassium / Boron: atomic mass",
+        "es": "Wikidata — Hasio / Boro: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Hs-B",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Hs-B",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1252",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/108",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/5",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/5",
+      "answer": 25.08,
+      "min": 8.36,
+      "max": 75.24,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Hassium than Boron?",
+        "es": "¿Cuántas veces más pesado es Hasio que Boro?"
+      },
+      "hint": {
+        "en": "Between 8.36× and 75.24×.",
+        "es": "Entre 8,36 y 75,24 veces."
+      },
+      "explain": {
+        "en": "Hassium has an atomic mass of about 271.14 u and Boron about 10.81 u, so roughly 25.08 times heavier.",
+        "es": "Hasio tiene una masa atómica de unos 271,14 u y Boro unos 10,81 u: unas 25,08 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-47e1fe90",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/AUS/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:AUS-PNG",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:AUS-PNG",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/AUS/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 16.7,
+      "min": 4.2,
+      "max": 66.8,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is Australia than Papua New Guinea?",
+        "es": "En superficie, ¿cuántas veces más grande es Australia que Papúa Nueva Guinea?"
+      },
+      "hint": {
+        "en": "Between 4.2× and 66.8×.",
+        "es": "Entre 4,2 y 66,8 veces."
+      },
+      "explain": {
+        "en": "Australia covers about 7,741,220 km² versus Papua New Guinea at 462,840 km², roughly 16,7 times.",
+        "es": "Australia mide unos 7.741.220 km² frente a Papúa Nueva Guinea con 462.840 km²: unas 16,7 veces."
+      }
+    },
+    {
+      "id": "siz-src-7f14f1ed",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — mass",
+        "es": "NASA NSSDC — masa planetaria"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:space:mass:venus-moon",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "sizing:space:mass:venus-moon",
+        "template": "mass-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 66.7,
+      "min": 22.2,
+      "max": 200.1,
+      "unit": {
+        "en": "× more massive",
+        "es": "× más masivo"
+      },
+      "question": {
+        "en": "About how many times more massive is Venus than the Moon?",
+        "es": "¿Cuántas veces más masivo es Venus que la Luna?"
+      },
+      "hint": {
+        "en": "Between 22.2× and 200.1×.",
+        "es": "Entre 22,2 y 200,1 veces."
+      },
+      "explain": {
+        "en": "Venus has about 487 × 10²² kg versus the Moon at 7.3 × 10²² kg, about 66.7 times.",
+        "es": "Venus tiene unos 487 × 10²² kg frente a la Luna con 7,3 × 10²² kg: unas 66,7 veces."
+      }
+    },
+    {
+      "id": "siz-src-b0a731a2",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1304",
+      "sourceTitle": {
+        "en": "Wikidata — Livermorium / Potassium: atomic mass",
+        "es": "Wikidata — Livermorio / Potasio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Lv-K",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Lv-K",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1304",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/116",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/19",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/19",
+      "answer": 7.5,
+      "min": 2.5,
+      "max": 22.5,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Livermorium than Potassium?",
+        "es": "¿Cuántas veces más pesado es Livermorio que Potasio?"
+      },
+      "hint": {
+        "en": "Between 2.50× and 22.50×.",
+        "es": "Entre 2,50 y 22,50 veces."
+      },
+      "explain": {
+        "en": "Livermorium has an atomic mass of about 293.20 u and Potassium about 39.10 u, so roughly 7.50 times heavier.",
+        "es": "Livermorio tiene una masa atómica de unos 293,20 u y Potasio unos 39,10 u: unas 7,50 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-8eddc616",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/RUS/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:RUS-UKR",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:RUS-UKR",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/RUS/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 28.4,
+      "min": 7.1,
+      "max": 113.6,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is Russia than Ukraine?",
+        "es": "En superficie, ¿cuántas veces más grande es Rusia que Ucrania?"
+      },
+      "hint": {
+        "en": "Between 7.1× and 113.6×.",
+        "es": "Entre 7,1 y 113,6 veces."
+      },
+      "explain": {
+        "en": "Russia covers about 17,125,190 km² versus Ukraine at 603,550 km², roughly 28,4 times.",
+        "es": "Rusia mide unos 17.125.190 km² frente a Ucrania con 603.550 km²: unas 28,4 veces."
+      }
+    },
+    {
+      "id": "siz-src-cd8ee9e4",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — mass",
+        "es": "NASA NSSDC — masa planetaria"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:space:mass:mercury-moon",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "sizing:space:mass:mercury-moon",
+        "template": "mass-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 4.5,
+      "min": 1.5,
+      "max": 13.5,
+      "unit": {
+        "en": "× more massive",
+        "es": "× más masivo"
+      },
+      "question": {
+        "en": "About how many times more massive is Mercury than the Moon?",
+        "es": "¿Cuántas veces más masivo es Mercurio que la Luna?"
+      },
+      "hint": {
+        "en": "Between 1.5× and 13.5×.",
+        "es": "Entre 1,5 y 13,5 veces."
+      },
+      "explain": {
+        "en": "Mercury has about 33 × 10²² kg versus the Moon at 7.3 × 10²² kg, about 4.5 times.",
+        "es": "Mercurio tiene unos 33 × 10²² kg frente a la Luna con 7,3 × 10²² kg: unas 4,5 veces."
+      }
+    },
+    {
+      "id": "siz-src-5e0c7b63",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1843",
+      "sourceTitle": {
+        "en": "Wikidata — Dysprosium / Phosphorus: atomic mass",
+        "es": "Wikidata — Disprosio / Fósforo: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Dy-P",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Dy-P",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1843",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/66",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/15",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/15",
+      "answer": 5.25,
+      "min": 1.75,
+      "max": 15.75,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Dysprosium than Phosphorus?",
+        "es": "¿Cuántas veces más pesado es Disprosio que Fósforo?"
+      },
+      "hint": {
+        "en": "Between 1.75× and 15.75×.",
+        "es": "Entre 1,75 y 15,75 veces."
+      },
+      "explain": {
+        "en": "Dysprosium has an atomic mass of about 162.50 u and Phosphorus about 30.97 u, so roughly 5.25 times heavier.",
+        "es": "Disprosio tiene una masa atómica de unos 162,50 u y Fósforo unos 30,97 u: unas 5,25 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-358a0006",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/SWZ/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:SWZ-CPV",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:SWZ-CPV",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/SWZ/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 4.3,
+      "min": 1.1,
+      "max": 17.2,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is Eswatini than Cape Verde?",
+        "es": "En superficie, ¿cuántas veces más grande es Suazilandia que Cabo Verde?"
+      },
+      "hint": {
+        "en": "Between 1.1× and 17.2×.",
+        "es": "Entre 1,1 y 17,2 veces."
+      },
+      "explain": {
+        "en": "Eswatini covers about 17,364 km² versus Cape Verde at 4,030 km², roughly 4,3 times.",
+        "es": "Suazilandia mide unos 17.364 km² frente a Cabo Verde con 4.030 km²: unas 4,3 veces."
+      }
+    },
+    {
+      "id": "siz-src-d3f66347",
+      "category": "space",
+      "status": "published",
+      "source": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+      "sourceTitle": {
+        "en": "NASA NSSDC Planetary Fact Sheet — mass",
+        "es": "NASA NSSDC — masa planetaria"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:space:mass:neptune-mars",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts. Shared authoritative table cited for multiple distinct facts; see provenance.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "space",
+        "factId": "sizing:space:mass:neptune-mars",
+        "template": "mass-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "nasa_factsheet",
+            "url": "https://nssdc.gsfc.nasa.gov/planetary/factsheet/",
+            "license": "Public domain (NASA)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "jpl_horizons",
+            "url": "https://ssd.jpl.nasa.gov/api/horizons.api",
+            "license": "Public domain (NASA/JPL)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "nasa-factsheet-vs-jpl-horizons",
+          "sources": [
+            "nasa_factsheet",
+            "jpl_horizons"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://ssd.jpl.nasa.gov/api/horizons.api",
+      "sharedSource": true,
+      "answer": 158.9,
+      "min": 53,
+      "max": 476.7,
+      "unit": {
+        "en": "× more massive",
+        "es": "× más masivo"
+      },
+      "question": {
+        "en": "About how many times more massive is Neptune than Mars?",
+        "es": "¿Cuántas veces más masivo es Neptuno que Marte?"
+      },
+      "hint": {
+        "en": "Between 53× and 476.7×.",
+        "es": "Entre 53 y 476,7 veces."
+      },
+      "explain": {
+        "en": "Neptune has about 10,200 × 10²² kg versus Mars at 64.2 × 10²² kg, about 158.9 times.",
+        "es": "Neptuno tiene unos 10.200 × 10²² kg frente a Marte con 64,2 × 10²² kg: unas 158,9 veces."
+      }
+    },
+    {
+      "id": "siz-src-68e4eac1",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1115",
+      "sourceTitle": {
+        "en": "Wikidata — Thorium / Potassium: atomic mass",
+        "es": "Wikidata — Torio / Potasio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Th-K",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Th-K",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1115",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/90",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/19",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/19",
+      "answer": 5.93,
+      "min": 1.98,
+      "max": 17.79,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Thorium than Potassium?",
+        "es": "¿Cuántas veces más pesado es Torio que Potasio?"
+      },
+      "hint": {
+        "en": "Between 1.98× and 17.79×.",
+        "es": "Entre 1,98 y 17,79 veces."
+      },
+      "explain": {
+        "en": "Thorium has an atomic mass of about 232.04 u and Potassium about 39.10 u, so roughly 5.93 times heavier.",
+        "es": "Torio tiene una masa atómica de unos 232,04 u y Potasio unos 39,10 u: unas 5,93 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-f1fc8333",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/NZL/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:NZL-SLB",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:NZL-SLB",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/NZL/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 9.4,
+      "min": 2.4,
+      "max": 37.6,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is New Zealand than Solomon Islands?",
+        "es": "En superficie, ¿cuántas veces más grande es Nueva Zelanda que Islas Salomón?"
+      },
+      "hint": {
+        "en": "Between 2.4× and 37.6×.",
+        "es": "Entre 2,4 y 37,6 veces."
+      },
+      "explain": {
+        "en": "New Zealand covers about 267,710 km² versus Solomon Islands at 28,446 km², roughly 9,4 times.",
+        "es": "Nueva Zelanda mide unos 267.710 km² frente a Islas Salomón con 28.446 km²: unas 9,4 veces."
+      }
+    },
+    {
+      "id": "siz-src-2755cc2e",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1046",
+      "sourceTitle": {
+        "en": "Wikidata — Niobium / Potassium: atomic mass",
+        "es": "Wikidata — Niobio / Potasio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Nb-K",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Nb-K",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1046",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/41",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/19",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/19",
+      "answer": 2.38,
+      "min": 0.79,
+      "max": 7.14,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Niobium than Potassium?",
+        "es": "¿Cuántas veces más pesado es Niobio que Potasio?"
+      },
+      "hint": {
+        "en": "Between 0.79× and 7.14×.",
+        "es": "Entre 0,79 y 7,14 veces."
+      },
+      "explain": {
+        "en": "Niobium has an atomic mass of about 92.91 u and Potassium about 39.10 u, so roughly 2.38 times heavier.",
+        "es": "Niobio tiene una masa atómica de unos 92,91 u y Potasio unos 39,10 u: unas 2,38 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-3dee71fe",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/LBN/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:LBN-BRN",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:LBN-BRN",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/LBN/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 1.8,
+      "min": 0.5,
+      "max": 7.2,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is Lebanon than Brunei?",
+        "es": "En superficie, ¿cuántas veces más grande es Líbano que Brunei?"
+      },
+      "hint": {
+        "en": "Between 0.5× and 7.2×.",
+        "es": "Entre 0,5 y 7,2 veces."
+      },
+      "explain": {
+        "en": "Lebanon covers about 10,452 km² versus Brunei at 5,770 km², roughly 1,8 times.",
+        "es": "Líbano mide unos 10.452 km² frente a Brunei con 5.770 km²: unas 1,8 veces."
+      }
+    },
+    {
+      "id": "siz-src-1604dec3",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1106",
+      "sourceTitle": {
+        "en": "Wikidata — Xenon / Cobalt: atomic mass",
+        "es": "Wikidata — Xenón / Cobalto: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Xe-Co",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Xe-Co",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1106",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/54",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/27",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/27",
+      "answer": 2.23,
+      "min": 0.74,
+      "max": 6.69,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Xenon than Cobalt?",
+        "es": "¿Cuántas veces más pesado es Xenón que Cobalto?"
+      },
+      "hint": {
+        "en": "Between 0.74× and 6.69×.",
+        "es": "Entre 0,74 y 6,69 veces."
+      },
+      "explain": {
+        "en": "Xenon has an atomic mass of about 131.29 u and Cobalt about 58.93 u, so roughly 2.23 times heavier.",
+        "es": "Xenón tiene una masa atómica de unos 131,29 u y Cobalto unos 58,93 u: unas 2,23 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-33acfe97",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/TGO/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:TGO-LSO",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:TGO-LSO",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/TGO/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 1.9,
+      "min": 0.5,
+      "max": 7.6,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is Togo than Lesotho?",
+        "es": "En superficie, ¿cuántas veces más grande es Togo que Lesotho?"
+      },
+      "hint": {
+        "en": "Between 0.5× and 7.6×.",
+        "es": "Entre 0,5 y 7,6 veces."
+      },
+      "explain": {
+        "en": "Togo covers about 56,785 km² versus Lesotho at 30,360 km², roughly 1,9 times.",
+        "es": "Togo mide unos 56.785 km² frente a Lesotho con 30.360 km²: unas 1,9 veces."
+      }
+    },
+    {
+      "id": "siz-src-25e96da6",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1234",
+      "sourceTitle": {
+        "en": "Wikidata — Seaborgium / Magnesium: atomic mass",
+        "es": "Wikidata — Seaborgio / Magnesio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Sg-Mg",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Sg-Mg",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1234",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/106",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/12",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/12",
+      "answer": 11.07,
+      "min": 3.69,
+      "max": 33.21,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Seaborgium than Magnesium?",
+        "es": "¿Cuántas veces más pesado es Seaborgio que Magnesio?"
+      },
+      "hint": {
+        "en": "Between 3.69× and 33.21×.",
+        "es": "Entre 3,69 y 33,21 veces."
+      },
+      "explain": {
+        "en": "Seaborgium has an atomic mass of about 269.13 u and Magnesium about 24.30 u, so roughly 11.07 times heavier.",
+        "es": "Seaborgio tiene una masa atómica de unos 269,13 u y Magnesio unos 24,30 u: unas 11,07 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-70941b69",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/CRI/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:CRI-HTI",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:CRI-HTI",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/CRI/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 1.8,
+      "min": 0.5,
+      "max": 7.2,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is Costa Rica than Haiti?",
+        "es": "En superficie, ¿cuántas veces más grande es Costa Rica que Haití?"
+      },
+      "hint": {
+        "en": "Between 0.5× and 7.2×.",
+        "es": "Entre 0,5 y 7,2 veces."
+      },
+      "explain": {
+        "en": "Costa Rica covers about 51,100 km² versus Haiti at 27,750 km², roughly 1,8 times.",
+        "es": "Costa Rica mide unos 51.100 km² frente a Haití con 27.750 km²: unas 1,8 veces."
+      }
+    },
+    {
+      "id": "siz-src-a5d139c6",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1876",
+      "sourceTitle": {
+        "en": "Wikidata — Curium / Iron: atomic mass",
+        "es": "Wikidata — Curio / Hierro: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Cm-Fe",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Cm-Fe",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1876",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/96",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/26",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/26",
+      "answer": 4.42,
+      "min": 1.47,
+      "max": 13.26,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Curium than Iron?",
+        "es": "¿Cuántas veces más pesado es Curio que Hierro?"
+      },
+      "hint": {
+        "en": "Between 1.47× and 13.26×.",
+        "es": "Entre 1,47 y 13,26 veces."
+      },
+      "explain": {
+        "en": "Curium has an atomic mass of about 247.07 u and Iron about 55.84 u, so roughly 4.42 times heavier.",
+        "es": "Curio tiene una masa atómica de unos 247,07 u y Hierro unos 55,84 u: unas 4,42 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-96f6af26",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/BRA/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:BRA-ARG",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:BRA-ARG",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/BRA/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 3.1,
+      "min": 0.8,
+      "max": 12.4,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is Brazil than Argentina?",
+        "es": "En superficie, ¿cuántas veces más grande es Brasil que Argentina?"
+      },
+      "hint": {
+        "en": "Between 0.8× and 12.4×.",
+        "es": "Entre 0,8 y 12,4 veces."
+      },
+      "explain": {
+        "en": "Brazil covers about 8,510,420 km² versus Argentina at 2,780,400 km², roughly 3,1 times.",
+        "es": "Brasil mide unos 8.510.420 km² frente a Argentina con 2.780.400 km²: unas 3,1 veces."
+      }
+    },
+    {
+      "id": "siz-src-cd652803",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1266",
+      "sourceTitle": {
+        "en": "Wikidata — Darmstadtium / Manganese: atomic mass",
+        "es": "Wikidata — Darmstatio / Manganeso: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Ds-Mn",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Ds-Mn",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1266",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/110",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/25",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/25",
+      "answer": 5.14,
+      "min": 1.71,
+      "max": 15.42,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Darmstadtium than Manganese?",
+        "es": "¿Cuántas veces más pesado es Darmstatio que Manganeso?"
+      },
+      "hint": {
+        "en": "Between 1.71× and 15.42×.",
+        "es": "Entre 1,71 y 15,42 veces."
+      },
+      "explain": {
+        "en": "Darmstadtium has an atomic mass of about 282.17 u and Manganese about 54.94 u, so roughly 5.14 times heavier.",
+        "es": "Darmstatio tiene una masa atómica de unos 282,17 u y Manganeso unos 54,94 u: unas 5,14 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-3712cdf4",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/LKA/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:LKA-BTN",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:LKA-BTN",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/LKA/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 1.7,
+      "min": 0.5,
+      "max": 6.8,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is Sri Lanka than Bhutan?",
+        "es": "En superficie, ¿cuántas veces más grande es Sri Lanka que Bután?"
+      },
+      "hint": {
+        "en": "Between 0.5× and 6.8×.",
+        "es": "Entre 0,5 y 6,8 veces."
+      },
+      "explain": {
+        "en": "Sri Lanka covers about 65,610 km² versus Bhutan at 38,390 km², roughly 1,7 times.",
+        "es": "Sri Lanka mide unos 65.610 km² frente a Bután con 38.390 km²: unas 1,7 veces."
+      }
+    },
+    {
+      "id": "siz-src-2ef26f62",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q877",
+      "sourceTitle": {
+        "en": "Wikidata — Iridium / Sodium: atomic mass",
+        "es": "Wikidata — Iridio / Sodio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Ir-Na",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Ir-Na",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q877",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/77",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/11",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/11",
+      "answer": 8.36,
+      "min": 2.79,
+      "max": 25.08,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Iridium than Sodium?",
+        "es": "¿Cuántas veces más pesado es Iridio que Sodio?"
+      },
+      "hint": {
+        "en": "Between 2.79× and 25.08×.",
+        "es": "Entre 2,79 y 25,08 veces."
+      },
+      "explain": {
+        "en": "Iridium has an atomic mass of about 192.22 u and Sodium about 22.99 u, so roughly 8.36 times heavier.",
+        "es": "Iridio tiene una masa atómica de unos 192,22 u y Sodio unos 22,99 u: unas 8,36 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-082a6a01",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/CHN/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:CHN-IND",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:CHN-IND",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/CHN/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 2.9,
+      "min": 0.7,
+      "max": 11.6,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is China than India?",
+        "es": "En superficie, ¿cuántas veces más grande es China que India?"
+      },
+      "hint": {
+        "en": "Between 0.7× and 11.6×.",
+        "es": "Entre 0,7 y 11,6 veces."
+      },
+      "explain": {
+        "en": "China covers about 9,562,910 km² versus India at 3,287,263 km², roughly 2,9 times.",
+        "es": "China mide unos 9.562.910 km² frente a India con 3.287.263 km²: unas 2,9 veces."
+      }
+    },
+    {
+      "id": "siz-src-99b10969",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1892",
+      "sourceTitle": {
+        "en": "Wikidata — Einsteinium / Palladium: atomic mass",
+        "es": "Wikidata — Einstenio / Paladio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Es-Pd",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Es-Pd",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1892",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/99",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/46",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/46",
+      "answer": 2.37,
+      "min": 0.79,
+      "max": 7.11,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Einsteinium than Palladium?",
+        "es": "¿Cuántas veces más pesado es Einstenio que Paladio?"
+      },
+      "hint": {
+        "en": "Between 0.79× and 7.11×.",
+        "es": "Entre 0,79 y 7,11 veces."
+      },
+      "explain": {
+        "en": "Einsteinium has an atomic mass of about 252.08 u and Palladium about 106.42 u, so roughly 2.37 times heavier.",
+        "es": "Einstenio tiene una masa atómica de unos 252,08 u y Paladio unos 106,42 u: unas 2,37 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-f9905297",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/CYP/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:CYP-LUX",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:CYP-LUX",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/CYP/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 3.6,
+      "min": 0.9,
+      "max": 14.4,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is Cyprus than Luxembourg?",
+        "es": "En superficie, ¿cuántas veces más grande es Chipre que Luxemburgo?"
+      },
+      "hint": {
+        "en": "Between 0.9× and 14.4×.",
+        "es": "Entre 0,9 y 14,4 veces."
+      },
+      "explain": {
+        "en": "Cyprus covers about 9,250 km² versus Luxembourg at 2,590 km², roughly 3,6 times.",
+        "es": "Chipre mide unos 9.250 km² frente a Luxemburgo con 2.590 km²: unas 3,6 veces."
+      }
+    },
+    {
+      "id": "siz-src-4280b5f9",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1882",
+      "sourceTitle": {
+        "en": "Wikidata — Berkelium / Strontium: atomic mass",
+        "es": "Wikidata — Berkelio / Estroncio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Bk-Sr",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Bk-Sr",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1882",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/97",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/38",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/38",
+      "answer": 2.82,
+      "min": 0.94,
+      "max": 8.46,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Berkelium than Strontium?",
+        "es": "¿Cuántas veces más pesado es Berkelio que Estroncio?"
+      },
+      "hint": {
+        "en": "Between 0.94× and 8.46×.",
+        "es": "Entre 0,94 y 8,46 veces."
+      },
+      "explain": {
+        "en": "Berkelium has an atomic mass of about 247.07 u and Strontium about 87.62 u, so roughly 2.82 times heavier.",
+        "es": "Berkelio tiene una masa atómica de unos 247,07 u y Estroncio unos 87,62 u: unas 2,82 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-4a7ad10a",
+      "category": "geography",
+      "status": "published",
+      "source": "https://api.worldbank.org/v2/country/MNG/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+      "sourceTitle": {
+        "en": "World Bank Open Data — surface areas",
+        "es": "Banco Mundial — superficies"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:countries:area:MNG-PAK",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "countries",
+        "factId": "sizing:countries:area:MNG-PAK",
+        "template": "area-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "worldbank_area",
+            "url": "https://api.worldbank.org/v2/country/MNG/indicator/AG.SRF.TOTL.K2?format=json&date=2024",
+            "license": "CC-BY-4.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "restcountries",
+            "url": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+            "license": "MPL-2.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-5pct",
+          "sources": [
+            "worldbank_area",
+            "restcountries"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://raw.githubusercontent.com/restcountries/restcountries/master/src/main/resources/countriesV3.1.json",
+      "asOf": "2024",
+      "reviewAfter": "2027-12-31",
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "answer": 2,
+      "min": 0.5,
+      "max": 8,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "By area, about how many times larger is Mongolia than Pakistan?",
+        "es": "En superficie, ¿cuántas veces más grande es Mongolia que Pakistán?"
+      },
+      "hint": {
+        "en": "Between 0.5× and 8×.",
+        "es": "Entre 0,5 y 8 veces."
+      },
+      "explain": {
+        "en": "Mongolia covers about 1,564,116 km² versus Pakistan at 796,100 km², roughly 2 times.",
+        "es": "Mongolia mide unos 1.564.116 km² frente a Pakistán con 796.100 km²: unas 2 veces."
+      }
+    },
+    {
+      "id": "siz-src-b91a79d7",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q751",
+      "sourceTitle": {
+        "en": "Wikidata — Osmium / Niobium: atomic mass",
+        "es": "Wikidata — Osmio / Niobio: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Os-Nb",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Os-Nb",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q751",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/76",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/41",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/41",
+      "answer": 2.05,
+      "min": 0.68,
+      "max": 6.15,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Osmium than Niobium?",
+        "es": "¿Cuántas veces más pesado es Osmio que Niobio?"
+      },
+      "hint": {
+        "en": "Between 0.68× and 6.15×.",
+        "es": "Entre 0,68 y 6,15 veces."
+      },
+      "explain": {
+        "en": "Osmium has an atomic mass of about 190.20 u and Niobium about 92.91 u, so roughly 2.05 times heavier.",
+        "es": "Osmio tiene una masa atómica de unos 190,20 u y Niobio unos 92,91 u: unas 2,05 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-af935c4b",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q708",
+      "sourceTitle": {
+        "en": "Wikidata — Lead / Cobalt: atomic mass",
+        "es": "Wikidata — Plomo / Cobalto: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Pb-Co",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Pb-Co",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q708",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/82",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/27",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/27",
+      "answer": 3.51,
+      "min": 1.17,
+      "max": 10.53,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Lead than Cobalt?",
+        "es": "¿Cuántas veces más pesado es Plomo que Cobalto?"
+      },
+      "hint": {
+        "en": "Between 1.17× and 10.53×.",
+        "es": "Entre 1,17 y 10,53 veces."
+      },
+      "explain": {
+        "en": "Lead has an atomic mass of about 207.00 u and Cobalt about 58.93 u, so roughly 3.51 times heavier.",
+        "es": "Plomo tiene una masa atómica de unos 207,00 u y Cobalto unos 58,93 u: unas 3,51 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-f9497173",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q1112",
+      "sourceTitle": {
+        "en": "Wikidata — Barium / Cobalt: atomic mass",
+        "es": "Wikidata — Bario / Cobalto: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Ba-Co",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Ba-Co",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q1112",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/56",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/27",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/27",
+      "answer": 2.33,
+      "min": 0.78,
+      "max": 6.99,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Barium than Cobalt?",
+        "es": "¿Cuántas veces más pesado es Bario que Cobalto?"
+      },
+      "hint": {
+        "en": "Between 0.78× and 6.99×.",
+        "es": "Entre 0,78 y 6,99 veces."
+      },
+      "explain": {
+        "en": "Barium has an atomic mass of about 137.33 u and Cobalt about 58.93 u, so roughly 2.33 times heavier.",
+        "es": "Bario tiene una masa atómica de unos 137,33 u y Cobalto unos 58,93 u: unas 2,33 veces más pesado."
+      }
+    },
+    {
+      "id": "siz-src-47491a97",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.wikidata.org/wiki/Q880",
+      "sourceTitle": {
+        "en": "Wikidata — Platinum / Neon: atomic mass",
+        "es": "Wikidata — Platino / Neón: masa atómica"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Sourced Pipeline (automated dual-source verification)",
+      "languageReview": [
+        "en",
+        "es"
+      ],
+      "factKey": "sizing:element:mass:Pt-Ne",
+      "reviewNote": "Automated dual-source/cross-check verification; original bilingual wording; human spot-check recommended for disputed facts.",
+      "provenance": {
+        "pipelineVersion": "sourced-v1",
+        "dataset": "elements",
+        "factId": "sizing:element:mass:Pt-Ne",
+        "template": "atomic-weight-ratio",
+        "automated": true,
+        "generatedAt": "2026-12-31",
+        "licenseNotes": null,
+        "sources": [
+          {
+            "id": "wikidata",
+            "url": "https://www.wikidata.org/wiki/Q880",
+            "license": "CC0-1.0",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/78",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          },
+          {
+            "id": "pubchem_elements",
+            "url": "https://pubchem.ncbi.nlm.nih.gov/element/10",
+            "license": "Public domain (US Gov)",
+            "accessedAt": "2026-12-31",
+            "supports": null
+          }
+        ],
+        "crossCheck": {
+          "method": "numeric-relative-1pct",
+          "sources": [
+            "pubchem_elements",
+            "wikidata"
+          ],
+          "passed": true
+        }
+      },
+      "source2": "https://pubchem.ncbi.nlm.nih.gov/element/10",
+      "answer": 9.67,
+      "min": 3.22,
+      "max": 29.01,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is Platinum than Neon?",
+        "es": "¿Cuántas veces más pesado es Platino que Neón?"
+      },
+      "hint": {
+        "en": "Between 3.22× and 29.01×.",
+        "es": "Entre 3,22 y 29,01 veces."
+      },
+      "explain": {
+        "en": "Platinum has an atomic mass of about 195.08 u and Neon about 20.18 u, so roughly 9.67 times heavier.",
+        "es": "Platino tiene una masa atómica de unos 195,08 u y Neón unos 20,18 u: unas 9,67 veces más pesado."
+      }
     }
   ]
 }

@@ -1,0 +1,1288 @@
+{
+  "version": 1,
+  "sourceId": "wikidata",
+  "snapshotName": "wikidata-species_ray-finned-fish",
+  "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemEn+%3FitemEs+%3Ftaxon+%3Fenwiki+%3Feswiki+WHERE+%7B%0A++++++%3Fitem+wdt%3AP31+wd%3AQ16521%3B+wdt%3AP105+wd%3AQ7432%3B+wdt%3AP171%2B+wd%3AQ127282%3B+wdt%3AP225+%3Ftaxon%3B+wikibase%3Asitelinks+%3Fsl.%0A++++++FILTER%28%3Fsl+%3E+45%29%0A++++++%3Fitem+rdfs%3Alabel+%3FitemEn.+FILTER%28lang%28%3FitemEn%29%3D%22en%22%29%0A++++++%3Fitem+rdfs%3Alabel+%3FitemEs.+FILTER%28lang%28%3FitemEs%29%3D%22es%22%29%0A++++++OPTIONAL+%7B+%3Fenwiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E.+%7D%0A++++++OPTIONAL+%7B+%3Feswiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fes.wikipedia.org%2F%3E.+%7D%0A++++%7D+ORDER+BY+%3Fitem+LIMIT+45&format=json",
+  "fetchedAt": "2026-12-31T00:00:00Z",
+  "license": "CC0-1.0",
+  "terms": "https://www.mediawiki.org/wiki/Wikidata:Data_access",
+  "contentType": "application/sparql-results+json;charset=utf-8",
+  "bytes": 30670,
+  "sha256": "2408d683bd40b870dbb7146068078c5cc210e4579ce0b7ee96718105592f647f",
+  "data": {
+    "head": {
+      "vars": [
+        "item",
+        "itemEn",
+        "itemEs",
+        "taxon",
+        "enwiki",
+        "eswiki"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q123141"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Carassius_auratus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Goldfish"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Carassius auratus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "goldfish"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Carassius auratus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131431"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Paracheirodon_innesi"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Neon_tetra"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Paracheirodon innesi"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "neon tetra"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Paracheirodon innesi"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q143326"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Leuciscus_leuciscus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Common_dace"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Leuciscus leuciscus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Common dace"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Leuciscus leuciscus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q143359"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Mallotus_villosus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Capelin"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Mallotus villosus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "capelin"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Capelán"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q144497"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Leuciscus_idus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Ide_(fish)"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Leuciscus idus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "ide"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Leuciscus idus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q144534"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Abramis_brama"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Common_bream"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Abramis brama"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "common bream"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Abramis brama"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q144700"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Lota_lota"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Burbot"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Lota lota"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Burbot"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lota"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q145409"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Arapaima_gigas"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Arapaima_gigas"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Arapaima gigas"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Arapaima gigas"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Arapaima gigas"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q146641"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Sander_lucioperca"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Zander"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Sander lucioperca"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "zander"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Sander lucioperca"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q159323"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Silurus_glanis"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Wels_catfish"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Silurus glanis"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "wels catfish"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "siluro"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q164327"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Xiphias_gladius"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Swordfish"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Xiphias gladius"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "swordfish"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Pez espada"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q165278"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Esox_lucius"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Northern_pike"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Esox lucius"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "pike"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lucio"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q166812"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Perca_fluviatilis"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/European_perch"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Perca fluviatilis"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "European perch"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Perca fluviatilis"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q169444"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Danio_rerio"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Zebrafish"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Danio rerio"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Danio rerio"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Danio rerio"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q178202"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Poecilia_reticulata"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Guppy"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Poecilia reticulata"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Poecilia reticulata"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Poecilia reticulata"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q182976"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Rutilus_rutilus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Common_roach"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Rutilus rutilus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Rutilus rutilus"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Rutilus rutilus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q183407"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Blicca_bjoerkna"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Blicca_bjoerkna"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Blicca bjoerkna"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Silver Bream"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Blicca bjoerkna"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q187981"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Gymnocephalus_cernua"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Ruffe"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Gymnocephalus cernua"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "ruffe"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Gymnocephalus cernua"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q187986"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Oncorhynchus_mykiss"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Rainbow_trout"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Oncorhynchus mykiss"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "rainbow trout"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Oncorhynchus mykiss"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q188387"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Engraulis_encrasicolus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/European_anchovy"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Engraulis encrasicolus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "European anchovy"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Engraulis encrasicolus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q188879"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Salmo_salar"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Atlantic_salmon"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Salmo salar"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Atlantic salmon"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Salmo salar"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q191816"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Huso_huso"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Beluga_(sturgeon)"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Huso huso"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Beluga"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Huso huso"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q192285"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Mola_mola"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Ocean_sunfish"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Mola mola"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "ocean sunfish"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Mola mola"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q194031"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Carassius_carassius"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Crucian_carp"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Carassius carassius"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Crucian carp"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Carassius carassius"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q199788"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Gadus_morhua"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Atlantic_cod"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Gadus morhua"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Gadus morhua"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "bacalao"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q200473"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Alburnus_alburnus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Common_bleak"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Alburnus alburnus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "bleak"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Alburnus alburnus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q200594"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Scardinius_erythrophthalmus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Common_rudd"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Scardinius erythrophthalmus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "common rudd"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Scardinius erythrophthalmus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q201235"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Electrophorus_electricus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Electrophorus_electricus"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Electrophorus electricus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "electric eel"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Electrophorus electricus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q202406"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Melanogrammus_aeglefinus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Haddock"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Melanogrammus aeglefinus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "haddock"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Eglefino"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q203572"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Gasterosteus_aculeatus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Three-spined_stickleback"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Gasterosteus aculeatus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "three-spined stickleback"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Gasterosteus aculeatus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q205015"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Lophius_piscatorius"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Lophius_piscatorius"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Lophius piscatorius"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Lophius piscatorius"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lophius piscatorius"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q208600"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Sardina_pilchardus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/European_pilchard"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Sardina pilchardus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "European pilchard"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "sardina común"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q211316"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Huso_ruthenus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Sterlet"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Acipenser ruthenus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "sterlet"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Acipenser ruthenus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q212552"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Conger_conger"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/European_conger"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Conger conger"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "European conger"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Congrio común"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q214034"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Platichthys_flesus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/European_flounder"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Platichthys flesus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "European flounder"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Platichthys flesus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q214278"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Phoxinus_phoxinus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Phoxinus_phoxinus"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Phoxinus phoxinus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "common minnow"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Phoxinus phoxinus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q214415"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Thunnus_thynnus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Atlantic_bluefin_tuna"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Thunnus thynnus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Atlantic bluefin tuna"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Thunnus thynnus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q217129"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Dicentrarchus_labrax"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/European_seabass"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Dicentrarchus labrax"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "European seabass"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Llobarro"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q217329"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Scophthalmus_maxima"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Turbot"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Scophthalmus maximus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "turbot"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Rodaballo"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q223289"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Naucrates_ductor"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Pilot_fish"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Naucrates ductor"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Naucrates ductor"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Naucrates ductor"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q234014"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Mugil_cephalus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Flathead_grey_mullet"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Mugil cephalus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Mugil cephalus"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Mugil cephalus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q237046"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Sparus_aurata"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Gilt-head_bream"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Sparus aurata"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Sparus aurata"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Sparus aurata"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q237619"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Gobio_gobio"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Gobio_gobio"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Gobio gobio"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Gobio gobio"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Gobio gobio"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q2396858"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Clupea_harengus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Atlantic_herring"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Clupea harengus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Clupea harengus"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Clupea harengus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q239977"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Thunnus_alalunga"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Albacore"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Thunnus alalunga"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "albacore"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Thunnus alalunga"
+          }
+        }
+      ]
+    }
+  }
+}

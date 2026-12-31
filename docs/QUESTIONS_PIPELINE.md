@@ -5,7 +5,12 @@ Status: active · Updated: 2026-12-31
 Saber's runtime question bank is **generated** from JSON source files in
 `content/bank/` — never edit `public/questions.js` by hand. The pipeline is
 zero-dependency (Node 18+ built-ins only) and deterministic: the same inputs
-produce byte-identical outputs.
+produce byte-identical outputs. For the scalable sourced ingestion pipeline
+(registered primary sources, licensing, cross-checking, multi-kind generation
+and the human review queue) see
+[`QUESTION_SOURCING_PIPELINE.md`](QUESTION_SOURCING_PIPELINE.md);
+`npm run questions:pipeline` populates `content/bank/` from verified facts in
+`content/facts/ledger.json`.
 
 ```
 content/seeds/*.json ──(generate.js)──▶ content/drafts/*.json + REVIEW.md

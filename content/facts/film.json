@@ -1,0 +1,4393 @@
+{
+  "version": 1,
+  "dataset": "film",
+  "generatedAt": "2026-12-31",
+  "facts": [
+    {
+      "id": "film:Q272036:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Wings",
+        "es": "Alas"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1929,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q272036",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wings_(1927_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Alas_(pel%C3%ADcula)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q272599:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "All Quiet on the Western Front",
+        "es": "Sin novedad en el frente"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1930,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q272599",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/All_Quiet_on_the_Western_Front_(1930_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Sin_novedad_en_el_frente_(pel%C3%ADcula_de_1930)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q463620:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "The Broadway Melody",
+        "es": "La melodía de Broadway"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1930,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q463620",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Broadway_Melody",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Melod%C3%ADas_de_Broadway",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q251997:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Cimarron",
+        "es": "Cimarrón"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1931,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q251997",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cimarron_(1931_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Cimarr%C3%B3n_(pel%C3%ADcula_de_1931)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q246656:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Grand Hotel",
+        "es": "Grand Hotel"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1932,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q246656",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Grand_Hotel_(1932_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Grand_Hotel_(pel%C3%ADcula_de_1932)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q753107:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Cavalcade",
+        "es": "Cabalgata"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1934,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q753107",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cavalcade_(1933_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Cabalgata_(pel%C3%ADcula)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q208632:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "It Happened One Night",
+        "es": "Sucedió una noche"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1935,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q208632",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/It_Happened_One_Night",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/It_Happened_One_Night",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q329709:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Mutiny on the Bounty",
+        "es": "Mutiny on the Bounty"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1936,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q329709",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mutiny_on_the_Bounty_(1935_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Mutiny_on_the_Bounty_(pel%C3%ADcula_de_1935)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q470218:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "The Great Ziegfeld",
+        "es": "El gran Ziegfeld"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1937,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q470218",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Great_Ziegfeld",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/El_gran_Ziegfeld",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q738552:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "The Life of Emile Zola",
+        "es": "The Life of Emile Zola"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1938,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q738552",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Life_of_Emile_Zola",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/The_Life_of_Emile_Zola",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q637835:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "You Can't Take It With You",
+        "es": "You can't take it with you"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1939,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q637835",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/You_Can%27t_Take_It_with_You_(film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/You_Can%27t_Take_It_With_You",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q2875:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Gone with the Wind",
+        "es": "Lo que el viento se llevó"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1940,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2875",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gone_with_the_Wind_(film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Lo_que_el_viento_se_llev%C3%B3_(pel%C3%ADcula)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q204212:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Rebecca",
+        "es": "Rebecca"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1941,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q204212",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Rebecca_(1940_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Rebecca_(pel%C3%ADcula_de_1940)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q244448:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "How Green Was My Valley",
+        "es": "¡Qué verde era mi valle!"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1942,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q244448",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/How_Green_Was_My_Valley_(film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/%C2%A1Qu%C3%A9_verde_era_mi_valle!",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q478371:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Mrs. Miniver",
+        "es": "La señora Miniver"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1943,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q478371",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mrs._Miniver",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/La_se%C3%B1ora_Miniver",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q132689:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Casablanca",
+        "es": "Casablanca"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1944,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q132689",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Casablanca_(film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Casablanca_(pel%C3%ADcula)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q468877:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Going My Way",
+        "es": "Siguiendo mi camino"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1945,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q468877",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Going_My_Way",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Going_My_Way",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q237134:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "The Lost Weekend",
+        "es": "Días sin huella"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1946,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q237134",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Lost_Weekend",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/D%C3%ADas_sin_huella",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q645094:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "The Best Years of Our Lives",
+        "es": "Los mejores años de nuestra vida"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1947,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q645094",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Best_Years_of_Our_Lives",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Los_mejores_a%C3%B1os_de_nuestra_vida",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q898840:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Gentleman's Agreement",
+        "es": "Gentleman's Agreement"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1948,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q898840",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gentleman%27s_Agreement",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Gentleman%27s_Agreement",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q27178:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Hamlet",
+        "es": "Hamlet"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1949,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q27178",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Hamlet_(1948_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Hamlet_(pel%C3%ADcula_de_1948)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q817159:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "All the King's Men",
+        "es": "All the King's Men"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1950,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q817159",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/All_the_King%27s_Men_(1949_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/All_the_King%27s_Men",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q200299:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "All About Eve",
+        "es": "Eva al desnudo"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1951,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q200299",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/All_About_Eve",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/All_About_Eve",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q709413:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Arthur Freed",
+        "es": "Arthur Freed"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1952,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q709413",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Freed",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Arthur_Freed",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q747570:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "An American in Paris",
+        "es": "An american in Paris"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1952,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q747570",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/An_American_in_Paris_(film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Un_americano_en_Par%C3%ADs",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q641061:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "The Greatest Show on Earth",
+        "es": "El mayor espectáculo del mundo"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1953,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q641061",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Greatest_Show_on_Earth_(film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/The_Greatest_Show_on_Earth_(pel%C3%ADcula_de_1952)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q72267:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Cecil B. DeMille",
+        "es": "Cecil B. DeMille"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1953,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q72267",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Cecil_B._DeMille",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Cecil_B._DeMille",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q207588:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "From Here to Eternity",
+        "es": "De aquí a la eternidad"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1954,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q207588",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/From_Here_to_Eternity",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/De_aqu%C3%AD_a_la_eternidad",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q712874:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Buddy Adler",
+        "es": "Buddy Adler"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1954,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q712874",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Buddy_Adler",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Buddy_Adler",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q211372:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "On the Waterfront",
+        "es": "On the Waterfront"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1955,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q211372",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/On_the_Waterfront",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/On_the_Waterfront",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q31292:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Sam Spiegel",
+        "es": "Sam Spiegel"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1955,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q31292",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sam_Spiegel",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Sam_Spiegel",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q237116:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Marty",
+        "es": "Marty"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1956,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q237116",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marty_(film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Marty",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q696057:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Around the World in 80 Days",
+        "es": "La vuelta al mundo en ochenta días"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1957,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q696057",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Around_the_World_in_80_Days_(1956_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/La_vuelta_al_mundo_en_ochenta_d%C3%ADas_(pel%C3%ADcula_de_1956)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q188718:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "The Bridge on the River Kwai",
+        "es": "El puente sobre el río Kwai"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1958,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q188718",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Bridge_on_the_River_Kwai",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/El_puente_sobre_el_r%C3%ADo_Kwai",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q31292:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Sam Spiegel",
+        "es": "Sam Spiegel"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1958,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q31292",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sam_Spiegel",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Sam_Spiegel",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q577757:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Gigi",
+        "es": "Gigi"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1959,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q577757",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gigi_(1958_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Gigi",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q709413:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Arthur Freed",
+        "es": "Arthur Freed"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1959,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q709413",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arthur_Freed",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Arthur_Freed",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q1362717:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Sam Zimbalist",
+        "es": "Sam Zimbalist"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1960,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1362717",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sam_Zimbalist",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Sam_Zimbalist",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q270510:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "The Apartment",
+        "es": "The Apartment"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1961,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q270510",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Apartment",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/The_Apartment",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q51547:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Billy Wilder",
+        "es": "Billy Wilder"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1961,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q51547",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Billy_Wilder",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Billy_Wilder",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q273704:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "West Side Story",
+        "es": "West Side Story"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1962,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q273704",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/West_Side_Story_(1961_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/West_Side_Story_(pel%C3%ADcula_de_1961)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q59821:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Robert Wise",
+        "es": "Robert Wise"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1962,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q59821",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robert_Wise",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Robert_Wise",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q228186:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Lawrence of Arabia",
+        "es": "Lawrence de Arabia"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1963,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q228186",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Lawrence_of_Arabia_(film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Lawrence_de_Arabia_(pel%C3%ADcula)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q31292:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Sam Spiegel",
+        "es": "Sam Spiegel"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1963,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q31292",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sam_Spiegel",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Sam_Spiegel",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q313315:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Tom Jones",
+        "es": "Tom Jones"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1964,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q313315",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tom_Jones_(1963_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Tom_Jones_(pel%C3%ADcula)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q52411:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Tony Richardson",
+        "es": "Tony Richardson"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1964,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q52411",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tony_Richardson",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Tony_Richardson",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q201215:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "My Fair Lady",
+        "es": "My Fair Lady"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1965,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q201215",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/My_Fair_Lady_(film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/My_Fair_Lady_(pel%C3%ADcula_de_1964)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q72614:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Jack Warner",
+        "es": "Jack Warner"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1965,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q72614",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jack_L._Warner",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Jack_L._Warner",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q59821:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Robert Wise",
+        "es": "Robert Wise"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1966,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q59821",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robert_Wise",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Robert_Wise",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q60072:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "The Sound of Music",
+        "es": "Sonrisas y Lágrimas"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1966,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q60072",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Sound_of_Music_(film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/The_Sound_of_Music",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q218999:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "A Man for All Seasons",
+        "es": "A Man for All Seasons"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1967,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q218999",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/A_Man_for_All_Seasons_(1966_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/A_Man_for_All_Seasons",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q622240:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "In the Heat of the Night",
+        "es": "In the Heat of the Night"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1968,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q622240",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/In_the_Heat_of_the_Night_(film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/In_the_Heat_of_the_Night",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q707064:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Walter Mirisch",
+        "es": "Walter Mirisch"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1968,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q707064",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Walter_Mirisch",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Walter_Mirisch",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q141359:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Oliver!",
+        "es": "Oliver"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1969,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q141359",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Oliver!_(film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Oliver_(pel%C3%ADcula)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q6182734:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Jerome Hellman",
+        "es": "Jerome Hellman"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1970,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q6182734",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jerome_Hellman",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Jerome_Hellman",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q61696:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Midnight Cowboy",
+        "es": "Midnight Cowboy"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1970,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q61696",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Midnight_Cowboy",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Midnight_Cowboy",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q220735:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "The French Connection",
+        "es": "The French Connection"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1972,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q220735",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_French_Connection_(film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/The_French_Connection",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q7183409:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Philip D'Antoni",
+        "es": "Philip D'Antoni"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1972,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7183409",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Philip_D%27Antoni",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Philip_D%27Antoni",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q280490:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Albert S. Ruddy",
+        "es": "Albert S. Ruddy"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1973,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q280490",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Albert_S._Ruddy",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Albert_S._Ruddy",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q47703:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "The Godfather",
+        "es": "El padrino"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1973,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q47703",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Godfather",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/El_padrino_(pel%C3%ADcula)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q2613709:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Julia Phillips",
+        "es": "Julia Phillips"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1974,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2613709",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Julia_Phillips",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Julia_Phillips",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q4354599:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Michael Phillips",
+        "es": "Michael Phillips"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1974,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4354599",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michael_Phillips_(producer)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Michael_Phillips_(productor)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q588745:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Tony Bill",
+        "es": "Tony Bill"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1974,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q588745",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Tony_Bill",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Tony_Bill",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q2675693:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Fred Roos",
+        "es": "Fred Roos"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1975,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2675693",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fred_Roos",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Fred_Roos",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q3115838:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Gray Frederickson",
+        "es": "Gray Frederickson"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1975,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q3115838",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gray_Frederickson",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Gray_Frederickson",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q56094:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Francis Ford Coppola",
+        "es": "Francis Ford Coppola"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1975,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q56094",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Francis_Ford_Coppola",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Francis_Ford_Coppola",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q736466:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Saul Zaentz",
+        "es": "Saul Zaentz"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1976,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q736466",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saul_Zaentz",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Saul_Zaentz",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q721027:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Robert Chartoff",
+        "es": "Robert Chartoff"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1977,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q721027",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Robert_Chartoff",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Robert_Chartoff",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q950428:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Irwin Winkler",
+        "es": "Irwin Winkler"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1977,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q950428",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Irwin_Winkler",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Irwin_Winkler",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q376138:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Charles H. Joffe",
+        "es": "Charles H. Joffe"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1978,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q376138",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charles_H._Joffe",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Charles_H._Joffe",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q59129:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Michael Cimino",
+        "es": "Michael Cimino"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1979,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q59129",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Michael_Cimino",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Michael_Cimino",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q193577:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Kramer vs. Kramer",
+        "es": "Kramer vs. Kramer"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1980,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q193577",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kramer_vs._Kramer",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Kramer_vs._Kramer",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q335507:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "David Puttnam",
+        "es": "David Puttnam"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1982,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q335507",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/David_Puttnam",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/David_Puttnam",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q51506:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Richard Attenborough",
+        "es": "Richard Attenborough"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1983,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q51506",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Richard_Attenborough",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Richard_Attenborough",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q95125:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "James L. Brooks",
+        "es": "James L. Brooks"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1984,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q95125",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/James_L._Brooks",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/James_L._Brooks",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q736466:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Saul Zaentz",
+        "es": "Saul Zaentz"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1985,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q736466",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saul_Zaentz",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Saul_Zaentz",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q51522:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Sydney Pollack",
+        "es": "Sydney Pollack"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1986,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q51522",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sydney_Pollack",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Sydney_Pollack",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q695608:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Arnold Kopelson",
+        "es": "Arnold Kopelson"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1987,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q695608",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Arnold_Kopelson",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Arnold_Kopelson",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q212775:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "The Last Emperor",
+        "es": "El último emperador"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1988,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q212775",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/The_Last_Emperor",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/El_%C3%BAltimo_emperador",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q1279758:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Mark Johnson",
+        "es": "Mark Johnson"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1989,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1279758",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mark_Johnson_(producer)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Mark_Johnson_(productor)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q359311:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Richard D. Zanuck",
+        "es": "Richard D. Zanuck"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1990,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q359311",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Richard_D._Zanuck",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Richard_D._Zanuck",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q11930:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Kevin Costner",
+        "es": "Kevin Costner"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1991,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q11930",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kevin_Costner",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Kevin_Costner",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q43203:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Clint Eastwood",
+        "es": "Clint Eastwood"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1993,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q43203",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Clint_Eastwood",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q1385337:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Gerald R. Molen",
+        "es": "Gerald R. Molen"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1994,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1385337",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Gerald_R._Molen",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Gerald_R._Molen",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q483941:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Schindler's List",
+        "es": "La lista de Schindler"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1994,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q483941",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Schindler%27s_List",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/La_lista_de_Schindler",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q703611:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Branko Lustig",
+        "es": "Branko Lustig"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1994,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q703611",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Branko_Lustig",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Branko_Lustig",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q8877:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Steven Spielberg",
+        "es": "Steven Spielberg"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1994,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q8877",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Steven_Spielberg",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Steven_Spielberg",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q459177:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Wendy Finerman",
+        "es": "Wendy Finerman"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1995,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q459177",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Wendy_Finerman",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Wendy_Finerman",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q7482626:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Steve Tisch",
+        "es": "Steve Tisch"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1995,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7482626",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Steve_Tisch",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Steve_Tisch",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q42229:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Mel Gibson",
+        "es": "Mel Gibson"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1996,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q42229",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mel_Gibson",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Mel_Gibson",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q736466:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Saul Zaentz",
+        "es": "Saul Zaentz"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1997,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q736466",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Saul_Zaentz",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Saul_Zaentz",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q314142:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Edward Zwick",
+        "es": "Edward Zwick"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1999,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q314142",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Edward_Zwick",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Edward_Zwick",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q531599:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Harvey Weinstein",
+        "es": "Harvey Weinstein"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1999,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q531599",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Harvey_Weinstein",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Harvey_Weinstein",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q919063:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Marc Norman",
+        "es": "Marc Norman"
+      },
+      "property": "academy-award-best-picture",
+      "value": 1999,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q919063",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Marc_Norman",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Marc_Norman",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q703611:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Branko Lustig",
+        "es": "Branko Lustig"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2001,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q703611",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Branko_Lustig",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Branko_Lustig",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q103646:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Ron Howard",
+        "es": "Ron Howard"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2002,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q103646",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Ron_Howard",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Ron_Howard",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q320025:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Brian Grazer",
+        "es": "Brian Grazer"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2002,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q320025",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Brian_Grazer",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Brian_Grazer",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q251893:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Martin Richards",
+        "es": "Martin Richards"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2003,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q251893",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Martin_Richards_(producer)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Martin_Richards_(productor)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q116861:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Fran Walsh",
+        "es": "Fran Walsh"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2004,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q116861",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Fran_Walsh",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Fran_Walsh",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q808917:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Barrie M. Osborne",
+        "es": "Barrie M. Osborne"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2004,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q808917",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Barrie_M._Osborne",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Barrie_M._Osborne",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q4465:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Peter Jackson",
+        "es": "Peter Jackson"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2004,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q4465",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peter_Jackson",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Peter_Jackson",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q280490:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Albert S. Ruddy",
+        "es": "Albert S. Ruddy"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2005,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q280490",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Albert_S._Ruddy",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Albert_S._Ruddy",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q43203:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Clint Eastwood",
+        "es": "Clint Eastwood"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2005,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q43203",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Clint_Eastwood",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Clint_Eastwood",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q314935:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Paul Haggis",
+        "es": "Paul Haggis"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2006,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q314935",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Paul_Haggis",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Paul_Haggis",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q653159:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Graham King",
+        "es": "Graham King"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2007,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q653159",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Graham_King",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Graham_King",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q461529:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Scott Rudin",
+        "es": "Scott Rudin"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2008,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q461529",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Scott_Rudin",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Scott_Rudin",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q144896:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Christian Colson",
+        "es": "Christian Colson"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2009,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q144896",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Christian_Colson",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Christian_Colson",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q370765:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Mark Boal",
+        "es": "Mark Boal"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2010,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q370765",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Mark_Boal",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Mark_Boal",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q34816:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Kathryn Bigelow",
+        "es": "Kathryn Bigelow"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2010,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q34816",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kathryn_Bigelow",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Kathryn_Bigelow",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q117147:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Thomas Langmann",
+        "es": "Thomas Langmann"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2012,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q117147",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Thomas_Langmann",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Thomas_Langmann",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q710180:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Grant Heslov",
+        "es": "Grant Heslov"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2013,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q710180",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Grant_Heslov",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Grant_Heslov",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q23844:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "George Clooney",
+        "es": "George Clooney"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2013,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q23844",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/George_Clooney",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/George_Clooney",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q706475:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Steve McQueen",
+        "es": "Steve McQueen"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2014,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q706475",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Steve_McQueen_(director)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Steve_McQueen_(director)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q35332:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Brad Pitt",
+        "es": "Brad Pitt"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2014,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q35332",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Brad_Pitt",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Brad_Pitt",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q55215:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Alejandro González Iñárritu",
+        "es": "Alejandro González Iñárritu"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2015,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q55215",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Alejandro_Gonz%C3%A1lez_I%C3%B1%C3%A1rritu",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Alejandro_Gonz%C3%A1lez_I%C3%B1%C3%A1rritu",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q219124:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Guillermo del Toro",
+        "es": "Guillermo del Toro"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2018,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q219124",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Guillermo_del_Toro",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Guillermo_del_Toro",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q1368300:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Peter Farrelly",
+        "es": "Peter Farrelly"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2019,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1368300",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Peter_Farrelly",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Peter_Farrelly",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q1689053:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Jim Burke",
+        "es": "Jim Burke"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2019,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1689053",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Jim_Burke_(film_producer)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Jim_Burke",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q495980:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Bong Joon-ho",
+        "es": "Bong Joon-ho"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2020,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q495980",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Bong_Joon_Ho",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Bong_Joon-ho",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q61448040:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Parasite",
+        "es": "Parásitos"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2020,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q61448040",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Parasite_(2019_film)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Par%C3%A1sitos_(pel%C3%ADcula)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q83945397:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Kwak Sin-ae",
+        "es": "Kwak Sin-ae"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2020,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q83945397",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Kwak_Sin-ae",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Kwak_Sin-ae",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q204299:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Frances McDormand",
+        "es": "Frances McDormand"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2021,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q204299",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Frances_McDormand",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Frances_McDormand",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q21078321:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Chloé Zhao",
+        "es": "Chloé Zhao"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2021,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q21078321",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Chlo%C3%A9_Zhao",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Chlo%C3%A9_Zhao",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q30122828:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Daniels",
+        "es": "Daniels"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2022,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q30122828",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Daniels_(directors)",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Daniels_(directores)",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q83808444:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Everything Everywhere All at Once",
+        "es": "Everything Everywhere All at Once"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2023,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q83808444",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Everything_Everywhere_All_at_Once",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Everything_Everywhere_All_at_Once",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q242951:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Emma Thomas",
+        "es": "Emma Thomas"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2024,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q242951",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Emma_Thomas",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Emma_Thomas",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q2740357:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Charles Roven",
+        "es": "Charles Roven"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2024,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q2740357",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Charles_Roven",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Charles_Roven",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q7441419:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "Sean Baker",
+        "es": "Sean Baker"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2025,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q7441419",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/Sean_Baker",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Sean_Baker",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": true,
+        "detail": "EN and ES Wikipedia extracts both mention the Best Picture award"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "film:Q117085614:best-picture",
+      "dataset": "film",
+      "category": "film",
+      "entity": {
+        "en": "One Battle After Another",
+        "es": "Una batalla tras otra"
+      },
+      "property": "academy-award-best-picture",
+      "value": 2026,
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q117085614",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://en.wikipedia.org/wiki/One_Battle_After_Another",
+          "license": "CC-BY-SA-4.0"
+        },
+        {
+          "sourceId": "wikipedia",
+          "url": "https://es.wikipedia.org/wiki/Una_batalla_tras_otra",
+          "license": "CC-BY-SA-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "wikipedia-en-es-award-mention",
+        "passed": false,
+        "detail": "award not confirmed in both Wikipedia extracts"
+      },
+      "accessedAt": "2026-12-31"
+    }
+  ]
+}

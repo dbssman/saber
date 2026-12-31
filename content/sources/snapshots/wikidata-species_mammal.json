@@ -1,0 +1,1284 @@
+{
+  "version": 1,
+  "sourceId": "wikidata",
+  "snapshotName": "wikidata-species_mammal",
+  "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemEn+%3FitemEs+%3Ftaxon+%3Fenwiki+%3Feswiki+WHERE+%7B%0A++++++%3Fitem+wdt%3AP31+wd%3AQ16521%3B+wdt%3AP105+wd%3AQ7432%3B+wdt%3AP171%2B+wd%3AQ7377%3B+wdt%3AP225+%3Ftaxon%3B+wikibase%3Asitelinks+%3Fsl.%0A++++++FILTER%28%3Fsl+%3E+45%29%0A++++++%3Fitem+rdfs%3Alabel+%3FitemEn.+FILTER%28lang%28%3FitemEn%29%3D%22en%22%29%0A++++++%3Fitem+rdfs%3Alabel+%3FitemEs.+FILTER%28lang%28%3FitemEs%29%3D%22es%22%29%0A++++++OPTIONAL+%7B+%3Fenwiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E.+%7D%0A++++++OPTIONAL+%7B+%3Feswiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fes.wikipedia.org%2F%3E.+%7D%0A++++%7D+ORDER+BY+%3Fitem+LIMIT+45&format=json",
+  "fetchedAt": "2026-12-31T00:00:00Z",
+  "license": "CC0-1.0",
+  "terms": "https://www.mediawiki.org/wiki/Wikidata:Data_access",
+  "contentType": "application/sparql-results+json;charset=utf-8",
+  "bytes": 30575,
+  "sha256": "5a2e74ca790dd97890036718596168e442c160e307ace31395d65d8dc425df95",
+  "data": {
+    "head": {
+      "vars": [
+        "item",
+        "itemEn",
+        "itemEs",
+        "taxon",
+        "enwiki",
+        "eswiki"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q140"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Panthera_leo"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Lion"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Panthera leo"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "lion"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "león"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q106133"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Rattus_rattus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Black_rat"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Rattus rattus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Rattus rattus"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Rattus rattus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1097901"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Cynocephalus_volans"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Philippine_flying_lemur"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Cynocephalus volans"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Philippine flying lemur"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Cynocephalus volans"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q122069"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Capreolus_capreolus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Roe_deer"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Capreolus capreolus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "roe deer"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Capreolus capreolus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q122783"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ursus_americanus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/American_black_bear"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Ursus americanus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "American black bear"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ursus americanus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q124410"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ursus_thibetanus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Asian_black_bear"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Ursus thibetanus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ursus thibetanus"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ursus thibetanus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q126683"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Saiga_tatarica"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Saiga_antelope"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Saiga tatarica"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Saiga"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Saiga tatarica"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q128098"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Canis_aureus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Golden_jackal"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Canis aureus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "golden jackal"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "chacal dorado"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q129544"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Dugong_dugon"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Dugong"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Dugong dugon"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "dugong"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dugong dugon"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q129727"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Lynx_pardinus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Iberian_lynx"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Lynx pardinus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Iberian lynx"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lince ibérico"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131340"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Rupicapra_rupicapra"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Chamois"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Rupicapra rupicapra"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "chamois"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rebeco de los Alpes"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131538"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Hydrochoerus_hydrochaeris"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Capybara"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Hydrochoerus hydrochaeris"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "capybara"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Hydrochoerus hydrochaeris"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131564"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Vulpes_zerda"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Fennec_fox"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Vulpes zerda"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Vulpes zerda"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Vulpes zerda"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131907"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Lynx_rufus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Bobcat"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Lynx rufus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "bobcat"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lince rojo"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q132072"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Delphinapterus_leucas"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Beluga_whale"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Delphinapterus leucas"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "beluga whale"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Delphinapterus leucas"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q132576"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Aepyceros_melampus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Impala"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Aepyceros melampus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "impala"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Aepyceros melampus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q132585"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Cuon_alpinus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Dhole"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Cuon alpinus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "dhole"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Cuon alpinus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q132905"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Megaptera_novaeangliae"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Humpback_whale"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Megaptera novaeangliae"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "humpback whale"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Megaptera novaeangliae"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q132922"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Camelus_bactrianus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Bactrian_camel"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Camelus bactrianus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Camelus bactrianus"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "camello bactriano"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q133006"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Elephas_maximus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Asian_elephant"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Elephas maximus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Asian elephant"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Elephas maximus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q133189"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Nyctereutes_procyonoides"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Common_raccoon_dog"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Nyctereutes procyonoides"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Nyctereutes procyonoides"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Nyctereutes procyonoides"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q134015"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Suricata_suricatta"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Meerkat"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Suricata suricatta"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "meerkat"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Suricata suricatta"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13408062"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Yak"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Bos grunniens"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bos grunniens"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Bos grunniens"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q134964"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Sarcophilus_harrisii"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Tasmanian_devil"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Sarcophilus harrisii"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tasmanian devil"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Sarcophilus harrisii"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q137641"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Tremarctos_ornatus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Spectacled_bear"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Tremarctos ornatus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tremarctos ornatus"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Tremarctos ornatus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1383362"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Tig%C3%B3n"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Tigon"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Panthera tigris × Panthera leo"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "tigon"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tigón"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q139487"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Tragelaphus_strepsiceros"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Greater_kudu"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Tragelaphus strepsiceros"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Greater kudu"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Tragelaphus strepsiceros"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q144923"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Helarctos_malayanus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Sun_bear"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Helarctos malayanus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Helarctos malayanus"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Helarctos malayanus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q145016"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Melursus_ursinus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Sloth_bear"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Melursus ursinus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "sloth bear"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Melursus ursinus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q14592562"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Bassaricyon_neblina"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Olinguito"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Bassaricyon neblina"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Olinguito"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Bassaricyon neblina"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q146457"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Lynx_canadensis"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Canada_lynx"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Lynx canadensis"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Canada lynx"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lince canadiense"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q147128"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Glis_glis"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/European_edible_dormouse"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Glis glis"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "edible dormouse"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Glis glis"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q147267"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Didelphis_virginiana"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Virginia_opossum"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Didelphis virginiana"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Didelphis virginiana"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Didelphis virginiana"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q148462"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Nasua_nasua"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/South_American_coati"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Nasua nasua"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "South American Coati"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Nasua nasua"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q149405"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Erignathus_barbatus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Bearded_seal"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Erignathus barbatus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bearded Seal"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Erignathus barbatus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q156606"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Macaca_mulatta"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Rhesus_macaque"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Macaca mulatta"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "rhesus macaque"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Macaca mulatta"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q159426"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Monodon_monoceros"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Narwhal"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Monodon monoceros"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "narwhal"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "narval"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q159857"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Dama_dama"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/European_fallow_deer"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Dama dama"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dama dama"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Dama dama"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q159918"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ceratotherium_simum"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/White_rhinoceros"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Ceratotherium simum"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "white rhinoceros"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ceratotherium simum"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q160042"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Syncerus_caffer"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/African_buffalo"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Syncerus caffer"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "African buffalo"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Syncerus caffer"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q166794"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Otocolobus_manul"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Pallas%27s_cat"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Otocolobus manul"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Pallas's cat"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Felis manul"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q167797"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Vicugna_vicugna"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Vicu%C3%B1a"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Vicugna vicugna"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "vicuña"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Vicugna vicugna"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q168327"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Capra_ibex"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Alpine_ibex"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Capra ibex"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Capra ibex"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Capra ibex"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q170311"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Rhinoceros_sondaicus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Javan_rhinoceros"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Rhinoceros sondaicus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Javan rhinoceros"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Rhinoceros sondaicus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q172886"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Lama_guanicoe"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Guanaco"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Lama guanicoe"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "guanaco"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Lama guanicoe"
+          }
+        }
+      ]
+    }
+  }
+}

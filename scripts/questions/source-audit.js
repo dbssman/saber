@@ -35,6 +35,7 @@ function auditSources(banks, opts) {
     breaches: []
   };
   const urlCounts = new Map();
+  const urlItems = new Map();
   const factOwners = new Map();
   const warnings = [];
   for (const kind of lib.KINDS) {
@@ -50,7 +51,11 @@ function auditSources(banks, opts) {
         report.domains[host] = (report.domains[host] || 0) + 1;
         kindDomains[host] = (kindDomains[host] || 0) + 1;
       }
-      if (item.source) urlCounts.set(item.source, (urlCounts.get(item.source) || 0) + 1);
+      if (item.source) {
+        urlCounts.set(item.source, (urlCounts.get(item.source) || 0) + 1);
+        if (!urlItems.has(item.source)) urlItems.set(item.source, []);
+        urlItems.get(item.source).push({ kind, id: item.id, sharedSource: !!item.sharedSource });
+      }
       const required = ['reviewedBy', 'reviewedAt', 'sourceAccessedAt', 'sourceTitle', 'factKey'];
       for (const field of required) {
         const present = field === 'sourceTitle'
@@ -85,10 +90,18 @@ function auditSources(banks, opts) {
   const wikiTotal = report.domains['en.wikipedia.org'] || 0;
   report.wikipediaShare = report.total ? Math.round((wikiTotal / report.total) * 1000) / 1000 : 0;
   report.wikipediaShareByKind = Object.fromEntries(Object.keys(report.wikipediaShareByKind).map((k) => [k, report.wikipediaShareByKind[k]]));
+  const acknowledgedReuse = [];
   for (const [url, count] of urlCounts.entries()) {
-    if (count > 2) report.reusedUrls.push({ url, count });
+    if (count > 2) {
+      const items = urlItems.get(url) || [];
+      const allShared = items.length > 0 && items.every((it) => it.sharedSource);
+      const row = { url, count };
+      if (allShared) acknowledgedReuse.push(row);
+      else report.reusedUrls.push(row);
+    }
   }
   report.reusedUrls.sort((a, b) => b.count - a.count || a.url.localeCompare(b.url));
+  report.acknowledgedReusedUrls = acknowledgedReuse.sort((a, b) => b.count - a.count || a.url.localeCompare(b.url));
   report.parityWarnings = warnings;
 
   if (report.wikipediaShare > 0.5) report.breaches.push('Wikipedia share ' + Math.round(report.wikipediaShare * 100) + '% exceeds 50% overall target');
@@ -117,7 +130,8 @@ function formatReport(report) {
     report.missing.forEach((m) => { byField[m.field] = (byField[m.field] || 0) + 1; });
     lines.push('  missing metadata: ' + Object.keys(byField).map((f) => f + ' ' + byField[f]).join(' · '));
   }
-  if (report.reusedUrls.length) lines.push('  source URLs reused >2 times: ' + report.reusedUrls.length);
+  if (report.reusedUrls.length) lines.push('  unacknowledged source URLs reused >2 times: ' + report.reusedUrls.length);
+  if (report.acknowledgedReusedUrls && report.acknowledgedReusedUrls.length) lines.push('  acknowledged shared-table URLs reused >2 times: ' + report.acknowledgedReusedUrls.length);
   if (report.duplicateFactKeys.length) lines.push('  duplicate factKey pairs across kinds: ' + report.duplicateFactKeys.length);
   if (report.expired.length) lines.push('  expired reviewAfter: ' + report.expired.length);
   if (report.parityWarnings.length) lines.push('  EN/ES parity warnings: ' + report.parityWarnings.length);

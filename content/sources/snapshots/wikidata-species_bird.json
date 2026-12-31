@@ -1,0 +1,1288 @@
+{
+  "version": 1,
+  "sourceId": "wikidata",
+  "snapshotName": "wikidata-species_bird",
+  "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3FitemEn+%3FitemEs+%3Ftaxon+%3Fenwiki+%3Feswiki+WHERE+%7B%0A++++++%3Fitem+wdt%3AP31+wd%3AQ16521%3B+wdt%3AP105+wd%3AQ7432%3B+wdt%3AP171%2B+wd%3AQ5113%3B+wdt%3AP225+%3Ftaxon%3B+wikibase%3Asitelinks+%3Fsl.%0A++++++FILTER%28%3Fsl+%3E+45%29%0A++++++%3Fitem+rdfs%3Alabel+%3FitemEn.+FILTER%28lang%28%3FitemEn%29%3D%22en%22%29%0A++++++%3Fitem+rdfs%3Alabel+%3FitemEs.+FILTER%28lang%28%3FitemEs%29%3D%22es%22%29%0A++++++OPTIONAL+%7B+%3Fenwiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E.+%7D%0A++++++OPTIONAL+%7B+%3Feswiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fes.wikipedia.org%2F%3E.+%7D%0A++++%7D+ORDER+BY+%3Fitem+LIMIT+45&format=json",
+  "fetchedAt": "2026-12-31T00:00:00Z",
+  "license": "CC0-1.0",
+  "terms": "https://www.mediawiki.org/wiki/Wikidata:Data_access",
+  "contentType": "application/sparql-results+json;charset=utf-8",
+  "bytes": 31130,
+  "sha256": "2968dda3368fbeb238fc2fd11a638114525cac232213a50672274afdf440e4fd",
+  "data": {
+    "head": {
+      "vars": [
+        "item",
+        "itemEn",
+        "itemEs",
+        "taxon",
+        "enwiki",
+        "eswiki"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q104867606"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Curruca_nisoria"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Barred_warbler"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Curruca nisoria"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Curruca nisoria"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Curruca gavilana"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q106447604"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ardea_ibis"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Western_cattle_egret"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Ardea ibis"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Western Cattle Egret"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ardea ibis"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1094736"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Treron_phoenicopterus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Yellow-footed_green_pigeon"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Treron phoenicopterus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Yellow-footed Green Pigeon"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Treron phoenicopterus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q10965357"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Linaria_flavirostris"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Twite"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Linaria flavirostris"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Twite"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "pardillo piquigualdo"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q110257504"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Sylvia_curruca"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Lesser_whitethroat"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Curruca curruca"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Curruca curruca"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Curruca zarcerilla"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q110257516"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Sylvia_communis"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Common_whitethroat"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Curruca communis"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Curruca communis"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "curruca zarcera"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q111674"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Corvus_macrorhynchos"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Large-billed_crow"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Corvus macrorhynchos"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Large-billed Crow"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Corvus macrorhynchos"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q114338"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Accipiter_brevipes"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Levant_sparrowhawk"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Accipiter brevipes"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Levant Sparrowhawk"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "gavilán griego"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q116667"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Acridotheres_tristis"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Common_myna"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Acridotheres tristis"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Common myna"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Acridotheres tristis"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q116686"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Spilopelia_chinensis"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Spotted_dove"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Spilopelia chinensis"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Spotted Dove"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Spilopelia chinensis"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q118608"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ardea_goliath"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Goliath_heron"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Ardea goliath"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Goliath Heron"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ardea goliath"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q121221"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Melopsittacus_undulatus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Budgerigar"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Melopsittacus undulatus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Budgerigar"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Melopsittacus undulatus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1219291"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ephippiorhynchus_senegalensis"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Saddle-billed_stork"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Ephippiorhynchus senegalensis"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ephippiorhynchus senegalensis"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ephippiorhynchus senegalensis"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q12267692"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Sternula_albifrons"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Little_tern"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Sternula albifrons"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Little Tern"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Charrancito común"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1253755"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Eolophus_roseicapilla"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Galah"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Eolophus roseicapilla"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Galah"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Eolophus roseicapilla"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q125895"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Certhia_brachydactyla"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Short-toed_treecreeper"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Certhia brachydactyla"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Short-toed Treecreeper"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Certhia brachydactyla"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q126167"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Gypaetus_barbatus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Bearded_vulture"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Gypaetus barbatus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "bearded vulture"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "quebrantahuesos"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q126216"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Nycticorax_nycticorax"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Black-crowned_night_heron"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Nycticorax nycticorax"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "black-crowned night heron"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Martinete común"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q126643"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Pygoscelis_antarcticus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Chinstrap_penguin"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Pygoscelis antarcticus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Chinstrap Penguin"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Pygoscelis antarcticus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1267654"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Crecopsis_egregia"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/African_crake"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Crex egregia"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Crex egregia"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Crecopsis egregia"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q127216"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Haliaeetus_leucocephalus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Bald_eagle"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Haliaeetus leucocephalus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "bald eagle"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Haliaeetus leucocephalus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q128002"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Syrrhaptes_paradoxus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Pallas%27s_sandgrouse"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Syrrhaptes paradoxus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Pallas’s Sandgrouse"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Syrrhaptes paradoxus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q129059"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Tetrao_urogallus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Western_capercaillie"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Tetrao urogallus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Western capercaillie"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "urogallo"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q129219"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Tarsiger_cyanurus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Red-flanked_bluetail"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Tarsiger cyanurus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Red-flanked Bluetail"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Tarsiger cyanurus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q129958"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Athene_noctua"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Little_owl"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Athene noctua"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Little Owl"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Athene noctua"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q130730"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ardea_alba"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Great_egret"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Ardea alba"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Great Egret"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "garceta grande"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q130933"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Bubo_bubo"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Eurasian_eagle-owl"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Bubo bubo"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Eurasian Eagle-owl"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Bubo bubo"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131044"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Cygnus_atratus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Black_swan"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Cygnus atratus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Black Swan"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Cygnus atratus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131709"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Egretta_garzetta"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Little_egret"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Egretta garzetta"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Little Egret"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Egretta garzetta"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131918"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Falco_columbarius"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Merlin_(bird)"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Falco columbarius"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Merlin"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Falco columbarius"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q132201"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Actophilornis_africanus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/African_jacana"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Actophilornis africanus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "African Jacana"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Actophilornis africana"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q137474876"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Astur_gentilis"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Eurasian_goshawk"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Astur gentilis"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Eurasian goshawk"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Astur gentilis"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q143284"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Dryocopus_martius"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Black_woodpecker"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Dryocopus martius"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Black Woodpecker"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Dryocopus martius"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q143313"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Anthus_trivialis"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Tree_pipit"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Anthus trivialis"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tree Pipit"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Anthus trivialis"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q144218"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Coscoroba_coscoroba"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Coscoroba_swan"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Coscoroba coscoroba"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Coscoroba Swan"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Coscoroba coscoroba"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q148583"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Emberiza_cirlus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Cirl_bunting"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Emberiza cirlus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cirl Bunting"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Emberiza cirlus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q152144"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Monticola_solitarius"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Blue_rock_thrush"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Monticola solitarius"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Blue Rock Thrush"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Monticola solitarius"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q155869"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Saxicola_rubetra"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Whinchat"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Saxicola rubetra"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Whinchat"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Saxicola rubetra"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q155878"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Lyrurus_tetrix"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Black_grouse"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Lyrurus tetrix"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Black Grouse"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Tetrao tetrix"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q156250"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Milvus_milvus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Red_kite"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Milvus milvus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Red Kite"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Milano real"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q156767"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Sitta_europaea"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Eurasian_nuthatch"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Sitta europaea"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Eurasian Nuthatch"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "trepador azul"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q159080"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Acrocephalus_scirpaceus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Common_reed_warbler"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Acrocephalus scirpaceus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Eurasian Reed Warbler"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Acrocephalus scirpaceus"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q160488"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ardea_purpurea"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Purple_heron"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Ardea purpurea"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Purple Heron"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Garza imperial"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q161829"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Aptenodytes_forsteri"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Emperor_penguin"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Aptenodytes forsteri"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Emperor Penguin"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Aptenodytes forsteri"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q164467"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Hydrocoloeus_minutus"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Little_gull"
+          },
+          "taxon": {
+            "type": "literal",
+            "value": "Hydrocoloeus minutus"
+          },
+          "itemEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Little Gull"
+          },
+          "itemEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Hydrocoloeus minutus"
+          }
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,1355 @@
+{
+  "version": 1,
+  "sourceId": "wikidata",
+  "snapshotName": "wikidata-sport_ballon",
+  "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fitem+%3Fen+%3Fes+%3Fyear+%3Fsl+%3Fenwiki+%3Feswiki+WHERE+%7B%0A++++%3Fitem+p%3AP166+%3Fst.+%3Fst+ps%3AP166+wd%3AQ166177%3B+pq%3AP585+%3Fd.%0A++++BIND%28YEAR%28%3Fd%29+AS+%3Fyear%29%0A++++%3Fitem+rdfs%3Alabel+%3Fen.+FILTER%28lang%28%3Fen%29%3D%22en%22%29%0A++++%3Fitem+rdfs%3Alabel+%3Fes.+FILTER%28lang%28%3Fes%29%3D%22es%22%29%0A++++OPTIONAL+%7B+%3Fitem+wikibase%3Asitelinks+%3Fsl.+%7D%0A++++OPTIONAL+%7B+%3Fenwiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fen.wikipedia.org%2F%3E.+%7D%0A++++OPTIONAL+%7B+%3Feswiki+schema%3Aabout+%3Fitem%3B+schema%3AisPartOf+%3Chttps%3A%2F%2Fes.wikipedia.org%2F%3E.+%7D%0A++%7D+ORDER+BY+%3Fyear+%3Fitem&format=json",
+  "fetchedAt": "2026-12-31T00:00:00Z",
+  "license": "CC0-1.0",
+  "terms": "https://www.mediawiki.org/wiki/Wikidata:Data_access",
+  "contentType": "application/sparql-results+json;charset=utf-8",
+  "bytes": 33860,
+  "sha256": "397f713356703399d67dea5027246aade809d16285bf8752817fd067b19899fa",
+  "data": {
+    "head": {
+      "vars": [
+        "item",
+        "en",
+        "es",
+        "year",
+        "sl",
+        "enwiki",
+        "eswiki"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q164546"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Alfredo Di Stéfano"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Alfredo Di Stéfano"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1957"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "91"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q123118"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Raymond_Kopa"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Raymond_Kopa"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Raymond Kopa"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Raymond Kopa"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1958"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "57"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q164546"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Alfredo_Di_St%C3%A9fano"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Alfredo Di Stéfano"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Alfredo Di Stéfano"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1959"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "91"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q220700"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Omar_S%C3%ADvori"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Omar_S%C3%ADvori"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Omar Sívori"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Omar Sívori"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1961"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "57"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q171583"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Bobby_Charlton"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Bobby_Charlton"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bobby Charlton"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Bobby Charlton"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1966"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "83"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q201534"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Fl%C3%B3ri%C3%A1n_Albert"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Fl%C3%B3ri%C3%A1n_Albert"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Flórián Albert"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Flórián Albert"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1967"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "54"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q17163"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Johan_Cruyff"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Johan_Cruyff"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Johan Cruyff"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Johan Cruyff"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1971"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "129"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q17163"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Johan_Cruyff"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Johan_Cruyff"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Johan Cruyff"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Johan Cruyff"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1973"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "129"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q17163"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Johan_Cruyff"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Johan_Cruyff"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Johan Cruyff"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Johan Cruyff"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1974"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "129"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q186691"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Oleh_Bloj%C3%ADn"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Oleg_Blokhin"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Oleh Blokhin"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Oleh Blojín"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1975"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "66"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q152871"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Karl-Heinz_Rummenigge"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Karl-Heinz_Rummenigge"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Karl-Heinz Rummenigge"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Karl-Heinz Rummenigge"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1980"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "65"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q152871"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Karl-Heinz_Rummenigge"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Karl-Heinz_Rummenigge"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Karl-Heinz Rummenigge"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Karl-Heinz Rummenigge"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1981"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "65"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4261"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Michel_Platini"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Michel_Platini"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Michel Platini"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Michel Platini"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1983"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "104"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4261"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Michel_Platini"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Michel_Platini"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Michel Platini"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Michel Platini"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1984"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "104"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4261"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Michel_Platini"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Michel_Platini"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Michel Platini"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Michel Platini"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1985"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "104"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q173972"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ruud_Gullit"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Ruud_Gullit"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ruud Gullit"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ruud Gullit"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1987"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "75"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q483629"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Marco_van_Basten"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Marco_van_Basten"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Marco van Basten"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Marco van Basten"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1988"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "89"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q483629"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Marco_van_Basten"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Marco_van_Basten"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Marco van Basten"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Marco van Basten"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1989"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "89"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q13494"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Jean-Pierre_Papin"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Jean-Pierre_Papin"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Jean-Pierre Papin"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Jean-Pierre Papin"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1991"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "57"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q483629"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Marco_van_Basten"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Marco_van_Basten"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Marco van Basten"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Marco van Basten"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1992"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "89"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q67964"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Roberto_Baggio"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Roberto_Baggio"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Roberto Baggio"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Roberto Baggio"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1993"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "91"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q187125"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Hristo_Stoichkov"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Hristo_Stoichkov"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Hristo Stoichkov"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Hristo Stoichkov"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1994"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "71"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q57183"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Matthias_Sammer"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Matthias_Sammer"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Matthias Sammer"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Matthias Sammer"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1996"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "53"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q529207"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ronaldo"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ronaldo"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ronaldo"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1997"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "125"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1835"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Zinedine_Zidane"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Zinedine_Zidane"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Zinedine Zidane"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Zinedine Zidane"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1998"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "148"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q483577"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Rivaldo"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Rivaldo"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Rivaldo"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Rivaldo"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "1999"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "79"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q483145"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Lu%C3%ADs_Figo"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Lu%C3%ADs_Figo"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Luís Figo"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Luís Figo"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2000"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "80"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q128829"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Michael_Owen"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Michael_Owen"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Michael Owen"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Michael Owen"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2001"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "80"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q529207"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ronaldo"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Ronaldo_(Brazilian_footballer)"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ronaldo"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ronaldo"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2002"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "125"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q171295"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Pavel_Nedv%C4%9Bd"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Pavel_Nedv%C4%9Bd"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Pavel Nedvěd"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Pavel Nedvěd"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2003"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "65"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q41244"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Andriy_Shevchenko"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Andriy_Shevchenko"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Andriy Shevchenko"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Andriy Shevchenko"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2004"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "88"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q39444"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ronaldinho"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Ronaldinho"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ronaldinho"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ronaldinho"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2005"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "115"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q102027"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Fabio_Cannavaro"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Fabio_Cannavaro"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Fabio Cannavaro"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Fabio Cannavaro"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2006"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "84"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q531814"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Kak%C3%A1"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Kak%C3%A1"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Kaká"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Kaká"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2007"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "100"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1912"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Karim_Benzema"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Karim_Benzema"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Karim Benzema"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Karim Benzema"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2022"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "108"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q20994118"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Rodri_Hern%C3%A1ndez"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Rodri"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Rodri"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Rodri Hernández"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2024"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "76"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q27995553"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Aitana_Bonmat%C3%AD"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Aitana_Bonmat%C3%AD"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Aitana Bonmatí"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Aitana Bonmatí"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2024"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "56"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q20851003"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Ousmane_Demb%C3%A9l%C3%A9"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ousmane Dembélé"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Ousmane Dembélé"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2025"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "86"
+          }
+        },
+        {
+          "item": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q969725"
+          },
+          "eswiki": {
+            "type": "uri",
+            "value": "https://es.wikipedia.org/wiki/Harry_Kane"
+          },
+          "enwiki": {
+            "type": "uri",
+            "value": "https://en.wikipedia.org/wiki/Harry_Kane"
+          },
+          "en": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Harry Kane"
+          },
+          "es": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Harry Kane"
+          },
+          "year": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "2026"
+          },
+          "sl": {
+            "datatype": "http://www.w3.org/2001/XMLSchema#integer",
+            "type": "literal",
+            "value": "99"
+          }
+        }
+      ]
+    }
+  }
+}

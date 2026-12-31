@@ -1,0 +1,5379 @@
+{
+  "version": 1,
+  "sourceId": "wikidata",
+  "snapshotName": "wikidata-countries_currencies",
+  "url": "https://query.wikidata.org/sparql?query=SELECT+%3Fiso3+%3FcurrencyCode+%3FcurrencyEn+%3FcurrencyEs+%3FcurrencyQ+WHERE+%7B%0A++++%3Fcountry+wdt%3AP31+wd%3AQ6256%3B+wdt%3AP297+%3Fiso3%3B+wdt%3AP38+%3Fcurrency.%0A++++%3Fcurrency+wdt%3AP498+%3FcurrencyCode%3B+rdfs%3Alabel+%3FcurrencyEn%3B+rdfs%3Alabel+%3FcurrencyEs.%0A++++FILTER%28lang%28%3FcurrencyEn%29%3D%22en%22%29+FILTER%28lang%28%3FcurrencyEs%29%3D%22es%22%29%0A++++BIND%28%3Fcurrency+AS+%3FcurrencyQ%29%0A++%7D&format=json",
+  "fetchedAt": "2026-12-31T00:00:00Z",
+  "license": "CC0-1.0",
+  "terms": "https://www.mediawiki.org/wiki/Wikidata:Data_access",
+  "contentType": "application/sparql-results+json;charset=utf-8",
+  "bytes": 117785,
+  "sha256": "d6f324ac24bfcc9c500f6a8bcfaf18e89a468ac26876557a8dcdf14097e44ed4",
+  "data": {
+    "head": {
+      "vars": [
+        "iso3",
+        "currencyCode",
+        "currencyEn",
+        "currencyEs",
+        "currencyQ"
+      ]
+    },
+    "results": {
+      "bindings": [
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NL"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NL"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "USD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "United States dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar estadounidense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4917"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "EC"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "USD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "United States dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar estadounidense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4917"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BO"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "BOB"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "boliviano"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "boliviano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q200737"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "RW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "RWF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Rwandan franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco ruandés"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4741"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PS"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ILS"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "new shekel"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "nuevo séquel"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131309"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SL"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "SLE"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "leone"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "leone"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4587"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SC"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "SCR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Seychellois rupee"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rupia seychelense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4595"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "AWG"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Aruban florin"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "florín arubeño"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q232270"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SO"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "SOS"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Somali shilling"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "chelín somalí"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4603"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NL"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XCG"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Caribbean guilder"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "florín caribeño"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q737779"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NU"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "NZD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "New Zealand dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar neozelandés"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1472704"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NL"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "AWG"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Aruban florin"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "florín arubeño"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q232270"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LK"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "LKR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Sri Lankan rupee"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rupia esrilanquesa"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4596"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "UG"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "UGX"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ugandan shilling"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "chelín ugandés"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4598"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "WS"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "WST"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Samoan tālā"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tālā"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4588"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "FJ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "FJD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Fijian dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar fiyiano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4592"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PY"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "PYG"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Paraguayan guaraní"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "guaraní"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q207514"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GY"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "GYD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Guyanese dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Dólar guyanés"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q213005"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SV"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "USD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "United States dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar estadounidense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4917"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "USD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "United States dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar estadounidense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4917"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "USD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "United States dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar estadounidense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4917"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MG"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "MGA"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "ariary"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "ariary"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4584"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TZ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "TZS"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tanzanian shilling"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "chelín tanzano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4589"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MX"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "MXN"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "peso"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "peso"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4730"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SB"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "SBD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Solomon Islands dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar de las Islas Salomón"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4597"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "JPY"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "yen"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "yen"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q8146"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SZ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "SZL"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "lilangeni"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lilangeni"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4823"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SD"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "SDG"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Sudanese pound"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "libra sudanesa"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q271206"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XCG"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Caribbean guilder"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "florín caribeño"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q737779"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SX"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XCG"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Caribbean guilder"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "florín caribeño"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q737779"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CO"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "COP"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Colombian peso"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "peso"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q244819"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CV"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "CVE"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cape Verdean escudo"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "escudo caboverdiano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4591"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ZWG"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Zimbabwe ZiG"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Oro de Zimbabue"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q125352135"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TN"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "TND"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tunisian dinar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dinar tunecino"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4602"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ST"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "STN"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "São Tomé and Príncipe dobra"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dobra santotomense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q193712"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "XK"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "DJ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "DJF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Djiboutian franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco yibutiano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4594"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IE"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ES"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BE"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LU"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "FI"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LT"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IT"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AT"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GR"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PT"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "FR"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "DE"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "EE"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LV"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SK"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SI"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BG"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "HR"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AD"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CY"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MT"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MC"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ME"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "VA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SM"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "euro"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Euro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4916"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "GBP"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "pound sterling"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "libra esterlina"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q25224"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SN"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XOF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "West African CFA franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco CFA de África Occidental"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q861690"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PH"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "PHP"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Philippine peso"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "peso filipino"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q17193"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "HN"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "HNL"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Honduran lempira"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lempira"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4719"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CD"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "CDF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Congolese franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco congoleño"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4734"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TO"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "TOP"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tongan paʻanga"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "pa'anga"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4613"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CK"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "NZD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "New Zealand dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar neozelandés"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1472704"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GE"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "GEL"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Georgian lari"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lari georgiano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4608"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "VC"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XCD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Eastern Caribbean dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar del Caribe Oriental"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q26365"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LC"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XCD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Eastern Caribbean dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar del Caribe Oriental"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q26365"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KN"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XCD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Eastern Caribbean dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar del Caribe Oriental"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q26365"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GD"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XCD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Eastern Caribbean dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar del Caribe Oriental"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q26365"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AG"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XCD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Eastern Caribbean dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar del Caribe Oriental"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q26365"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "DM"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XCD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Eastern Caribbean dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar del Caribe Oriental"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q26365"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IL"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ILS"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "new shekel"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "nuevo séquel"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131309"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KG"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "KGS"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Kyrgyz som"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "som kirguís"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q35881"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ZAR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "rand"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rand sudafricano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q181907"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LS"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ZAR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "rand"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rand sudafricano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q181907"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ZAR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "rand"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rand sudafricano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q181907"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "CNY"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "renminbi"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "yuan chino"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q39099"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TH"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "THB"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "baht"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "baht tailandés"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q177882"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ZWD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Zimbabwean dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar zimbabuense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q182803"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ZWN"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Zimbabwean dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar zimbabuense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q182803"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ZWR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Zimbabwean dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar zimbabuense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q182803"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ZWL"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Zimbabwean dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar zimbabuense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q182803"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "BWP"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Botswana pula"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "pula"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q186794"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PK"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "PKR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Pakistani rupee"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rupia pakistaní"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q188289"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ER"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ERN"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "nakfa"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "nakfa"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q171503"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LY"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "LYD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Libyan dinar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dinar libio"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q190699"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "VN"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "VND"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Vietnamese đồng"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "đồng vietnamita"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q192090"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MY"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "MYR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Malaysian ringgit"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "ringgit"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q163712"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZM"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ZMW"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Zambian Kwacha"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "kuacha zambiano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q73408"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "KWD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Kuwaiti dinar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dinar kuwaití"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q193098"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IQ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "IQD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Iraqi dinar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dinar iraquí"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q193094"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IR"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "IRR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Iranian rial"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rial iraní"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q188608"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "INR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Indian rupee"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rupia india"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q80524"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BD"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "BDT"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bangladeshi taka"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "taka bangladesí"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q194453"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "SAR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Saudi riyal"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "riyal saudí"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q199857"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "LAK"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Lao kip"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "kip laosiano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q200055"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TJ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "TJS"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Tajikistani somoni"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "somoni tayiko"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q199886"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "MAD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Moroccan dirham"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dírham marroquí"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q200192"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BS"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "BSD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bahamian dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar bahameño"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q194339"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AF"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "AFN"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "afghani"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "afgani afgano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q199471"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AO"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "AOA"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "kwanza"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Kwanza angoleño"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q200337"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BT"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "BTN"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "ngultrum"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "ngultrum butanés"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q201799"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MM"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "MMK"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "kyat"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Kyat birmano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q201875"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LB"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "LBP"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Lebanese pound"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "libra libanesa"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q201880"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "US"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "USD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "United States dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar estadounidense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4917"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TL"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "USD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "United States dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar estadounidense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4917"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "USD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "United States dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar estadounidense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4917"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "FM"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "USD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "United States dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar estadounidense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4917"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MH"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "USD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "United States dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar estadounidense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q4917"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AE"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "AED"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "United Arab Emirates dirham"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dírham de los Emiratos Árabes Unidos"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q200294"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MZ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "MZN"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Mozambican metical"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Metical mozambiqueño"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q200753"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "NAD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Namibian dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar namibio"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q202462"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KR"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "KRW"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "won"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "won surcoreano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q202040"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NP"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "NPR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Nepalese rupee"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rupia nepalí"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q202895"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "JO"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "JOD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Jordanian dinar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dinar jordano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q203722"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "HT"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "HTG"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "gourde"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "gourde"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q203955"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GM"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "GMD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "dalasi"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dalasi"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q202885"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BN"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "BND"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Brunei dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar de Brunéi"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q206319"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "JP"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "JPY"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "yen"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "yen"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q8146"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GB"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "GBP"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "pound sterling"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "libra esterlina"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q25224"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NG"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "NGN"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "naira"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "naira"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q203567"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NI"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "NIO"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Nicaraguan córdoba"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "córdoba"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q207312"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "QA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "QAR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Qatari riyal"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "riyal catarí"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q206386"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "MWK"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Malawian kwacha"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "kuacha malauí"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q211694"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MV"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "MVR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Maldivian rufiyaa"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rupia maldiva"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q206600"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MR"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "MRU"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Mauritanian ouguiya"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "uguiya"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q207024"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CH"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "CHF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Swiss franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco suizo"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q25344"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LI"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "CHF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Swiss franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco suizo"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q25344"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "RU"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "RUB"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Russian ruble"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rublo ruso"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q41044"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ID"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "IDR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "rupiah"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rupia indonesia"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q41588"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IN"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "INR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Indian rupee"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rupia india"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q80524"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "DK"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "DKK"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Danish krone"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "corona danesa"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q25417"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SY"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "SYP"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Syrian pound"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "libra siria"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q240468"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GT"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "GTQ"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "quetzal"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Quetzal"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q207396"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "YE"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "YER"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Yemeni rial"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rial yemení"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q240512"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MU"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "MUR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Mauritian rupee"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rupia mauricia"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q212967"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GN"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "GNF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Guinean franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Franco guineano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q213311"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TT"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "TTD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Trinidad and Tobago dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar trinitense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q242890"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CR"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "CRC"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Costa Rican colón"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "colón costarricense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q242915"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CN"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "CNY"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "renminbi"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "yuan chino"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q39099"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KP"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "KPW"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "North Korean won"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "wŏn norcoreano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q106720"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KM"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "KMF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Comorian franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco comorense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q267264"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TM"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "TMT"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Turkmenistan new manat"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "manat turkmeno"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q486637"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "DO"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "DOP"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Dominican peso"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "peso dominicano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q242922"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "UA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "UAH"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "hryvnia"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "grivna"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q81893"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LS"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "LSL"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "loti"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Loti"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q208039"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "JM"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "JMD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Jamaican dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Dólar jamaiquino"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q209792"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BI"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "BIF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Burundian franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco burundés"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q238007"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AL"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ALL"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Albanian lek"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lek albanés"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q125999"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "HU"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "HUF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "forint"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "forinto húngaro"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q47190"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AM"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "AMD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Armenian dram"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dram armenio"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q130498"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "PAB"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Panamanian balboa"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "balboa"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q210472"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "OM"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "OMR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Omani rial"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Rial omaní"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q272290"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SE"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "SEK"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Swedish krona"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "corona sueca"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q122922"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CF"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XAF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Central African CFA franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco CFA de África Central"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q847739"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CG"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XAF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Central African CFA franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco CFA de África Central"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q847739"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GQ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XAF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Central African CFA franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco CFA de África Central"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q847739"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XAF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Central African CFA franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco CFA de África Central"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q847739"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CM"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XAF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Central African CFA franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco CFA de África Central"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q847739"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "BAM"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "convertible mark"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "marco bosnioherzegovino"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q179620"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "LR"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "LRD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Liberian dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar liberiano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q242988"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SS"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "SSP"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "South Sudanese pound"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "libra sursudanesa"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q244366"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CZ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "203"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Czech koruna"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "corona checa"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131016"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CZ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "CZK"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Czech koruna"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "corona checa"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131016"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BR"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "BRL"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Brazilian real"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "real brasileño"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q173117"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KZ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "KZT"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Kazakhstani tenge"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tenge kazajo"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q173751"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PL"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "PLZ"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "złoty"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "złoty"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q123213"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PL"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "PLN"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "złoty"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "złoty"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q123213"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ML"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XOF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "West African CFA franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco CFA de África Occidental"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q861690"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TG"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XOF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "West African CFA franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco CFA de África Occidental"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q861690"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BJ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XOF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "West African CFA franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco CFA de África Occidental"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q861690"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BF"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XOF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "West African CFA franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco CFA de África Occidental"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q861690"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XOF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "West African CFA franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco CFA de África Occidental"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q861690"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CI"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XOF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "West African CFA franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco CFA de África Occidental"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q861690"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NE"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XOF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "West African CFA franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco CFA de África Occidental"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q861690"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MD"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "MDL"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Moldovan leu"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "leu moldavo"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q181129"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZW"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "AUD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Australian dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar australiano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q259502"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "RS"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "RSD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Serbian dinar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dinar serbio"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q172524"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MK"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "MKD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Macedonian denar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "denar macedonio"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q177875"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ZA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ZAR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "rand"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rand sudafricano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q181907"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "IS"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ISK"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Icelandic króna"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "corona islandesa"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131473"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "GH"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "GHS"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Ghana cedi"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "cedi"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q183530"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "MN"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "MNT"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Mongolian tögrög"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "tugrik mongol"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q183435"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TR"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "TRY"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Turkish lira"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "lira turca"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q172872"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CL"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "CLP"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Chilean peso"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "peso"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q200050"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "RO"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "RON"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Romanian leu"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "leu rumano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q131645"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PG"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "PGK"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "kina"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "kina"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q200759"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SG"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "SGD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Singapore dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar de Singapur"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q190951"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NO"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "NOK"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Norwegian krone"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "corona noruega"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q132643"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "SR"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "SRD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Surinamese dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Dólar surinamés"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q202036"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KE"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "KES"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Kenyan shilling"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Chelín keniano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q202882"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CU"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "CUP"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Cuban peso"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "peso"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q201505"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BB"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "BBD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Barbadian dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar de Barbados"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q194351"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "EG"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "EGP"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Egyptian pound"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "libra egipcia"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q199462"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "PE"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "PEN"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Nuevo sol"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "sol"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q204656"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "ET"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ETB"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "bir"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "bir etíope"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q206243"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AR"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "ARS"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Argentine convertible peso"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "peso argentino convertible"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q199578"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KH"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "KHR"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "riel"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "riel camboyano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q204737"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BH"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "BHD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bahraini dinar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dinar bareiní"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q201871"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "VU"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "VUV"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Vanuatu vatus"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "vatu"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q207523"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "UY"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "UYU"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Uruguayan peso"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Peso uruguayo"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q209272"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "FR"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XPF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "CFP Franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Franco CFP"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q214393"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AU"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "AUD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Australian dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar australiano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q259502"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TV"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "AUD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Australian dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar australiano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q259502"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NR"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "AUD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Australian dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar australiano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q259502"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "KI"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "AUD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Australian dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar australiano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q259502"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "DZ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "DZD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Algerian dinar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dinar argelino"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q199674"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BZ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "BZD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Belize dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "Dólar beliceño"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q275112"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "AZ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "AZN"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Azerbaijani manat"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "manat azerbaiyano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q483725"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "TD"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "XAF"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Central African CFA franc"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "franco CFA de África Central"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q847739"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "UZ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "UZS"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Uzbek som"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "som"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q487888"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "VE"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "VES"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "sovereign bolivar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "bolívar soberano"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q56349362"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "CA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "CAD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Canadian dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar canadiense"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1104069"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "NZ"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "NZD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "New Zealand dollar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dólar neozelandés"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q1472704"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BA"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "BAD"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Bosnia and Herzegovina dinar"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "dinar bosnioherzegovino"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q2538687"
+          }
+        },
+        {
+          "iso3": {
+            "type": "literal",
+            "value": "BY"
+          },
+          "currencyCode": {
+            "type": "literal",
+            "value": "BYN"
+          },
+          "currencyEn": {
+            "xml:lang": "en",
+            "type": "literal",
+            "value": "Belarusian ruble"
+          },
+          "currencyEs": {
+            "xml:lang": "es",
+            "type": "literal",
+            "value": "rublo bierlorruso"
+          },
+          "currencyQ": {
+            "type": "uri",
+            "value": "http://www.wikidata.org/entity/Q21531507"
+          }
+        }
+      ]
+    }
+  }
+}

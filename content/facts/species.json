@@ -1,0 +1,1327 @@
+{
+  "version": 1,
+  "dataset": "species",
+  "generatedAt": "2026-12-31",
+  "facts": [
+    {
+      "id": "species:Panthera_leo:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Lion",
+        "es": "León"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "mammal",
+        "classEs": "mamífero",
+        "taxon": "Panthera leo"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q140",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/5219404",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Mammalia / GBIF class Mammalia; GBIF canonical name Panthera leo"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Canis_aureus:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Golden jackal",
+        "es": "Chacal dorado"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "mammal",
+        "classEs": "mamífero",
+        "taxon": "Canis aureus"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q128098",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/5219219",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Mammalia / GBIF class Mammalia; GBIF canonical name Canis aureus"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Lynx_pardinus:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Iberian lynx",
+        "es": "Lince ibérico"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "mammal",
+        "classEs": "mamífero",
+        "taxon": "Lynx pardinus"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q129727",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2435261",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Mammalia / GBIF class Mammalia; GBIF canonical name Lynx pardinus"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Rupicapra_rupicapra:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Chamois",
+        "es": "Rebeco de los Alpes"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "mammal",
+        "classEs": "mamífero",
+        "taxon": "Rupicapra rupicapra"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131340",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/5220170",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Mammalia / GBIF class Mammalia; GBIF canonical name Rupicapra rupicapra"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Lynx_rufus:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Bobcat",
+        "es": "Lince rojo"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "mammal",
+        "classEs": "mamífero",
+        "taxon": "Lynx rufus"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q131907",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2435246",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Mammalia / GBIF class Mammalia; GBIF canonical name Lynx rufus"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Camelus_bactrianus:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Bactrian camel",
+        "es": "Camello bactriano"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "mammal",
+        "classEs": "mamífero",
+        "taxon": "Camelus bactrianus"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q132922",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2441238",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Mammalia / GBIF class Mammalia; GBIF canonical name Camelus bactrianus"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Panthera_tigris_×_Panthera_leo:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Tigon",
+        "es": "Tigón"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "mammal",
+        "classEs": "mamífero",
+        "taxon": "Panthera tigris × Panthera leo"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1383362",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://api.gbif.org/v1/species/match?name=Panthera%20tigris%20%C3%97%20Panthera%20leo",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": false,
+        "detail": "Wikidata class Mammalia / GBIF class null; GBIF canonical name null"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Lynx_canadensis:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Canada lynx",
+        "es": "Lince canadiense"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "mammal",
+        "classEs": "mamífero",
+        "taxon": "Lynx canadensis"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q146457",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2435263",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Mammalia / GBIF class Mammalia; GBIF canonical name Lynx canadensis"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Monodon_monoceros:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Narwhal",
+        "es": "Narval"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "mammal",
+        "classEs": "mamífero",
+        "taxon": "Monodon monoceros"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q159426",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/5220008",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Mammalia / GBIF class Mammalia; GBIF canonical name Monodon monoceros"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Otocolobus_manul:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Pallas's cat",
+        "es": "Felis manul"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "mammal",
+        "classEs": "mamífero",
+        "taxon": "Otocolobus manul"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q166794",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/5219399",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Mammalia / GBIF class Mammalia; GBIF canonical name Otocolobus manul"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Curruca_nisoria:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Barred warbler",
+        "es": "Curruca gavilana"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Curruca nisoria"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q104867606",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/10983621",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Curruca nisoria"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Linaria_flavirostris:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Twite",
+        "es": "Pardillo piquigualdo"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Linaria flavirostris"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q10965357",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/7668711",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Linaria flavirostris"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Curruca_curruca:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Lesser whitethroat",
+        "es": "Curruca zarcerilla"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Curruca curruca"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110257504",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/11034996",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Curruca curruca"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Curruca_communis:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Common whitethroat",
+        "es": "Curruca zarcera"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Curruca communis"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q110257516",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/10507373",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Curruca communis"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Accipiter_brevipes:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Levant Sparrowhawk",
+        "es": "Gavilán griego"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Accipiter brevipes"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q114338",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2480578",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Accipiter brevipes"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Sternula_albifrons:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Little Tern",
+        "es": "Charrancito común"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Sternula albifrons"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q12267692",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/5789279",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Sternula albifrons"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Gypaetus_barbatus:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Bearded vulture",
+        "es": "Quebrantahuesos"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Gypaetus barbatus"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q126167",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2480649",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Gypaetus barbatus"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Nycticorax_nycticorax:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Black-crowned night heron",
+        "es": "Martinete común"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Nycticorax nycticorax"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q126216",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2480863",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Nycticorax nycticorax"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Crex_egregia:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "African crake",
+        "es": "Crecopsis egregia"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Crex egregia"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q1267654",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/5228155",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Crex egregia"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Tetrao_urogallus:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Western capercaillie",
+        "es": "Urogallo"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Tetrao urogallus"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q129059",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2473577",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Tetrao urogallus"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Ardea_alba:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Great Egret",
+        "es": "Garceta grande"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Ardea alba"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q130730",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/9752617",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Ardea alba"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Actophilornis_africanus:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "African Jacana",
+        "es": "Actophilornis africana"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Actophilornis africanus"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q132201",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2481853",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Actophilornis africanus"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Lyrurus_tetrix:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Black Grouse",
+        "es": "Tetrao tetrix"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Lyrurus tetrix"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q155878",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2473682",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Lyrurus tetrix"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Milvus_milvus:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Red Kite",
+        "es": "Milano real"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Milvus milvus"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q156250",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/5229168",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Milvus milvus"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Sitta_europaea:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Eurasian Nuthatch",
+        "es": "Trepador azul"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Sitta europaea"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q156767",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2484916",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Sitta europaea"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Ardea_purpurea:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Purple Heron",
+        "es": "Garza imperial"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "bird",
+        "classEs": "ave",
+        "taxon": "Ardea purpurea"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q160488",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2480934",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Aves / GBIF class Aves; GBIF canonical name Ardea purpurea"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Rana_catesbeiana:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "American bullfrog",
+        "es": "Aquarana catesbeiana"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "amphibian",
+        "classEs": "anfibio",
+        "taxon": "Rana catesbeiana"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q159404",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2427092",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Amphibia / GBIF class Amphibia; GBIF canonical name Rana catesbeiana"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Bufo_viridis:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "European green toad",
+        "es": "Bufotes viridis"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "amphibian",
+        "classEs": "anfibio",
+        "taxon": "Bufo viridis"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q243242",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/5216588",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": true,
+        "detail": "Wikidata class Amphibia / GBIF class Amphibia; GBIF canonical name Bufo viridis"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Mallotus_villosus:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Capelin",
+        "es": "Capelán"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "ray-finned fish",
+        "classEs": "pez óseo",
+        "taxon": "Mallotus villosus"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q143359",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/5214420",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": false,
+        "detail": "Wikidata class Actinopterygii / GBIF class null; GBIF canonical name Mallotus villosus"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Lota_lota:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Burbot",
+        "es": "Lota"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "ray-finned fish",
+        "classEs": "pez óseo",
+        "taxon": "Lota lota"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q144700",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2415460",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": false,
+        "detail": "Wikidata class Actinopterygii / GBIF class null; GBIF canonical name Lota lota"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Silurus_glanis:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Wels catfish",
+        "es": "Siluro"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "ray-finned fish",
+        "classEs": "pez óseo",
+        "taxon": "Silurus glanis"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q159323",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2337607",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": false,
+        "detail": "Wikidata class Actinopterygii / GBIF class null; GBIF canonical name Silurus glanis"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Xiphias_gladius:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Swordfish",
+        "es": "Pez espada"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "ray-finned fish",
+        "classEs": "pez óseo",
+        "taxon": "Xiphias gladius"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q164327",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2397850",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": false,
+        "detail": "Wikidata class Actinopterygii / GBIF class null; GBIF canonical name Xiphias gladius"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Esox_lucius:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Pike",
+        "es": "Lucio"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "ray-finned fish",
+        "classEs": "pez óseo",
+        "taxon": "Esox lucius"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q165278",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2346633",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": false,
+        "detail": "Wikidata class Actinopterygii / GBIF class null; GBIF canonical name Esox lucius"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Gadus_morhua:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Atlantic cod",
+        "es": "Bacalao"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "ray-finned fish",
+        "classEs": "pez óseo",
+        "taxon": "Gadus morhua"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q199788",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/8084280",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": false,
+        "detail": "Wikidata class Actinopterygii / GBIF class null; GBIF canonical name Gadus morhua"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Melanogrammus_aeglefinus:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Haddock",
+        "es": "Eglefino"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "ray-finned fish",
+        "classEs": "pez óseo",
+        "taxon": "Melanogrammus aeglefinus"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q202406",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2415822",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": false,
+        "detail": "Wikidata class Actinopterygii / GBIF class null; GBIF canonical name Melanogrammus aeglefinus"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Sardina_pilchardus:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "European pilchard",
+        "es": "Sardina común"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "ray-finned fish",
+        "classEs": "pez óseo",
+        "taxon": "Sardina pilchardus"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q208600",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2413224",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": false,
+        "detail": "Wikidata class Actinopterygii / GBIF class null; GBIF canonical name Sardina pilchardus"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Acipenser_ruthenus:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Sterlet",
+        "es": "Huso ruthenus"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "ray-finned fish",
+        "classEs": "pez óseo",
+        "taxon": "Acipenser ruthenus"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q211316",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2402168",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": false,
+        "detail": "Wikidata class Actinopterygii / GBIF class null; GBIF canonical name Acipenser ruthenus"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Conger_conger:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "European conger",
+        "es": "Congrio común"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "ray-finned fish",
+        "classEs": "pez óseo",
+        "taxon": "Conger conger"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q212552",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2403490",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": false,
+        "detail": "Wikidata class Actinopterygii / GBIF class null; GBIF canonical name Conger conger"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Dicentrarchus_labrax:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "European seabass",
+        "es": "Llobarro"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "ray-finned fish",
+        "classEs": "pez óseo",
+        "taxon": "Dicentrarchus labrax"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q217129",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2394622",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": false,
+        "detail": "Wikidata class Actinopterygii / GBIF class null; GBIF canonical name Dicentrarchus labrax"
+      },
+      "accessedAt": "2026-12-31"
+    },
+    {
+      "id": "species:Scophthalmus_maximus:class",
+      "dataset": "species",
+      "category": "biology",
+      "entity": {
+        "en": "Turbot",
+        "es": "Rodaballo"
+      },
+      "property": "taxonomic-class",
+      "value": {
+        "classEn": "ray-finned fish",
+        "classEs": "pez óseo",
+        "taxon": "Scophthalmus maximus"
+      },
+      "sources": [
+        {
+          "sourceId": "wikidata",
+          "url": "https://www.wikidata.org/wiki/Q217329",
+          "license": "CC0-1.0"
+        },
+        {
+          "sourceId": "gbif",
+          "url": "https://www.gbif.org/species/2409418",
+          "license": "CC-BY-4.0"
+        }
+      ],
+      "crossCheck": {
+        "method": "gbif-class-match",
+        "passed": false,
+        "detail": "Wikidata class Actinopterygii / GBIF class null; GBIF canonical name Scophthalmus maximus"
+      },
+      "accessedAt": "2026-12-31"
+    }
+  ]
+}
