@@ -1,20 +1,18 @@
-# Saber — zero-dependency production image (Node 22 LTS, Alpine).
-# Uses Node's built-in node:sqlite for the custom backend database, so no
-# package installation step is needed: the runtime uses Node built-ins only.
+# Saber — production image (Node 22 LTS, Alpine).
+# Runtime dependency: pg (PostgreSQL driver). Tests use pg-mem as a devDependency.
 FROM node:22-alpine
 
 ENV NODE_ENV=production \
     HOST=0.0.0.0 \
-    PORT=8080 \
-    DATA_DIR=/data
+    PORT=8080
 
 WORKDIR /app
 
-COPY --chown=node:node package.json ./
+COPY --chown=node:node package.json package-lock.json ./
+RUN npm ci --omit=dev && npm cache clean --force
+
 COPY --chown=node:node src ./src
 COPY --chown=node:node public ./public
-
-RUN mkdir -p /data && chown node:node /data
 
 USER node
 

@@ -16,8 +16,6 @@ assets
 scripts
 README.md
 railway.json
-.data
-data
 *.log
 *.tmp
 *.swp
