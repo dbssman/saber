@@ -1,6 +1,6 @@
 # Question generation pipeline
 
-Status: active · Updated: 2026-12-30
+Status: active · Updated: 2026-12-31
 
 Saber's runtime question bank is **generated** from JSON source files in
 `content/bank/` — never edit `public/questions.js` by hand. The pipeline is
@@ -45,6 +45,13 @@ Item metadata (required for `status: "published"`):
 | `source` | Fact-check reference; required for published items. Prefer a real authoritative `http(s)` URL (Wikipedia, NASA, UN, INE, …). |
 | `difficulty` | Integer 1–3 (1 approachable, 2 needs thought, 3 specialist). |
 | `addedAt` | `YYYY-MM-DD` date the item entered the bank. |
+| `releaseDate` | Optional `YYYY-MM-DD` first date the item may enter a scheduled daily (defaults to `addedAt`). Set by `queue.js`, `promote.js --release-date`, or a seed. |
+| `sourceTitle` | Optional `{en, es}` human-readable citation shown as "Source / Fuente" in-app (recommended/policy target). |
+| `sourceAccessedAt` / `source2` / `sourceSnapshotUrl` / `asOf` / `reviewAfter` | Verification/attribution metadata; see [`QUESTION_SOURCE_POLICY.md`](QUESTION_SOURCE_POLICY.md). `reviewAfter` excludes an item from future schedules after expiry. |
+| `factKey` | Stable fact key; enforced unique within a kind and used by the scheduler cooldown. |
+| `variants` | Optional array of alternate bilingual phrasings; the schedule freezes the chosen variant index per slot. |
+| `reviewedBy` / `reviewedAt` | Human review sign-off recorded by promotion; required for every new published item. |
+| `retiredAt` / `retiredReason` | Set by `--retire`; retired items leave the live runtime bank but stay in `public/questions-legacy.js` for old archive/challenge links. |
 
 Runtime fields per kind (preserved exactly by the bank and copied to output):
 
@@ -62,10 +69,11 @@ yet (the selector defaults to all units of the dimension).
 
 `npm run questions:build` emits:
 
-- `public/questions.js` — browser + CommonJS IIFE (`window.SABER_DATA` / `module.exports`) with `{ mc, magnitude, rarity }`, containing **only published items**, stripped to the runtime fields above (no `status`, `source`, `difficulty`, `addedAt`). The app contract is unchanged.
-- `public/questions.json` — the same published runtime data as JSON: `{ "version": 1, "mc": [...], "magnitude": [...], "rarity": [...] }`.
+- `public/questions.js` — browser + CommonJS IIFE (`window.SABER_DATA` / `module.exports`) with all six kinds, containing **only published items**, projected to runtime fields plus optional `categories`, `factKey`, `variants`, `source`, `sourceTitle` (editorial-only fields like `status`, `difficulty`, `addedAt`, `reviewedBy` are stripped).
+- `public/questions.json` — the same published runtime data as JSON: `{ "version": 1, "mc": [...], ... }`.
+- `public/questions-legacy.js` — browser + CommonJS IIFE (`window.SABER_LEGACY_DATA` / `module.exports`) with **retired** items in runtime shape, used only to resolve old archive/challenge links and scheduled past days. Never selected by the scheduler for new days.
 
-Both files are deterministic and checked into the repo. `--check` fails if
+All generated files are deterministic and checked into the repo. `--check` fails if
 they are stale.
 
 ## Validator (`scripts/questions/validate.js`)
@@ -90,8 +98,11 @@ Warnings (printed, exit 0 unless `--strict`, which promotes them to errors):
 - correct-answer index used by >45% of published mc items
 - text length limits: question/prompt ≤160 chars per language, mc option / rarity answer name ≤60, explain ≤240
 - near-duplicate published prompts in the same kind (normalized content-token Jaccard ≥ 0.65)
-- published `source` that is not an `http(s)` URL
+- published `source` that is not an `http(s)` URL or unparseable URL
 - magnitude `dimension`/unit compatibility: convertible-looking units without `dimension`, or a declared dimension that does not match/recognise the unit (count-like items stay silent)
+- EN/ES parity lint (`checkParity`): Spanish `?` without `¿`, Spanish `!` without `¡`, decimal point in Spanish prose where a comma is expected, identical EN/ES question/prompt/explain prose, rarity answer missing Spanish name
+
+Additional field errors: `releaseDate`/`retiredAt`/`reviewedAt`/`sourceAccessedAt`/`reviewAfter` must be valid dates; `source2`/`sourceSnapshotUrl` must be `http(s)` URLs; `languageReview` must be a non-empty subset of `["en","es"]`.
 
 Report: item counts per kind (published/retired/total), category distribution,
 correct-index distribution, near-duplicate pairs. CLI exits non-zero on any
@@ -304,12 +315,44 @@ in `content/rework-log.json`.
 5. Run `npm test` (`tests/questions.test.js` verifies build output matches the
    bank, validator behavior, generator determinism, promotion and rework).
 
+## Ahead-of-time schedule, release calendar and queueing
+
+The daily schedule is generated ahead of release from the bank and
+`content/schedule-config.json`, enforcing a 14-day per-preset cooldown on
+item id, `factKey` and item+variant phrasing, same-day cross-preset exclusion,
+active-date rules (`releaseDate || addedAt <= date`, `reviewAfter >= date`) and
+an append-only frozen past (`frozenThrough`). The release calendar
+(`content/release-calendar.json` + `schedule.releaseCalendar`) tracks queued
+items with their `releaseDate` and first scheduled date; the shipped buffer is
+82 future days against a 28-day target.
+
+```bash
+npm run questions:schedule            # rebuild schedule.json/js + release-calendar.json
+npm run questions:schedule:check      # CI: generated schedule matches bank + validates
+npm run questions:schedule:validate   # validate shipped manifest against current bank
+npm run questions:queue -- --id <item-id> --release-date YYYY-MM-DD
+npm run questions:sources             # source policy + EN/ES parity audit
+```
+
+- `queue.js` sets `releaseDate` on a reviewed published item, appends a
+  `queue` entry to `content/rework-log.json`, rebuilds questions and
+  regenerates schedule/calendar (frozen days preserved).
+- Seeds/drafts/promote accept `releaseDate` / `--release-date YYYY-MM-DD`.
+- `scripts/schedule.test.js` covers cooldown gates, immutability, release-date
+  gating, queueing, legacy map and buffer target.
+- Full source/verification/attribution/EN-ES policy:
+  [`QUESTION_SOURCE_POLICY.md`](QUESTION_SOURCE_POLICY.md).
+
 ## Commands summary
 
 ```bash
-npm run questions:validate          # schema/content/balance report (use -- --strict)
-npm run questions:build             # compile bank → public/questions.{js,json}
+npm run questions:validate          # schema/content/balance/EN-ES report (use -- --strict)
+npm run questions:build             # compile bank → public/questions{,-legacy}.{js,json}
 npm run questions:build -- --check  # CI drift check
+npm run questions:schedule          # build frozen daily manifest + release calendar
+npm run questions:schedule:check    # CI schedule drift + integrity check
+npm run questions:queue -- --id <id> --release-date YYYY-MM-DD
+npm run questions:sources           # source policy + EN/ES parity audit
 npm run questions:generate          # seed → drafts + REVIEW.md (seed 2026)
 npm run questions:promote -- --id <draft-id> --reviewer "Name"
 npm run questions:rework -- --check            # audit (add --strict for CI gate)

@@ -1,7 +1,7 @@
 # Saber — daily question rotation strategy
 
-Status: **investigation + design plan**, 2026-12-31. No app or content changes
-made. Complements [`QUESTIONS_PIPELINE.md`](QUESTIONS_PIPELINE.md),
+Status: **implemented**, 2026-12-31 (original investigation/design retained below; see
+§5 for the shipped implementation). Complements [`QUESTIONS_PIPELINE.md`](QUESTIONS_PIPELINE.md),
 [`QUESTION_BANK_EXPANSION.md`](QUESTION_BANK_EXPANSION.md) and
 [`CROWD_STATS.md`](CROWD_STATS.md).
 
@@ -324,3 +324,117 @@ fallback only for dates outside the manifest.
    daily policy (practice-only or priority categories); handling of short
    category rounds vs rescaling to 40 (recommend not promoting short rounds to
    the /40 daily scoreboard).
+
+---
+
+## 5. Implemented: frozen ahead-of-time daily schedule (2026-12-31)
+
+The recommendation in §3.3 is now shipped. Daily mixes are generated offline,
+stored in `public/schedule.json` + `public/schedule.js`, and unlocked by date;
+the app no longer shuffles the live bank for scheduled dates.
+
+### 5.1 Manifest and files
+
+- **Config:** `content/schedule-config.json` (read by `scripts/questions/schedule.js`):
+  `startDate` 2026-12-24 (last archive week frozen), `releaseStartDate`
+  2027-01-01 (forward release-date eligibility begins), `horizonDays` 90
+  (through 2027-03-23), `cooldownDays` 14, `bufferTargetDays` 28,
+  `frozenThrough` 2027-01-01, presets `classic`, `full`, `general`, `naming`,
+  deterministic `generatedAt` / `seed`.
+- **Manifest:** `public/schedule.json` + `public/schedule.js`
+  (`window.SABER_SCHEDULE`, CommonJS export for tests). Shape:
+
+```json
+{
+  "version": 1,
+  "scheduleVersion": 1,
+  "generatedAt": "2026-12-31T00:00:00Z",
+  "bankVersion": "2026-12-31",
+  "startDate": "2026-12-24",
+  "endDate": "2027-03-23",
+  "horizonDays": 90,
+  "releaseStartDate": "2027-01-01",
+  "frozenThrough": "2027-01-01",
+  "cooldownDays": 14,
+  "bufferTargetDays": 28,
+  "futureDaysQueued": 82,
+  "meetsBufferTarget": true,
+  "presets": ["classic", "full", "general", "naming"],
+  "days": {
+    "2027-01-01": {
+      "classic": { "all": [
+        { "id": "mc-07", "kind": "mc", "variant": 0 },
+        { "id": "mag-20", "kind": "mag", "variant": 0 }
+      ] }
+    }
+  },
+  "releaseCalendar": [
+    { "id": "mc-...", "kind": "mc", "releaseDate": "2027-02-10", "firstScheduledDate": "2027-02-10", "inHorizon": true }
+  ]
+}
+```
+
+  Each slot freezes the item id, kind and **phrasing variant index** (`0` =
+  base prompt, `1..n` = `item.variants[n-1]`). Phrasings are therefore prepared
+  and stored ahead of release, not recomputed on the device. Category-scoped
+  entries only exist if a valid `{category}` entry is present; otherwise the
+  runtime falls back to the practice recipe builder.
+- **Release calendar:** `content/release-calendar.json` (written by the same
+  generator) contains the horizon/buffer summary, the `queued` list of items
+  with an explicit `releaseDate` (or future `addedAt`), and per-day first
+  appearances. `public/schedule.json` carries the same buffer fields and
+  `releaseCalendar` array for runtime/tooling.
+- **Cooldown gates (per preset, 14 days):** `validateSchedule` and the
+  generator enforce, for every preset:
+  - item id cooldown (`days since last use >= cooldownDays`);
+  - `factKey` cooldown;
+  - **item+variant phrasing cooldown** (`id#variant` key);
+  - exact preset pattern (8 prompts/day), no duplicate item within a day/preset;
+  - **same-day cross-preset exclusion** (no item appears in two presets on the
+    same date);
+  - active-date rules: published (or retired only before `retiredAt`),
+    `releaseDate || addedAt <= date`, `reviewAfter >= date`;
+  - schedule integrity: every date in the horizon present, `futureDaysQueued`
+    matches the manifest, `meetsBufferTarget` is true and
+    `futureDaysQueued >= bufferTargetDays` (currently 82 days >= 28).
+- **Immutability:** days with `date <= frozenThrough` are copied verbatim from
+  the existing manifest when regenerating; past days are append-only. New
+  questions receive a `releaseDate` in the future; retirements set
+  `retiredAt`. Adding or retiring an item can only change unfrozen future days.
+- **Legacy map:** `scripts/questions/build.js` now also emits
+  `public/questions-legacy.js` (`window.SABER_LEGACY_DATA`) containing retired
+  items in runtime shape. Retired items stay out of `public/questions.js` /
+  `questions.json`, but `findItem` / scheduled resolution read the legacy map
+  so past archive days and challenge links keep working.
+- **Runtime:** `public/logic.js` `dailyPresetMix`/`dailyMix` resolves
+  date+preset(+category) from `window.SABER_SCHEDULE` first (applying the stored
+  variant index via `resolveScheduledVariant`), then falls back to the
+  deterministic seeded builder for dates outside the manifest (e.g. future
+  dates beyond the horizon or old local caches). `public/app.js` includes the
+  schedule and legacy scripts, preserves the scheduled variant in result items,
+  and encodes non-zero variants in challenge links as `id@vN` while remaining
+  compatible with legacy `chitems=<ids>` links.
+- **Buffer target / cadence:** launch config queues **82 future days** against
+  a **28-day buffer target** (over 2× the minimum). Rebuild weekly with
+  `npm run questions:schedule`; the validator emits a warning via
+  `schedule.js --validate --today YYYY-MM-DD` if remaining days drop below the
+  target.
+- **Pipeline commands:**
+  - `npm run questions:schedule` (build manifest + schedule.js + release
+    calendar from bank/config; preserves frozen days);
+  - `npm run questions:schedule:check` (CI: generated files match the bank and
+    validate; fails if stale or invalid);
+  - `npm run questions:schedule:validate` (validate the shipped manifest
+    against the current bank);
+  - `npm run questions:queue -- --id <item-id> --release-date YYYY-MM-DD`
+    (queue a reviewed published item for release; sets `releaseDate`, logs a
+    `queue` entry in `content/rework-log.json`, rebuilds runtime questions and
+    the schedule/calendar);
+  - `promote.js --release-date YYYY-MM-DD` and seed `releaseDate` support the
+    same field from the start of authoring.
+- **CI gates:** `tests/schedule.test.js` covers manifest integrity, cooldown
+  gates per item/factKey/variant, cross-preset same-day exclusion, immutable
+  past on add/retire, release-date gating, queue integration, legacy map
+  retention, and the buffer target. CI runs `npm run questions:schedule:check`
+  in addition to strict validate/rework, and `npm test` includes the schedule
+  test suite.
