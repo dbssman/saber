@@ -2,7 +2,7 @@
   "id": "/",
   "name": "Saber — daily trivia & estimates",
   "short_name": "Saber",
-  "description": "Play Saber’s free daily mix of eight prompts: trivia, numbers, estimates and name-one. Three minutes a day in English and Spanish, no sign-up.",
+  "description": "A free three-minute daily mix of eight questions: trivia, numbers, estimates and name-one. Play in English or Spanish, no sign-up.",
   "lang": "en",
   "dir": "ltr",
   "start_url": "/?source=pwa",
@@ -46,15 +46,15 @@
   ],
   "shortcuts": [
     {
-      "name": "Play today's mix",
-      "short_name": "Today's mix",
-      "description": "Jump straight into today's eight-round knowledge mix.",
+      "name": "Play today’s mix",
+      "short_name": "Today’s mix",
+      "description": "Jump straight into today’s eight questions.",
       "url": "/?start=daily"
     },
     {
       "name": "Free practice",
       "short_name": "Practice",
-      "description": "Play a random eight-round practice mix.",
+      "description": "Play a random set of eight questions.",
       "url": "/?start=practice"
     }
   ]

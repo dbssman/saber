@@ -14,7 +14,7 @@
    Bump SW_VERSION whenever PRECACHE or the caching logic changes. */
 'use strict';
 
-const SW_VERSION = 'v12';
+const SW_VERSION = 'v13';
 const CACHE_NAME = 'saber-shell-' + SW_VERSION;
 const INDEX_PATH = '/index.html';
 
@@ -54,10 +54,10 @@ const OFFLINE_HTML = '<!doctype html><html lang="en"><head><meta charset="utf-8"
   '<main style="max-width:32rem;margin:0 auto;padding:4rem 1.5rem">' +
   '<h1 style="font-size:2rem;margin:0 0 .75rem">Saber is offline</h1>' +
   '<p lang="en" style="font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;line-height:1.5;color:#6b6153">' +
-  'Open Saber once while online so the app can be saved for offline play, then try again.</p>' +
-  '<h1 lang="es" style="font-size:2rem;margin:1.75rem 0 .75rem">Saber está sin conexión</h1>' +
+  'Open Saber once with a connection so it can be saved for offline play, then try again.</p>' +
+  '<h1 lang="es" style="font-size:2rem;margin:1.75rem 0 .75rem">Sin conexión</h1>' +
   '<p lang="es" style="font-family:-apple-system,BlinkMacSystemFont,Segoe UI,sans-serif;line-height:1.5;color:#6b6153">' +
-  'Abre Saber una vez con conexión para guardar la aplicación y poder jugar sin conexión; después vuelve a intentarlo.</p>' +
+  'Abre Saber una vez con conexión para guardarlo en tu dispositivo y poder jugar sin conexión. Después, inténtalo de nuevo.</p>' +
   '</main></body></html>';
 
 function absoluteUrl(pathname) {

@@ -735,7 +735,7 @@
     html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('archiveTitle')) + '</div><div class="arch">';
     for (var i = 1; i <= 7; i++) {
       var d = addDays(tk, -i);
-      html += '<div class="arch-row"><div class="arch-day">#' + L.dayIndex(d) + '</div><div class="arch-info"><b>' + esc(formatDateLabel(d)) + '</b><span>' + esc(mixName('classic')) + ' · 4 · 2 · 2</span></div>' +
+      html += '<div class="arch-row"><div class="arch-day">#' + L.dayIndex(d) + '</div><div class="arch-info"><b>' + esc(formatDateLabel(d)) + '</b><span>' + esc(t('mixClassic')) + '</span></div>' +
         '<button class="btn small secondary" data-action="archive" data-date="' + d + '">' + esc(t('playArrow')) + '</button></div>';
     }
     html += '</div></section>';
@@ -834,7 +834,7 @@
     var matched = m ? m.answer : null;
     var mk = m ? m.kind : null;
     return { ok: true, ans: { kind: 'rarity', id: item.id, pts: matched ? L.rarityPoints(matched.tier) : 0, max: 5,
-      matched: matched, text: txt, fuzzy: !!(m && mk !== 'exact'), matchKind: mk, typoish: !!(m && /typo|fuzzy/.test(mk)) } };
+      matched: matched, text: txt, fuzzy: !!(m && mk !== 'exact'), matchKind: mk, typoish: !!(m && /typo|fuzzy|prefix/.test(mk)) } };
   }
 
   function submitMC(k) {
@@ -987,7 +987,7 @@
     var matchKind = m ? m.kind : null;
     run.answers[run.idx] = { kind: 'rarity', id: item.id, pts: matched ? L.rarityPoints(matched.tier) : 0, max: 5,
       matched: matched, text: txt, fuzzy: !!(m && matchKind !== 'exact'), matchKind: matchKind,
-      typoish: !!(m && /typo|fuzzy/.test(matchKind)) };
+      typoish: !!(m && /typo|fuzzy|prefix/.test(matchKind)) };
     render();
   }
 
@@ -1254,7 +1254,7 @@
   function feedbackHeadHtml(ans, reward) {
     reward = reward || {};
     var badgeCls = ans.pts >= 4 ? 'good' : (ans.pts > 0 ? 'partial' : 'bad');
-    var badgeTxt = ans.timeout ? t('fbTimeUp') : (ans.pts >= 4 ? t('fbNailed') : (ans.pts > 0 ? t('fbClose') : t('fbMissed')));
+    var badgeTxt = ans.timeout ? t('fbTimeUp') : (ans.pts >= 4 ? t('fbNailed') : (ans.pts > 0 ? (ans.kind === 'rarity' ? t('fbValidRarity') : t('fbClose')) : t('fbMissed')));
     var badgeIcon = ans.timeout ? 'clock' : (ans.pts >= 4 ? 'check' : (ans.pts > 0 ? 'estimate' : 'x'));
     var pills = '';
     if (reward.rareTier === 5) {
@@ -1314,7 +1314,7 @@
         html += '<div class="fb-answer" style="font-size:13.5px;color:var(--muted)">' + esc(tpl('fbCrowdShare', { p: share })) + '</div>';
       }
       if (ans.fuzzy && ans.matchKind !== 'suggestion') {
-        var noteKey = ans.matchKind ? (/typo|fuzzy/.test(ans.matchKind) ? 'fbMatchTypo' : 'fbMatchVariant') : 'fbFuzzyNote';
+        var noteKey = ans.matchKind ? (/typo|fuzzy|prefix/.test(ans.matchKind) ? 'fbMatchTypo' : 'fbMatchVariant') : 'fbFuzzyNote';
         html += '<div class="hint-box">' + icon('bulb') + '<span>' + esc(t(noteKey)) + '</span></div>';
       }
       var sorted = item.answers.slice().sort(function (a, b) { return b.tier - a.tier || pick(a).localeCompare(pick(b)); });
@@ -1527,7 +1527,7 @@
           ? p.wedges.map(function (c) { return '<span class="wedge">' + esc(t('cat_' + c)) + '</span>'; }).join('')
           : '<span class="dp-muted">' + esc(t('gameNoWedges')) + '</span>';
       } else if (mode === 'golden') {
-        meta = i === g.active ? '<span class="dp-muted">' + esc(t('gameShooter', { name: p.name })) + '</span>' : '';
+        meta = i === g.active ? '<span class="dp-muted">' + esc(tpl('gameShooter', { name: p.name })) + '</span>' : '';
       } else if (mode === 'grid') {
         var tiles = 0;
         for (var a = 0; a < g.answers.length; a++) if (g.answers[a].found && g.answers[a].owner === i) tiles += 1;
@@ -1568,7 +1568,7 @@
       if (g.phase === 'pick') {
         var cats = L.turnAvailableCategories(g, run.mix);
         var who = g.players[g.active].name;
-        html += '<section class="card tight mode-panel"><div class="eyebrow">' + esc(t('gameTurnOf', { name: who })) + '</div>' +
+        html += '<section class="card tight mode-panel"><div class="eyebrow">' + esc(tpl('gameTurnOf', { name: who })) + '</div>' +
           '<h2 class="q-text">' + esc(tpl('gamePickCategory', { name: who })) + '</h2>' +
           '<p class="q-sub">' + esc(t('gameTurnRule')) + '</p><div class="cat-chips">';
         cats.forEach(function (c) {
@@ -1675,7 +1675,9 @@
     if (r.mode === 'archive') return t('resArchiveSub');
     if (r.mode === 'challenge') return t('resChallengeSub');
     if (r.mode === 'tournament') {
-      return r.tournament ? tpl('tournamentResSub', { n: r.tournament.day, days: r.tournament.days }) : t('resPracticeSub');
+      if (!r.tournament) return t('resPracticeSub');
+      if (r.tournament.day >= r.tournament.days) return t('tournamentResDoneSub');
+      return tpl('tournamentResSub', { n: r.tournament.day, days: r.tournament.days });
     }
     return t('resPracticeSub');
   }
@@ -1785,7 +1787,7 @@
     if (r.challenge) {
       var c = r.challenge;
       var cname = c.name || t('friendFallback');
-      var verdict = c.result === 'win' ? tpl('winBy', { d: c.diff }) : (c.result === 'lose' ? tpl('loseBy', { d: c.diff }) : t('tie'));
+      var verdict = c.result === 'win' ? tpl(c.diff === 1 ? 'winByOne' : 'winBy', { d: c.diff }) : (c.result === 'lose' ? tpl(c.diff === 1 ? 'loseByOne' : 'loseBy', { d: c.diff }) : t('tie'));
       html += '<div class="banner"><div class="banner-main">' + icon('users') + '<div><b>' + esc(tpl('challengeVs', { name: cname })) + '</b><br>' +
         esc(tpl('challengeLine', { name: cname, score: c.score, you: c.you })) + ' — ' + esc(verdict) + '</div></div></div>';
     }
@@ -2110,7 +2112,7 @@
     saveState();
     closeModal();
     render();
-    toast(t('customSave'));
+    toast(t('customSaved'));
   }
   function openTournamentModal() {
     openModal('<h2>' + esc(t('tournamentModalTitle')) + '</h2>' +
@@ -2131,7 +2133,7 @@
     var days = parseInt(daysEl ? daysEl.value : '1', 10);
     var v = L.validateTournament({ name: { en: name, es: name }, presetId: S.mix, category: S.category, days: days, startDate: todayKey() }, S.customPresets);
     var errEl = document.getElementById('tour-error');
-    if (!v.ok) { if (errEl) errEl.textContent = t('customErr'); return; }
+    if (!v.ok) { if (errEl) errEl.textContent = t('tournamentErr'); return; }
     var baseId = v.tournament.id;
     var id = baseId, n = 2;
     while (S.tournaments.some(function (x) { return x.id === id; })) { id = baseId + '-' + n; n += 1; }
@@ -2142,7 +2144,7 @@
     saveState();
     closeModal();
     render();
-    toast(t('tournamentSave'));
+    toast(t('tournamentCreated'));
   }
   function onPlayTournament(id) {
     var tor = null;
@@ -2239,6 +2241,7 @@
     var root = document.getElementById('modal-root');
     // Draw the sheet once; the countdown only updates the number/label in place
     // (replacing the modal each tick replayed its entrance animation = flicker).
+    var doneLabel = whyKey === 'adWhyRepair' ? t('getRepair') : t('getHint');
     root.innerHTML = '<div class="modal-backdrop"><div class="modal center">' +
       '<h2>' + esc(t('adTitle')) + '</h2>' +
       '<div class="ad-box"><div class="ad-label">' + esc(t('adLabel')) + '</div>' +
@@ -2254,7 +2257,7 @@
       if (countEl) countEl.textContent = left > 0 ? String(left) : '✓';
       if (okBtn) {
         if (left > 0) { okBtn.disabled = true; okBtn.textContent = tpl('adWait', { s: left }); }
-        else { okBtn.disabled = false; okBtn.textContent = t('getHint'); }
+        else { okBtn.disabled = false; okBtn.textContent = doneLabel; }
       }
       if (left <= 0) { clearInterval(adTimer); adTimer = null; }
     }, 1000);
@@ -2799,7 +2802,7 @@
     }
     if (a === 'account-delete') {
       if (!AUTH || authBusy || !isSignedInClient()) return;
-      try { if (typeof window.confirm === 'function' && !window.confirm(t('deleteAccount') + '?')) return; } catch (e) {}
+      try { if (typeof window.confirm === 'function' && !window.confirm(t('deleteAccountConfirm'))) return; } catch (e) {}
       authBusy = true;
       el.disabled = true;
       fetch('/api/auth/account', {

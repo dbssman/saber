@@ -21,58 +21,58 @@ const META = {
   en: {
     htmlLang: 'en',
     title: 'Saber — Daily Trivia, Estimates and Name One',
-    description: 'Play Saber’s free daily mix of eight prompts: trivia, numbers, estimates and name-one. Three minutes a day in English and Spanish, no sign-up.',
-    imageAlt: 'Saber — Know it. Estimate it. Name it. Daily trivia, estimates and name-one prompts in English and Spanish.',
+    description: 'A free three-minute daily mix of eight questions: trivia, numbers, estimates and name-one. Play in English or Spanish, no sign-up.',
+    imageAlt: 'Saber — Know it. Estimate it. Name it. Eight daily questions of trivia, numbers, estimates and name-one in English and Spanish.',
     ogLocale: 'en_US',
     ogLocaleAlternate: 'es_ES',
     features: [
-      'Daily mix of 8 trivia, estimation and name-one prompts',
-      'Free practice, 25-second Blitz mode and a 7-day archive',
-      'Bilingual English and Spanish game',
-      'Streaks, stats, Dive Log and shareable friend challenges',
-      'No sign-up, no downloads and no ads in the core game'
+      'Eight daily questions: trivia, numbers, estimates, sizing and name-one',
+      'Multiple-answer questions, free practice, 25-second Blitz and a 7-day archive',
+      'Streaks, stats, Dive Log and friend challenges by link',
+      'Optional Google sign-in to sync progress across devices',
+      'English and Spanish, no sign-up and no ads in the core game'
     ],
     faq: [
       {
         q: 'What is Saber?',
-        a: 'Saber is a free daily browser game that combines trivia, number estimates and name-one prompts into a three-minute round.'
+        a: 'Saber is a free browser game with a daily three-minute round of eight questions: trivia, multiple-answer, number, estimate, sizing and name-one.'
       },
       {
         q: 'How is Saber scored?',
-        a: 'Each daily round has eight prompts worth up to 40 points: 4 trivia questions (+5 each), 2 estimates scored 0–5 by closeness (within 1.5× earns 4 or 5 points, and even 10× off earns 1) and 2 name-one prompts scored 2–5 by how rare the answer is.'
+        a: 'Every daily round has eight questions worth up to 40 points. Each is worth up to five: trivia and multiple-answer need the right choice or exact set, numbers and estimates reward closeness, sizing rewards an accurate ratio, and name-one gives more points for rarer valid answers.'
       },
       {
         q: 'Is Saber free and available in Spanish?',
-        a: 'Yes. Saber is free to play in the browser with no sign-up, and every round and prompt is available in English and Spanish. You can also play free practice, a 25-second Blitz mode, replay the last 7 daily mixes and challenge friends with a link.'
+        a: 'Yes. It’s free to play in the browser with no sign-up, and every round is available in English and Spanish. You can also play free practice, a 25-second Blitz, replay the last seven daily mixes or challenge a friend with a link.'
       }
     ]
   },
   es: {
     htmlLang: 'es',
     title: 'Saber — Trivia diaria, estimaciones y «nombra uno»',
-    description: 'Juega gratis a la ronda diaria de Saber: trivia, cifras, estimaciones y «nombra uno». Tres minutos al día, en español e inglés y sin registro.',
-    imageAlt: 'Saber — Sábelo. Estímalo. Nómbralo. Trivia diaria, estimaciones y «nombra uno» en español e inglés.',
+    description: 'La ronda diaria de Saber: ocho preguntas de trivia, cifras, estimaciones y «nombra uno» en tres minutos. Juega en español o inglés, sin registro.',
+    imageAlt: 'Saber — Aciértalo. Estímalo. Nómbralo. Ocho preguntas diarias de trivia, cifras, estimaciones y «nombra uno» en español e inglés.',
     ogLocale: 'es_ES',
     ogLocaleAlternate: 'en_US',
     features: [
-      'Ronda diaria de 8 preguntas: trivia, estimación y «nombra uno»',
-      'Práctica libre, modo Blitz de 25 segundos y archivo de 7 días',
-      'Juego bilingüe en español e inglés',
+      'Ocho preguntas al día: trivia, cifras, estimaciones, tamaño y «nombra uno»',
+      'Preguntas de varias respuestas, práctica libre, Blitz de 25 segundos y archivo de 7 días',
       'Rachas, estadísticas, análisis de rondas y retos con enlace para amigos',
-      'Sin registro, sin descargas y sin anuncios en el juego principal'
+      'Inicio de sesión opcional con Google para sincronizar el progreso entre dispositivos',
+      'Español e inglés, sin registro y sin anuncios en el juego principal'
     ],
     faq: [
       {
         q: '¿Qué es Saber?',
-        a: 'Saber es un juego diario gratuito en el navegador que combina trivia, estimaciones numéricas y «nombra uno» en una ronda de tres minutos.'
+        a: 'Saber es un juego diario gratuito en el navegador: una ronda de tres minutos con ocho preguntas de trivia, varias correctas, cifra, estimación, tamaño y «nombra uno».'
       },
       {
         q: '¿Cómo se puntúa en Saber?',
-        a: 'Cada ronda diaria tiene ocho preguntas y un máximo de 40 puntos: 4 de trivia (+5 cada una), 2 estimaciones puntuadas de 0 a 5 según lo cerca que te quedes (a menos de 1,5× se suman 4 o 5 puntos, y hasta un error de 10× suma 1) y 2 de «nombra uno» puntuadas de 2 a 5 según lo poco común que sea la respuesta.'
+        a: 'Cada ronda diaria tiene ocho preguntas y un máximo de 40 puntos. Cada una vale hasta 5: en trivia y varias correctas hay que acertar la opción o el conjunto exacto; las cifras y estimaciones premian la cercanía; tamaño premia una proporción ajustada; y «nombra uno» da más puntos cuanto menos común sea la respuesta válida.'
       },
       {
         q: '¿Saber es gratis y se puede jugar en español?',
-        a: 'Sí. Saber se juega gratis en el navegador y sin registro, y todas las rondas y preguntas están disponibles en español e inglés. También puedes jugar en práctica libre, en el modo Blitz de 25 segundos, repetir las rondas de los últimos 7 días y retar a amigos con un enlace.'
+        a: 'Sí. Se juega gratis en el navegador y sin registro, y todas las rondas están disponibles en español e inglés. También puedes jugar en práctica libre, en el modo Blitz de 25 segundos, repetir las rondas de los últimos 7 días o retar a un amigo con un enlace.'
       }
     ]
   }

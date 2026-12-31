@@ -421,7 +421,7 @@
       '</div></div>' +
       '<div class="g-head-meta">' +
       (g.isHost ? '<span class="chip gold">' + icon('star') + esc(t('gHostTag')) + '</span>' : '') +
-      '<span class="chip plain">' + icon('users') + g.players.length + ' ' + esc(t('gPlayers')) + '</span>' +
+      '<span class="chip plain">' + icon('users') + esc(tpl(g.players.length === 1 ? 'gPlayersOne' : 'gPlayersN', { n: g.players.length })) + '</span>' +
       '<span class="chip plain">' + icon('quiz') + esc(tpl('gRounds', { n: 8 })) + '</span>' +
       '</div></section>';
   }
@@ -558,7 +558,7 @@
       /* ----- reveal phase ----- */
       var pts = myRes ? myRes.pts : 0;
       var badgeCls = pts >= 4 ? 'good' : (pts > 0 ? 'partial' : 'bad');
-      var badgeTxt = myRes ? (pts >= 4 ? t('fbNailed') : (pts > 0 ? t('fbClose') : t('fbMissed'))) : t('fbNoAnswer');
+      var badgeTxt = myRes ? (pts >= 4 ? t('fbNailed') : (pts > 0 ? (kind === 'rarity' ? t('fbValidRarity') : t('fbClose')) : t('fbMissed'))) : t('fbNoAnswer');
       var badgeIcon = pts >= 4 ? 'check' : (pts > 0 ? 'estimate' : 'x');
       html += '<div class="fb">' +
         '<div class="fb-head"><span class="fb-badge ' + badgeCls + '">' + icon(badgeIcon) + esc(badgeTxt) + '</span>' +

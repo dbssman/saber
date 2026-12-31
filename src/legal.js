@@ -35,11 +35,11 @@ const PAGE_DEFINITIONS = [
     labels: { en: 'Privacy', es: 'Privacidad' },
     titles: {
       en: 'Privacy Policy — Saber',
-      es: 'Política de Privacidad — Saber'
+      es: 'Política de privacidad — Saber'
     },
     descriptions: {
       en: 'How Saber processes personal data under the GDPR and Spain’s LOPDGDD: purposes, legal bases, retention, transfers, your rights and account deletion.',
-      es: 'Cómo trata Saber los datos personales conforme al RGPD y la LOPDGDD: fines, bases jurídicas, conservación, transferencias, tus derechos y baja de cuenta.'
+      es: 'Cómo trata Saber los datos personales conforme al RGPD y la LOPDGDD: fines, bases jurídicas, conservación, transferencias, tus derechos y eliminación de cuenta.'
     }
   },
   {
@@ -48,11 +48,11 @@ const PAGE_DEFINITIONS = [
     labels: { en: 'Cookies', es: 'Cookies' },
     titles: {
       en: 'Cookie Policy — Saber',
-      es: 'Política de Cookies — Saber'
+      es: 'Política de cookies — Saber'
     },
     descriptions: {
-      en: 'Saber’s cookie and device-storage policy (LSSI-CE art. 22.2, ePrivacy): strictly necessary cookies, localStorage inventory and no tracking today.',
-      es: 'Política de cookies y almacenamiento del dispositivo de Saber (art. 22.2 LSSI-CE, ePrivacy): cookies necesarias, inventario de localStorage y sin rastreo actualmente.'
+      en: 'Saber’s cookie and device-storage policy (LSSI-CE art. 22.2, ePrivacy): strictly necessary cookies, localStorage inventory and no tracking for now.',
+      es: 'Política de cookies y almacenamiento del dispositivo de Saber (art. 22.2 LSSI-CE, ePrivacy): cookies necesarias, inventario de localStorage y sin rastreo por ahora.'
     }
   },
   {
@@ -61,7 +61,7 @@ const PAGE_DEFINITIONS = [
     labels: { en: 'Terms of Use', es: 'Términos de uso' },
     titles: {
       en: 'Terms of Use — Saber',
-      es: 'Términos de Uso — Saber'
+      es: 'Términos de uso — Saber'
     },
     descriptions: {
       en: 'Saber’s terms of use: eligibility (14+ in Spain), optional account, acceptable use and UGC, editorial notes, EU consumer rules and liability.',
@@ -91,7 +91,7 @@ const PAGE_DEFINITIONS = [
     },
     descriptions: {
       en: 'Contact Saber for support, privacy requests, account deletion, abuse reports, security disclosure or accessibility feedback.',
-      es: 'Contacta con Saber para soporte, solicitudes de privacidad, baja de cuenta, denuncias de abuso, seguridad o accesibilidad.'
+      es: 'Contacta con Saber para soporte, solicitudes de privacidad, eliminación de cuenta, denuncias de abuso, seguridad o accesibilidad.'
     }
   }
 ];
@@ -283,7 +283,7 @@ const STORAGE_INVENTORY = [
   {
     name: 'saber.v1',
     writtenBy: 'public/app.js (also read by public/pwa.js)',
-    purpose: { en: 'Core game state and offline play: language, mix/category, custom presets, tournaments, streak/best/days, today, daily results (including typed rarity answers and guesses), last 80 runs in history, local metrics, adsToday and deletion tombstones.', es: 'Estado principal del juego y juego sin conexión: idioma, formato/categoría, formatos propios, torneos, racha/récord/días, ronda de hoy, resultados diarios (incluidas respuestas escritas y estimaciones), últimas 80 partidas del historial, métricas locales, adsToday y marcas de borrado.' },
+    purpose: { en: 'Core game state and offline play: language, mix/category, custom formats, tournaments, streak/best/days, today, daily results (including typed rarity answers and guesses), last 80 runs in history, local metrics, adsToday and deletion tombstones.', es: 'Estado principal del juego y juego sin conexión: idioma, formato/categoría, formatos propios, torneos, racha/récord/días, ronda de hoy, resultados diarios (incluidas respuestas escritas y estimaciones), últimas 80 partidas del historial, métricas locales, adsToday y marcas de borrado.' },
     localOnly: { en: 'Stays on this device; sent to the server only if you sign in (sync) or submit a feature action.', es: 'Permanece en este dispositivo; solo se envía al servidor si inicias sesión (sincronización) o usas una función que lo requiera.' },
     duration: { en: 'Until you clear browser site data or uninstall the app', es: 'Hasta que borres los datos del sitio en el navegador o desinstales la app' }
   },
@@ -297,7 +297,7 @@ const STORAGE_INVENTORY = [
   {
     name: 'saber.suggestions.v1',
     writtenBy: 'public/app.js',
-    purpose: { en: 'Local copy of name-one suggestions you saved (prompt id, free text and date).', es: 'Copia local de las sugerencias de «nombra uno» que guardaste (id de pregunta, texto libre y fecha).' },
+    purpose: { en: 'Local copy of name-one suggestions you saved (question id, free text and date).', es: 'Copia local de las sugerencias de «nombra uno» que guardaste (id de pregunta, texto libre y fecha).' },
     localOnly: { en: 'Stored locally; the text is also sent to POST /api/suggestions when you submit it.', es: 'Se guarda en local; el texto también se envía a POST /api/suggestions al enviarlo.' },
     duration: { en: 'Until you clear browser site data', es: 'Hasta que borres los datos del sitio en el navegador' }
   },
@@ -325,7 +325,7 @@ const STORAGE_INVENTORY = [
   {
     name: 'saber.consent.v1',
     writtenBy: 'public/consent.js',
-    purpose: { en: 'Only written if non-essential categories (analytics or ads) are enabled and you make a choice: stores consent version, timestamp and your category choices so the banner respects them and you can withdraw or change them. Not used today because no non-essential processing is active.', es: 'Solo se escribe si hay categorías no esenciales activas (analítica o anuncios) y haces una elección: guarda versión del consentimiento, fecha y tus categorías para respetarlas y poder retirarlas o cambiarlas. Hoy no se usa porque no hay tratamientos no esenciales activos.' },
+    purpose: { en: 'Only written if non-essential categories (analytics or ads) are enabled and you make a choice: stores consent version, timestamp and your category choices so the banner respects them and you can withdraw or change them. Not used at the moment because no non-essential processing is active.', es: 'Solo se escribe si hay categorías no esenciales activas (analítica o anuncios) y haces una elección: guarda versión del consentimiento, fecha y tus categorías para respetarlas y poder retirarlas o cambiarlas. Actualmente no se usa porque no hay tratamientos no esenciales activos.' },
     localOnly: { en: 'Stays on this device; needed to prove and honour your consent choice.', es: 'Permanece en este dispositivo; necesario para acreditar y respetar tu elección.' },
     duration: { en: 'Until you clear site data or the consent version changes', es: 'Hasta que borres los datos del sitio o cambie la versión del consentimiento' }
   }
@@ -360,7 +360,7 @@ function operatorTable(config, lang) {
     [es ? '<strong>Correo de privacidad</strong>' : '<strong>Privacy email</strong>', operatorEmailHtml(config, 'privacyEmail', lang)],
     [es ? '<strong>Actividad</strong>' : '<strong>Activity</strong>', es
       ? 'Operación de Saber, un juego gratuito de preguntas, estimaciones y «nombra uno» en el navegador, con cuentas opcionales, salas en directo y sugerencias.'
-      : 'Operation of Saber, a free browser game of trivia, estimates and name-one prompts, with optional accounts, live rooms and suggestions.'],
+      : 'Operation of Saber, a free browser game of trivia, estimates and name-one questions, with optional accounts, live rooms and suggestions.'],
     [es ? '<strong>Registro / autorización</strong>' : '<strong>Registry / authorisation</strong>', es
       ? 'No procede: esta actividad no requiere inscripción en un registro profesional ni autorización administrativa específica.'
       : 'Not applicable: this activity does not require registration in a professional register or a specific administrative authorisation.'],
@@ -395,9 +395,9 @@ function legalNoticeContent(lang, config, siteUrl) {
         ? 'Estas páginas forman parte de la información precontractual y de transparencia de Saber:'
         : 'These pages form part of Saber’s transparency and pre-contractual information:') + '</p>' +
         ul([
-          linkTo('privacy', lang, es ? 'Política de Privacidad' : 'Privacy Policy') + (es ? ' — tratamiento de datos y derechos.' : ' — data processing and rights.'),
-          linkTo('cookies', lang, es ? 'Política de Cookies' : 'Cookie Policy') + (es ? ' — cookies y almacenamiento del dispositivo.' : ' — cookies and device storage.'),
-          linkTo('terms', lang, es ? 'Términos de Uso' : 'Terms of Use') + (es ? ' — reglas del servicio y contenido de usuarios.' : ' — service rules and user content.'),
+          linkTo('privacy', lang, es ? 'Política de privacidad' : 'Privacy Policy') + (es ? ' — tratamiento de datos y derechos.' : ' — data processing and rights.'),
+          linkTo('cookies', lang, es ? 'Política de cookies' : 'Cookie Policy') + (es ? ' — cookies y almacenamiento del dispositivo.' : ' — cookies and device storage.'),
+          linkTo('terms', lang, es ? 'Términos de uso' : 'Terms of Use') + (es ? ' — reglas del servicio y contenido de usuarios.' : ' — service rules and user content.'),
           linkTo('delete-account', lang, es ? 'Eliminar cuenta y datos' : 'Account and data deletion') + (es ? ' — cómo borrar tu cuenta.' : ' — how to delete your account.'),
           linkTo('contact', lang, es ? 'Contacto y soporte' : 'Contact and support') + (es ? ' — vías de contacto y moderación.' : ' — contact and moderation routes.')
         ])
@@ -421,7 +421,7 @@ function legalNoticeContent(lang, config, siteUrl) {
       heading: es ? 'Responsabilidad y disponibilidad' : 'Liability and availability',
       html: es
         ? '<p>Saber es un servicio gratuito ofrecido con diligencia razonable y con ánimo de entretenimiento y aprendizaje. El operador no garantiza la ausencia de interrupciones, errores o inexactitudes en las preguntas, ni la conservación permanente de datos locales o sincronizados, en la medida permitida por la ley. Nada en este aviso excluye o limita la responsabilidad por dolo, culpa grave, daños personales o los derechos imperativos de consumidores y usuarios. El uso de enlaces a terceros y de funciones opcionales como Google se rige por las condiciones de dichos terceros.</p>'
-        : '<p>Saber is a free service provided with reasonable care for entertainment and learning. To the extent permitted by law, the operator does not guarantee uninterrupted availability, freedom from errors or accuracy of every prompt, nor permanent preservation of local or synced data. Nothing in this notice excludes or limits liability for wilful misconduct, gross negligence, personal injury or mandatory consumer rights. Use of third-party links and optional features such as Google sign-in is governed by those third parties’ terms.</p>'
+        : '<p>Saber is a free service provided with reasonable care for entertainment and learning. To the extent permitted by law, the operator does not guarantee uninterrupted availability, freedom from errors or accuracy of every question, nor permanent preservation of local or synced data. Nothing in this notice excludes or limits liability for wilful misconduct, gross negligence, personal injury or mandatory consumer rights. Use of third-party links and optional features such as Google sign-in is governed by those third parties’ terms.</p>'
     },
     {
       id: 'law',
@@ -456,16 +456,16 @@ function privacyContent(lang, config) {
       html: es
         ? ul([
             'Puedes jugar a Saber sin registrarte: la partida en solitario y tu progreso se guardan solo en tu dispositivo.',
-            'Hoy no hay anuncios, analítica ni rastreadores de terceros, y no vendemos datos personales. Solo se usan cookies y almacenamiento estrictamente necesarios.',
+            'Ahora mismo no hay anuncios, analítica ni rastreadores de terceros, y no vendemos datos personales. Solo se usan cookies y almacenamiento estrictamente necesarios.',
             'Iniciar sesión con Google es opcional y sirve para sincronizar tu progreso entre dispositivos.',
-            'Las salas en directo y las sugerencias de respuestas implican contenido que tú y otras personas introducís; se moderan y se borran según los plazos indicados.',
+            'Las salas en directo y las sugerencias de respuestas incluyen contenido que escribes tú y otras personas; lo moderamos y lo borramos según los plazos indicados.',
             'Puedes exportar tus datos y eliminar tu cuenta desde la propia app o desde la web, y ejercer tus derechos de RGPD escribiendo a ' + operatorEmailHtml(config, 'privacyEmail', lang) + '.'
           ])
         : ul([
-            'You can play Saber without signing up: solo play and your progress stay on your device only.',
-            'There are no ads, analytics or third-party trackers today, and we do not sell personal data. Only strictly necessary cookies and storage are used.',
+            'You can play Saber without an account: solo play and your progress stay on your device.',
+            'There are no ads, analytics or third-party trackers right now, and we never sell personal data. Only strictly necessary cookies and storage are used.',
             'Signing in with Google is optional and enables cross-device sync.',
-            'Live rooms and answer suggestions involve content entered by you and other people; they are moderated and deleted under the periods below.',
+            'Live rooms and answer suggestions include content you and other people type in; we moderate it and delete it on the schedule below.',
             'You can export your data and delete your account in the app or on the web, and exercise your GDPR rights by writing to ' + operatorEmailHtml(config, 'privacyEmail', lang) + '.'
           ])
     },
@@ -482,14 +482,14 @@ function privacyContent(lang, config) {
       html: tbl(
         [es ? 'Tratamiento' : 'Processing', es ? 'Datos y finalidad' : 'Data and purpose', es ? 'Base jurídica (RGPD art. 6)' : 'Legal basis (GDPR art. 6)'],
         [
-          [es ? 'Juego local' : 'Local gameplay', es ? 'Idioma, formato, estadísticas, racha, formatos propios, torneos, respuestas e historial guardados en el almacenamiento del navegador. Finalidad: prestar el juego y el modo sin conexión.' : 'Language, mix, stats, streak, custom presets, tournaments, answers and history in browser storage. Purpose: provide the game and offline play.', es ? 'Ejecución del servicio solicitado (art. 6.1.b) y almacenamiento técnico estrictamente necesario; no se envía al servidor salvo que uses sincronización u otra función.' : 'Performance of the requested service (Art. 6(1)(b)) and strictly necessary technical storage; not sent to the server unless you use sync or another feature.'],
-          [es ? 'Cuenta opcional de Google y sincronización' : 'Optional Google account and sync', es ? 'Identificador de Google (sub), correo, verificación, nombre visible, URL de avatar, idioma y fechas; resultados diarios (incluidas respuestas escritas y estimaciones), partidas, ajustes, formatos propios y torneos. Finalidad: iniciar sesión y sincronizar tu progreso entre dispositivos.' : 'Google subject id, email, verification flag, display name, avatar URL, locale and timestamps; daily results (including typed answers and estimates), runs, settings, custom presets and tournaments. Purpose: sign in and sync your progress across devices.', es ? 'Ejecución del contrato o servicio solicitado (art. 6.1.b). Iniciar sesión es opcional; el juego como invitado sigue disponible.' : 'Performance of the contract/requested service (Art. 6(1)(b)). Sign-in is optional; guest play remains available.'],
+          [es ? 'Juego local' : 'Local gameplay', es ? 'Idioma, formato, estadísticas, racha, formatos propios, torneos, respuestas e historial guardados en el almacenamiento del navegador. Finalidad: prestar el juego y el modo sin conexión.' : 'Language, mix, stats, streak, custom formats, tournaments, answers and history in browser storage. Purpose: provide the game and offline play.', es ? 'Ejecución del servicio solicitado (art. 6.1.b) y almacenamiento técnico estrictamente necesario; no se envía al servidor salvo que uses sincronización u otra función.' : 'Performance of the requested service (Art. 6(1)(b)) and strictly necessary technical storage; not sent to the server unless you use sync or another feature.'],
+          [es ? 'Cuenta opcional de Google y sincronización' : 'Optional Google account and sync', es ? 'Identificador de Google (sub), correo, verificación, nombre visible, URL de avatar, idioma y fechas; resultados diarios (incluidas respuestas escritas y estimaciones), partidas, ajustes, formatos propios y torneos. Finalidad: iniciar sesión y sincronizar tu progreso entre dispositivos.' : 'Google subject id, email, verification flag, display name, avatar URL, locale and timestamps; daily results (including typed answers and estimates), runs, settings, custom formats and tournaments. Purpose: sign in and sync your progress across devices.', es ? 'Ejecución del contrato o servicio solicitado (art. 6.1.b). Iniciar sesión es opcional; el juego como invitado sigue disponible.' : 'Performance of the contract/requested service (Art. 6(1)(b)). Sign-in is optional; guest play remains available.'],
           [es ? 'Inicio de sesión con Google' : 'Google sign-in', es ? 'El intercambio OAuth y tu perfil son tratados por Google conforme a sus propias políticas; nosotros recibimos los datos de perfil indicados y nunca guardamos tokens de acceso o refresco de Google.' : 'The OAuth exchange and your profile are processed by Google under its own policies; we receive the profile data above and never store Google access or refresh tokens.', es ? 'Ejecución del servicio de inicio de sesión (art. 6.1.b).' : 'Performance of the sign-in service (Art. 6(1)(b)).'],
-          [es ? 'Salas en directo' : 'Live groups', es ? 'Nombre de la sala, nombres visibles (hasta 24 caracteres), respuestas (incluido texto libre), puntuaciones, estado de la sala y código; las salas caducan a las 12 h de inactividad y las partidas terminadas se conservan 30 días. Finalidad: multijugador en tiempo real y prevención de abusos.' : 'Room name, display names (up to 24 characters), answers (including free text), scores, host state and room code; rooms expire after 12 h of inactivity and finished match snapshots are kept for 30 days. Purpose: real-time multiplayer and abuse prevention.', es ? 'Ejecución del servicio (art. 6.1.b) e interés legítimo en la seguridad y prevención de abusos (art. 6.1.f).' : 'Performance of the service (Art. 6(1)(b)) and legitimate interest in security and abuse prevention (Art. 6(1)(f)).'],
-          [es ? 'Sugerencias de respuestas («nombra uno»)' : 'Answer suggestions (name-one)', es ? 'Prompts y texto libre que envías (máximo 200 caracteres), idioma, fecha y, si inicias sesión, vínculo con tu cuenta. Finalidad: revisar y mejorar el banco de respuestas y moderar abusos. Puedes retirar tu consentimiento escribiendo a privacidad; las sugerencias vinculadas a tu cuenta se borran al eliminarla.' : 'Prompt and free text you submit (up to 200 characters), language, date and, when signed in, a link to your account. Purpose: review and improve the answer bank and moderate abuse. You can withdraw consent by emailing privacy; suggestions linked to your account are deleted with it.', es ? 'Tu consentimiento al enviarla (art. 6.1.a).' : 'Your consent when submitting (Art. 6(1)(a)).'],
+          [es ? 'Salas en directo' : 'Live rooms', es ? 'Nombre de la sala, nombres visibles (hasta 24 caracteres), respuestas (incluido texto libre), puntuaciones, estado de la sala y código; las salas caducan a las 12 h de inactividad y las partidas terminadas se conservan 30 días. Finalidad: multijugador en tiempo real y prevención de abusos.' : 'Room name, display names (up to 24 characters), answers (including free text), scores, host state and room code; rooms expire after 12 h of inactivity and finished match snapshots are kept for 30 days. Purpose: real-time multiplayer and abuse prevention.', es ? 'Ejecución del servicio (art. 6.1.b) e interés legítimo en la seguridad y prevención de abusos (art. 6.1.f).' : 'Performance of the service (Art. 6(1)(b)) and legitimate interest in security and abuse prevention (Art. 6(1)(f)).'],
+          [es ? 'Sugerencias de respuestas («nombra uno»)' : 'Answer suggestions (name-one)', es ? 'Identificador de la pregunta y texto libre que envías (máximo 200 caracteres), idioma, fecha y, si inicias sesión, vínculo con tu cuenta. Finalidad: revisar y mejorar el banco de respuestas y moderar abusos. Puedes retirar tu consentimiento escribiendo a privacidad; las sugerencias vinculadas a tu cuenta se borran al eliminarla.' : 'Question id and free text you submit (up to 200 characters), language, date and, when signed in, a link to your account. Purpose: review and improve the answer bank and moderate abuse. You can withdraw consent by emailing privacy; suggestions linked to your account are deleted with it.', es ? 'Tu consentimiento al enviarla (art. 6.1.a).' : 'Your consent when submitting (Art. 6(1)(a)).'],
           [es ? 'Seguridad, límites de uso y registros' : 'Security, rate limiting and logs', es ? 'La IP se procesa solo en memoria para limitar sugerencias (30/10 min); los registros de la aplicación contienen método, ruta sin parámetros, estado, duración, id de petición y fecha, sin IP, cookies ni cuerpo. La infraestructura de alojamiento puede registrar IP y metadatos de conexión según sus políticas.' : 'IP addresses are processed only in memory to rate-limit suggestions (30/10 min); application logs contain method, path without query, status, duration, request id and timestamp, with no IP, cookies or body. Hosting infrastructure may log IP addresses and connection metadata under its own policies.', es ? 'Interés legítimo en la seguridad y prevención del abuso (art. 6.1.f).' : 'Legitimate interest in security and abuse prevention (Art. 6(1)(f)).'],
-          [es ? 'Estadísticas de multitud y análisis' : 'Crowd stats and analytics', es ? 'Hoy no se recogen estadísticas de multitud en el servidor: el Dive Log se simula en el dispositivo. Si en el futuro se añade analítica o publicidad, se actualizará esta política y se pedirá consentimiento previo cuando sea obligatorio.' : 'No server-side crowd statistics are collected today: the Dive Log is simulated on the device. If analytics or ads are added later, this policy will be updated and prior consent obtained where required.', es ? 'Consentimiento (art. 6.1.a) cuando corresponda; el interés legítimo solo para contadores agregados sin identificadores si se decide así y se documenta.' : 'Consent (Art. 6(1)(a)) where required; legitimate interest only for aggregate counters without identifiers if adopted and documented.'],
-          [es ? 'Pagos (si se activan)' : 'Payments (if enabled)', es ? 'No hay pagos reales hoy; la tienda es una demo claramente etiquetada. Si se activan, se informará del proveedor de pago, los datos de facturación y la base jurídica contractual y legal antes de cobrar.' : 'There are no real payments today; the shop is a clearly labelled demo. If enabled, the payment provider, billing data and contractual/legal bases will be disclosed before any charge.', es ? 'Ejecución del contrato y obligaciones legales (art. 6.1.b y 6.1.c).' : 'Contract performance and legal obligations (Art. 6(1)(b) and 6(1)(c)).']
+          [es ? 'Estadísticas de la comunidad y analítica' : 'Crowd stats and analytics', es ? 'Actualmente no se recogen estadísticas de la comunidad en el servidor: el análisis de la ronda se simula en el dispositivo. Si en el futuro añadimos analítica o publicidad, actualizaremos esta política y pediremos consentimiento previo cuando sea obligatorio.' : 'No server-side crowd statistics are collected today: the Dive Log is simulated on the device. If we add analytics or ads later, we will update this policy and ask for consent first where required.', es ? 'Consentimiento (art. 6.1.a) cuando corresponda; el interés legítimo solo para contadores agregados sin identificadores si se decide así y se documenta.' : 'Consent (Art. 6(1)(a)) where required; legitimate interest only for aggregate counters without identifiers if adopted and documented.'],
+          [es ? 'Pagos (si se activan)' : 'Payments (if enabled)', es ? 'Actualmente no hay pagos reales; la tienda es una demo claramente etiquetada. Si se activan, se informará del proveedor de pago, los datos de facturación y la base jurídica contractual y legal antes de cobrar.' : 'There are no real payments today; the shop is a clearly labelled demo. If enabled, the payment provider, billing data and contractual/legal bases will be disclosed before any charge.', es ? 'Ejecución del contrato y obligaciones legales (art. 6.1.b y 6.1.c).' : 'Contract performance and legal obligations (Art. 6(1)(b) and 6(1)(c)).']
         ]
       )
     },
@@ -507,8 +507,8 @@ function privacyContent(lang, config) {
           ]
         ) +
         '<p>' + (es
-          ? 'También podemos comunicar datos a autoridades públicas cuando exista una obligación legal válida. No hay hoy proveedor de correo, analítica, publicidad ni pagos; si se contrata alguno, se añadirá aquí y en la política de cookies antes de usarlo.'
-          : 'We may also disclose data to public authorities where a valid legal obligation exists. There is no email, analytics, advertising or payment provider today; if one is engaged it will be added here and in the cookie policy before use.') + '</p>'
+          ? 'También podemos comunicar datos a autoridades públicas cuando exista una obligación legal válida. Actualmente no hay proveedor de correo, analítica, publicidad ni pagos; si contratamos alguno, lo añadiremos aquí y en la política de cookies antes de usarlo.'
+          : 'We may also disclose data to public authorities where a valid legal obligation exists. There is no email, analytics, advertising or payment provider today; if we bring one on, we will list it here and in the cookie policy before using it.') + '</p>'
     },
     {
       id: 'transfers',
@@ -524,7 +524,7 @@ function privacyContent(lang, config) {
         [es ? 'Datos' : 'Data', es ? 'Plazo de conservación' : 'Retention period', es ? 'Cómo se borran' : 'How it is deleted'],
         [
           [es ? 'Estado local en tu dispositivo' : 'Local device state', es ? 'Hasta que borres los datos del sitio o desinstales la app' : 'Until you clear site data or uninstall the app', es ? 'Configuración del navegador; no se borra al eliminar la cuenta en el servidor.' : 'Browser settings; not removed by deleting the server account.'],
-          [es ? 'Cuenta, resultados sincronizados, partidas, ajustes, formatos propios y torneos' : 'Account, synced results, runs, settings, custom presets and tournaments', es ? 'Mientras la cuenta esté activa; las cuentas sin actividad durante 24 meses se eliminan automáticamente' : 'While the account is active; accounts inactive for 24 months are deleted automatically', es ? 'Eliminación de cuenta (baja inmediata en cascada) y limpieza periódica de inactividad.' : 'Account deletion (immediate cascade) and periodic inactivity cleanup.'],
+          [es ? 'Cuenta, resultados sincronizados, partidas, ajustes, formatos propios y torneos' : 'Account, synced results, runs, settings, custom formats and tournaments', es ? 'Mientras la cuenta esté activa; las cuentas sin actividad durante 24 meses se eliminan automáticamente' : 'While the account is active; accounts inactive for 24 months are deleted automatically', es ? 'Eliminación de cuenta (baja inmediata en cascada) y limpieza periódica de inactividad.' : 'Account deletion (immediate cascade) and periodic inactivity cleanup.'],
           [es ? 'Sesiones' : 'Sessions', es ? '30 días o hasta cerrar sesión' : '30 days or until logout', es ? 'Borrado al cerrar sesión y limpieza de sesiones caducadas.' : 'Deleted on logout and by expired-session cleanup.'],
           [es ? 'Transacciones OAuth' : 'OAuth transactions', es ? '10 minutos' : '10 minutes', es ? 'Se consumen al volver de Google y se purgan las caducadas.' : 'Consumed on callback; expired rows are purged.'],
           [es ? 'Salas en directo (grupos)' : 'Live group rooms', es ? '12 horas de inactividad' : '12 hours of inactivity', es ? 'Barrido automático y al iniciar el servidor.' : 'Automatic sweep and startup cleanup.'],
@@ -540,15 +540,15 @@ function privacyContent(lang, config) {
       id: 'rights',
       heading: es ? 'Tus derechos' : 'Your rights',
       html: es
-        ? '<p>Si el RGPD o una ley local equivalente te resulta aplicable, tienes derecho a: acceder a tus datos, rectificarlos, suprimir los («derecho al olvido»), limitar u oponerte al tratamiento, recibir tus datos en un formato portable, retirar tu consentimiento en cualquier momento y no ser objeto de decisiones basadas únicamente en tratamientos automatizados con efectos jurídicos o similares. Hoy no hacemos perfiles ni decisiones automatizadas de ese tipo.</p><p>Puedes ejercer estos derechos sin coste escribiendo a ' + operatorEmailHtml(config, 'privacyEmail', lang) + ', desde la app (exportar y eliminar cuenta) o mediante la página ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + '. Solo pediremos la información necesaria para verificar tu identidad. Responderemos en el plazo de un mes (prorrogable hasta dos meses más en casos complejos, informándote). También puedes presentar una reclamación ante la AEPD (<a href="https://www.aepd.es" rel="noopener noreferrer">www.aepd.es</a>) o ante la autoridad de control de tu país de residencia o trabajo en la UE; fuera de la UE, ante la autoridad local competente.</p>'
-        : '<p>Where the GDPR or an equivalent local law applies to you, you have the right to: access your data, rectify it, erase it (“right to be forgotten”), restrict or object to processing, receive your data in a portable format, withdraw consent at any time, and not be subject to decisions based solely on automated processing with legal or similarly significant effects. We do not carry out profiling or such automated decisions today.</p><p>You can exercise these rights free of charge by writing to ' + operatorEmailHtml(config, 'privacyEmail', lang) + ', in the app (export and delete account) or through the ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + ' page. We only ask for the information needed to verify your identity. We reply within one month (extendable by up to two further months for complex cases, with notice). You may also lodge a complaint with the AEPD (<a href="https://www.aepd.es" rel="noopener noreferrer">www.aepd.es</a>) or the supervisory authority of your habitual residence or workplace in the EU; outside the EU, your competent local authority.</p>'
+        ? '<p>Si el RGPD o una ley local equivalente te resulta aplicable, tienes derecho a: acceder a tus datos, rectificarlos, suprimirlos («derecho al olvido»), limitar u oponerte al tratamiento, recibir tus datos en un formato portable, retirar tu consentimiento en cualquier momento y no ser objeto de decisiones basadas únicamente en tratamientos automatizados con efectos jurídicos o similares. Actualmente no elaboramos perfiles ni tomamos decisiones automatizadas de ese tipo.</p><p>Puedes ejercer estos derechos sin coste escribiendo a ' + operatorEmailHtml(config, 'privacyEmail', lang) + ', desde la app (exportar y eliminar cuenta) o mediante la página ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + '. Solo pediremos la información necesaria para verificar tu identidad. Responderemos en el plazo de un mes; en casos complejos podemos prorrogarlo hasta dos meses más y te avisaremos. También puedes presentar una reclamación ante la AEPD (<a href="https://www.aepd.es" rel="noopener noreferrer">www.aepd.es</a>) o ante la autoridad de control de tu país de residencia o trabajo en la UE; fuera de la UE, ante la autoridad local competente.</p>'
+        : '<p>Where the GDPR or an equivalent local law applies to you, you have the right to: access your data, rectify it, erase it (“right to be forgotten”), restrict or object to processing, receive your data in a portable format, withdraw consent at any time, and not be subject to decisions based solely on automated processing with legal or similarly significant effects. We do not carry out profiling or such automated decisions today.</p><p>You can exercise these rights free of charge by writing to ' + operatorEmailHtml(config, 'privacyEmail', lang) + ', in the app (export and delete account) or through the ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + ' page. We only ask for the information needed to verify your identity. We will reply within one month; for complex requests we may extend this by up to two more months and will tell you. You may also lodge a complaint with the AEPD (<a href="https://www.aepd.es" rel="noopener noreferrer">www.aepd.es</a>) or the supervisory authority of your habitual residence or workplace in the EU; outside the EU, your competent local authority.</p>'
     },
     {
       id: 'account',
       heading: es ? 'Cuenta, exportación y eliminación' : 'Account, export and deletion',
       html: es
         ? '<p>Con la sesión iniciada, abre tu cuenta en la barra superior para cerrar sesión o eliminar la cuenta; tus estadísticas incluyen la exportación de datos en JSON (también disponible en GET /api/auth/export). La exportación incluye perfil, ajustes, resultados diarios, partidas, formatos, torneos y sugerencias vinculadas a tu cuenta; no incluye salas ni partidas de grupo porque no requieren cuenta ni están vinculadas a ella.</p><p>Al eliminar la cuenta se borran tu perfil, sesiones, datos sincronizados, formatos, torneos y sugerencias vinculadas; las copias de seguridad caducan en el plazo indicado arriba. Los datos guardados en tu navegador (progreso local, ajustes, sugerencias locales, salas recientes) no se borran automáticamente: límpialos desde los ajustes del navegador. El parámetro <code>?reset=1</code> es una ayuda de desarrollo que solo borra la clave principal y no es un control general de supresión. Más detalles en ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta y datos' : 'Account and data deletion') + '.</p>'
-        : '<p>When signed in, open your account from the top bar to sign out or delete your account; your stats include a JSON data export (also available at GET /api/auth/export). The export includes profile, settings, daily results, runs, presets, tournaments and suggestions linked to your account; it excludes group rooms and matches because they require no account and are not linked to it.</p><p>Deleting your account removes your profile, sessions, synced data, presets, tournaments and account-linked suggestions; backups expire within the period above. Data in your browser (local progress, settings, local suggestions, recent rooms) is not removed automatically: clear it in your browser settings. <code>?reset=1</code> is a development helper that only clears the main key and is not a general erasure control. See ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta y datos' : 'Account and data deletion') + ' for details.</p>'
+        : '<p>When signed in, open your account from the top bar to sign out or delete your account; your stats include a JSON data export (also available at GET /api/auth/export). The export includes profile, settings, daily results, runs, formats, tournaments and suggestions linked to your account; it excludes group rooms and matches because they require no account and are not linked to it.</p><p>Deleting your account removes your profile, sessions, synced data, formats, tournaments and account-linked suggestions; backups expire within the period above. Data in your browser (local progress, settings, local suggestions, recent rooms) is not removed automatically: clear it in your browser settings. <code>?reset=1</code> is a development helper that only clears the main key and is not a general erasure control. See ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta y datos' : 'Account and data deletion') + ' for details.</p>'
     },
     {
       id: 'children',
@@ -561,8 +561,8 @@ function privacyContent(lang, config) {
       id: 'cookies',
       heading: es ? 'Cookies y tecnologías similares' : 'Cookies and similar technologies',
       html: es
-        ? '<p>Solo usamos cookies estrictamente necesarias para el inicio de sesión opcional (<code>saber_session</code>, <code>saber_oauth</code>) y almacenamiento local del navegador para el juego, las salas recientes, las preferencias de PWA y, si algún día se activan categorías opcionales, tu elección de consentimiento. Hoy no hay cookies de analítica, publicidad ni seguimiento, por lo que no se muestra un banner de consentimiento. El detalle completo está en la ' + linkTo('cookies', lang, es ? 'Política de Cookies' : 'Cookie Policy') + '.</p>'
-        : '<p>We only use strictly necessary cookies for optional sign-in (<code>saber_session</code>, <code>saber_oauth</code>) and browser local storage for gameplay, recent rooms, PWA preferences and, if optional categories are ever enabled, your consent choice. There are no analytics, advertising or tracking cookies today, so no consent banner is shown. Full detail is in the ' + linkTo('cookies', lang, es ? 'Política de Cookies' : 'Cookie Policy') + '.</p>'
+        ? '<p>Solo usamos cookies estrictamente necesarias para el inicio de sesión opcional (<code>saber_session</code>, <code>saber_oauth</code>) y almacenamiento local del navegador para el juego, las salas recientes, las preferencias de PWA y, si algún día se activan categorías opcionales, tu elección de consentimiento. Actualmente no hay cookies de analítica, publicidad ni seguimiento, por lo que no se muestra un banner de consentimiento. El detalle completo está en la ' + linkTo('cookies', lang, es ? 'Política de cookies' : 'Cookie Policy') + '.</p>'
+        : '<p>We only use strictly necessary cookies for optional sign-in (<code>saber_session</code>, <code>saber_oauth</code>) and browser local storage for gameplay, recent rooms, PWA preferences and, if optional categories are ever enabled, your consent choice. There are no analytics, advertising or tracking cookies right now, so no consent banner is shown. Full detail is in the ' + linkTo('cookies', lang, es ? 'Política de cookies' : 'Cookie Policy') + '.</p>'
     },
     {
       id: 'security',
@@ -640,10 +640,10 @@ function cookiesContent(lang, config) {
     },
     {
       id: 'no-tracking',
-      heading: es ? 'Sin analítica, publicidad ni rastreo hoy' : 'No analytics, advertising or tracking today',
+      heading: es ? 'Sin analítica, publicidad ni rastreo por ahora' : 'No analytics, advertising or tracking for now',
       html: es
-        ? '<p><strong>Hoy no hay cookies de analítica, publicidad ni seguimiento</strong>, ni scripts o SDK de terceros, y la CSP del servidor solo permite conexiones al propio origen. No se hace ninguna petición a terceros salvo que elijas iniciar sesión con Google (redirección OAuth y carga del avatar desde googleusercontent.com, que expone tu IP a Google) y los enlaces que tú pulses. La tienda y los anuncios simulados (<code>?ads=</code>) no hacen peticiones de red. No vendemos datos ni creamos perfiles publicitarios.</p><p>Como solo usamos almacenamiento estrictamente necesario, <strong>no se muestra un banner de cookies</strong> en la versión actual. El equipo de consentimiento ya está preparado: si en el futuro se activan la analítica o la publicidad, se pedirá consentimiento previo, informado, granular y fácil de rechazar (Aceptar todo y Rechazar todo igual de visibles, sin casillas premarcadas ni muros de cookies), se guardará la prueba de la elección en <code>saber.consent.v1</code> y podrás cambiar o retirar tu consentimiento con la misma facilidad desde «Configuración de cookies».</p>'
-        : '<p><strong>There are no analytics, advertising or tracking cookies today</strong>, no third-party scripts or SDKs, and the server CSP only allows same-origin connections. No third-party requests happen unless you choose Google sign-in (OAuth redirect and avatar load from googleusercontent.com, which exposes your IP to Google) and links you click. The demo shop and simulated ads (<code>?ads=</code>) make no network requests. We do not sell data or build advertising profiles.</p><p>Because we only use strictly necessary storage, <strong>no cookie banner is shown</strong> in the current version. The consent path is already prepared: if analytics or ads are enabled later, prior, informed, granular consent will be requested with “Accept all” and “Reject all” equally prominent, no pre-ticked boxes and no cookie walls; proof of your choice is stored in <code>saber.consent.v1</code>; and you can change or withdraw consent just as easily from “Cookie settings”.</p>'
+        ? '<p><strong>Actualmente no hay cookies de analítica, publicidad ni seguimiento</strong>, ni scripts o SDK de terceros, y la CSP del servidor solo permite conexiones al propio origen. No se hace ninguna petición a terceros salvo que elijas iniciar sesión con Google (redirección OAuth y carga del avatar desde googleusercontent.com, que expone tu IP a Google) y los enlaces que tú pulses. La tienda y los anuncios simulados (<code>?ads=</code>) no hacen peticiones de red. No vendemos datos ni creamos perfiles publicitarios.</p><p>Como solo usamos almacenamiento estrictamente necesario, <strong>no se muestra un banner de cookies</strong> en la versión actual. El sistema de consentimiento ya está preparado: si en el futuro se activan la analítica o la publicidad, se pedirá consentimiento previo, informado, granular y fácil de rechazar (Aceptar todo y Rechazar todo igual de visibles, sin casillas premarcadas ni muros de cookies), se guardará la prueba de la elección en <code>saber.consent.v1</code> y podrás cambiar o retirar tu consentimiento con la misma facilidad desde «Configuración de cookies».</p>'
+        : '<p><strong>There are no analytics, advertising or tracking cookies right now</strong>, no third-party scripts or SDKs, and the server CSP only allows same-origin connections. No third-party requests happen unless you choose Google sign-in (OAuth redirect and avatar load from googleusercontent.com, which exposes your IP to Google) and links you click. The demo shop and simulated ads (<code>?ads=</code>) make no network requests. We do not sell data or build advertising profiles.</p><p>Because we only use strictly necessary storage, <strong>no cookie banner is shown</strong> in the current version. The consent path is already prepared: if analytics or ads are enabled later, prior, informed, granular consent will be requested with “Accept all” and “Reject all” equally prominent, no pre-ticked boxes and no cookie walls; proof of your choice is stored in <code>saber.consent.v1</code>; and you can change or withdraw consent just as easily from “Cookie settings”.</p>'
     },
     {
       id: 'manage',
@@ -653,12 +653,12 @@ function cookiesContent(lang, config) {
             'Puedes borrar o bloquear cookies y datos de sitio desde los ajustes de tu navegador (Privacidad → Cookies y datos de sitios) o borrando los datos de la app instalada.',
             'Bloquear las cookies esenciales desactiva el inicio de sesión y la sincronización, pero el juego en solitario sigue funcionando.',
             'Borrar los datos del sitio elimina tu progreso local, ajustes, formatos propios, sugerencias guardadas localmente y salas recientes; no elimina tu cuenta del servidor (para eso usa ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + ').',
-            'Si en el futuro hay categorías opcionales, aparecerá un botón «Configuración de cookies» en el pie de la app para cambiar o retirar tu consentimiento en cualquier momento; retirarlo no afecta a la licitud del tratamiento previo.'
+            'Si en el futuro hay categorías opcionales, aparecerá un botón «Configuración de cookies» en el pie de página de la app para cambiar o retirar tu consentimiento en cualquier momento; retirarlo no afecta a la licitud del tratamiento previo.'
           ])
         : ul([
             'You can delete or block cookies and site data in your browser settings (Privacy → Cookies and site data) or by clearing the installed app’s data.',
             'Blocking essential cookies disables sign-in and sync, but solo play still works.',
-            'Clearing site data removes your local progress, settings, custom presets, locally saved suggestions and recent rooms; it does not delete your server account (use ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + ' for that).',
+            'Clearing site data removes your local progress, settings, custom formats, locally saved suggestions and recent rooms; it does not delete your server account (use ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + ' for that).',
             'If optional categories are enabled later, a “Cookie settings” button will appear in the app footer so you can change or withdraw consent at any time; withdrawal does not affect the lawfulness of prior processing.'
           ])
     },
@@ -666,8 +666,8 @@ function cookiesContent(lang, config) {
       id: 'changes',
       heading: es ? 'Versión, cambios y contacto' : 'Version, changes and contact',
       html: es
-        ? '<p>Versión ' + LEGAL_VERSION + ', actualizada el ' + LEGAL_LAST_UPDATED + '. Esta tabla se actualiza en el mismo cambio que añada cualquier cookie, clave de almacenamiento o script nuevo (lo comprueba una prueba automática). Si tienes dudas, escribe a ' + operatorEmailHtml(config, 'privacyEmail', lang) + '. Para el tratamiento de datos, consulta la ' + linkTo('privacy', lang, es ? 'Política de Privacidad' : 'Privacy Policy') + '.</p>'
-        : '<p>Version ' + LEGAL_VERSION + ', last updated ' + LEGAL_LAST_UPDATED + '. This table is updated in the same change that adds any new cookie, storage key or script (checked by an automated test). If you have questions, write to ' + operatorEmailHtml(config, 'privacyEmail', lang) + '. For data processing, see the ' + linkTo('privacy', lang, es ? 'Política de Privacidad' : 'Privacy Policy') + '.</p>'
+        ? '<p>Versión ' + LEGAL_VERSION + ', actualizada el ' + LEGAL_LAST_UPDATED + '. Esta tabla se actualiza en el mismo cambio que añada cualquier cookie, clave de almacenamiento o script nuevo (lo comprueba una prueba automática). Si tienes dudas, escribe a ' + operatorEmailHtml(config, 'privacyEmail', lang) + '. Para el tratamiento de datos, consulta la ' + linkTo('privacy', lang, es ? 'Política de privacidad' : 'Privacy Policy') + '.</p>'
+        : '<p>Version ' + LEGAL_VERSION + ', last updated ' + LEGAL_LAST_UPDATED + '. This table is updated in the same change that adds any new cookie, storage key or script (checked by an automated test). If you have questions, write to ' + operatorEmailHtml(config, 'privacyEmail', lang) + '. For data processing, see the ' + linkTo('privacy', lang, es ? 'Política de privacidad' : 'Privacy Policy') + '.</p>'
     }
   ];
   return {
@@ -685,12 +685,12 @@ function termsContent(lang, config) {
       id: 'service',
       heading: es ? 'El servicio' : 'The service',
       html: es
-        ? '<p>Saber es un juego gratuito en el navegador y PWA de trivia diaria, estimaciones numéricas y «nombra uno», con modos de práctica, Blitz, archivo y modos de juego, cuentas opcionales con Google para sincronizar, salas en directo y sugerencias de respuestas. El servicio se ofrece en inglés y español y puede evolucionar (versión beta/lanzamiento). Hoy no hay anuncios reales ni pagos: la tienda, las pistas con anuncio y el Dive Log son simulados y se etiquetan como tales; no hay apuestas ni premios en metálico.</p>'
-        : '<p>Saber is a free browser game and PWA for daily trivia, number estimates and name-one prompts, with practice, Blitz, archive and game modes, optional Google accounts for sync, live rooms and answer suggestions. The service is offered in English and Spanish and may evolve (beta/launch version). There are no real ads or payments today: the shop, rewarded hints and Dive Log are simulated and labelled as such; there is no gambling or cash prize.</p>'
+        ? '<p>Saber es un juego gratuito en el navegador y app web instalable (PWA) de trivia diaria, estimaciones numéricas y «nombra uno», con modos de práctica, Blitz, archivo y modos de juego, cuentas opcionales con Google para sincronizar, salas en directo y sugerencias de respuestas. El servicio se ofrece en inglés y español y seguirá evolucionando. Actualmente no hay anuncios reales ni pagos: la tienda, las pistas con anuncio y el análisis de la ronda son simulados y se etiquetan como tales; no hay apuestas ni premios en metálico.</p>'
+        : '<p>Saber is a free browser game and installable web app (PWA) for daily trivia, number estimates and name-one questions, with practice, Blitz, archive and game modes, optional Google accounts for sync, live rooms and answer suggestions. The service is offered in English and Spanish and will keep evolving. There are no real ads or payments today: the shop, rewarded hints and Dive Log are simulated and labelled as such; there is no gambling or cash prize.</p>'
     },
     {
       id: 'eligibility',
-      heading: es ? 'Elegibilidad' : 'Eligibility',
+      heading: es ? 'Requisitos de edad y uso' : 'Eligibility',
       html: es
         ? '<p>Debes tener al menos 14 años para usar Saber con cuenta o enviar contenido. En España la edad de consentimiento digital es 14 años (art. 7 LOPDGDD); si eres menor de 14, solo puedes usar funciones que impliquen datos personales (cuenta, sugerencias) con autorización de tus padres o tutores, escribiendo a ' + operatorEmailHtml(config, 'privacyEmail', lang) + '. Si eres menor de edad, usa el servicio con supervisión. Debes tener capacidad para aceptar estos términos; fuera de España se aplica la edad mínima local cuando sea mayor.</p>'
         : '<p>You must be at least 14 years old to use Saber with an account or submit content. In Spain the digital consent age is 14 (LOPDGDD art. 7); if you are under 14 you may only use features involving personal data (account, suggestions) with parent or guardian authorisation obtained by writing to ' + operatorEmailHtml(config, 'privacyEmail', lang) + '. Minors should use the service with supervision. You must have capacity to accept these terms; outside Spain any higher local minimum age applies.</p>'
@@ -699,29 +699,29 @@ function termsContent(lang, config) {
       id: 'account',
       heading: es ? 'Cuenta opcional' : 'Optional account',
       html: es
-        ? '<p>El inicio de sesión con Google es opcional; puedes jugar como invitado. Debes dar información exacta y mantener la seguridad de tu cuenta de Google; una cuenta por persona. Podemos suspender o cerrar cuentas que incumplan estos términos, abusen del servicio o supongan un riesgo de seguridad o legal. Puedes cerrar sesión o eliminar tu cuenta en cualquier momento; consulta la ' + linkTo('privacy', lang, es ? 'Política de Privacidad' : 'Privacy Policy') + ' y ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + '.</p>'
-        : '<p>Google sign-in is optional; you can play as a guest. You must provide accurate information and keep your Google account secure; one account per person. We may suspend or close accounts that breach these terms, abuse the service or create a security or legal risk. You can sign out or delete your account at any time; see the ' + linkTo('privacy', lang, es ? 'Política de Privacidad' : 'Privacy Policy') + ' and ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + '.</p>'
+        ? '<p>El inicio de sesión con Google es opcional; puedes jugar como invitado. Debes dar información exacta y mantener la seguridad de tu cuenta de Google; una cuenta por persona. Podemos suspender o cerrar cuentas que incumplan estos términos, abusen del servicio o supongan un riesgo de seguridad o legal. Puedes cerrar sesión o eliminar tu cuenta en cualquier momento; consulta la ' + linkTo('privacy', lang, es ? 'Política de privacidad' : 'Privacy Policy') + ' y ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + '.</p>'
+        : '<p>Google sign-in is optional; you can play as a guest. You must provide accurate information and keep your Google account secure; one account per person. We may suspend or close accounts that breach these terms, abuse the service or create a security or legal risk. You can sign out or delete your account at any time; see the ' + linkTo('privacy', lang, es ? 'Política de privacidad' : 'Privacy Policy') + ' and ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + '.</p>'
     },
     {
       id: 'ugc',
       heading: es ? 'Uso aceptable y contenido de usuarios' : 'Acceptable use and user-generated content',
       html: es
-        ? '<p>Los nombres visibles, nombres de sala, nombres de retos y sugerencias que introduces son contenido de usuario. No está permitido publicar o introducir contenido ilegal, de odio, sexual, violento, acosador, discriminatorio, que revele datos personales de terceros (doxxing), suplantación, spam, malware, ni intentar acceder sin autorización a cuentas, salas, servidores o datos, hacer scraping masivo o eludir límites. No hay chat hoy.</p><p>Nos concedes una licencia no exclusiva y gratuita para alojar, mostrar, moderar y eliminar tu contenido de usuario solo en la medida necesaria para operar y proteger el servicio; conservas la titularidad de lo que creas. Puedes reportar nombres, salas o sugerencias abusivas mediante la página de ' + linkTo('contact', lang, es ? 'Contacto' : 'Contact') + '; podemos renombrar, retirar o eliminar contenido y cerrar cuentas reincidentes.</p>'
-        : '<p>Display names, room names, challenge names and suggestions you enter are user-generated content. You must not post or submit illegal, hateful, sexual, violent, harassing or discriminatory content, other people’s personal data (doxxing), impersonation, spam or malware, nor attempt unauthorised access to accounts, rooms, servers or data, mass-scrape or bypass limits. There is no chat today.</p><p>You grant us a non-exclusive, royalty-free licence to host, display, moderate and remove your user content only as needed to operate and protect the service; you keep ownership of what you create. You can report abusive names, rooms or suggestions through the ' + linkTo('contact', lang, es ? 'Contacto' : 'Contact') + ' page; we may rename, remove or delete content and terminate repeat infringers.</p>'
+        ? '<p>Los nombres visibles, nombres de sala, nombres de retos y sugerencias que introduces son contenido de usuario. No está permitido publicar o introducir contenido ilegal, de odio, sexual, violento, acosador, discriminatorio, que revele datos personales de terceros (doxxing), suplantación, spam, malware, ni intentar acceder sin autorización a cuentas, salas, servidores o datos, extraer datos de forma masiva o saltarte los límites. Actualmente no hay chat.</p><p>Nos concedes una licencia no exclusiva y gratuita para alojar, mostrar, moderar y eliminar tu contenido de usuario solo en la medida necesaria para operar y proteger el servicio; conservas la titularidad de lo que creas. Puedes reportar nombres, salas o sugerencias abusivas mediante la página de ' + linkTo('contact', lang, es ? 'Contacto' : 'Contact') + '; podemos renombrar, retirar o eliminar contenido y cerrar cuentas reincidentes.</p>'
+        : '<p>Display names, room names, challenge names and suggestions you enter are user-generated content. You must not post or submit illegal, hateful, sexual, violent, harassing or discriminatory content, other people’s personal data (doxxing), impersonation, spam or malware, nor attempt unauthorised access to accounts, rooms, servers or data, scrape at scale or bypass limits. There is no chat today.</p><p>You grant us a non-exclusive, royalty-free licence to host, display, moderate and remove your user content only as needed to operate and protect the service; you keep ownership of what you create. You can report abusive names, rooms or suggestions through the ' + linkTo('contact', lang, es ? 'Contacto' : 'Contact') + ' page; we may rename, remove or delete content and terminate repeat infringers.</p>'
     },
     {
       id: 'editorial',
       heading: es ? 'Juego, preguntas y contenido editorial' : 'Gameplay, questions and editorial content',
       html: es
-        ? '<p>Las preguntas, explicaciones y estimaciones tienen finalidad de entretenimiento y aprendizaje. Las elaboramos con cuidado razonable y enlazamos fuentes cuando procede, pero pueden contener errores u obsolescencia; agradecemos correcciones. Las puntuaciones, percentiles y el Dive Log son informativos; el Dive Log y las estadísticas de multitud son simulados hasta que se publique la versión en directo, momento en que se etiquetarán como reales. El juego no garantiza resultados y no ofrece consejo profesional.</p>'
-        : '<p>Questions, explanations and estimates are for entertainment and learning. We prepare them with reasonable care and link sources where appropriate, but they may contain errors or become outdated; corrections are welcome. Scores, percentiles and the Dive Log are informational; the Dive Log and crowd statistics are simulated until live statistics ship, at which point they will be labelled as live. The game does not guarantee outcomes or provide professional advice.</p>'
+        ? '<p>Las preguntas, explicaciones y estimaciones tienen finalidad de entretenimiento y aprendizaje. Las elaboramos con cuidado razonable y enlazamos fuentes cuando procede, pero pueden contener errores o quedarse desfasadas; agradecemos las correcciones. Las puntuaciones, percentiles y el análisis de la ronda son informativos; el análisis de la ronda y las estadísticas de la comunidad son simulados por ahora y se marcarán como reales cuando haya estadísticas en directo. El juego no garantiza resultados ni ofrece asesoramiento profesional.</p>'
+        : '<p>Questions, explanations and estimates are for entertainment and learning. We prepare them with reasonable care and link sources where appropriate, but they may contain errors or become outdated; corrections are welcome. Scores, percentiles and the Dive Log are for information only; the Dive Log and crowd statistics are simulated for now and will be marked as live once real statistics are available. The game does not guarantee outcomes or provide professional advice.</p>'
     },
     {
       id: 'ip',
       heading: es ? 'Propiedad intelectual' : 'Intellectual property',
       html: es
-        ? '<p>El nombre Saber, el logotipo, el diseño, el código, el banco de preguntas y las traducciones están protegidos. No puedes copiar, revender, extraer ni crear obras derivadas del servicio sin permisos, salvo lo permitido por ley. Las fuentes de terceros citadas conservan su licencia y atribución (por ejemplo, texto derivado de Wikipedia bajo CC BY-SA). Las sugerencias enviadas podrán usarse de forma gratuita para mejorar el banco de respuestas, conforme a la ' + linkTo('privacy', lang, es ? 'Política de Privacidad' : 'Privacy Policy') + '.</p>'
-        : '<p>The Saber name, logo, design, code, question bank and translations are protected. You may not copy, resell, extract or create derivative works from the service without permission, except as permitted by law. Cited third-party sources keep their licence and attribution (for example text derived from Wikipedia under CC BY-SA). Submitted suggestions may be used free of charge to improve the answer bank, in line with the ' + linkTo('privacy', lang, es ? 'Política de Privacidad' : 'Privacy Policy') + '.</p>'
+        ? '<p>El nombre Saber, el logotipo, el diseño, el código, el banco de preguntas y las traducciones están protegidos. No puedes copiar, revender, extraer ni crear obras derivadas del servicio sin permiso, salvo lo permitido por ley. Las fuentes de terceros citadas conservan su licencia y atribución (por ejemplo, texto derivado de Wikipedia bajo CC BY-SA). Las sugerencias enviadas podrán usarse de forma gratuita para mejorar el banco de respuestas, conforme a la ' + linkTo('privacy', lang, es ? 'Política de privacidad' : 'Privacy Policy') + '.</p>'
+        : '<p>The Saber name, logo, design, code, question bank and translations are protected. You may not copy, resell, extract or create derivative works from the service without permission, except as permitted by law. Cited third-party sources keep their licence and attribution (for example text derived from Wikipedia under CC BY-SA). Submitted suggestions may be used free of charge to improve the answer bank, in line with the ' + linkTo('privacy', lang, es ? 'Política de privacidad' : 'Privacy Policy') + '.</p>'
     },
     {
       id: 'availability',
@@ -734,8 +734,8 @@ function termsContent(lang, config) {
       id: 'paid',
       heading: es ? 'Funciones de pago (si se activan)' : 'Paid features (if enabled)',
       html: es
-        ? '<p>Hoy no hay pagos reales ni suscripciones: la tienda es una demostración y no se realiza ningún cargo. Si en el futuro se activan funciones de pago, se mostrará antes de comprar la información precontractual exigida (identidad, precio con impuestos, duración, renovación, cancelación y derecho de desistimiento), se gestionará el cobro mediante la tienda de aplicaciones o un proveedor de pagos y se respetarán las normas de consumo de la UE (Directiva 2011/83/UE y TRLGDCU). En particular, tendrás 14 días para desistir de compras digitales; si solicitas acceso inmediato, deberás dar tu consentimiento expreso y reconocer que pierdes el desistimiento una vez iniciado el suministro. Se ofrecerán factura, soporte y vías de reclamación y resolución alternativa de litigios.</p>'
-        : '<p>There are no real payments or subscriptions today: the shop is a demo and no charge is made. If paid features are enabled later, the required pre-contract information (identity, price including taxes, duration, renewal, cancellation and withdrawal right) will be shown before purchase, payment will be handled by the app store or a payment provider, and EU consumer rules (Directive 2011/83/EU and Spanish TRLGDCU) will be respected. In particular you will have 14 days to withdraw from digital purchases; if you request immediate access you must give express consent and acknowledge that the withdrawal right is lost once supply begins. Invoices, support, complaints and alternative dispute resolution routes will be provided.</p>'
+        ? '<p>Actualmente no hay pagos reales ni suscripciones: la tienda es una demostración y no se realiza ningún cargo. Si en el futuro se activan funciones de pago, se mostrará antes de comprar la información precontractual exigida (identidad, precio con impuestos, duración, renovación, cancelación y derecho de desistimiento), se gestionará el cobro mediante la tienda de aplicaciones o un proveedor de pagos y se respetarán las normas de consumo de la UE (Directiva 2011/83/UE y TRLGDCU). En particular, tendrás 14 días para desistir de compras digitales; si solicitas acceso inmediato, deberás dar tu consentimiento expreso y reconocer que pierdes el desistimiento una vez iniciado el suministro. Se ofrecerán factura, soporte y vías de reclamación y resolución alternativa de litigios.</p>'
+        : '<p>There are no real payments or subscriptions right now: the shop is a demo and no charge is made. If paid features are enabled later, the required pre-contract information (identity, price including taxes, duration, renewal, cancellation and withdrawal right) will be shown before purchase, payment will be handled by the app store or a payment provider, and EU consumer rules (Directive 2011/83/EU and Spanish TRLGDCU) will be respected. In particular you will have 14 days to withdraw from digital purchases; if you request immediate access you must give express consent and acknowledge that the withdrawal right is lost once supply begins. Invoices, support, complaints and alternative dispute resolution routes will be provided.</p>'
     },
     {
       id: 'liability',
@@ -746,7 +746,7 @@ function termsContent(lang, config) {
     },
     {
       id: 'termination',
-      heading: es ? 'Terminación' : 'Termination',
+      heading: es ? 'Finalización y baja' : 'Termination',
       html: es
         ? '<p>Puedes dejar de usar Saber y eliminar tu cuenta en cualquier momento. Podemos suspender o cerrar el acceso por incumplimiento grave de estos términos, riesgo de seguridad o obligación legal. Las cláusulas de propiedad intelectual, responsabilidad y ley aplicable seguirán vigentes tras la terminación.</p>'
         : '<p>You may stop using Saber and delete your account at any time. We may suspend or terminate access for serious breach of these terms, security risk or legal obligation. The intellectual property, liability and governing law clauses survive termination.</p>'
@@ -781,7 +781,7 @@ function deleteAccountContent(lang, config) {
       id: 'in-app',
       heading: es ? 'Eliminar desde la app o la web (con sesión iniciada)' : 'Delete in the app or on the web (signed in)',
       html: es
-        ? '<ol><li>Inicia sesión con tu cuenta de Google en Saber.</li><li>Pulsa tu cuenta (arriba a la derecha) para abrir «Tu cuenta».</li><li>Elige <strong>Eliminar cuenta</strong> y confirma.</li></ol><p>La eliminación de la cuenta en el servidor es inmediata: se cierran todas las sesiones y se borran los datos asociados. Después se limpia tu cookie de sesión. Los datos locales del navegador (racha, estadísticas, ajustes, sugerencias locales, salas recientes) no se borran solos; si quieres eliminarlos, borra los datos del sitio en tu navegador.</p>'
+        ? '<ol><li>Inicia sesión con tu cuenta de Google en Saber.</li><li>Pulsa tu cuenta (arriba a la derecha) para abrir «Tu cuenta».</li><li>Elige <strong>Eliminar cuenta</strong> y confirma.</li></ol><p>La eliminación de la cuenta en el servidor es inmediata: se cierran todas las sesiones y se borran los datos asociados. Al terminar se borra tu cookie de sesión. Los datos locales del navegador (racha, estadísticas, ajustes, sugerencias locales, salas recientes) no se borran solos; si quieres eliminarlos, borra los datos del sitio en tu navegador.</p>'
         : '<ol><li>Sign in to Saber with your Google account.</li><li>Tap your account (top right) to open “Your account”.</li><li>Choose <strong>Delete account</strong> and confirm.</li></ol><p>Server-side account deletion is immediate: all sessions are closed and associated data is erased, and your session cookie is cleared. Local browser data (streak, stats, settings, local suggestions, recent rooms) is not removed automatically; clear site data in your browser if you want that too.</p>'
     },
     {
@@ -789,7 +789,7 @@ function deleteAccountContent(lang, config) {
       heading: es ? 'Eliminar sin instalar la app (por correo)' : 'Delete without installing the app (by email)',
       html: es
         ? '<p>Si no puedes o no quieres iniciar sesión en el navegador, envía un correo a ' + operatorEmailHtml(config, 'privacyEmail', lang) + ' con el asunto «Eliminar cuenta Saber» desde la dirección de Google vinculada a tu cuenta. Podemos pedirte una verificación razonable de que la cuenta es tuya (por ejemplo, responder desde ese correo). Atenderemos la solicitud en un plazo máximo de 30 días, normalmente antes. También puedes usar el botón de la app/web si inicias sesión.</p>'
-        : '<p>If you cannot or do not want to sign in on the web, email ' + operatorEmailHtml(config, 'privacyEmail', lang) + ' with the subject “Delete Saber account” from the Google address linked to your account. We may ask for reasonable verification that the account is yours (for example, a reply from that address). We will action the request within 30 days, usually sooner. You can also use the in-app/web button when signed in.</p>'
+        : '<p>If you cannot or do not want to sign in on the web, email ' + operatorEmailHtml(config, 'privacyEmail', lang) + ' with the subject “Delete Saber account” from the Google address linked to your account. We may ask for reasonable verification that the account is yours (for example, a reply from that address). We will handle the request within 30 days, usually sooner. You can also use the in-app/web button when signed in.</p>'
     },
     {
       id: 'deleted',
@@ -799,14 +799,14 @@ function deleteAccountContent(lang, config) {
             'Tu perfil de cuenta: identificador de Google (sub), correo, verificación, nombre visible, URL de avatar, idioma y fechas.',
             'Todas tus sesiones activas (se cierran en todos los dispositivos) y transacciones OAuth pendientes.',
             'Tus datos sincronizados: resultados diarios (incluidas respuestas y reparaciones de racha), partidas, ajustes, formatos propios y torneos.',
-            'Las sugerencias de respuestas vinculadas a tu cuenta se eliminan inmediatamente (no se conservan con el texto y el usuario anonimizado).',
+            'Las sugerencias de respuestas vinculadas a tu cuenta se eliminan de inmediato; no guardamos el texto con una referencia anónima de usuario.',
             'Se revoca cualquier acceso futuro y se borra tu cookie de sesión.'
           ])
         : ul([
             'Your account profile: Google subject id, email, verification flag, display name, avatar URL, locale and timestamps.',
             'All active sessions (signed out on every device) and pending OAuth transactions.',
-            'Synced data: daily results (including answers and streak repairs), runs, settings, custom presets and tournaments.',
-            'Answer suggestions linked to your account are deleted immediately (we do not keep the text with a nulled user link).',
+            'Synced data: daily results (including answers and streak repairs), runs, settings, custom formats and tournaments.',
+            'Answer suggestions linked to your account are deleted immediately; we do not keep the text with an anonymised user reference.',
             'Any future access is revoked and your session cookie is cleared.'
           ])
     },
@@ -821,7 +821,7 @@ function deleteAccountContent(lang, config) {
           es ? 'Sugerencias enviadas como invitado (sin cuenta): se conservan como máximo 12 meses si están pendientes o rechazadas, y 24 meses si se aprueban; no podemos vincularlas a ti.' : 'Suggestions submitted as a guest (no account): kept for at most 12 months if pending or rejected and 24 months if approved; we cannot link them to you.',
           es ? 'Copias de seguridad en rotación: los datos borrados desaparecen cuando caducan las copias (30–90 días) y no se usan para otros fines.' : 'Rolling backups: deleted data ages out when backups expire (30–90 days) and is not used for other purposes.',
           es ? 'Registros técnicos del servidor: la aplicación no guarda IP, consultas ni cuerpos; el alojamiento puede conservar metadatos de conexión según su política (orientativamente 30 días).' : 'Technical server logs: the application does not store IP addresses, queries or bodies; the host may keep connection metadata under its policy (typically 30 days).',
-          es ? 'Registros fiscales o de facturación: no existen hoy porque no hay pagos reales; si se activan, se conservarán solo los exigidos por ley.' : 'Tax or billing records: none exist today because there are no real payments; if enabled, only those required by law will be kept.'
+          es ? 'Registros fiscales o de facturación: actualmente no existen porque no hay pagos reales; si se activan, se conservarán solo los exigidos por ley.' : 'Tax or billing records: none exist today because there are no real payments; if enabled, only those required by law will be kept.'
         ])
     },
     {
@@ -829,13 +829,13 @@ function deleteAccountContent(lang, config) {
       heading: es ? 'Exportar tus datos antes de borrar' : 'Export your data before deleting',
       html: es
         ? '<p>Con la sesión iniciada, abre «Tus estadísticas» y pulsa <strong>Exportar datos (JSON)</strong>, o descarga GET /api/auth/export. Incluye perfil, ajustes, resultados diarios, partidas, formatos, torneos y sugerencias. No incluye salas ni partidas de grupo porque no están vinculadas a la cuenta.</p>'
-        : '<p>When signed in, open “Your stats” and press <strong>Export data (JSON)</strong>, or download GET /api/auth/export. It includes profile, settings, daily results, runs, presets, tournaments and suggestions. It excludes group rooms and matches because they are not linked to the account.</p>'
+        : '<p>When signed in, open “Your stats” and press <strong>Export data (JSON)</strong>, or download GET /api/auth/export. It includes profile, settings, daily results, runs, formats, tournaments and suggestions. It excludes group rooms and matches because they are not linked to the account.</p>'
     },
     {
       id: 'local',
       heading: es ? 'Datos locales de tu dispositivo' : 'Local data on your device',
       html: es
-        ? '<p>El progreso local, las estadísticas, los ajustes, las sugerencias guardadas y los tokens de salas recientes viven en el localStorage de tu navegador. Para borrarlos, elimina los datos del sitio en los ajustes del navegador o desinstala la app; cerrar sesión no los borra. El parámetro <code>?reset=1</code> es una ayuda de desarrollo que solo elimina la clave principal del juego, no un control general de supresión.</p>'
+        ? '<p>El progreso local, las estadísticas, los ajustes, las sugerencias guardadas y los tokens de salas recientes se guardan en el almacenamiento local (localStorage) de tu navegador. Para borrarlos, elimina los datos del sitio en los ajustes del navegador o desinstala la app; cerrar sesión no los borra. El parámetro <code>?reset=1</code> es una ayuda de desarrollo que solo elimina la clave principal del juego, no un control general de supresión.</p>'
         : '<p>Local progress, stats, settings, saved suggestions and recent-room tokens live in your browser’s localStorage. To remove them, clear site data in your browser settings or uninstall the app; signing out does not clear them. <code>?reset=1</code> is a development helper that only removes the main game key, not a general erasure control.</p>'
     },
     {
@@ -862,7 +862,7 @@ function contactContent(lang, config) {
       heading: es ? 'Contacto y soporte' : 'Contact and support',
       html: (es
         ? '<p>Puedes escribirnos por correo; no ofrecemos soporte telefónico ni chat en directo. Intentamos responder a las consultas de soporte en unos días laborables, sin garantía de plazo, y a las solicitudes de privacidad en el plazo legal de un mes.</p>'
-        : '<p>You can email us; we do not offer phone support or live chat. We aim to answer support questions within a few working days (best effort, no guaranteed SLA) and privacy requests within the legal one-month period.</p>') +
+        : '<p>You can email us; we do not offer phone support or live chat. We try to answer support questions within a few working days (no fixed response time) and privacy requests within the legal one-month period.</p>') +
         tbl(
           [es ? 'Asunto' : 'Topic', es ? 'Contacto' : 'Contact', es ? 'Qué incluir' : 'What to include'],
           [
@@ -880,15 +880,15 @@ function contactContent(lang, config) {
       heading: es ? 'Datos del operador' : 'Operator details',
       html: operatorTable(config, lang) +
         '<p>' + (es
-          ? 'Para asuntos de privacidad, el contacto es ' + operatorEmailHtml(config, 'privacyEmail', lang) + '. Delegado de Protección de Datos: ' + dpoHtml(config, lang) + '.</p>'
-          : 'For privacy matters, the contact is ' + operatorEmailHtml(config, 'privacyEmail', lang) + '. Data Protection Officer: ' + dpoHtml(config, lang) + '.</p>') + '</p>'
+          ? 'Para asuntos de privacidad, el contacto es ' + operatorEmailHtml(config, 'privacyEmail', lang) + '. Delegado de Protección de Datos: ' + dpoHtml(config, lang) + '.'
+          : 'For privacy matters, the contact is ' + operatorEmailHtml(config, 'privacyEmail', lang) + '. Data Protection Officer: ' + dpoHtml(config, lang) + '.') + '</p>'
     },
     {
       id: 'rights',
-      heading: es ? 'Privacidad, bajas y reclamaciones' : 'Privacy, deletion and complaints',
+      heading: es ? 'Privacidad, eliminación de cuenta y reclamaciones' : 'Privacy, deletion and complaints',
       html: es
-        ? '<p>Para acceder, exportar, rectificar, suprimir, limitar, oponerte o retirar tu consentimiento, consulta la ' + linkTo('privacy', lang, es ? 'Política de Privacidad' : 'Privacy Policy') + ' y la página de ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + '. Si no estás conforme con nuestra respuesta, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener noreferrer">www.aepd.es</a>) o la autoridad de control de tu país en la UE.</p>'
-        : '<p>To access, export, rectify, erase, restrict, object or withdraw consent, see the ' + linkTo('privacy', lang, es ? 'Política de Privacidad' : 'Privacy Policy') + ' and the ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + ' page. If you disagree with our reply, you may complain to the Spanish Data Protection Agency (<a href="https://www.aepd.es" rel="noopener noreferrer">www.aepd.es</a>) or the supervisory authority of your EU country.</p>'
+        ? '<p>Para acceder, exportar, rectificar, suprimir, limitar, oponerte o retirar tu consentimiento, consulta la ' + linkTo('privacy', lang, es ? 'Política de privacidad' : 'Privacy Policy') + ' y la página de ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + '. Si no estás conforme con nuestra respuesta, puedes reclamar ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" rel="noopener noreferrer">www.aepd.es</a>) o la autoridad de control de tu país en la UE.</p>'
+        : '<p>To access, export, rectify, erase, restrict, object or withdraw consent, see the ' + linkTo('privacy', lang, es ? 'Política de privacidad' : 'Privacy Policy') + ' and the ' + linkTo('delete-account', lang, es ? 'Eliminar cuenta' : 'Account deletion') + ' page. If you disagree with our reply, you may complain to the Spanish Data Protection Agency (<a href="https://www.aepd.es" rel="noopener noreferrer">www.aepd.es</a>) or the supervisory authority of your EU country.</p>'
     },
     {
       id: 'security',
@@ -909,9 +909,9 @@ function contactContent(lang, config) {
       heading: es ? 'Documentos legales' : 'Legal documents',
       html: ul([
         linkTo('legal', lang, es ? 'Aviso legal' : 'Legal notice'),
-        linkTo('privacy', lang, es ? 'Política de Privacidad' : 'Privacy Policy'),
-        linkTo('cookies', lang, es ? 'Política de Cookies' : 'Cookie Policy'),
-        linkTo('terms', lang, es ? 'Términos de Uso' : 'Terms of Use'),
+        linkTo('privacy', lang, es ? 'Política de privacidad' : 'Privacy Policy'),
+        linkTo('cookies', lang, es ? 'Política de cookies' : 'Cookie Policy'),
+        linkTo('terms', lang, es ? 'Términos de uso' : 'Terms of Use'),
         linkTo('delete-account', lang, es ? 'Eliminar cuenta y datos' : 'Account and data deletion')
       ]) + '<p class="legal-note">' + (es
         ? 'Versión ' + LEGAL_VERSION + ', actualizada el ' + LEGAL_LAST_UPDATED + '.'
@@ -920,7 +920,7 @@ function contactContent(lang, config) {
   ];
   return {
     lead: es
-      ? 'Vías de contacto para soporte, privacidad, bajas, moderación, seguridad y accesibilidad.'
+      ? 'Vías de contacto para soporte, privacidad, eliminación de cuenta, moderación, seguridad y accesibilidad.'
       : 'Contact routes for support, privacy, deletion, moderation, security and accessibility.',
     sections
   };
@@ -947,7 +947,7 @@ const UI = {
     legalHome: 'Legal & privacy',
     back: 'Back to the game',
     contents: 'On this page',
-    footerNote: 'Saber is a free bilingual game. No ads or trackers today — only strictly necessary storage.',
+    footerNote: 'Saber is a free bilingual game. No ads or trackers for now — only strictly necessary storage.',
     language: 'Language',
     otherLang: 'Español',
     otherLangAria: 'Leer esta página en español',
@@ -962,7 +962,7 @@ const UI = {
     legalHome: 'Legal y privacidad',
     back: 'Volver al juego',
     contents: 'En esta página',
-    footerNote: 'Saber es un juego gratuito y bilingüe. Hoy sin anuncios ni rastreadores: solo almacenamiento estrictamente necesario.',
+    footerNote: 'Saber es un juego gratuito y bilingüe. De momento no hay anuncios ni rastreadores: solo almacenamiento estrictamente necesario.',
     language: 'Idioma',
     otherLang: 'English',
     otherLangAria: 'Read this page in English',
@@ -1061,7 +1061,7 @@ function renderLegalPage(pageId, lang, options) {
     '  <meta property="og:image" content="' + escapeHtml(siteUrl + '/og-image.png') + '">\n' +
     '  <meta property="og:image:width" content="1200">\n' +
     '  <meta property="og:image:height" content="630">\n' +
-    '  <meta property="og:image:alt" content="Saber — Know it. Estimate it. Name it.">\n' +
+    '  <meta property="og:image:alt" content="' + escapeHtml(locale === 'es' ? 'Saber — Aciértalo. Estímalo. Nómbralo.' : 'Saber — Know it. Estimate it. Name it.') + '">\n' +
     '  <meta property="og:locale" content="' + (locale === 'es' ? 'es_ES' : 'en_US') + '">\n' +
     '  <meta property="og:locale:alternate" content="' + (locale === 'es' ? 'en_US' : 'es_ES') + '">\n' +
     '  <meta name="twitter:card" content="summary">\n' +
