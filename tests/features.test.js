@@ -371,4 +371,65 @@ const simB = L.simulateDive([{ kind: 'mc', item: { id: 'a' } }, { kind: 'mag', i
 assert.deepStrictEqual(simA.scores, simB.scores, 'legacy simulation still deterministic');
 console.log('ok Dive Log simulation supports multi/numeric/sizing');
 
+/* ---------- UI wiring + bilingual copy for the expansion ---------- */
+const fs = require('fs');
+const I18N = require(path.join(__dirname, '..', 'public', 'i18n.js'));
+const appSrc = fs.readFileSync(path.join(__dirname, '..', 'public', 'app.js'), 'utf8');
+const cssSrc = fs.readFileSync(path.join(__dirname, '..', 'public', 'styles.css'), 'utf8');
+const requiredUiKeys = [
+  'kind_multi', 'kind_numeric', 'kind_sizing',
+  'mixName_general', 'mixName_full', 'mixName_geo-trivia', 'mixName_geo-classic',
+  'presetDesc_general', 'presetDesc_full', 'presetDesc_geo-trivia', 'presetDesc_geo-classic',
+  'presetsTitle', 'categoryTitle', 'categoryAll', 'modesTitle',
+  'mode_turn_name', 'mode_turn_desc', 'mode_golden_name', 'mode_golden_desc', 'mode_grid_name', 'mode_grid_desc',
+  'modeSetupTitle', 'modeP1', 'modeP2', 'modeStart', 'modeGridUses',
+  'gameTurnOf', 'gamePickCategory', 'gameTurnRule', 'gameWedge', 'gameNoWedges', 'gamePot', 'gameShooter', 'gameGoldenRule',
+  'gameAwardedMiss', 'gameAwardedClear', 'gameContinue', 'gameSeeResult', 'gameRematch',
+  'gridLabel', 'gridTurn', 'gridFound', 'gridDuplicate', 'gridInvalid', 'gridEmpty', 'gridInputPh', 'gridSubmit', 'gridPass',
+  'gridFindAll', 'gridTileHidden', 'gridSummary', 'resTurn', 'resGolden', 'resGrid', 'resGameSub',
+  'gameWinner', 'gameTie', 'gameSectionLog', 'gameSection', 'gameSectionMissed', 'gameSectionCleared', 'gameAllAnswers',
+  'mode_turn', 'mode_golden', 'mode_grid', 'mode_tournament',
+  'qSubMulti', 'qSubNumeric', 'qSubSizing', 'formErrMulti', 'formErrSelect', 'fbCorrectSet',
+  'fbNumOff', 'fbSizingValue', 'fbSizingActual', 'hintMulti',
+  'how4t', 'how4d', 'how5t', 'how5d', 'how6t', 'how6d',
+  'customTitle', 'customCreate', 'customModalTitle', 'customName', 'customCats', 'customCatAll', 'customTypes',
+  'customTotal', 'customSave', 'customDelete', 'customErr',
+  'tournamentCreate', 'tournamentModalTitle', 'tournamentEmpty', 'tournamentName', 'tournamentDays',
+  'tournamentPresetNote', 'tournamentSave', 'tournamentProgress', 'tournamentPlay', 'tournamentDone',
+  'tournamentRoundNote', 'tournamentResTitle', 'tournamentResSub', 'dateLabelTournament'
+];
+for (const key of requiredUiKeys) {
+  assert.ok(typeof I18N.en[key] === 'string' && I18N.en[key].trim(), 'EN key present: ' + key);
+  assert.ok(typeof I18N.es[key] === 'string' && I18N.es[key].trim(), 'ES key present: ' + key);
+}
+const ph = (s) => (String(s).match(/\{\w+\}/g) || []).sort().join(',');
+for (const key of Object.keys(I18N.en)) {
+  assert.strictEqual(ph(I18N.es[key]), ph(I18N.en[key]), 'placeholder parity: ' + key);
+}
+// Natural Spain Spanish: new ES copy avoids literal/English leftovers.
+const esCopy = Object.keys(I18N.es).map((k) => I18N.es[k]).join('\n');
+for (const banned of ['Mezcla', 'mezcla', 'Mix Lab', 'Dive Log', 'experimento', 'experimentos', 'Jugador 1, elige una categoría']) {
+  assert.ok(!esCopy.includes(banned), 'ES copy should not contain "' + banned + '"');
+}
+assert.ok(I18N.es.mode_golden_name === 'Bala de oro' && I18N.es.mode_turn_name === 'Duelo por turnos' && I18N.es.mode_grid_name === 'Tablero de respuestas', 'ES game-mode names are natural Spain Spanish');
+assert.ok(I18N.es.kind_multi === 'Varias correctas' && I18N.es.kind_numeric === 'Número' && I18N.es.kind_sizing === 'Tamaño', 'ES question-type labels');
+
+for (const token of [
+  "a === 'start-mode'", "a === 'game-start'", 'function openModeSetup', 'function renderGamePlay', 'function renderGameResult',
+  "a === 'game-next'", "a === 'turn-pick'", "a === 'grid-pass'", 'function submitGrid', 'function finishGame',
+  'function evaluateAnswer', 'function multiInputHtml', 'function sizingInputHtml', 'function numericInputHtml',
+  "a === 'custom-new'", "a === 'tournament-new'", 'function submitCustomPresetForm', 'function submitTournamentForm',
+  "a === 'play-tournament'", 'function onPlayTournament', "a === 'custom-delete'", "a === 'tournament-delete'",
+  "a === 'game-rematch'", "a === 'category'", 'presetObjFor', 'L.validateCustomPreset', 'L.validateTournament',
+  'L.turnAutoPick', 'L.goldenAnswer', 'L.gridGuess', 'L.numericPoints', 'L.multiPoints', 'L.sizingValueAt'
+]) {
+  assert.ok(appSrc.includes(token), 'app.js wires ' + token);
+}
+for (const cls of ['.preset-grid', '.preset-btn', '.cat-chip', '.mode-btn', '.multi-opt', '.sizing-box', '.duel-board', '.grid-board', '.grid-tile', '.duel-final', '.cp-cats', '.tour-row']) {
+  assert.ok(cssSrc.includes(cls), 'styles.css styles ' + cls);
+}
+const swSrc = fs.readFileSync(path.join(__dirname, '..', 'public', 'sw.js'), 'utf8');
+assert.ok(/const SW_VERSION = 'v[7-9]'/.test(swSrc) || /const SW_VERSION = 'v\d{2,}'/.test(swSrc), 'service worker cache version bumped for the expansion');
+console.log('ok UI wiring + bilingual copy for presets, categories, new question types, game modes, custom presets/tournaments');
+
 console.log('FEATURES-TESTS-OK');

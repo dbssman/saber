@@ -27,7 +27,47 @@
     return s.replace(/\{(\w+)\}/g, function (m, k) { return vars && vars[k] != null ? String(vars[k]) : m; });
   }
   function pick(obj) { return obj ? (obj[S.lang] != null ? obj[S.lang] : obj.en) : ''; }
-  function mixName(preset) { return t('mixName_' + L.presetOf(preset)); }
+  function customPresetById(id) {
+    if (!S || !Array.isArray(S.customPresets)) return null;
+    for (var i = 0; i < S.customPresets.length; i++) if (S.customPresets[i] && S.customPresets[i].id === id) return S.customPresets[i];
+    return null;
+  }
+  function presetObjFor(idOrObj) {
+    if (idOrObj && typeof idOrObj === 'object' && Array.isArray(idOrObj.pattern)) return idOrObj;
+    var id = typeof idOrObj === 'string' ? idOrObj : S.mix;
+    if (L.PRESETS[id]) return L.PRESETS[id];
+    var cp = customPresetById(id);
+    if (cp) return cp;
+    return L.PRESETS.classic;
+  }
+  function mixName(preset) {
+    var id = typeof preset === 'string' ? preset : (preset && preset.id) || preset;
+    if (L.PRESETS[id]) return t('mixName_' + id);
+    var cp = customPresetById(id);
+    if (cp && cp.name) return pick(cp.name);
+    return id || t('mixName_classic');
+  }
+  function presetDesc(id) {
+    if (L.PRESETS[id]) return t('presetDesc_' + id);
+    return '';
+  }
+  function categoryLabel(cat) { return cat === 'all' ? t('categoryAll') : t('cat_' + cat); }
+  function effectiveCategoryLabel(presetId, category) {
+    if (category && category !== 'all' && L.CATEGORIES[category]) return t('cat_' + category);
+    var p = presetObjFor(presetId);
+    var cats = p && Array.isArray(p.categories) ? p.categories : ['*'];
+    if (cats.length && cats.indexOf('*') === -1) return cats.map(function (c) { return t('cat_' + c); }).join(' · ');
+    return t('categoryAll');
+  }
+  function kindCls(kind) {
+    return kind === 'mc' ? 'mc' : (kind === 'mag' ? 'mag' : (kind === 'rarity' ? 'rar' :
+      (kind === 'multi' ? 'multi' : (kind === 'numeric' ? 'num' : (kind === 'sizing' ? 'siz' : 'rar')))));
+  }
+  function kindLabel(kind) {
+    var key = kind === 'mc' ? 'kind_mc' : (kind === 'mag' ? 'kind_mag' : (kind === 'rarity' ? 'kind_rarity' :
+      (kind === 'multi' ? 'kind_multi' : (kind === 'numeric' ? 'kind_numeric' : (kind === 'sizing' ? 'kind_sizing' : 'kind_rarity')))));
+    return t(key);
+  }
 
   var TIER = { 2: 'tier2', 3: 'tier3', 4: 'tier4', 5: 'tier5' };
 
@@ -39,7 +79,8 @@
   function defaultState() {
     var lang = 'en';
     try { if ((navigator.language || '').toLowerCase().indexOf('es') === 0) lang = 'es'; } catch (e) {}
-    return { lang: lang, mix: 'classic', lastDailyDate: null, streak: 0, best: 0, days: 0, today: null,
+    return { lang: lang, mix: 'classic', category: 'all', customPresets: [], tournaments: [],
+      lastDailyDate: null, streak: 0, best: 0, days: 0, today: null,
       adsToday: { date: null, n: 0 }, history: [], metrics: defaultMetrics() };
   }
   function loadState() {
@@ -58,8 +99,25 @@
     } catch (e) {}
     var lp = PARAMS.get('lang');
     if (lp === 'en' || lp === 'es') s.lang = lp;
-    if (!L.PRESETS[s.mix]) s.mix = 'classic';
     if (!I18N[s.lang]) s.lang = 'en';
+    if (!Array.isArray(s.customPresets)) s.customPresets = [];
+    // keep only valid custom presets (defensive against stale/edited localStorage)
+    var validCustom = [];
+    s.customPresets.forEach(function (p) {
+      var v = L.validateCustomPreset(p);
+      if (v.ok) { v.preset.id = p.id && /^custom-[a-z0-9-]{1,44}$/.test(p.id) ? p.id : v.preset.id; validCustom.push(v.preset); }
+    });
+    s.customPresets = validCustom;
+    if (!Array.isArray(s.tournaments)) s.tournaments = [];
+    s.tournaments = s.tournaments.filter(function (t) {
+      var v = L.validateTournament(t, s.customPresets);
+      return v.ok;
+    }).map(function (t) {
+      return { id: t.id, name: t.name, presetId: t.presetId, category: t.category || 'all', days: t.days || 1,
+        startDate: t.startDate || null, doneDays: Array.isArray(t.doneDays) ? t.doneDays.filter(function (n) { return Number.isInteger(n) && n >= 0; }) : [], createdAt: t.createdAt || null };
+    });
+    if (!L.PRESETS[s.mix] && !s.customPresets.some(function (p) { return p.id === s.mix; })) s.mix = 'classic';
+    if (s.category !== 'all' && !L.CATEGORIES[s.category]) s.category = 'all';
     return s;
   }
   function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(S)); } catch (e) {} }
@@ -89,7 +147,7 @@
     var ids = String(raw).split(',').map(function (s) { return s.trim(); }).filter(Boolean);
     if (ids.length !== 8) return null;
     var seen = {}, out = [];
-    var kinds = ['mc', 'mag', 'rarity'];
+    var kinds = L.MIX_KINDS;
     for (var i = 0; i < ids.length; i++) {
       var id = ids[i];
       if (seen[id]) return null;
@@ -161,13 +219,25 @@
     x: '<path d="M6 6l12 12M18 6L6 18"/>',
     trophy: '<path d="M8 4h8v5a4 4 0 0 1-8 0z"/><path d="M8 5.5H5.2a2.8 2.8 0 0 0 2.9 3M16 5.5h2.8a2.8 2.8 0 0 1-2.9 3M12 13v3.5M8.5 20h7M10 16.5h4v3.5h-4z"/>',
     edit: '<path d="M4 20h4l10.5-10.5-4-4L4 16z"/><path d="M13.5 6.5l4 4"/>',
-    user: '<circle cx="12" cy="8.2" r="3.6"/><path d="M4.8 20c.9-3.6 3.7-5.5 7.2-5.5s6.3 1.9 7.2 5.5"/>'
+    user: '<circle cx="12" cy="8.2" r="3.6"/><path d="M4.8 20c.9-3.6 3.7-5.5 7.2-5.5s6.3 1.9 7.2 5.5"/>',
+    multi: '<path d="M4.5 7l1.8 1.8L9.5 5.6M4.5 13l1.8 1.8L9.5 11.6M4.5 19l1.8 1.8L9.5 17.6M12.5 7H20M12.5 13H20M12.5 19H20"/>',
+    numeric: '<path d="M9.5 4L7 20M17 4l-2.5 16M4 9.5h16M3 15h16"/>',
+    sizing: '<path d="M3.5 15.5l12-12 5 5-12 12z"/><path d="M8 11l2 2M11 8l2 2M14 5l2 2"/>',
+    turn: '<path d="M4 8.5h13l-3-3M20 15.5H7l3 3"/>',
+    golden: '<circle cx="12" cy="12" r="7.5"/><circle cx="12" cy="12" r="2.6"/><path d="M12 2.5v2M12 19.5v2M2.5 12h2M19.5 12h2"/>',
+    grid: '<rect x="4" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="4" width="6.5" height="6.5" rx="1.6"/><rect x="4" y="13.5" width="6.5" height="6.5" rx="1.6"/><rect x="13.5" y="13.5" width="6.5" height="6.5" rx="1.6"/>',
+    plus: '<path d="M12 5v14M5 12h14"/>'
   };
   function icon(name, cls) {
     return '<svg class="ic' + (cls ? ' ' + cls : '') + '" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" ' +
       'stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">' + (ICONS[name] || '') + '</svg>';
   }
-  function kindIcon(kind) { return icon(kind === 'mc' ? 'quiz' : (kind === 'mag' ? 'estimate' : 'name')); }
+  function kindIcon(kind) {
+    var name = kind === 'mc' ? 'quiz' : (kind === 'mag' ? 'estimate' : (kind === 'rarity' ? 'name' :
+      (kind === 'multi' ? 'multi' : (kind === 'numeric' ? 'numeric' : (kind === 'sizing' ? 'sizing' : 'name')))));
+    return icon(name);
+  }
+  function modeIcon(mode) { return icon(mode === 'turn' ? 'turn' : (mode === 'golden' ? 'golden' : 'grid')); }
 
   function $app() { return document.getElementById('app'); }
 
@@ -252,17 +322,15 @@
     catch (e) { return key; }
   }
   function findItem(kind, id) {
-    var bank = kind === 'mc' ? D.mc : (kind === 'mag' ? D.magnitude : D.rarity);
+    var bank = L.bankForMixKind(D, kind);
     for (var i = 0; i < bank.length; i++) if (bank[i].id === id) return bank[i];
     return null;
   }
   function itemTitle(kind, item) {
     if (!item) return '';
-    var s = kind === 'mc' || kind === 'mag' ? pick(item.question) : pick(item.prompt);
+    var s = kind === 'rarity' ? pick(item.prompt) : pick(item.question);
     return s.length > 56 ? s.slice(0, 55) + '…' : s;
   }
-  function kindLabel(kind) { return t(kind === 'mc' ? 'kind_mc' : (kind === 'mag' ? 'kind_mag' : 'kind_rarity')); }
-  function categoryLabel(cat) { return t('cat_' + cat); }
   function rankFor(score) {
     if (score >= 34) return t('resRank4');
     if (score >= 26) return t('resRank3');
@@ -330,12 +398,115 @@
   }
 
   /* ---------------- home ---------------- */
+  function compositionCounts(presetObj) {
+    return L.countPattern(L.patternForPreset(presetObj));
+  }
+  function compositionText(presetObj) {
+    var c = compositionCounts(presetObj);
+    var parts = [];
+    L.MIX_KINDS.forEach(function (k) { if (c[k] > 0) parts.push(c[k] + ' ' + kindLabel(k)); });
+    return parts.join(' · ');
+  }
+  function categoriesText(cats) {
+    if (!Array.isArray(cats) || !cats.length || cats.indexOf('*') !== -1) return t('categoryAll');
+    return cats.map(function (c) { return t('cat_' + c); }).join(' · ');
+  }
+  function presetCardHtml(id) {
+    var cp = customPresetById(id);
+    var presetObj = cp || L.PRESETS[id];
+    var active = S.mix === id;
+    var name = mixName(id);
+    var desc = cp ? categoriesText(cp.categories) : presetDesc(id);
+    var meta = compositionText(presetObj);
+    return '<div class="preset-wrap' + (active ? ' active' : '') + '">' +
+      '<button type="button" class="preset-btn' + (active ? ' active' : '') + '" data-action="mix" data-mix="' + esc(id) + '" aria-pressed="' + (active ? 'true' : 'false') + '">' +
+      '<span class="preset-name">' + esc(name) + '</span>' +
+      '<span class="preset-desc">' + esc(desc) + '</span>' +
+      '<span class="preset-meta">' + esc(meta) + '</span>' +
+      '</button>' +
+      (cp ? '<button type="button" class="preset-del" data-action="custom-delete" data-id="' + esc(id) + '" aria-label="' + esc(t('customDelete') + ' · ' + name) + '" title="' + esc(t('customDelete')) + '">' + icon('x') + '</button>' : '') +
+      '</div>';
+  }
+  function renderPresetsSection() {
+    var html = '<section class="card tight presets-card"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('presetsTitle')) + '</div>' +
+      '<div class="preset-grid">';
+    L.PRESET_IDS.forEach(function (id) { html += presetCardHtml(id); });
+    (S.customPresets || []).forEach(function (p) { html += presetCardHtml(p.id); });
+    html += '</div>';
+    html += '<div class="eyebrow" style="margin:14px 0 8px">' + esc(t('categoryTitle')) + '</div>' +
+      '<div class="cat-chips" role="group" aria-label="' + esc(t('categoryTitle')) + '">';
+    var allActive = S.category === 'all';
+    html += '<button type="button" class="cat-chip' + (allActive ? ' active' : '') + '" data-action="category" data-cat="all" aria-pressed="' + (allActive ? 'true' : 'false') + '">' + esc(t('categoryAll')) + '</button>';
+    L.CATEGORY_IDS.forEach(function (c) {
+      var on = S.category === c;
+      html += '<button type="button" class="cat-chip' + (on ? ' active' : '') + '" data-action="category" data-cat="' + esc(c) + '" aria-pressed="' + (on ? 'true' : 'false') + '">' + esc(t('cat_' + c)) + '</button>';
+    });
+    html += '</div><div class="fineprint" style="text-align:left;padding:8px 0 0">' + esc(t('presetsNote')) + '</div></section>';
+    return html;
+  }
+  function renderModesSection(sample) {
+    var presetObj = presetObjFor(S.mix);
+    var modes = L.modesForMix(sample.mix).filter(function (m) { return m === 'turn' || m === 'golden' || m === 'grid'; });
+    if (Array.isArray(presetObj.modes)) {
+      modes = modes.filter(function (m) { return presetObj.modes.indexOf(m) !== -1; });
+    }
+    if (!modes.length) return '';
+    var html = '<section class="card tight modes-card"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('modesTitle')) + '</div><div class="mode-grid">';
+    modes.forEach(function (m) {
+      html += '<button type="button" class="mode-btn" data-action="start-mode" data-mode="' + m + '">' +
+        '<span class="mode-ic ' + m + '">' + modeIcon(m) + '</span>' +
+        '<span class="mode-text"><b>' + esc(t('mode_' + m + '_name')) + '</b><small>' + esc(t('mode_' + m + '_desc')) + '</small></span>' +
+        '</button>';
+    });
+    html += '</div><div class="fineprint" style="text-align:left;padding:8px 0 0">' + esc(t('modesNote')) + '</div></section>';
+    return html;
+  }
+  function tournamentNextDay(t) {
+    var done = Array.isArray(t.doneDays) ? t.doneDays : [];
+    var next = 0;
+    while (done.indexOf(next) !== -1 && next < t.days) next++;
+    return next;
+  }
+  function renderCustomSection() {
+    var tours = Array.isArray(S.tournaments) ? S.tournaments : [];
+    var html = '<section class="card tight custom-card"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('customTitle')) + '</div>' +
+      '<div class="btn-row custom-actions">' +
+      '<button type="button" class="btn secondary small" data-action="custom-new">' + icon('plus') + esc(t('customCreate')) + '</button>' +
+      '<button type="button" class="btn secondary small" data-action="tournament-new">' + icon('calendar') + esc(t('tournamentCreate')) + '</button>' +
+      '</div>';
+    if (S.customPresets && S.customPresets.length) {
+      html += '<div class="fineprint" style="text-align:left;padding:8px 0 0">' + esc(t('customManageNote')) + '</div>';
+    }
+    if (!tours.length) {
+      html += '<div class="fineprint" style="text-align:left;padding:8px 0 0">' + esc(t('tournamentEmpty')) + '</div>';
+    } else {
+      html += '<div class="tour-list">';
+      tours.forEach(function (tor) {
+        var done = Array.isArray(tor.doneDays) ? tor.doneDays : [];
+        var next = tournamentNextDay(tor);
+        var complete = next >= tor.days;
+        var available = !!(L.PRESETS[tor.presetId] || customPresetById(tor.presetId));
+        html += '<div class="tour-row"><div class="tour-info"><b>' + esc(pick(tor.name)) + '</b>' +
+          '<span>' + esc(mixName(tor.presetId)) + ' · ' + esc(effectiveCategoryLabel(tor.presetId, tor.category || 'all')) + ' · ' +
+          esc(tpl('tournamentProgress', { done: done.length, days: tor.days })) + '</span></div>' +
+          (complete
+            ? '<span class="tour-done">' + esc(t('tournamentDone')) + '</span>'
+            : '<button type="button" class="btn small accent" data-action="play-tournament" data-id="' + esc(tor.id) + '"' + (available ? '' : ' disabled') + '>' + esc(tpl('tournamentPlay', { n: next + 1 })) + '</button>') +
+          '<button type="button" class="tour-del" data-action="tournament-delete" data-id="' + esc(tor.id) + '" aria-label="' + esc(t('customDelete') + ' · ' + pick(tor.name)) + '" title="' + esc(t('customDelete')) + '">' + icon('x') + '</button>' +
+          '</div>';
+      });
+      html += '</div>';
+    }
+    html += '</section>';
+    return html;
+  }
   function renderHome() {
     var tk = todayKey();
     var day = L.dayIndex(tk);
     var todayRes = (S.today && S.today.date === tk) ? S.today : null;
-    var samePreset = todayRes && todayRes.preset === S.mix;
+    var samePreset = todayRes && todayRes.preset === S.mix && (todayRes.category || 'all') === S.category;
     var streakTxt = S.streak > 0 ? '🔥 ' + S.streak : '—';
+    var sample = L.presetPreview(D, presetObjFor(S.mix), S.category);
     var html = topbar();
 
     if (CH && !dismissedChallenge) {
@@ -350,11 +521,8 @@
       '<div class="eyebrow">' + esc(tpl('heroEyebrow', { day: day, date: formatDateLabel(tk) })) + '</div>' +
       '<h1 class="hero-title"><span class="ht-line ht-1">' + esc(t('heroA')) + '</span><em class="ht-line ht-2">' + esc(t('heroB')) + '</em><span class="ht-line ht-3">' + esc(t('heroC')) + '</span></h1>' +
       '<p class="hero-sub">' + esc(t('heroSub')) + '</p>' +
-      '<div class="mix-chips">' +
-      '<span class="chip mc">' + icon('quiz') + L.PRESETS[S.mix].counts.mc + ' ' + esc(t('kind_mc')) + '</span>' +
-      '<span class="chip mag">' + icon('estimate') + L.PRESETS[S.mix].counts.mag + ' ' + esc(t('kind_mag')) + '</span>' +
-      '<span class="chip rar">' + icon('name') + L.PRESETS[S.mix].counts.rarity + ' ' + esc(t('kind_rarity')) + '</span>' +
-      '</div></section>';
+      '<div class="mix-chips">' + renderKindChips(sample.counts) + '</div>' +
+      '<div class="hero-active">' + esc(mixName(S.mix)) + ' · ' + esc(effectiveCategoryLabel(S.mix, S.category)) + '</div></section>';
 
     // Groups / live sessions entry
     html += '<section class="group-cta">' +
@@ -375,12 +543,7 @@
       '<div class="stat"><span class="sic">' + icon('calendar') + '</span><div class="num">' + (S.days || 0) + '</div><div class="lbl">' + esc(t('statDays')) + '</div></div>' +
       '</div>';
 
-    // Mix Lab (A/B)
-    html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('mixLabTitle')) + '</div>' +
-      '<div class="seg" role="group">' +
-      '<button class="seg-btn' + (S.mix === 'classic' ? ' active' : '') + '" data-action="mix" data-mix="classic"><span class="seg-t">' + esc(t('mixName_classic')) + '</span><span class="seg-s">4 · 2 · 2</span></button>' +
-      '<button class="seg-btn' + (S.mix === 'naming' ? ' active' : '') + '" data-action="mix" data-mix="naming"><span class="seg-t">' + esc(t('mixName_naming')) + '</span><span class="seg-s">2 · 2 · 4</span></button>' +
-      '</div><div class="fineprint" style="text-align:left;padding:8px 0 0">' + esc(t('mixLabNote')) + '</div></section>';
+    html += renderPresetsSection();
 
     if (samePreset) {
       html += '<button class="btn accent" data-action="see-result">' + esc(t('seeResult')) + ' · ' + todayRes.score + '/' + todayRes.max + '</button>';
@@ -394,6 +557,9 @@
       '<button class="btn secondary" data-action="start-blitz">' + icon('bolt') + esc(t('blitz')) + '</button></div>' +
       '<div class="fineprint">' + esc(t('blitzNote')) + '</div>';
 
+    html += renderModesSection(sample);
+    html += renderCustomSection();
+
     // Archive (past 7 days, classic mix)
     html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('archiveTitle')) + '</div><div class="arch">';
     for (var i = 1; i <= 7; i++) {
@@ -405,7 +571,10 @@
 
     html += '<section class="card"><div class="eyebrow" style="margin-bottom:10px">' + esc(t('howTitle')) + '</div><div class="how">' +
       '<div class="how-row"><div class="how-icon mc">' + icon('quiz') + '</div><div><b>' + esc(t('how1t')) + '</b><span>' + esc(t('how1d')) + '</span></div></div>' +
+      '<div class="how-row"><div class="how-icon multi">' + icon('multi') + '</div><div><b>' + esc(t('how4t')) + '</b><span>' + esc(t('how4d')) + '</span></div></div>' +
+      '<div class="how-row"><div class="how-icon num">' + icon('numeric') + '</div><div><b>' + esc(t('how5t')) + '</b><span>' + esc(t('how5d')) + '</span></div></div>' +
       '<div class="how-row"><div class="how-icon mag">' + icon('estimate') + '</div><div><b>' + esc(t('how2t')) + '</b><span>' + esc(t('how2d')) + '</span></div></div>' +
+      '<div class="how-row"><div class="how-icon siz">' + icon('sizing') + '</div><div><b>' + esc(t('how6t')) + '</b><span>' + esc(t('how6d')) + '</span></div></div>' +
       '<div class="how-row"><div class="how-icon rar">' + icon('name') + '</div><div><b>' + esc(t('how3t')) + '</b><span>' + esc(t('how3d')) + '</span></div></div>' +
       '</div></section>';
 
@@ -414,34 +583,137 @@
       '<div class="fineprint">' + esc(t('fairNote')) + '</div>';
     paintApp(html);
   }
+  function renderKindChips(counts) {
+    var html = '';
+    L.MIX_KINDS.forEach(function (k) {
+      var n = (counts && counts[k]) || 0;
+      if (!n) return;
+      html += '<span class="chip ' + kindCls(k) + '">' + kindIcon(k) + ' ' + n + ' ' + esc(kindLabel(k)) + '</span>';
+    });
+    return html;
+  }
 
   /* ---------------- play ---------------- */
   function clearTimer() {
     if (run && run._timer) { clearInterval(run._timer); run._timer = null; }
   }
 
+  function blankDrafts() {
+    return { _draftMag: '', _draftUnit: '', _draftRar: '', _draftMulti: [], _draftSizing: null, _draftGrid: '' };
+  }
+  function resetDrafts() {
+    if (!run) return;
+    var d = blankDrafts();
+    for (var k in d) if (Object.prototype.hasOwnProperty.call(d, k)) run[k] = d[k];
+    formError = '';
+  }
+
   function startRun(opts) {
     clearTimer();
-    var preset = L.presetOf(opts.preset || S.mix);
+    var presetObj = presetObjFor(opts.presetObj || opts.preset || S.mix);
+    var presetId = typeof opts.preset === 'string' ? opts.preset : (presetObj.id || S.mix);
+    var category = opts.category != null ? opts.category : S.category;
     var date = opts.date || todayKey();
-    var mix = opts.customMix ? opts.customMix : (opts.randomMix ? L.practiceMix(D, null, preset) : L.dailyMix(D, date, preset));
+    var mix = opts.customMix ? opts.customMix : (opts.randomMix ? L.practicePresetMix(D, null, presetObj, category) : L.dailyPresetMix(D, date, presetObj, category));
+    var drafts = blankDrafts();
     run = {
-      isDaily: !!opts.isDaily, date: date, preset: preset, mode: opts.mode || 'practice',
-      blitz: !!opts.blitz, archive: opts.archive || null, challenge: opts.challenge || null,
+      isDaily: !!opts.isDaily, date: date, preset: presetId, presetObj: presetObj, category: category, mode: opts.mode || 'practice',
+      blitz: !!opts.blitz, archive: opts.archive || null, challenge: opts.challenge || null, tournament: opts.tournament || null,
       mix: mix, idx: 0, answers: [], hintShown: false, hintHidden: [], _suggestSent: {},
-      _draftMag: '', _draftUnit: '', _draftRar: '', _deadline: null, _deadlineIdx: -1, _timer: null
+      _draftMag: drafts._draftMag, _draftUnit: drafts._draftUnit, _draftRar: drafts._draftRar,
+      _draftMulti: drafts._draftMulti, _draftSizing: drafts._draftSizing, _deadline: null, _deadlineIdx: -1, _timer: null
     };
     formError = '';
     view = 'play';
     render();
   }
 
+  /** Evaluate any question-type payload → { ok, ans } or { ok:false, error }. */
+  function evaluateAnswer(kind, item, payload) {
+    payload = payload || {};
+    if (kind === 'mc') {
+      var k = Number(payload.chosen);
+      if (!Number.isInteger(k) || k < 0 || k >= item.options.length) return { ok: false, error: 'formErrSelect' };
+      return { ok: true, ans: { kind: 'mc', id: item.id, pts: k === item.correct ? 5 : 0, max: 5, chosen: k, correct: item.correct } };
+    }
+    if (kind === 'multi') {
+      var sel = L.normalizeMultiSet(payload.selected);
+      if (!sel.length) return { ok: false, error: 'formErrMulti' };
+      var mpts = L.multiPoints(sel, item.correct);
+      return { ok: true, ans: { kind: 'multi', id: item.id, pts: mpts, max: 5, selected: sel, correct: item.correct.slice() } };
+    }
+    if (kind === 'numeric' || kind === 'mag') {
+      if (payload.skip) return { ok: true, ans: { kind: kind, id: item.id, pts: 0, max: 5, guess: null, timeout: false } };
+      var res = L.resolveMagnitudeGuess(payload.raw, payload.unitId || null, item, S.lang);
+      if (!res.ok) return { ok: false, error: res.error || 'formErrMag' };
+      var pts = kind === 'numeric' ? L.numericPoints(res.value, item.answer) : L.magPoints(res.value, item.answer);
+      return { ok: true, ans: { kind: kind, id: item.id, pts: pts, max: 5, guess: res.value, entered: res.entered, unitId: res.unitId, raw: res.raw } };
+    }
+    if (kind === 'sizing') {
+      var v = Number(payload.value);
+      if (!isFinite(v) || v <= 0) return { ok: false, error: 'formErrMagRange' };
+      return { ok: true, ans: { kind: 'sizing', id: item.id, pts: L.sizingPoints(v, item.answer), max: 5, guess: v } };
+    }
+    if (payload.skip || payload.raw == null) {
+      return { ok: true, ans: { kind: 'rarity', id: item.id, pts: 0, max: 5, matched: null, text: '' } };
+    }
+    var txt = String(payload.raw || '').trim();
+    if (!txt) return { ok: false, error: 'formErrRar' };
+    var m = L.matchRarity(item, txt);
+    var matched = m ? m.answer : null;
+    var mk = m ? m.kind : null;
+    return { ok: true, ans: { kind: 'rarity', id: item.id, pts: matched ? L.rarityPoints(matched.tier) : 0, max: 5,
+      matched: matched, text: txt, fuzzy: !!(m && mk !== 'exact'), matchKind: mk, typoish: !!(m && /typo|fuzzy/.test(mk)) } };
+  }
+
   function submitMC(k) {
     var cur = run.mix[run.idx], item = cur.item;
     if (run.answers[run.idx]) return;
+    var ev = evaluateAnswer('mc', item, { chosen: k });
+    if (!ev.ok) return;
     clearTimer();
-    var pts = k === item.correct ? 5 : 0;
-    run.answers[run.idx] = { kind: 'mc', id: item.id, pts: pts, max: 5, chosen: k, correct: item.correct };
+    run.answers[run.idx] = ev.ans;
+    render();
+  }
+
+  function toggleMulti(idx) {
+    if (!run) return;
+    if (run.gameMode && run.game && run.game.phase !== 'question') return;
+    if (!run.gameMode && run.answers[run.idx]) return;
+    var n = Number(idx);
+    if (!Number.isInteger(n)) return;
+    var arr = Array.isArray(run._draftMulti) ? run._draftMulti.slice() : [];
+    var pos = arr.indexOf(n);
+    if (pos === -1) arr.push(n); else arr.splice(pos, 1);
+    run._draftMulti = arr;
+    formError = '';
+    render();
+  }
+
+  function submitMulti() {
+    var cur = run.mix[run.idx], item = cur.item;
+    if (run.answers[run.idx]) return;
+    var ev = evaluateAnswer('multi', item, { selected: run._draftMulti || [] });
+    if (!ev.ok) { formError = ev.error || 'formErrMulti'; render(); return; }
+    formError = ''; clearTimer();
+    run.answers[run.idx] = ev.ans;
+    render();
+  }
+
+  function currentSizingValue(item) {
+    var b = L.sizingBounds(item);
+    var rng = document.getElementById('siz-range');
+    var t = rng ? Number(rng.value) / 1000 : (run && run._draftSizing != null ? run._draftSizing : L.sizingTFor(Math.sqrt(b.min * b.max), b.min, b.max));
+    return L.sizingValueAt(t, b.min, b.max);
+  }
+
+  function submitSizing() {
+    var cur = run.mix[run.idx], item = cur.item;
+    if (run.answers[run.idx]) return;
+    var ev = evaluateAnswer('sizing', item, { value: currentSizingValue(item) });
+    if (!ev.ok) { formError = ev.error || 'formErrMagRange'; render(); return; }
+    formError = ''; clearTimer();
+    run.answers[run.idx] = ev.ans;
     render();
   }
 
@@ -484,34 +756,48 @@
     return txt;
   }
 
-  function updateMagHint() {
-    var el = document.getElementById('mag-equiv');
-    if (!el || !run) return;
+  function activeQuestionItem(prefix) {
+    if (!run) return null;
+    if (run.gameMode) {
+      var g = run.game;
+      if (!g || g.currentIdx == null || !run.mix[g.currentIdx]) return null;
+      return run.mix[g.currentIdx].item;
+    }
     var cur = run.mix[run.idx];
-    if (!cur || cur.kind !== 'mag') return;
-    var inp = document.getElementById('mag-input');
-    var sel = document.getElementById('mag-unit');
-    if (!inp || !sel) return;
-    var text = magEquivText(inp.value, sel.value, cur.item);
-    if (el.textContent !== text) el.textContent = text;
+    return cur ? cur.item : null;
   }
 
-  function submitMag() {
-    var inp = document.getElementById('mag-input');
+  function updateUnitHint(prefix) {
+    var el = document.getElementById(prefix + '-equiv');
+    if (!el || !run) return;
+    var item = activeQuestionItem(prefix);
+    if (!item) return;
+    var inp = document.getElementById(prefix + '-input');
+    var sel = document.getElementById(prefix + '-unit');
+    if (!inp || !sel) return;
+    var text = magEquivText(inp.value, sel.value, item);
+    if (el.textContent !== text) el.textContent = text;
+  }
+  function updateMagHint() { updateUnitHint('mag'); }
+  function updateNumHint() { updateUnitHint('num'); }
+
+  function submitNumericLike(kind, prefix) {
+    var inp = document.getElementById(prefix + '-input');
     if (!inp) return;
     var cur = run.mix[run.idx], item = cur.item;
-    var sel = document.getElementById('mag-unit');
+    var sel = document.getElementById(prefix + '-unit');
     var unitId = sel ? sel.value : null;
-    var res = L.resolveMagnitudeGuess(inp.value, unitId, item, S.lang);
     run._draftMag = inp.value;
     if (sel) run._draftUnit = sel.value;
-    if (!res.ok) { formError = res.error || 'formErrMag'; render(); return; }
+    var ev = evaluateAnswer(kind, item, { raw: inp.value, unitId: unitId });
+    if (!ev.ok) { formError = ev.error || 'formErrMag'; render(); return; }
     formError = '';
     clearTimer();
-    run.answers[run.idx] = { kind: 'mag', id: item.id, pts: L.magPoints(res.value, item.answer), max: 5,
-      guess: res.value, entered: res.entered, unitId: res.unitId, raw: res.raw };
+    run.answers[run.idx] = ev.ans;
     render();
   }
+  function submitMag() { submitNumericLike('mag', 'mag'); }
+  function submitNumeric() { submitNumericLike('numeric', 'num'); }
 
   function submitRarity(raw) {
     var cur = run.mix[run.idx], item = cur.item;
@@ -551,7 +837,8 @@
     if (!run || run.answers[run.idx]) return;
     var cur = run.mix[run.idx], item = cur.item;
     if (cur.kind === 'mc') run.answers[run.idx] = { kind: 'mc', id: item.id, pts: 0, max: 5, chosen: -1, correct: item.correct, timeout: true };
-    else if (cur.kind === 'mag') run.answers[run.idx] = { kind: 'mag', id: item.id, pts: 0, max: 5, guess: null, timeout: true };
+    else if (cur.kind === 'multi') run.answers[run.idx] = { kind: 'multi', id: item.id, pts: 0, max: 5, selected: [], correct: item.correct.slice(), timeout: true };
+    else if (cur.kind === 'mag' || cur.kind === 'numeric' || cur.kind === 'sizing') run.answers[run.idx] = { kind: cur.kind, id: item.id, pts: 0, max: 5, guess: null, timeout: true };
     else run.answers[run.idx] = { kind: 'rarity', id: item.id, pts: 0, max: 5, matched: null, text: '', timeout: true };
   }
 
@@ -573,8 +860,8 @@
   function onNext() {
     clearTimer();
     if (run.idx + 1 >= run.mix.length) { finishRun(); return; }
-    run.idx += 1; run.hintShown = false; run.hintHidden = []; formError = '';
-    run._draftMag = ''; run._draftUnit = ''; run._draftRar = '';
+    run.idx += 1; run.hintShown = false; run.hintHidden = [];
+    resetDrafts();
     render();
   }
 
@@ -593,8 +880,9 @@
     if (run.mode === 'challenge') m.challengeRuns += 1;
 
     var answersCopy = JSON.parse(JSON.stringify(run.answers));
-    var rv = { isDaily: run.isDaily, mode: run.mode, date: run.date, preset: run.preset, blitz: run.blitz,
-      archive: run.archive, challenge: null, score: total, max: max, marks: marks, items: items, answers: answersCopy, fun: null };
+    var rv = { isDaily: run.isDaily, mode: run.mode, date: run.date, preset: run.preset, category: run.category, blitz: run.blitz,
+      archive: run.archive, challenge: null, tournament: run.tournament ? { id: run.tournament.id, day: run.tournament.day, days: run.tournament.days } : null,
+      score: total, max: max, marks: marks, items: items, answers: answersCopy, fun: null };
 
     if (run.isDaily) {
       var prev = S.lastDailyDate;
@@ -606,7 +894,19 @@
       if (prev !== tk) { S.days = (S.days || 0) + 1; m.dailies += 1; }
       S.streak = newStreak; S.lastDailyDate = tk;
       S.best = Math.max(S.best || 0, total);
-      S.today = { date: tk, preset: run.preset, score: total, max: max, marks: marks, items: items, answers: answersCopy, fun: null, repair: repair };
+      S.today = { date: tk, preset: run.preset, category: run.category, score: total, max: max, marks: marks, items: items, answers: answersCopy, fun: null, repair: repair };
+    }
+    if (run.tournament) {
+      for (var ti = 0; ti < S.tournaments.length; ti++) {
+        if (S.tournaments[ti].id === run.tournament.id) {
+          var tor = S.tournaments[ti];
+          if (!Array.isArray(tor.doneDays)) tor.doneDays = [];
+          var dayIdx = run.tournament.day - 1;
+          if (tor.doneDays.indexOf(dayIdx) === -1) tor.doneDays.push(dayIdx);
+          tor.doneDays.sort(function (a, b) { return a - b; });
+          break;
+        }
+      }
     }
     if (run.challenge) {
       var ch = run.challenge;
@@ -622,45 +922,185 @@
     render();
   }
 
+  var OPT_KEYS = ['A', 'B', 'C', 'D'];
   function optionRows(item, state, ans) {
-    var keys = ['A', 'B', 'C', 'D'];
     var html = '<div class="options" role="group">';
     for (var k = 0; k < item.options.length; k++) {
       var cls = 'opt';
       if (state === 'live') {
         if (run.hintHidden.indexOf(k) !== -1) cls += ' dim';
-        html += '<button class="' + cls + '" data-action="mc" data-idx="' + k + '">' +
-          '<span class="key">' + keys[k] + '</span><span>' + esc(pick(item.options[k])) + '</span></button>';
+        html += '<button type="button" class="' + cls + '" data-action="mc" data-idx="' + k + '">' +
+          '<span class="key">' + OPT_KEYS[k] + '</span><span>' + esc(pick(item.options[k])) + '</span></button>';
       } else {
         if (k === ans.correct) cls += ' correct';
         else if (k === ans.chosen) cls += ' wrong';
-        html += '<div class="' + cls + '" aria-disabled="true"><span class="key">' + keys[k] + '</span><span>' +
+        html += '<div class="' + cls + '" aria-disabled="true"><span class="key">' + OPT_KEYS[k] + '</span><span>' +
           esc(pick(item.options[k])) + '</span></div>';
       }
     }
     return html + '</div>';
   }
+  function optionRowsMulti(item, state, ans) {
+    var selected = (ans && ans.selected) || [];
+    var html = '<div class="options multi-options" role="group">';
+    for (var k = 0; k < item.options.length; k++) {
+      var cls = 'opt multi-opt';
+      var mark = '';
+      if (state === 'live') {
+        var on = selected.indexOf(k) !== -1;
+        if (on) cls += ' selected';
+        html += '<button type="button" class="' + cls + '" data-action="multi-toggle" data-idx="' + k + '" aria-pressed="' + (on ? 'true' : 'false') + '">' +
+          '<span class="key">' + OPT_KEYS[k] + '</span><span>' + esc(pick(item.options[k])) + '</span>' +
+          '<span class="multi-mark" aria-hidden="true">' + icon(on ? 'check' : 'plus') + '</span></button>';
+      } else {
+        var isCorrect = item.correct.indexOf(k) !== -1;
+        var picked = selected.indexOf(k) !== -1;
+        if (isCorrect && picked) { cls += ' correct'; mark = icon('check'); }
+        else if (isCorrect && !picked) { cls += ' missed'; mark = icon('check'); }
+        else if (!isCorrect && picked) { cls += ' wrong'; mark = icon('x'); }
+        html += '<div class="' + cls + '" aria-disabled="true"><span class="key">' + OPT_KEYS[k] + '</span><span>' +
+          esc(pick(item.options[k])) + '</span><span class="multi-mark" aria-hidden="true">' + mark + '</span></div>';
+      }
+    }
+    return html + '</div>';
+  }
+  function correctLetters(item) {
+    return (item.correct || []).slice().sort(function (a, b) { return a - b; }).map(function (i) { return OPT_KEYS[i]; }).join(', ');
+  }
 
-  function feedbackHtml(kind, item, ans) {
-    var html = '<div class="fb">';
+  function numericInputHtml(kind, item) {
+    var prefix = kind === 'numeric' ? 'num' : 'mag';
+    var formId = prefix + '-form';
+    var inputId = prefix + '-input';
+    var units = L.unitsForItem(item);
+    var unit = currentMagUnit(item);
+    var inputHtml = '<input id="' + inputId + '" inputmode="decimal" autocomplete="off" placeholder="' + esc(t('phMag')) + '" value="' +
+      esc(run._draftMag || '') + '" aria-label="' + esc(t(kind === 'numeric' ? 'fbYourAnswer' : 'fbYourGuess')) + '"' +
+      (units.length ? ' aria-describedby="' + prefix + '-equiv"' : '') + '>';
+    var row;
+    if (units.length) {
+      var opts = '';
+      for (var i = 0; i < units.length; i++) {
+        var uid = units[i];
+        opts += '<option value="' + esc(uid) + '"' + (uid === unit ? ' selected' : '') + '>' + esc(magUnitText(uid, item)) + '</option>';
+      }
+      row = '<div class="input-row"><div class="input-wrap no-unit-pill">' + inputHtml + '</div>' +
+        '<span class="unit-select-wrap"><select id="' + prefix + '-unit" class="unit-select" aria-label="' + esc(t('unitAria')) + '">' +
+        opts + '</select></span></div>' +
+        '<div class="mag-equiv" id="' + prefix + '-equiv" aria-live="polite">' + esc(magEquivText(run._draftMag || '', unit, item)) + '</div>';
+    } else {
+      row = '<div class="input-row"><div class="input-wrap">' + inputHtml +
+        '<span class="input-unit">' + esc(pick(item.unit)) + '</span></div></div>';
+    }
+    return '<p class="q-sub">' + esc(t(kind === 'numeric' ? 'qSubNumeric' : 'qSubMag')) + '</p>' +
+      '<form id="' + formId + '" autocomplete="off" novalidate>' + row +
+      '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
+      '<button class="btn" type="submit">' + esc(t('lockIn')) + '</button></form>';
+  }
+
+  function multiInputHtml(item) {
+    return '<p class="q-sub">' + esc(t('qSubMulti')) + '</p>' +
+      '<form id="multi-form" autocomplete="off" novalidate>' +
+      optionRowsMulti(item, 'live', { selected: run._draftMulti || [] }) +
+      '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
+      '<button class="btn" type="submit">' + esc(t('lockIn')) + '</button></form>';
+  }
+
+  function sizingInputHtml(item) {
+    var b = L.sizingBounds(item);
+    var pos = run._draftSizing != null ? run._draftSizing : L.sizingTFor(Math.sqrt(b.min * b.max), b.min, b.max);
+    var value = L.sizingValueAt(pos, b.min, b.max);
+    var sliderVal = Math.round(pos * 1000);
+    var readout = L.formatNumber(value, S.lang) + ' ' + pick(item.unit);
+    return '<p class="q-sub">' + esc(t('qSubSizing')) + '</p>' +
+      '<form id="siz-form" autocomplete="off" novalidate>' +
+      '<div class="sizing-box"><div class="sizing-readout"><b id="siz-readout">' + esc(readout) + '</b></div>' +
+      '<input id="siz-range" type="range" min="0" max="1000" step="1" value="' + sliderVal + '" ' +
+      'aria-label="' + esc(t('kind_sizing')) + '" aria-valuetext="' + esc(readout) + '">' +
+      '<div class="sizing-scale"><span>' + esc(L.formatNumber(b.min, S.lang)) + '</span><span>' + esc(L.formatNumber(b.max, S.lang)) + '</span></div></div>' +
+      '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
+      '<button class="btn" type="submit">' + esc(t('lockIn')) + '</button></form>';
+  }
+
+  function rarityInputHtml(item) {
+    return '<p class="q-sub">' + esc(t('qSubRar')) + '</p>' +
+      '<form id="rar-form" autocomplete="off" novalidate><div class="input-wrap text">' +
+      '<input id="rar-input" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" placeholder="' +
+      esc(t('phRar')) + '" value="' + esc(run._draftRar || '') + '"></div>' +
+      '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
+      '<button class="btn" type="submit">' + esc(t('lockIn')) + '</button>' +
+      '<button class="text-link" type="button" data-action="skip" style="width:100%">' + esc(t('skip')) + '</button></form>';
+  }
+
+  function renderQuestionInput(kind, item) {
+    if (kind === 'mc') return optionRows(item, 'live', null);
+    if (kind === 'multi') return multiInputHtml(item);
+    if (kind === 'mag') return numericInputHtml('mag', item);
+    if (kind === 'numeric') return numericInputHtml('numeric', item);
+    if (kind === 'sizing') return sizingInputHtml(item);
+    return rarityInputHtml(item);
+  }
+
+  function focusQuestionInput(kind) {
+    var id = kind === 'mag' ? 'mag-input' : (kind === 'numeric' ? 'num-input' : (kind === 'rarity' ? 'rar-input' : null));
+    if (!id) return;
+    var inp = document.getElementById(id);
+    if (inp) { try { inp.focus({ preventScroll: true }); } catch (e) { inp.focus(); } }
+  }
+
+  function updateSizingReadout() {
+    var rng = document.getElementById('siz-range');
+    var out = document.getElementById('siz-readout');
+    if (!rng || !out || !run) return;
+    var item = activeQuestionItem('siz');
+    if (!item) return;
+    var b = L.sizingBounds(item);
+    var t = Number(rng.value) / 1000;
+    var text = L.formatNumber(L.sizingValueAt(t, b.min, b.max), S.lang) + ' ' + pick(item.unit);
+    if (out.textContent !== text) out.textContent = text;
+    rng.setAttribute('aria-valuetext', text);
+  }
+
+  function feedbackHeadHtml(ans) {
     var badgeCls = ans.pts >= 4 ? 'good' : (ans.pts > 0 ? 'partial' : 'bad');
     var badgeTxt = ans.timeout ? t('fbTimeUp') : (ans.pts >= 4 ? t('fbNailed') : (ans.pts > 0 ? t('fbClose') : t('fbMissed')));
     var badgeIcon = ans.timeout ? 'clock' : (ans.pts >= 4 ? 'check' : (ans.pts > 0 ? 'estimate' : 'x'));
-    html += '<div class="fb-head"><span class="fb-badge ' + badgeCls + '">' + icon(badgeIcon) + esc(badgeTxt) + '</span>' +
+    return '<div class="fb-head"><span class="fb-badge ' + badgeCls + '">' + icon(badgeIcon) + esc(badgeTxt) + '</span>' +
       '<span class="fb-pts">+' + ans.pts + '<small>/5</small></span></div>';
+  }
 
+  function feedbackBodyHtml(kind, item, ans, opts) {
+    opts = opts || {};
+    var html = '';
     if (kind === 'mc') {
       html += optionRows(item, 'review', ans);
       html += '<div class="fb-answer"><small>' + esc(t('fbCorrect')) + '</small>' + esc(pick(item.options[item.correct])) + '</div>';
-    } else if (kind === 'mag') {
+    } else if (kind === 'multi') {
+      html += optionRowsMulti(item, 'review', ans);
+      html += '<div class="fb-answer"><small>' + esc(t('fbCorrectSet')) + '</small>' +
+        (item.correct || []).slice().sort(function (a, b) { return a - b; }).map(function (i) { return esc(pick(item.options[i])); }).join(' · ') + '</div>';
+    } else if (kind === 'mag' || kind === 'numeric') {
       if (ans.timeout || ans.guess == null) {
         html += '<div class="fb-answer"><small>' + esc(t('fbNoAnswer')) + '</small></div>';
       } else {
         var f = L.magFactor(ans.guess, item.answer);
-        html += '<div class="fb-answer"><small>' + esc(t('fbYourGuess')) + '</small>' +
+        html += '<div class="fb-answer"><small>' + esc(t(kind === 'numeric' ? 'fbYourAnswer' : 'fbYourGuess')) + '</small>' +
           esc(magGuessDisplay(ans, item, true)) + '</div>';
+        var extra = kind === 'numeric'
+          ? tpl('fbNumOff', { p: L.formatShare(L.numericError(ans.guess, item.answer) * 100, S.lang) })
+          : tpl('fbOffBy', { f: L.formatNumber(f, S.lang) });
         html += '<div class="fb-answer"><small>' + esc(t('fbActual')) + '</small>' +
-          esc(L.formatNumber(item.answer, S.lang) + ' ' + pick(item.unit)) + ' · ' + esc(tpl('fbOffBy', { f: L.formatNumber(f, S.lang) })) + '</div>';
+          esc(L.formatNumber(item.answer, S.lang) + ' ' + pick(item.unit)) + ' · ' + esc(extra) + '</div>';
+      }
+    } else if (kind === 'sizing') {
+      if (ans.timeout || ans.guess == null) {
+        html += '<div class="fb-answer"><small>' + esc(t('fbNoAnswer')) + '</small></div>';
+      } else {
+        var sf = L.magFactor(ans.guess, item.answer);
+        html += '<div class="fb-answer"><small>' + esc(t('fbSizingValue')) + '</small>' +
+          esc(L.formatNumber(ans.guess, S.lang) + ' ' + pick(item.unit)) + '</div>';
+        html += '<div class="fb-answer"><small>' + esc(t('fbSizingActual')) + '</small>' +
+          esc(L.formatNumber(item.answer, S.lang) + ' ' + pick(item.unit)) + ' · ' + esc(tpl('fbOffBy', { f: L.formatNumber(sf, S.lang) })) + '</div>';
       }
     } else {
       var nameTxt = ans.matched ? pick(ans.matched) : (ans.text ? ans.text : (ans.timeout ? t('fbNoAnswer') : t('fbSkipped')));
@@ -685,7 +1125,7 @@
       });
       if (sorted.length > shown.length) html += '<span class="ans-chip">' + esc(tpl('fbMore', { n: sorted.length - shown.length })) + '</span>';
       html += '</div>';
-      if (!ans.matched && ans.text) {
+      if (!opts.game && !ans.matched && ans.text) {
         var sug = L.closestRarityName(item, ans.text);
         var sugIdx = sug ? item.answers.indexOf(sug.answer) : -1;
         if (sug && sugIdx >= 0) {
@@ -697,10 +1137,26 @@
         html += '<button class="text-link" data-action="suggest" data-id="' + esc(item.id) + '" style="width:100%">' + esc(t('suggestBtn')) + '</button>';
       }
     }
-    if (kind !== 'rarity' && item.explain) html += '<div class="fb-explain">' + esc(pick(item.explain)) + '</div>';
-    var last = run.idx + 1 >= run.mix.length;
-    html += '<button class="btn" data-action="next">' + esc(t(last ? 'finish' : 'next')) + icon('arrow') + '</button></div>';
+    if (item.explain && kind !== 'rarity') html += '<div class="fb-explain">' + esc(pick(item.explain)) + '</div>';
     return html;
+  }
+
+  function feedbackHtml(kind, item, ans, opts) {
+    opts = opts || {};
+    var html = '<div class="fb">' + feedbackHeadHtml(ans) + feedbackBodyHtml(kind, item, ans, opts);
+    if (opts.nextAction) {
+      html += '<button class="btn" data-action="' + esc(opts.nextAction) + '">' + esc(opts.nextLabel || t('gameContinue')) + icon('arrow') + '</button></div>';
+    } else {
+      var last = run.idx + 1 >= run.mix.length;
+      html += '<button class="btn" data-action="next">' + esc(t(last ? 'finish' : 'next')) + icon('arrow') + '</button></div>';
+    }
+    return html;
+  }
+
+  function hintTextFor(kind, item) {
+    if (kind === 'mc') return t('hintMc');
+    if (kind === 'multi') return t('hintMulti');
+    return item && item.hint ? pick(item.hint) : '';
   }
 
   function renderPlay() {
@@ -711,6 +1167,7 @@
     if (run.blitz) modeTag = '<span class="chip gold">' + icon('bolt') + esc(t('mode_blitz')) + '</span>';
     else if (run.mode === 'archive') modeTag = '<span class="chip plain">' + icon('calendar') + esc(t('mode_archive')) + ' · #' + L.dayIndex(run.date) + '</span>';
     else if (run.mode === 'challenge' && run.challenge) modeTag = '<span class="chip rar">' + icon('users') + esc(tpl('challengeVs', { name: run.challenge.name || t('friendFallback') })) + '</span>';
+    else if (run.mode === 'tournament' && run.tournament) modeTag = '<span class="chip gold">' + icon('trophy') + esc(tpl('tournamentProgress', { done: run.tournament.day, days: run.tournament.days })) + '</span>';
     var steps = '';
     for (var di = 0; di < run.mix.length; di++) {
       var dcls = 'pdot' + (run.answers[di] ? ' done' : '') + (di === run.idx ? (ans ? ' current done' : ' current') : '');
@@ -719,10 +1176,10 @@
     var html = topbar('<button class="pill-btn round" data-action="quit" aria-label="' + esc(t('quitAria')) + '">' + icon('x') + '</button>');
     html += '<div class="play-top"><span class="progress-meta">' + (run.idx + 1) + ' / ' + run.mix.length + '</span>' +
       '<span class="score-pill">' + esc(tpl('scoreLabel', { s: score })) + '</span></div>' +
-      '<div class="steps steps-' + (kind === 'rarity' ? 'rar' : kind) + '">' + steps + '</div>';
-    var kindCls = kind === 'mc' ? 'mc' : (kind === 'mag' ? 'mag' : 'rar');
-    html += '<section class="card q-card q-' + kindCls + '">' +
-      '<div class="q-tags"><span class="chip ' + kindCls + '">' + kindIcon(kind) + ' ' + esc(kindLabel(kind)) + '</span>' +
+      '<div class="steps steps-' + kindCls(kind) + '">' + steps + '</div>';
+    var kc = kindCls(kind);
+    html += '<section class="card q-card q-' + kc + '">' +
+      '<div class="q-tags"><span class="chip ' + kc + '">' + kindIcon(kind) + ' ' + esc(kindLabel(kind)) + '</span>' +
       '<span class="chip plain">' + esc(categoryLabel(item.category)) + '</span>' + modeTag + '</div>' +
       '<h2 class="q-text">' + esc(kind === 'rarity' ? pick(item.prompt) : pick(item.question)) + '</h2>';
     if (!ans) {
@@ -731,59 +1188,23 @@
           '<div class="blitz-bar"><i id="blitz-fill" style="width:100%"></i></div></div>';
       }
       if (run.hintShown) {
-        var hintTxt = kind === 'mc' ? t('hintMc') : pick(item.hint);
-        html += '<div class="hint-box' + (kind === 'rarity' ? ' green' : '') + '">' + icon('bulb') + '<span>' + esc(hintTxt) + '</span></div>';
+        html += '<div class="hint-box' + (kind === 'rarity' ? ' green' : '') + '">' + icon('bulb') + '<span>' + esc(hintTextFor(kind, item)) + '</span></div>';
       }
-      if (kind === 'mc') {
-        html += optionRows(item, 'live', null);
-      } else if (kind === 'mag') {
-        var magUnits = L.unitsForItem(item);
-        var magUnit = currentMagUnit(item);
-        var magInputHtml = '<input id="mag-input" inputmode="decimal" autocomplete="off" placeholder="' + esc(t('phMag')) + '" value="' +
-          esc(run._draftMag || '') + '" aria-label="' + esc(t('fbYourGuess')) + '"' +
-          (magUnits.length ? ' aria-describedby="mag-equiv"' : '') + '>';
-        var magRowHtml;
-        if (magUnits.length) {
-          var magOpts = '';
-          for (var mu = 0; mu < magUnits.length; mu++) {
-            var magUid = magUnits[mu];
-            magOpts += '<option value="' + esc(magUid) + '"' + (magUid === magUnit ? ' selected' : '') + '>' +
-              esc(magUnitText(magUid, item)) + '</option>';
-          }
-          magRowHtml = '<div class="input-row"><div class="input-wrap no-unit-pill">' + magInputHtml + '</div>' +
-            '<span class="unit-select-wrap"><select id="mag-unit" class="unit-select" aria-label="' + esc(t('unitAria')) + '">' +
-            magOpts + '</select></span></div>' +
-            '<div class="mag-equiv" id="mag-equiv" aria-live="polite">' + esc(magEquivText(run._draftMag || '', magUnit, item)) + '</div>';
-        } else {
-          magRowHtml = '<div class="input-row"><div class="input-wrap">' + magInputHtml +
-            '<span class="input-unit">' + esc(pick(item.unit)) + '</span></div></div>';
-        }
-        html += '<p class="q-sub">' + esc(t('qSubMag')) + '</p>' +
-          '<form id="mag-form" autocomplete="off" novalidate>' + magRowHtml +
-          '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
-          '<button class="btn" type="submit">' + esc(t('lockIn')) + '</button></form>';
-      } else {
-        html += '<p class="q-sub">' + esc(t('qSubRar')) + '</p>' +
-          '<form id="rar-form" autocomplete="off" novalidate><div class="input-wrap text">' +
-          '<input id="rar-input" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" placeholder="' +
-          esc(t('phRar')) + '" value="' + esc(run._draftRar || '') + '"></div>' +
-          '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
-          '<button class="btn" type="submit">' + esc(t('lockIn')) + '</button>' +
-          '<button class="text-link" type="button" data-action="skip" style="width:100%">' + esc(t('skip')) + '</button></form>';
-      }
+      html += renderQuestionInput(kind, item);
       if (!run.hintShown) {
-        html += '<div class="hint-row"><span></span><button class="hint-btn" data-action="hint">' + icon('bulb') + esc(t('hintBtn')) + '</button></div>';
+        html += '<div class="hint-row"><span></span><button type="button" class="hint-btn" data-action="hint">' + icon('bulb') + esc(t('hintBtn')) + '</button></div>';
       }
     } else {
       html += feedbackHtml(kind, item, ans);
     }
     html += '</section>';
     paintApp(html);
-    if (!ans && kind === 'mag') {
-      var magSel = document.getElementById('mag-unit');
-      var wantMagUnit = currentMagUnit(item);
-      if (magSel && wantMagUnit && magSel.value !== wantMagUnit) magSel.value = wantMagUnit;
-      updateMagHint();
+    if (!ans && (kind === 'mag' || kind === 'numeric')) {
+      var prefix = kind === 'numeric' ? 'num' : 'mag';
+      var sel = document.getElementById(prefix + '-unit');
+      var want = currentMagUnit(item);
+      if (sel && want && sel.value !== want) sel.value = want;
+      updateUnitHint(prefix);
     }
     if (!ans && run.blitz) {
       if (run._deadlineIdx !== run.idx || !run._deadline) { run._deadlineIdx = run.idx; run._deadline = Date.now() + BLITZ_MS; }
@@ -791,9 +1212,253 @@
       run._timer = setInterval(blitzTick, 200);
       blitzTick();
     }
-    if (!ans && (kind === 'mag' || kind === 'rarity')) {
-      var inp = document.getElementById(kind === 'mag' ? 'mag-input' : 'rar-input');
-      if (inp) { try { inp.focus({ preventScroll: true }); } catch (e) { inp.focus(); } }
+    if (!ans) focusQuestionInput(kind);
+  }
+
+  /* ---------------- game modes (hot-seat, opt-in) ---------------- */
+  function startGameRun(mode, players) {
+    clearTimer();
+    var presetObj = presetObjFor(S.mix);
+    var date = todayKey();
+    var mix = L.dailyPresetMix(D, date, presetObj, S.category);
+    if (!mix.length) { toast(t('gameNeedMix')); return; }
+    var item = null, game = null;
+    if (mode === 'turn') {
+      game = L.createTurnGame(mix, players);
+      L.turnAutoPick(game, mix);
+    } else if (mode === 'golden') {
+      game = L.createGoldenGame(mix, players, 2);
+    } else if (mode === 'grid') {
+      for (var i = 0; i < mix.length; i++) if (mix[i].kind === 'rarity') { item = mix[i].item; break; }
+      if (!item) { toast(t('gameNeedGrid')); return; }
+      game = L.createGridGame(item, players);
+    } else return;
+    var drafts = blankDrafts();
+    run = {
+      isDaily: false, date: date, preset: typeof S.mix === 'string' ? S.mix : presetObj.id, presetObj: presetObj,
+      category: S.category, mode: mode, gameMode: mode, mix: mix, gridItem: item, game: game,
+      answers: [], blitz: false, archive: null, challenge: null, tournament: null, hintShown: false, hintHidden: [],
+      _draftMag: drafts._draftMag, _draftUnit: drafts._draftUnit, _draftRar: drafts._draftRar,
+      _draftMulti: drafts._draftMulti, _draftSizing: drafts._draftSizing, _draftGrid: drafts._draftGrid,
+      _deadline: null, _deadlineIdx: -1, _timer: null
+    };
+    formError = '';
+    view = 'play';
+    render();
+  }
+
+  function gameCurrentQuestion() {
+    if (!run || !run.game) return null;
+    if (run.gameMode !== 'turn' && run.gameMode !== 'golden') return null;
+    var idx = run.game.currentIdx;
+    if (idx == null || !run.mix[idx]) return null;
+    return run.mix[idx];
+  }
+
+  function gameAnswer(kind, payload) {
+    var cur = gameCurrentQuestion();
+    if (!cur) return;
+    var ev = evaluateAnswer(kind, cur.item, payload);
+    if (!ev.ok) { formError = ev.error || 'formErrMag'; render(); return; }
+    formError = '';
+    if (run.gameMode === 'turn') L.turnAnswer(run.game, run.mix, ev.ans);
+    else if (run.gameMode === 'golden') L.goldenAnswer(run.game, run.mix, ev.ans);
+    resetDrafts();
+    render();
+  }
+
+  function onGameNext() {
+    if (!run || !run.game) return;
+    var g = run.game;
+    if (run.gameMode === 'turn') {
+      L.turnContinue(g, run.mix);
+      if (!g.done) L.turnAutoPick(g, run.mix);
+    } else if (run.gameMode === 'golden') {
+      L.goldenContinue(g, run.mix);
+    } else return;
+    resetDrafts();
+    if (g.done) finishGame(); else render();
+  }
+
+  function onTurnPick(cat) {
+    if (!run || !run.game || run.gameMode !== 'turn') return;
+    if (L.turnPickCategory(run.game, run.mix, cat)) { resetDrafts(); render(); }
+  }
+
+  function submitGrid(raw) {
+    if (!run || !run.game || run.gameMode !== 'grid') return;
+    var res = L.gridGuess(run.game, run.gridItem, raw);
+    run._draftGrid = '';
+    formError = '';
+    if (res.done) { finishGame(); return; }
+    render();
+  }
+
+  function finishGame() {
+    clearTimer();
+    if (!run || !run.game) return;
+    var g = run.game;
+    S.metrics.runs = (S.metrics.runs || 0) + 1;
+    saveState();
+    resultView = {
+      isGame: true, gameMode: run.gameMode, mode: run.gameMode, date: run.date, preset: run.preset,
+      game: JSON.parse(JSON.stringify(g)), gameItemId: run.gridItem ? run.gridItem.id : null,
+      items: (run.mix || []).map(function (x) { return { kind: x.kind, id: x.item.id }; }), fun: null
+    };
+    run = null;
+    view = 'result';
+    render();
+  }
+
+  function playerScoreCards(g, mode) {
+    var html = '<div class="duel-board">';
+    for (var i = 0; i < g.players.length; i++) {
+      var p = g.players[i];
+      var active = !g.done && g.active === i && (g.phase !== 'feedback');
+      var meta = '';
+      if (mode === 'turn') {
+        meta = p.wedges && p.wedges.length
+          ? p.wedges.map(function (c) { return '<span class="wedge">' + esc(t('cat_' + c)) + '</span>'; }).join('')
+          : '<span class="dp-muted">' + esc(t('gameNoWedges')) + '</span>';
+      } else if (mode === 'golden') {
+        meta = i === g.active ? '<span class="dp-muted">' + esc(t('gameShooter', { name: p.name })) + '</span>' : '';
+      } else if (mode === 'grid') {
+        var tiles = 0;
+        for (var a = 0; a < g.answers.length; a++) if (g.answers[a].found && g.answers[a].owner === i) tiles += 1;
+        meta = '<span class="dp-muted">' + tiles + ' / ' + g.total + '</span>';
+      }
+      html += '<div class="duel-player' + (active ? ' active' : '') + (i === 0 ? ' p0' : ' p1') + '">' +
+        '<div class="dp-top"><span class="dp-name">' + esc(p.name) + '</span><span class="dp-score">' + p.score + '</span></div>' +
+        '<div class="dp-meta">' + meta + '</div></div>';
+    }
+    html += '</div>';
+    return html;
+  }
+
+  function gameQuestionCard(cur, opts) {
+    var kind = cur.kind, item = cur.item, kc = kindCls(kind);
+    var html = '<section class="card q-card q-' + kc + '">' +
+      '<div class="q-tags"><span class="chip ' + kc + '">' + kindIcon(kind) + ' ' + esc(kindLabel(kind)) + '</span>' +
+      '<span class="chip plain">' + esc(categoryLabel(item.category)) + '</span></div>' +
+      '<h2 class="q-text">' + esc(kind === 'rarity' ? pick(item.prompt) : pick(item.question)) + '</h2>';
+    if (opts.ans) {
+      html += feedbackHtml(kind, item, opts.ans, { game: true, nextAction: opts.nextAction || 'game-next', nextLabel: opts.nextLabel });
+    } else {
+      html += renderQuestionInput(kind, item);
+    }
+    html += '</section>';
+    return html;
+  }
+
+  function renderGamePlay() {
+    var g = run.game, mode = run.gameMode;
+    var html = topbar('<button class="pill-btn round" data-action="quit" aria-label="' + esc(t('quitAria')) + '">' + icon('x') + '</button>');
+    html += '<div class="play-top"><span class="progress-meta"><span class="chip ' + (mode === 'golden' ? 'gold' : (mode === 'grid' ? 'rar' : 'mc')) + '">' +
+      modeIcon(mode) + ' ' + esc(t('mode_' + mode + '_name')) + '</span></span>' +
+      (mode === 'golden' ? '<span class="score-pill">' + esc(tpl('gamePot', { s: g.pot })) + '</span>' : '') + '</div>';
+    html += playerScoreCards(g, mode);
+
+    if (mode === 'turn') {
+      if (g.phase === 'pick') {
+        var cats = L.turnAvailableCategories(g, run.mix);
+        var who = g.players[g.active].name;
+        html += '<section class="card tight mode-panel"><div class="eyebrow">' + esc(t('gameTurnOf', { name: who })) + '</div>' +
+          '<h2 class="q-text">' + esc(tpl('gamePickCategory', { name: who })) + '</h2>' +
+          '<p class="q-sub">' + esc(t('gameTurnRule')) + '</p><div class="cat-chips">';
+        cats.forEach(function (c) {
+          html += '<button type="button" class="cat-chip" data-action="turn-pick" data-cat="' + esc(c) + '">' + esc(t('cat_' + c)) + '</button>';
+        });
+        html += '</div></section>';
+      } else {
+        var curT = run.mix[g.currentIdx];
+        if (curT) {
+          if (g.phase === 'feedback' && g.last && g.last.ans) {
+            html += gameQuestionCard(curT, { ans: g.last.ans, nextAction: 'game-next', nextLabel: g.used.length >= run.mix.length ? t('gameSeeResult') : t('gameContinue') });
+          } else {
+            html += gameQuestionCard(curT, {});
+          }
+        }
+      }
+    } else if (mode === 'golden') {
+      if (g.phase === 'question' || g.phase === 'feedback') {
+        var curG = run.mix[g.currentIdx];
+        if (curG) {
+          var awardHtml = '';
+          if (g.phase === 'feedback' && g.lastAward) {
+            var wname = g.players[g.lastAward.winner].name;
+            awardHtml = '<div class="banner award-banner"><div class="banner-main">' + icon('golden') + '<span>' +
+              esc(tpl(g.lastAward.reason === 'cleared' ? 'gameAwardedClear' : 'gameAwardedMiss', { winner: wname, amount: g.lastAward.amount })) +
+              '</span></div></div>';
+          } else if (g.phase === 'question') {
+            awardHtml = '<div class="fineprint" style="text-align:left">' + esc(t('gameGoldenRule')) + '</div>';
+          }
+          if (g.phase === 'feedback' && g.last && g.last.ans) {
+            var more = !g.lastAward || g.section + 1 < g.sectionsTotal;
+            html += awardHtml + gameQuestionCard(curG, { ans: g.last.ans, nextAction: 'game-next', nextLabel: more ? (g.lastAward ? t('gameContinue') : t('gameContinue')) : t('gameSeeResult') });
+          } else {
+            html += awardHtml + gameQuestionCard(curG, {});
+          }
+        }
+      }
+    } else if (mode === 'grid') {
+      var item = run.gridItem;
+      var p = g.players[g.active];
+      html += '<section class="card q-card q-rar">' +
+        '<div class="q-tags"><span class="chip rar">' + icon('name') + ' ' + esc(kindLabel('rarity')) + '</span>' +
+        '<span class="chip plain">' + esc(categoryLabel(item.category)) + '</span>' +
+        '<span class="chip gold">' + esc(tpl('gridLabel', { found: g.foundCount, total: g.total })) + '</span></div>' +
+        '<h2 class="q-text">' + esc(pick(item.prompt)) + '</h2>' +
+        '<p class="q-sub">' + esc(t('gridFindAll')) + '</p>' +
+        '<div class="grid-board">';
+      for (var ai = 0; ai < g.answers.length; ai++) {
+        var slot = g.answers[ai];
+        if (slot.found) {
+          var ownerName = g.players[slot.owner] ? g.players[slot.owner].name : '';
+          html += '<div class="grid-tile found owner' + (slot.owner || 0) + '" title="' + esc(ownerName) + '">' +
+            '<b>' + esc(slot[S.lang] || slot.en) + '</b><span>' + esc(ownerName) + ' · +' + L.rarityPoints(slot.tier) + '</span></div>';
+        } else {
+          html += '<div class="grid-tile hidden" aria-label="' + esc(t('gridTileHidden')) + '"><b>?</b><span>' + esc(t('tier' + slot.tier)) + '</span></div>';
+        }
+      }
+      html += '</div>';
+      var msg = '';
+      if (g.last) {
+        if (g.last.type === 'found') {
+          var foundAns = g.last[S.lang] || g.last.en;
+          msg = tpl('gridFound', { name: g.players[g.last.player].name, answer: foundAns, pts: g.last.pts });
+        } else if (g.last.type === 'duplicate') {
+          msg = tpl('gridDuplicate', { name: g.players[g.active].name });
+        } else if (g.last.type === 'empty') {
+          msg = tpl('gridEmpty', { name: g.players[g.active].name });
+        } else if (g.last.type === 'invalid') {
+          msg = tpl('gridInvalid', { name: g.players[g.active].name });
+        }
+      }
+      html += (msg ? '<div class="grid-msg" role="status">' + esc(msg) + '</div>' : '') +
+        '<form id="grid-form" autocomplete="off" novalidate>' +
+        '<p class="q-sub"><b>' + esc(tpl('gridTurn', { name: p.name })) + '</b></p>' +
+        '<div class="input-wrap text"><input id="grid-input" type="text" autocomplete="off" autocapitalize="words" spellcheck="false" enterkeyhint="done" placeholder="' +
+        esc(t('gridInputPh')) + '" value="' + esc(run._draftGrid || '') + '"></div>' +
+        '<div class="form-error">' + esc(formError ? t(formError) : '') + '</div>' +
+        '<button class="btn" type="submit">' + esc(t('gridSubmit')) + '</button>' +
+        '<button class="text-link" type="button" data-action="grid-pass" style="width:100%">' + esc(t('gridPass')) + '</button></form></section>';
+    }
+    paintApp(html);
+    if (mode === 'grid') {
+      var gi = document.getElementById('grid-input');
+      if (gi) { try { gi.focus({ preventScroll: true }); } catch (e) { gi.focus(); } }
+    } else {
+      var curQ = run.mix[g.currentIdx];
+      if (curQ && g.phase !== 'feedback') {
+        if (curQ.kind === 'mag' || curQ.kind === 'numeric') {
+          var prefix = curQ.kind === 'numeric' ? 'num' : 'mag';
+          var sel = document.getElementById(prefix + '-unit');
+          var want = currentMagUnit(curQ.item);
+          if (sel && want && sel.value !== want) sel.value = want;
+          updateUnitHint(prefix);
+        }
+        focusQuestionInput(curQ.kind);
+      }
     }
   }
 
@@ -803,6 +1468,9 @@
     if (r.mode === 'blitz') return t('resBlitzSub');
     if (r.mode === 'archive') return t('resArchiveSub');
     if (r.mode === 'challenge') return t('resChallengeSub');
+    if (r.mode === 'tournament') {
+      return r.tournament ? tpl('tournamentResSub', { n: r.tournament.day, days: r.tournament.days }) : t('resPracticeSub');
+    }
     return t('resPracticeSub');
   }
   function resultTitle(r) {
@@ -810,6 +1478,7 @@
     if (r.mode === 'blitz') return t('resBlitz');
     if (r.mode === 'archive') return tpl('resArchive', { day: L.dayIndex(r.date) });
     if (r.mode === 'challenge') return t('resChallenge');
+    if (r.mode === 'tournament') return t('tournamentResTitle');
     return t('resPractice');
   }
   function resultEyebrow(r) {
@@ -817,7 +1486,72 @@
     if (r.mode === 'archive') return esc(formatDateLabel(r.date));
     if (r.mode === 'blitz') return t('dateLabelBlitz');
     if (r.mode === 'challenge' && r.challenge) return esc(tpl('challengeVs', { name: r.challenge.name || t('friendFallback') }));
+    if (r.mode === 'tournament') return esc(t('dateLabelTournament') + ' · ' + formatDateLabel(r.date));
     return t('dateLabelPractice');
+  }
+
+  function renderGameResult(r) {
+    var g = r.game;
+    var gmode = r.gameMode;
+    var html = topbar();
+    var winners = L.gameWinners(g);
+    var headline = winners.length > 1
+      ? t('gameTie')
+      : tpl('gameWinner', { name: (g.players[winners[0]] || {}).name || '' });
+    var title = gmode === 'turn' ? t('resTurn') : (gmode === 'golden' ? t('resGolden') : t('resGrid'));
+    html += '<section class="card result-hero">' +
+      '<div class="eyebrow">' + esc(t('mode_' + gmode) + ' · ' + formatDateLabel(r.date)) + '</div>' +
+      '<h1 class="res-title">' + esc(title) + '</h1>' +
+      '<div class="game-headline">' + esc(headline) + '</div>' +
+      '<div class="duel-final">';
+    g.players.forEach(function (p, i) {
+      html += '<div class="duel-final-player p' + i + (winners.indexOf(i) !== -1 ? ' winner' : '') + '">' +
+        '<span class="dfp-name">' + esc(p.name) + '</span><b>' + p.score + '</b><small>' + esc(t('gPts')) + '</small></div>';
+    });
+    html += '</div><div class="result-sub">' + esc(t('resGameSub')) + '</div></section>';
+
+    if (gmode === 'turn') {
+      html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('gameWedge')) + '</div>';
+      g.players.forEach(function (p) {
+        var list = p.wedges && p.wedges.length
+          ? p.wedges.map(function (c) { return '<span class="ans-chip you">' + esc(t('cat_' + c)) + '</span>'; }).join('')
+          : '<span class="dp-muted">' + esc(t('gameNoWedges')) + '</span>';
+        html += '<div class="fb-answer"><small>' + esc(p.name) + '</small><div class="answers-cloud" style="margin-top:4px">' + list + '</div></div>';
+      });
+      html += '</section>';
+    } else if (gmode === 'golden') {
+      html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('gameSectionLog')) + '</div>';
+      (g.roundLog || []).forEach(function (row) {
+        var wname = g.players[row.winner] ? g.players[row.winner].name : '';
+        html += '<div class="tour-row"><div class="tour-info"><b>' + esc(tpl('gameSection', { n: row.section + 1 })) + '</b>' +
+          '<span>' + esc(tpl(row.reason === 'cleared' ? 'gameSectionCleared' : 'gameSectionMissed', { winner: wname, amount: row.amount })) + '</span></div>' +
+          '<span class="chip gold">+' + row.amount + '</span></div>';
+      });
+      html += '</section>';
+    } else if (gmode === 'grid') {
+      var item = r.gameItemId ? findItem('rarity', r.gameItemId) : null;
+      var tiles = [0, 0];
+      g.answers.forEach(function (a) { if (a.found && tiles[a.owner] != null) tiles[a.owner] += 1; });
+      html += '<section class="card tight"><div class="q-tags"><span class="chip rar">' + icon('name') + ' ' + esc(kindLabel('rarity')) + '</span>' +
+        (item ? '<span class="chip plain">' + esc(categoryLabel(item.category)) + '</span>' : '') + '</div>';
+      if (item) html += '<div class="dl-title">' + esc(pick(item.prompt)) + '</div>';
+      g.players.forEach(function (p, i) {
+        html += '<div class="dl-stat">' + esc(tpl('gridSummary', { name: p.name, tiles: tiles[i] || 0, score: p.score })) + '</div>';
+      });
+      html += '<div class="eyebrow" style="margin:10px 0 6px">' + esc(t('gameAllAnswers')) + '</div><div class="grid-board">';
+      g.answers.forEach(function (a) {
+        if (a.found) {
+          var on = g.players[a.owner] ? g.players[a.owner].name : '';
+          html += '<div class="grid-tile found owner' + (a.owner || 0) + '"><b>' + esc(a[S.lang] || a.en) + '</b><span>' + esc(on) + ' · +' + L.rarityPoints(a.tier) + '</span></div>';
+        } else {
+          html += '<div class="grid-tile revealed"><b>' + esc(a[S.lang] || a.en) + '</b><span>' + esc(t('tier' + a.tier)) + '</span></div>';
+        }
+      });
+      html += '</div></section>';
+    }
+    html += '<button class="btn accent" data-action="game-rematch">' + icon('refresh') + esc(t('gameRematch')) + '</button>' +
+      '<button class="btn ghost" data-action="home">' + esc(t('home')) + '</button>';
+    paintApp(html);
   }
 
   function renderResult() {
@@ -935,20 +1669,26 @@
     // per-prompt
     dv.answers.forEach(function (a, i) {
       var item = findItem(a.kind, a.id);
-      var kindCls = a.kind === 'mc' ? 'mc' : (a.kind === 'mag' ? 'mag' : 'rar');
+      var kc = kindCls(a.kind);
       var kIcon = kindIcon(a.kind);
       var stat = sim.perIndex[i];
-      html += '<section class="card tight dl-card"><div class="q-tags"><span class="chip ' + kindCls + '">' + kIcon + ' ' + esc(kindLabel(a.kind)) + '</span>' +
+      html += '<section class="card tight dl-card"><div class="q-tags"><span class="chip ' + kc + '">' + kIcon + ' ' + esc(kindLabel(a.kind)) + '</span>' +
         '<span class="bd-pts" style="margin-left:auto">+' + a.pts + '/5</span></div>' +
         '<div class="dl-title">' + esc(itemTitle(a.kind, item)) + '</div>';
       if (a.kind === 'mc') {
         html += '<div class="dl-stat">' + esc(tpl('crowdMc', { p: stat.correctPct })) + '</div>' +
           '<div class="dl-you">' + esc(t('fbYourAnswer')) + ': ' + esc(a.timeout || a.chosen < 0 ? t('fbNoAnswer') : pick(item.options[a.chosen])) +
           (a.pts ? ' ✅' : ' ❌ ' + esc(pick(item.options[item.correct]))) + '</div>';
-      } else if (a.kind === 'mag') {
+      } else if (a.kind === 'multi') {
+        var yourSet = (a.selected || []).slice().sort(function (x, y) { return x - y; }).map(function (x) { return pick(item.options[x]); }).join(' · ');
+        html += '<div class="dl-stat">' + esc(tpl('crowdMc', { p: stat.correctPct })) + '</div>' +
+          '<div class="dl-you">' + esc(t('fbYourAnswer')) + ': ' + esc(yourSet || t('fbNoAnswer')) +
+          (a.pts ? ' ✅' : ' ❌ ' + esc(correctLetters(item) + ' · ' + item.correct.slice().sort(function (x, y) { return x - y; }).map(function (x) { return pick(item.options[x]); }).join(' / '))) + '</div>';
+      } else if (a.kind === 'mag' || a.kind === 'numeric' || a.kind === 'sizing') {
         html += '<div class="dl-stat">' + esc(tpl('crowdMag', { p: stat.within2xPct })) + '</div>' +
           '<div class="dl-you">' + esc(t('fbActual')) + ': ' + esc(L.formatNumber(item.answer, S.lang) + ' ' + pick(item.unit)) +
-          (a.guess != null ? ' · ' + esc(t('fbYourGuess').toLowerCase()) + ': ' + esc(magGuessDisplay(a, item, true)) : '') + '</div>';
+          (a.guess != null ? ' · ' + esc(t(a.kind === 'mag' ? 'fbYourGuess' : a.kind === 'sizing' ? 'fbSizingValue' : 'fbYourAnswer').toLowerCase()) + ': ' +
+            esc(a.kind === 'sizing' ? L.formatNumber(a.guess, S.lang) + ' ' + pick(item.unit) : magGuessDisplay(a, item, true)) : '') + '</div>';
       } else {
         var shares = L.rarityShares(item);
         var top = shares.slice(0, 6);
@@ -995,18 +1735,19 @@
       '<div class="stat"><span class="sic">' + icon('edit') + '</span><div class="num">' + m.suggestions + '</div><div class="lbl">' + esc(t('statSuggestions')) + '</div></div>' +
       '</div></section>';
 
-    // by mix (daily results)
-    var by = { classic: [], naming: [] };
+    // by mix (daily results) — any built-in/custom preset or category can show up
+    var by = {};
     S.history.forEach(function (h) {
-      if (h.mode === 'daily' && by[h.mix]) by[h.mix].push(h);
-      else if (h.mode === 'daily' && h.mix !== 'classic' && h.mix !== 'naming') { /* ignore */ }
+      if (h.mode !== 'daily') return;
+      if (!by[h.mix]) by[h.mix] = [];
+      by[h.mix].push(h);
     });
+    var mixKeys = Object.keys(by);
     html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('statsByMix')) + '</div>';
-    var anyDaily = by.classic.length + by.naming.length > 0;
-    if (!anyDaily) html += '<div class="result-sub">' + esc(t('statsNoData')) + '</div>';
+    if (!mixKeys.length) html += '<div class="result-sub">' + esc(t('statsNoData')) + '</div>';
     else {
       html += '<div class="trow thead mixrow"><span>' + esc(t('colMix')) + '</span><span>' + esc(t('colRuns')) + '</span><span>' + esc(t('colAvg')) + '</span><span>' + esc(t('colFun')) + '</span></div>';
-      ['classic', 'naming'].forEach(function (mx) {
+      mixKeys.forEach(function (mx) {
         var arr = by[mx];
         var avg = arr.length ? Math.round(arr.reduce(function (s, h) { return s + h.score; }, 0) / arr.length * 10) / 10 : null;
         var fv = arr.filter(function (h) { return h.fun != null; });
@@ -1067,6 +1808,146 @@
       '<div class="btn-row"><button class="btn secondary" data-action="modal-close">' + esc(t('quitStay')) + '</button>' +
       '<button class="btn" data-action="quit-confirm">' + esc(t('quitLeave')) + '</button></div>');
   }
+
+  /* ---------------- opt-in game mode setup ---------------- */
+  var modeDraft = null;
+  function openModeSetup(mode) {
+    if (mode !== 'turn' && mode !== 'golden' && mode !== 'grid') return;
+    var sample = L.presetPreview(D, presetObjFor(S.mix), S.category);
+    if (L.modesForMix(sample.mix).indexOf(mode) === -1) { toast(t('gameNeedGrid')); return; }
+    var gridItem = null, gridN = 0;
+    if (mode === 'grid') {
+      for (var i = 0; i < sample.mix.length; i++) if (sample.mix[i].kind === 'rarity') { gridItem = sample.mix[i].item; break; }
+      if (!gridItem) { toast(t('gameNeedGrid')); return; }
+      gridN = gridItem.answers.length;
+    }
+    modeDraft = { mode: mode };
+    openModal('<h2>' + esc(tpl('modeSetupTitle', { mode: t('mode_' + mode + '_name') })) + '</h2>' +
+      '<p>' + esc(t('mode_' + mode + '_desc')) + '</p>' +
+      (mode === 'grid' ? '<p class="fineprint" style="text-align:left">' + esc(tpl('modeGridUses', { n: gridN })) + '</p>' : '') +
+      '<label class="modal-label" for="game-p1">' + esc(t('modeP1')) + '</label>' +
+      '<input id="game-p1" class="modal-input" type="text" maxlength="24" autocomplete="off" value="' + esc(t('modeP1')) + '">' +
+      '<label class="modal-label" for="game-p2">' + esc(t('modeP2')) + '</label>' +
+      '<input id="game-p2" class="modal-input" type="text" maxlength="24" autocomplete="off" value="' + esc(t('modeP2')) + '">' +
+      '<button class="btn accent" data-action="game-start">' + icon('play') + esc(t('modeStart')) + '</button>' +
+      '<button class="btn secondary" data-action="modal-close">' + esc(t('cancel')) + '</button>');
+  }
+  function startModeFromModal() {
+    if (!modeDraft) return;
+    var p1 = document.getElementById('game-p1');
+    var p2 = document.getElementById('game-p2');
+    var n1 = p1 && p1.value.trim() ? p1.value.trim() : t('modeP1');
+    var n2 = p2 && p2.value.trim() ? p2.value.trim() : t('modeP2');
+    var mode = modeDraft.mode;
+    modeDraft = null;
+    closeModal();
+    startGameRun(mode, [n1, n2]);
+  }
+
+  /* ---------------- custom presets & tournaments ---------------- */
+  function openCustomPresetModal() {
+    var cats = '<div class="cp-cats" id="cp-cats">' +
+      '<label class="cp-cat"><input type="checkbox" name="cp-cat" value="*" checked><span>' + esc(t('customCatAll')) + '</span></label>';
+    L.CATEGORY_IDS.forEach(function (c) {
+      cats += '<label class="cp-cat"><input type="checkbox" name="cp-cat" value="' + esc(c) + '"><span>' + esc(t('cat_' + c)) + '</span></label>';
+    });
+    cats += '</div>';
+    var defaults = { mc: 4, multi: 0, numeric: 0, mag: 2, sizing: 0, rarity: 2 };
+    var typeRows = '';
+    L.MIX_KINDS.forEach(function (k) {
+      typeRows += '<label class="cp-type-row"><span>' + kindIcon(k) + ' ' + esc(kindLabel(k)) + '</span>' +
+        '<input type="number" class="cp-count" data-cp-count="' + k + '" min="0" max="8" step="1" value="' + defaults[k] + '" aria-label="' + esc(kindLabel(k)) + '"></label>';
+    });
+    openModal('<h2>' + esc(t('customModalTitle')) + '</h2>' +
+      '<form id="cp-form" autocomplete="off" novalidate>' +
+      '<label class="modal-label" for="cp-name">' + esc(t('customName')) + '</label>' +
+      '<input id="cp-name" class="modal-input" type="text" maxlength="48" placeholder="' + esc(t('customNamePh')) + '" value="">' +
+      '<div class="modal-label">' + esc(t('customCats')) + '</div>' + cats +
+      '<div class="modal-label">' + esc(t('customTypes')) + '</div>' + typeRows +
+      '<div class="cp-total" id="cp-total">' + esc(tpl('customTotal', { n: 8 })) + '</div>' +
+      '<div class="form-error" id="cp-error" role="alert"></div>' +
+      '<button class="btn accent" type="submit">' + esc(t('customSave')) + '</button>' +
+      '<button class="btn secondary" type="button" data-action="modal-close">' + esc(t('cancel')) + '</button></form>');
+  }
+  function cpUpdateTotal() {
+    var total = 0;
+    var els = document.querySelectorAll('[data-cp-count]');
+    for (var i = 0; i < els.length; i++) total += Number(els[i].value) || 0;
+    var el = document.getElementById('cp-total');
+    if (el) el.textContent = tpl('customTotal', { n: total });
+    if (el) el.classList.toggle('bad', total !== 8);
+  }
+  function submitCustomPresetForm() {
+    var nameEl = document.getElementById('cp-name');
+    var name = nameEl ? nameEl.value.trim() : '';
+    var cats = [];
+    var cbs = document.querySelectorAll('#cp-cats input[type="checkbox"]:checked');
+    for (var i = 0; i < cbs.length; i++) cats.push(cbs[i].value);
+    if (cats.indexOf('*') !== -1) cats = ['*'];
+    var counts = {};
+    L.MIX_KINDS.forEach(function (k) {
+      var el = document.querySelector('[data-cp-count="' + k + '"]');
+      counts[k] = el ? Number(el.value) : 0;
+    });
+    var v = L.validateCustomPreset({ name: { en: name, es: name }, categories: cats, counts: counts });
+    var errEl = document.getElementById('cp-error');
+    if (!v.ok) { if (errEl) errEl.textContent = t('customErr'); return; }
+    var baseId = v.preset.id;
+    var id = baseId, n = 2;
+    while (S.customPresets.some(function (p) { return p.id === id; })) { id = baseId + '-' + n; n += 1; }
+    v.preset.id = id;
+    S.customPresets.push(v.preset);
+    S.mix = id;
+    saveState();
+    closeModal();
+    render();
+    toast(t('customSave'));
+  }
+  function openTournamentModal() {
+    openModal('<h2>' + esc(t('tournamentModalTitle')) + '</h2>' +
+      '<p>' + esc(tpl('tournamentPresetNote', { preset: mixName(S.mix), category: effectiveCategoryLabel(S.mix, S.category) })) + '</p>' +
+      '<form id="tour-form" autocomplete="off" novalidate>' +
+      '<label class="modal-label" for="tour-name">' + esc(t('tournamentName')) + '</label>' +
+      '<input id="tour-name" class="modal-input" type="text" maxlength="48" placeholder="' + esc(t('tournamentNamePh')) + '" value="' + esc(mixName(S.mix)) + '">' +
+      '<label class="modal-label" for="tour-days">' + esc(t('tournamentDays')) + '</label>' +
+      '<input id="tour-days" class="modal-input" type="number" inputmode="numeric" min="1" max="14" step="1" value="1">' +
+      '<div class="form-error" id="tour-error" role="alert"></div>' +
+      '<button class="btn accent" type="submit">' + esc(t('tournamentSave')) + '</button>' +
+      '<button class="btn secondary" type="button" data-action="modal-close">' + esc(t('cancel')) + '</button></form>');
+  }
+  function submitTournamentForm() {
+    var nameEl = document.getElementById('tour-name');
+    var daysEl = document.getElementById('tour-days');
+    var name = nameEl ? nameEl.value.trim() : '';
+    var days = parseInt(daysEl ? daysEl.value : '1', 10);
+    var v = L.validateTournament({ name: { en: name, es: name }, presetId: S.mix, category: S.category, days: days, startDate: todayKey() }, S.customPresets);
+    var errEl = document.getElementById('tour-error');
+    if (!v.ok) { if (errEl) errEl.textContent = t('customErr'); return; }
+    var baseId = v.tournament.id;
+    var id = baseId, n = 2;
+    while (S.tournaments.some(function (x) { return x.id === id; })) { id = baseId + '-' + n; n += 1; }
+    S.tournaments.push({
+      id: id, name: v.tournament.name, presetId: S.mix, category: S.category, days: days,
+      startDate: todayKey(), doneDays: [], createdAt: new Date().toISOString()
+    });
+    saveState();
+    closeModal();
+    render();
+    toast(t('tournamentSave'));
+  }
+  function onPlayTournament(id) {
+    var tor = null;
+    for (var i = 0; i < S.tournaments.length; i++) if (S.tournaments[i].id === id) { tor = S.tournaments[i]; break; }
+    if (!tor) return;
+    var nextDay = tournamentNextDay(tor);
+    if (nextDay >= tor.days) return;
+    var presetObj = L.PRESETS[tor.presetId] || customPresetById(tor.presetId);
+    if (!presetObj) { toast(t('gameNeedMix')); return; }
+    var startDate = tor.startDate || todayKey();
+    var date = L.tournamentDayDate(startDate, nextDay);
+    startRun({ isDaily: false, preset: tor.presetId, presetObj: presetObj, category: tor.category || 'all', date: date,
+      mode: 'tournament', tournament: { id: tor.id, day: nextDay + 1, days: tor.days, name: tor.name } });
+  }
   function authErrorText() {
     var raw = String(authErrorRaw || '').toLowerCase();
     if (!raw) return t('authErrGeneric');
@@ -1119,7 +2000,8 @@
   }
   function challengeLink(name) {
     var r = chModal;
-    var url = baseUrl() + '?ch=' + r.score + '&chdate=' + r.date + '&chmix=' + r.preset;
+    var linkPreset = L.PRESETS[r.preset] ? r.preset : 'classic';
+    var url = baseUrl() + '?ch=' + r.score + '&chdate=' + r.date + '&chmix=' + linkPreset;
     var ids = (r.items || []).map(function (it) { return it.id; }).filter(Boolean);
     if (ids.length === 8) url += '&chitems=' + encodeURIComponent(ids.join(','));
     if (name) url += '&chn=' + encodeURIComponent(name);
@@ -1235,7 +2117,7 @@
     if (!CH) return;
     var ch = CH; CH = null;
     try { history.replaceState(null, '', location.pathname); } catch (e) {}
-    startRun({ isDaily: false, preset: ch.mix, date: ch.date, mode: 'challenge', challenge: ch, customMix: ch.mixItems || null });
+    startRun({ isDaily: false, preset: ch.mix, category: 'all', date: ch.date, mode: 'challenge', challenge: ch, customMix: ch.mixItems || null });
   }
   /* Best-effort remote copy of a suggestion (POST /api/suggestions). Local
      storage stays the source of truth when offline or unconfigured. */
@@ -1336,10 +2218,21 @@
   function render() {
     document.documentElement.lang = S.lang;
     if (view !== 'play') clearTimer();
-    var renderKey = view + '|' + ((view === 'play' && run) ? run.idx : '') + '|' + (view === 'result' && resultView ? (resultView.mode + '|' + resultView.date) : '');
-    var playPhaseKey = (view === 'play' && run) ? (run.idx + '|' + (run.answers[run.idx] ? 'a' : 'q')) : '';
+    var renderKey;
+    if (view === 'play' && run) {
+      renderKey = run.gameMode
+        ? ('play|game|' + run.gameMode + '|' + run.game.phase + '|' + (run.game.currentIdx != null ? run.game.currentIdx : '') + '|' + (run.game.section || 0) + '|' + (run.game.foundCount || 0))
+        : ('play|' + run.idx);
+    } else if (view === 'result' && resultView) {
+      renderKey = 'result|' + (resultView.isGame ? ('game|' + resultView.gameMode) : (resultView.mode + '|' + resultView.date));
+    } else {
+      renderKey = view;
+    }
+    var playPhaseKey = (view === 'play' && run)
+      ? (run.gameMode ? ('g|' + run.game.phase) : (run.idx + '|' + (run.answers[run.idx] ? 'a' : 'q')))
+      : '';
     var transition = renderKey !== lastRenderKey;
-    var answered = !transition && view === 'play' && !!playPhaseKey && playPhaseKey !== lastPlayPhaseKey && playPhaseKey.slice(-1) === 'a';
+    var answered = !transition && view === 'play' && !!run && !run.gameMode && !!playPhaseKey && playPhaseKey !== lastPlayPhaseKey && playPhaseKey.slice(-1) === 'a';
     if (transition) {
       lastRenderKey = renderKey;
       try { window.scrollTo(0, 0); } catch (e) {}
@@ -1351,9 +2244,11 @@
       return;
     }
     if (window.SaberGroups) window.SaberGroups.stop();
-    if (view === 'play' && run) renderPlay();
-    else if (view === 'result' && resultView) renderResult();
-    else if (view === 'divelog' && diveView) renderDiveLog();
+    if (view === 'play' && run) {
+      if (run.gameMode) renderGamePlay(); else renderPlay();
+    } else if (view === 'result' && resultView) {
+      if (resultView.isGame) renderGameResult(resultView); else renderResult();
+    } else if (view === 'divelog' && diveView) renderDiveLog();
     else if (view === 'stats') renderStats();
     else { view = 'home'; renderHome(); }
     // Entrance animations only on real screen/question transitions; in-question
@@ -1419,28 +2314,73 @@
       });
       return;
     }
-    if (a === 'mix') { S.mix = L.presetOf(el.getAttribute('data-mix')); saveState(); render(); return; }
-    if (a === 'start-daily') { startRun({ isDaily: true, preset: S.mix, date: todayKey(), mode: 'daily' }); return; }
-    if (a === 'start-practice') { startRun({ randomMix: true, preset: S.mix, mode: 'practice' }); return; }
-    if (a === 'start-blitz') { startRun({ randomMix: true, preset: S.mix, mode: 'blitz', blitz: true }); return; }
+    if (a === 'mix') {
+      var wantedMix = el.getAttribute('data-mix');
+      if (wantedMix && (L.PRESETS[wantedMix] || customPresetById(wantedMix))) {
+        S.mix = wantedMix; saveState(); render();
+      }
+      return;
+    }
+    if (a === 'category') {
+      var wantedCat = el.getAttribute('data-cat');
+      if (wantedCat === 'all' || L.CATEGORIES[wantedCat]) { S.category = wantedCat; saveState(); render(); }
+      return;
+    }
+    if (a === 'start-daily') { startRun({ isDaily: true, preset: S.mix, category: S.category, date: todayKey(), mode: 'daily' }); return; }
+    if (a === 'start-practice') { startRun({ randomMix: true, preset: S.mix, category: S.category, mode: 'practice' }); return; }
+    if (a === 'start-blitz') { startRun({ randomMix: true, preset: S.mix, category: S.category, mode: 'blitz', blitz: true }); return; }
+    if (a === 'start-mode') { openModeSetup(el.getAttribute('data-mode')); return; }
+    if (a === 'game-start') { startModeFromModal(); return; }
+    if (a === 'custom-new') { openCustomPresetModal(); return; }
+    if (a === 'tournament-new') { openTournamentModal(); return; }
+    if (a === 'custom-delete') {
+      var delId = el.getAttribute('data-id');
+      S.customPresets = S.customPresets.filter(function (p) { return p.id !== delId; });
+      if (S.mix === delId) S.mix = 'classic';
+      saveState(); render(); return;
+    }
+    if (a === 'tournament-delete') {
+      var delTour = el.getAttribute('data-id');
+      S.tournaments = S.tournaments.filter(function (x) { return x.id !== delTour; });
+      saveState(); render(); return;
+    }
+    if (a === 'play-tournament') { onPlayTournament(el.getAttribute('data-id')); return; }
     if (a === 'archive') {
       var d = el.getAttribute('data-date');
-      if (d && /^\d{4}-\d{2}-\d{2}$/.test(d)) startRun({ isDaily: false, preset: 'classic', date: d, mode: 'archive', archive: { date: d } });
+      if (d && /^\d{4}-\d{2}-\d{2}$/.test(d)) startRun({ isDaily: false, preset: 'classic', category: 'all', date: d, mode: 'archive', archive: { date: d } });
       return;
     }
     if (a === 'accept-challenge') { onAcceptChallenge(); return; }
     if (a === 'dismiss-challenge') { dismissedChallenge = true; render(); return; }
     if (a === 'see-result') {
       if (S.today && S.today.date === todayKey()) {
-        resultView = { isDaily: true, mode: 'daily', date: S.today.date, preset: S.today.preset, score: S.today.score, max: S.today.max,
-          marks: S.today.marks, items: S.today.items, answers: S.today.answers || [], fun: S.today.fun == null ? null : S.today.fun, challenge: null };
+        resultView = { isDaily: true, mode: 'daily', date: S.today.date, preset: S.today.preset, category: S.today.category || 'all', score: S.today.score, max: S.today.max,
+          marks: S.today.marks, items: S.today.items, answers: S.today.answers || [], fun: S.today.fun == null ? null : S.today.fun, challenge: null, isGame: false };
         view = 'result'; render();
       }
       return;
     }
-    if (a === 'mc') { submitMC(Number(el.getAttribute('data-idx'))); return; }
-    if (a === 'skip') { submitRarity(null); return; }
+    if (a === 'mc') {
+      var mcIdx = Number(el.getAttribute('data-idx'));
+      if (run && run.gameMode) gameAnswer('mc', { chosen: mcIdx }); else submitMC(mcIdx);
+      return;
+    }
+    if (a === 'multi-toggle') { toggleMulti(el.getAttribute('data-idx')); return; }
+    if (a === 'skip') {
+      if (run && run.gameMode) gameAnswer('rarity', { skip: true }); else submitRarity(null);
+      return;
+    }
     if (a === 'next') { onNext(); return; }
+    if (a === 'game-next') { onGameNext(); return; }
+    if (a === 'turn-pick') { onTurnPick(el.getAttribute('data-cat')); return; }
+    if (a === 'grid-pass') { submitGrid(''); return; }
+    if (a === 'game-rematch') {
+      if (resultView && resultView.isGame) {
+        var names = (resultView.game.players || []).map(function (p) { return p.name; });
+        startGameRun(resultView.gameMode, names);
+      }
+      return;
+    }
     if (a === 'hint') { onHint(); return; }
     if (a === 'share') { onShare(); return; }
     if (a === 'challenge') { openChallengeModal(); return; }
@@ -1472,30 +2412,98 @@
   });
 
   document.addEventListener('submit', function (ev) {
-    if (ev.target && ev.target.id === 'mag-form') { ev.preventDefault(); submitMag(); }
-    else if (ev.target && ev.target.id === 'rar-form') {
+    var form = ev.target;
+    if (!form || !form.id) return;
+    var id = form.id;
+    if (id === 'cp-form') { ev.preventDefault(); submitCustomPresetForm(); return; }
+    if (id === 'tour-form') { ev.preventDefault(); submitTournamentForm(); return; }
+    if (id === 'mag-form' || id === 'num-form') {
       ev.preventDefault();
-      var inp = document.getElementById('rar-input');
-      submitRarity(inp ? inp.value : '');
+      var kind = id === 'num-form' ? 'numeric' : 'mag';
+      var prefix = kind === 'numeric' ? 'num' : 'mag';
+      var inp = document.getElementById(prefix + '-input');
+      var sel = document.getElementById(prefix + '-unit');
+      if (!inp) return;
+      if (run && run.gameMode) {
+        run._draftMag = inp.value;
+        if (sel) run._draftUnit = sel.value;
+        gameAnswer(kind, { raw: inp.value, unitId: sel ? sel.value : null });
+      } else if (kind === 'numeric') submitNumeric();
+      else submitMag();
+      return;
+    }
+    if (id === 'multi-form') {
+      ev.preventDefault();
+      if (run && run.gameMode) gameAnswer('multi', { selected: run._draftMulti || [] });
+      else submitMulti();
+      return;
+    }
+    if (id === 'siz-form') {
+      ev.preventDefault();
+      if (run && run.gameMode) {
+        var curS = gameCurrentQuestion();
+        if (!curS) return;
+        gameAnswer('sizing', { value: currentSizingValue(curS.item) });
+      } else submitSizing();
+      return;
+    }
+    if (id === 'rar-form') {
+      ev.preventDefault();
+      var rinp = document.getElementById('rar-input');
+      var rval = rinp ? rinp.value : '';
+      if (run && run.gameMode) gameAnswer('rarity', { raw: rval });
+      else submitRarity(rval);
+      return;
+    }
+    if (id === 'grid-form') {
+      ev.preventDefault();
+      var ginp = document.getElementById('grid-input');
+      submitGrid(ginp ? ginp.value : '');
+      return;
     }
   });
 
   document.addEventListener('change', function (ev) {
-    if (ev.target && ev.target.id === 'mag-unit' && run) {
-      run._draftUnit = ev.target.value;
-      updateMagHint();
+    var el = ev.target;
+    if (!el) return;
+    if ((el.id === 'mag-unit' || el.id === 'num-unit') && run) {
+      run._draftUnit = el.value;
+      updateUnitHint(el.id === 'num-unit' ? 'num' : 'mag');
+    }
+    if (el.name === 'cp-cat' && el.type === 'checkbox') {
+      var box = el.closest('#cp-cats');
+      if (!box) return;
+      var all = box.querySelector('input[value="*"]');
+      var others = box.querySelectorAll('input:not([value="*"])');
+      if (el.value === '*' && el.checked) {
+        for (var i = 0; i < others.length; i++) others[i].checked = false;
+      } else if (el.value !== '*' && el.checked && all) {
+        all.checked = false;
+      }
     }
   });
 
   document.addEventListener('input', function (ev) {
-    if (ev.target && ev.target.id === 'mag-input' && run) {
-      run._draftMag = ev.target.value;
+    var el = ev.target;
+    if (!el) return;
+    if (el.id === 'mag-input' && run) {
+      run._draftMag = el.value;
       updateMagHint();
     }
-    if (ev.target && ev.target.id === 'rar-input' && run) run._draftRar = ev.target.value;
-    if (ev.target && ev.target.id === 'ch-name' && chModal) {
+    if (el.id === 'num-input' && run) {
+      run._draftMag = el.value;
+      updateNumHint();
+    }
+    if (el.id === 'rar-input' && run) run._draftRar = el.value;
+    if (el.id === 'grid-input' && run) run._draftGrid = el.value;
+    if (el.id === 'siz-range' && run) {
+      run._draftSizing = Number(el.value) / 1000;
+      updateSizingReadout();
+    }
+    if (el.getAttribute && el.getAttribute('data-cp-count')) cpUpdateTotal();
+    if (el.id === 'ch-name' && chModal) {
       var link = document.getElementById('ch-link');
-      if (link) link.textContent = challengeLink(ev.target.value.trim());
+      if (link) link.textContent = challengeLink(el.value.trim());
     }
   });
 

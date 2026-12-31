@@ -338,8 +338,8 @@ console.log('ok bank dimension metadata matches registry and passes strict valid
 
 /* ---------- app wiring sanity ---------- */
 const appSrc = require('fs').readFileSync(path.join(ROOT, 'public', 'app.js'), 'utf8');
-assert.ok(appSrc.includes('id="mag-unit"'), 'app renders unit selector');
-assert.ok(appSrc.includes('mag-equiv'), 'app renders equivalent hint');
+assert.ok(appSrc.includes("id=\"' + prefix + '-unit\"") && appSrc.includes("var prefix = kind === 'numeric' ? 'num' : 'mag'"), 'app renders unit selector for estimates and numeric questions');
+assert.ok(appSrc.includes('mag-equiv') && appSrc.includes('-equiv'), 'app renders equivalent hint');
 assert.ok(appSrc.includes('resolveMagnitudeGuess'), 'app uses resolveMagnitudeGuess');
 const I18N = require(path.join(ROOT, 'public', 'i18n.js'));
 ['unitAria', 'magEquiv', 'formErrMag', 'formErrMagRange'].forEach((k) => {
