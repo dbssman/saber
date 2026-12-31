@@ -176,14 +176,16 @@
   }
 
   /* Generalised recipe builder: filters by category, draws each requested kind
-     without replacement, then fills any shortfall from unused items of the same
-     category (so a single-category round never silently pulls from elsewhere). */
+     without replacement (preferring unused categories in general mixes for
+     better round variety), then fills any shortfall from unused items of the
+     same category (so a single-category round never silently pulls from elsewhere). */
   function buildRecipeMix(data, rng, preset, category) {
     var p = resolvePreset(preset);
     var pattern = patternForPreset(p);
     var cats = presetCategories(p, category);
     var allCats = cats.indexOf('*') !== -1;
     var usedIds = {};
+    var usedCats = {};
     var pools = {};
     MIX_KINDS.forEach(function (k) {
       var items = bankForMixKind(data, k).filter(function (it) {
@@ -191,18 +193,31 @@
       });
       pools[k] = shuffle(items, rng);
     });
+    function pickFromPool(pool) {
+      if (!pool || !pool.length) return null;
+      if (allCats) {
+        for (var j = 0; j < pool.length; j++) {
+          var c = pool[j];
+          if (c && !usedIds[c.id] && (!c.category || !usedCats[c.category])) {
+            pool.splice(j, 1);
+            return c;
+          }
+        }
+      }
+      while (pool.length) {
+        var cand = pool.shift();
+        if (cand && !usedIds[cand.id]) return cand;
+      }
+      return null;
+    }
     var out = [];
     var deferred = [];
     for (var i = 0; i < pattern.length; i++) {
       var kind = pattern[i];
-      var pool = pools[kind] || [];
-      var picked = null;
-      while (pool.length) {
-        var cand = pool.shift();
-        if (cand && !usedIds[cand.id]) { picked = cand; break; }
-      }
+      var picked = pickFromPool(pools[kind]);
       if (picked) {
         usedIds[picked.id] = true;
+        if (picked.category) usedCats[picked.category] = true;
         out[i] = { kind: kind, item: picked };
       } else {
         deferred.push(i);

@@ -429,6 +429,39 @@ function validateBanks(banks, opts) {
     }
   }
 
+  // Cross-kind duplicate check: identical normalized prompt text or identical numeric+magnitude fact.
+  const seenPrompts = new Map();
+  const seenNumericFacts = new Map();
+  for (const kind of KINDS) {
+    for (const item of publishedByKind[kind]) {
+      const p = bankPrompt(kind, item);
+      if (isPlainObject(p)) {
+        for (const lang of ['en', 'es']) {
+          const norm = lib.normalizeText(p[lang]);
+          if (!norm) continue;
+          const key = lang + ':' + norm;
+          if (seenPrompts.has(key)) {
+            const prev = seenPrompts.get(key);
+            if (prev.kind !== kind) {
+              warnings.push('cross-kind duplicate prompt (' + lang + '): ' + prev.id + ' and ' + item.id);
+            }
+          } else {
+            seenPrompts.set(key, { kind, id: item.id });
+          }
+        }
+      }
+      if ((kind === 'numeric' || kind === 'magnitude') && typeof item.answer === 'number' && isPlainObject(item.unit)) {
+        const factKey = [item.category, item.answer, lib.normalizeText(item.unit.en)].join('|');
+        if (seenNumericFacts.has(factKey)) {
+          const prev = seenNumericFacts.get(factKey);
+          warnings.push('duplicate numeric fact across ' + prev.kind + '/' + kind + ': ' + prev.id + ' and ' + item.id);
+        } else {
+          seenNumericFacts.set(factKey, { kind, id: item.id });
+        }
+      }
+    }
+  }
+
   const totalMc = report.mcCorrect.total;
   if (totalMc > 0) {
     for (let idx = 0; idx < 4; idx++) {
