@@ -6,10 +6,11 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node src/server.js",
-    "test": "node scripts/check-syntax.js && node tests/logic.test.js && node tests/units.test.js && node tests/server.test.js && node tests/groups.test.js && node tests/features.test.js && node tests/seo.test.js && node tests/pwa.test.js && node tests/questions.test.js && node tests/auth.test.js && node tests/backend.test.js && node tests/retention.test.js && node tests/legal.test.js && node tests/production.test.js",
+    "test": "node scripts/check-syntax.js && node tests/logic.test.js && node tests/units.test.js && node tests/matcher.test.js && node tests/server.test.js && node tests/groups.test.js && node tests/features.test.js && node tests/seo.test.js && node tests/pwa.test.js && node tests/questions.test.js && node tests/auth.test.js && node tests/backend.test.js && node tests/retention.test.js && node tests/legal.test.js && node tests/production.test.js",
     "test:logic": "node tests/logic.test.js",
     "test:features": "node tests/features.test.js",
     "test:units": "node tests/units.test.js",
+    "test:matcher": "node tests/matcher.test.js",
     "test:server": "node tests/server.test.js",
     "test:groups": "node tests/groups.test.js",
     "test:seo": "node tests/seo.test.js",

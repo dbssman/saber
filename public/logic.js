@@ -556,10 +556,11 @@
   };
 
   var NUMBER_SUFFIXES = {
-    k: 1e3, thousand: 1e3, mil: 1e3,
-    m: 1e6, million: 1e6, millon: 1e6, millones: 1e6,
-    bn: 1e9, b: 1e9, billion: 1e9, millardo: 1e9, millardos: 1e9,
-    billon: 1e12, billones: 1e12, trillion: 1e12
+    k: 1e3, thousand: 1e3, thousands: 1e3, mil: 1e3,
+    m: 1e6, million: 1e6, millions: 1e6, millon: 1e6, millones: 1e6,
+    bn: 1e9, b: 1e9, billion: 1e9, billions: 1e9, millardo: 1e9, millardos: 1e9,
+    billon: 1e12, billones: 1e12, trillion: 1e12, trillions: 1e12,
+    trillon: 1e18, trillones: 1e18
   };
 
   function normalizeNumberInput(raw) {
@@ -581,8 +582,10 @@
     return true;
   }
 
-  /* Signless plain number with EN/ES separators and space grouping. */
-  function parsePlainNumber(s) {
+  /* Signless plain number with EN/ES separators and space grouping.
+     With a lang, the locale's decimal separator wins ("42.195" EN = 42.195,
+     "42,195" ES = 42.195). Without lang, the legacy heuristic stays. */
+  function parsePlainNumber(s, lang) {
     if (!s) return NaN;
     s = s.trim();
     if (!s || !/^[0-9., ]+$/.test(s)) return NaN;
@@ -619,6 +622,12 @@
           n = Number(a);
         } else if (!/^\d+$/.test(a) || !/^\d+$/.test(b)) {
           return NaN;
+        } else if (lang === 'en') {
+          if (hasComma && isGroupedInt(s, ',')) n = Number(a + b);
+          else n = Number(a + '.' + b);
+        } else if (lang === 'es') {
+          if (hasDot && isGroupedInt(s, '.') && b.length === 3 && !/^0+$/.test(a) && a.length <= 3) n = Number(a + b);
+          else n = Number(a + '.' + b);
         } else if (/^0+$/.test(a) || b.length !== 3 || a.length > 3) {
           // "0.500" / "0,500" / "2,5" are decimals; "384,400" is thousands.
           n = Number(a + '.' + b);
@@ -633,7 +642,7 @@
     return isFinite(n) ? n : NaN;
   }
 
-  function parseUnsuffixedNumber(s) {
+  function parseUnsuffixedNumber(s, lang) {
     if (!s) return NaN;
     if (VULGAR_FRACTIONS[s]) return VULGAR_FRACTIONS[s][0] / VULGAR_FRACTIONS[s][1];
     var mv = s.match(/^(\d+)\s*([\u00BC-\u00BE\u2150-\u215E])$/);
@@ -651,32 +660,38 @@
     // Scientific notation: 1e6, 1.5e6, 1,5e6, 2E3, 1e-6.
     var sci = s.match(/^(.+?)\s*[eE]\s*([+-]?\d+)$/);
     if (sci && !/[eE]/.test(sci[1])) {
-      var mant = parsePlainNumber(sci[1].trim());
+      var mant = parsePlainNumber(sci[1].trim(), lang);
       if (!isNaN(mant)) return mant * Math.pow(10, Number(sci[2]));
     }
     // Multiplication scientific notation: 1.5 × 10^6, 1.5 x 10^6, 1.5*10^6.
     var mul = s.match(/^(.+?)\s*(?:×|·|\*|[xX])\s*10\s*\^\s*([+-]?\d+)$/);
     if (mul) {
-      var mm = parsePlainNumber(mul[1].trim());
+      var mm = parsePlainNumber(mul[1].trim(), lang);
       if (!isNaN(mm)) return mm * Math.pow(10, Number(mul[2]));
     }
-    return parsePlainNumber(s);
+    // Bare power notation: 10^9, 10^-3, 2^10.
+    var pow = s.match(/^(.+?)\s*\^\s*([+-]?\d+)$/);
+    if (pow) {
+      var base = parsePlainNumber(pow[1].trim(), lang);
+      if (!isNaN(base)) return Math.pow(base, Number(pow[2]));
+    }
+    return parsePlainNumber(s, lang);
   }
 
-  function parseWithSuffix(s) {
+  function parseWithSuffix(s, lang) {
     // Spanish multi-word scale: "mil millones" = 10^9.
-    var multi = s.match(/^(.+?)\s*mil\s+millones$/i);
+    var multi = s.match(/^(.+?)\s*(?:mil|miles)\s+(?:de\s+)?millones$/i);
     if (multi) {
-      var baseMulti = parseUnsuffixedNumber(multi[1].trim());
+      var baseMulti = parseUnsuffixedNumber(multi[1].trim(), lang);
       if (!isNaN(baseMulti)) return baseMulti * 1e9;
     }
     var m = s.match(/^(.*?)\s*([A-Za-z\u00C0-\u024F]+)$/);
     if (!m) return NaN;
     var prefix = m[1].trim();
-    if (!prefix) return NaN;
+    if (!prefix || /[eE\^]/.test(prefix)) return NaN;
     var suffix = m[2].toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '');
     if (!Object.prototype.hasOwnProperty.call(NUMBER_SUFFIXES, suffix)) return NaN;
-    var base = parseUnsuffixedNumber(prefix);
+    var base = parseUnsuffixedNumber(prefix, lang);
     if (isNaN(base)) return NaN;
     return base * NUMBER_SUFFIXES[suffix];
   }
@@ -690,8 +705,8 @@
       s = s.slice(1).trim();
       if (!s) return NaN;
     }
-    var n = parseUnsuffixedNumber(s);
-    if (isNaN(n)) n = parseWithSuffix(s);
+    var n = parseUnsuffixedNumber(s, lang);
+    if (isNaN(n)) n = parseWithSuffix(s, lang);
     if (!isFinite(n)) return NaN;
     return sign * n;
   }
@@ -1205,36 +1220,174 @@
     return { ok: true, value: value, entered: parsed, unitId: chosen, raw: rawStr };
   }
 
-  /* Matching pipeline (EN + ES):
-     1. char fold (ø/ł/ð/æ/ß…) + NFD diacritic strip + lowercase
-     2. punctuation → spaces (E.T. == "E T"; hyphens/apostrophes safe)
-     3. compact form (spaces removed) for abbreviation / typo scans
-     4. tokens: article/filler removal, abbreviation expansion, stemming
-     5. scoring: exact → compact → token-set (order/articles/plurals)
-        → token alignment (fuzzy tokens) → whole-string edit distance
-        → distinctive prefix. A confidence threshold separates accept
-        from "did you mean" suggestions; nonsense scores nothing. */
+  /* Matching pipeline v3 (EN + ES):
+     1. char fold (ø/ł/ð/æ/ß…) + NFD diacritic strip + lowercase; apostrophes
+        dropped so possessives/elisions do not create stray tokens
+     2. punctuation → spaces (E.T. == "E T"; hyphens safe); compact form
+     3. tokens: bilingual article/filler removal, abbreviation expansion,
+        number-format canonicalisation (Arabic, EN/ES words, Roman numerals,
+        ordinals) and language-aware plural/stem forms
+     4. scoring: exact → compact → token-set (order/articles/plurals/aliases)
+        → token alignment (typos, context words) → whole-string edit distance
+        → distinctive prefix. A confidence threshold separates accept from
+        "did you mean" suggestions; nonsense scores nothing. */
 
   var CHAR_FOLD = {
     ø: 'o', Ø: 'o', ł: 'l', Ł: 'l', đ: 'd', Đ: 'd', ð: 'd', Ð: 'd',
     þ: 'th', Þ: 'th', æ: 'ae', Æ: 'ae', œ: 'oe', Œ: 'oe', ß: 'ss', ẞ: 'ss',
-    ħ: 'h', Ħ: 'h', ŧ: 't', Ŧ: 't', ĸ: 'k', ŋ: 'n', Ŋ: 'n', ĳ: 'ij', Ĳ: 'ij'
+    ħ: 'h', Ħ: 'h', ŧ: 't', Ŧ: 't', ĸ: 'k', ŋ: 'n', Ŋ: 'n', ĳ: 'ij', Ĳ: 'ij',
+    ı: 'i', İ: 'i'
   };
 
-  /* Articles + filler words that should not decide a match. */
+  /* Articles, prepositions and fillers that should not decide a match (EN + ES). */
   var STOP_WORDS = {
-    the: 1, a: 1, an: 1,
-    el: 1, la: 1, los: 1, las: 1, un: 1, una: 1, unos: 1, unas: 1, al: 1, del: 1,
-    of: 1, and: 1, or: 1, de: 1, y: 1, en: 1, van: 1, von: 1, der: 1, die: 1, das: 1
+    the: 1, a: 1, an: 1, of: 1, and: 1, or: 1, at: 1, in: 1, on: 1,
+    el: 1, la: 1, los: 1, las: 1, un: 1, una: 1, unos: 1, unas: 1, al: 1, del: 1, lo: 1,
+    de: 1, en: 1, van: 1, von: 1, der: 1, die: 1, das: 1
   };
 
   /* Common abbreviations expanded before comparison (tokens + compact acronyms). */
   var ABBREV = {
     st: 'saint', sts: 'saints', ft: 'fort', mt: 'mount', mts: 'mount',
-    ave: 'avenue', av: 'avenue', blvd: 'boulevard', rd: 'road', dr: 'drive',
+    ave: 'avenue', av: 'avenue', blvd: 'boulevard', rd: 'road', dr: 'doctor',
     jr: 'junior', sr: 'senior',
-    usa: 'united states america', uk: 'united kingdom', uae: 'united arab emirates',
-    drc: 'democratic republic congo', eu: 'european union', eeuu: 'estados unidos'
+    usa: 'united states america', us: 'united states', uk: 'united kingdom',
+    uae: 'united arab emirates', ru: 'reino unido', gb: 'great britain',
+    rep: 'republic', drc: 'democratic republic congo', eu: 'european union',
+    eeuu: 'estados unidos'
+  };
+
+  /* Number words (EN + ES) canonicalised to Arabic digits so "Apollo XI",
+     "Apolo once" and "Apollo 11" all compare equal. */
+  var NUMBER_WORDS = {
+    zero: 0, cero: 0,
+    one: 1, uno: 1, two: 2, dos: 2, three: 3, tres: 3, four: 4, cuatro: 4,
+    five: 5, cinco: 5, six: 6, seis: 6, seven: 7, siete: 7, eight: 8, ocho: 8,
+    nine: 9, nueve: 9, ten: 10, diez: 10, eleven: 11, once: 11, twelve: 12, doce: 12,
+    thirteen: 13, trece: 13, fourteen: 14, catorce: 14, fifteen: 15, quince: 15,
+    sixteen: 16, dieciseis: 16, seventeen: 17, diecisiete: 17, eighteen: 18, dieciocho: 18,
+    nineteen: 19, diecinueve: 19, twenty: 20, veinte: 20, thirty: 30, treinta: 30,
+    forty: 40, cuarenta: 40, fifty: 50, cincuenta: 50, sixty: 60, sesenta: 60,
+    seventy: 70, setenta: 70, eighty: 80, ochenta: 80, ninety: 90, noventa: 90,
+    hundred: 100, cien: 100, ciento: 100, thousand: 1000, mil: 1000,
+    first: 1, primero: 1, primera: 1, second: 2, segundo: 2, segunda: 2,
+    third: 3, tercero: 3, tercera: 3, fourth: 4, cuarto: 4, cuarta: 4,
+    fifth: 5, quinto: 5, quinta: 5, sixth: 6, sexto: 6, sexta: 6,
+    seventh: 7, septimo: 7, septima: 7, eighth: 8, octavo: 8, octava: 8,
+    ninth: 9, noveno: 9, novena: 9, tenth: 10, decimo: 10, decima: 10,
+    eleventh: 11, undecimo: 11, undecima: 11, twelfth: 12,
+    veintiuno: 21, veintidos: 22, veintitres: 23, veinticuatro: 24,
+    veinticinco: 25, veintiseis: 26, veintisiete: 27, veintiocho: 28, veintinueve: 29
+  };
+
+  var ROMAN_VALUE = { i: 1, v: 5, x: 10, l: 50, c: 100, d: 500, m: 1000 };
+  var ROMAN_RE = /^m{0,3}(cm|cd|d?c{0,3})(xc|xl|l?x{0,3})(ix|iv|v?i{0,3})$/;
+
+  /* English irregular plurals plus Spanish consonant plurals are handled through
+     token forms; regular -s/-es plurals are covered by those forms too. */
+  var IRREGULAR_PLURALS = {
+    men: 'man', women: 'woman', children: 'child', people: 'person',
+    teeth: 'tooth', feet: 'foot', geese: 'goose', mice: 'mouse', oxen: 'ox',
+    knives: 'knife', lives: 'life', wives: 'wife', leaves: 'leaf',
+    wolves: 'wolf', halves: 'half', selves: 'self', shelves: 'shelf',
+    loaves: 'loaf', thieves: 'thief'
+  };
+
+  /* Extra words players often add around an answer ("Munich film"). Only these
+     generic descriptors may be ignored as query context; qualifiers such as
+     "east"/"french"/"north" change the identity and must not be dropped. */
+  /* Incomplete single words that should not stand in for a multi-word name
+     ("united" ≠ United States, "guinea" ≠ Equatorial Guinea, "republic" ≠
+     Dominican Republic). The head-token check below also blocks trailing-only
+     matches such as "crusade" for The Last Crusade or "ryan" for Private Ryan. */
+  var INCOMPLETE_HEAD_WORDS = {
+    united: 1, republic: 1, democratic: 1, kingdom: 1, states: 1, state: 1, islands: 1,
+    island: 1, estado: 1, estados: 1, reino: 1, republica: 1, islas: 1, isla: 1, guinea: 1
+  };
+
+  var CONTEXT_WORDS = {
+    film: 1, movie: 1, cinema: 1, pelicula: 1, filme: 1,
+    book: 1, libro: 1, novel: 1, novela: 1,
+    country: 1, pais: 1, nation: 1, city: 1, ciudad: 1,
+    island: 1, isla: 1, instrument: 1, instrumento: 1,
+    planet: 1, planeta: 1, element: 1, elemento: 1,
+    language: 1, lengua: 1, idioma: 1, painter: 1, pintor: 1, pintora: 1,
+    director: 1, composer: 1, compositor: 1, compositora: 1,
+    game: 1, juego: 1, sport: 1, deporte: 1, currency: 1, moneda: 1,
+    animal: 1, bird: 1, ave: 1, tree: 1, arbol: 1, spice: 1, especia: 1,
+    gas: 1, noble: 1, mandarin: 1,
+    desert: 1, desierto: 1, desiertos: 1,
+    mountain: 1, mountains: 1, montana: 1, montanas: 1, cordillera: 1, cordilleras: 1,
+    moon: 1, luna: 1, lunas: 1,
+    mission: 1, mision: 1, misiones: 1,
+    telescope: 1, telescopio: 1, spacecraft: 1, nave: 1,
+    emperor: 1, emperador: 1, emperatriz: 1, emperadores: 1,
+    god: 1, dios: 1, goddess: 1, diosa: 1, dioses: 1, diosas: 1,
+    physicist: 1, fisico: 1, fisica: 1, fisicos: 1,
+    bone: 1, hueso: 1, huesos: 1,
+    metal: 1, metales: 1,
+    unit: 1, unidad: 1, unidades: 1,
+    club: 1, equipo: 1,
+    constellation: 1, constelacion: 1,
+    period: 1, periodo: 1,
+    month: 1, mes: 1, meses: 1,
+    piece: 1, pieza: 1, piezas: 1,
+    board: 1, tablero: 1, mesa: 1,
+    ocean: 1, oceano: 1, sea: 1, mar: 1,
+    river: 1, rio: 1, dish: 1, plato: 1
+  };
+
+  /* Small bilingual equivalence table for generic words that appear in EN/ES
+     aliases (colours, directions, "red planet" ↔ "planeta rojo", etc.). It is
+     intentionally limited to common descriptors, not answer-specific content. */
+  var BILINGUAL_GROUPS = [
+    ['red', 'rojo', 'roja', 'rojos', 'rojas'],
+    ['black', 'negro', 'negra', 'negros', 'negras'],
+    ['white', 'blanco', 'blanca', 'blancos', 'blancas'],
+    ['green', 'verde', 'verdes'],
+    ['yellow', 'amarillo', 'amarilla'],
+    ['planet', 'planeta', 'planetas'],
+    ['moon', 'luna', 'lunas'],
+    ['star', 'estrella', 'estrellas'],
+    ['mountain', 'montana', 'montanas'],
+    ['island', 'isla', 'islas'],
+    ['bridge', 'puente', 'puentes'],
+    ['museum', 'museo', 'museos'],
+    ['mosque', 'mezquita', 'mezquitas'],
+    ['cathedral', 'catedral', 'catedrales'],
+    ['statue', 'estatua', 'estatuas'],
+    ['temple', 'templo', 'templos'],
+    ['united', 'unido', 'unida', 'unidos', 'unidas'],
+    ['states', 'state', 'estado', 'estados'],
+    ['kingdom', 'reino', 'reinos'],
+    ['republic', 'republica', 'republicas'],
+    ['north', 'norte'],
+    ['south', 'sur'],
+    ['east', 'este'],
+    ['west', 'oeste'],
+    ['british', 'britanico', 'britanica'],
+    ['great', 'gran'],
+    ['new', 'nuevo', 'nueva'],
+    ['old', 'viejo', 'vieja'],
+    ['ancient', 'antiguo', 'antigua'],
+    ['roman', 'romano', 'romana'],
+    ['greek', 'griego', 'griega']
+  ];
+  var SYNONYM_FORMS = {};
+  BILINGUAL_GROUPS.forEach(function (group) {
+    group.forEach(function (w) {
+      if (!SYNONYM_FORMS[w]) SYNONYM_FORMS[w] = [];
+      group.forEach(function (other) {
+        if (other !== w && SYNONYM_FORMS[w].indexOf(other) === -1) SYNONYM_FORMS[w].push(other);
+      });
+    });
+  });
+
+  var KEEP_S_WORDS = { blues: 1, athens: 1, atenas: 1, mars: 1, venus: 1, eris: 1 };
+
+  var SPELLING_VARIANTS = {
+    mejico: ['mexico'], mexico: ['mejico'],
+    cripton: ['kripton'], kripton: ['cripton']
   };
 
   function normalizeText(s) {
@@ -1251,137 +1404,134 @@
 
   function compactText(s) { return normalizeText(s).replace(/ /g, ''); }
 
-  /* Conservative plural/stem normaliser: guitars→guitar, boxes→box,
-     dishes→dish, cases→case. Words like Venus / Eris / bass are guarded. */
+  function normalizeForTokens(s) {
+    if (s == null) return '';
+    var raw = String(s).replace(/[\u2019\u2018\u02BC'`´]/g, '');
+    // Dotted acronyms: E.T. / A.I. / U.S.A. / EE.UU. / S.A. collapse per token.
+    raw = raw.replace(/\b(?:[A-Za-z\u00C0-\u024F]{1,2}\.){2,}/g, function (m) { return m.replace(/\./g, ''); });
+    return normalizeText(raw);
+  }
+
+  /* Conservative English plural/stem normaliser kept for API compatibility:
+     guitars→guitar, boxes→box, dishes→dish, cases→case. Words like Venus /
+     Eris / bass are guarded. Spanish consonant plurals are covered by
+     tokenForms() without changing this canonical stem. */
   function stemToken(w) {
-    if (!w || w.length <= 3) return w;
+    if (!w || w.length <= 4 || KEEP_S_WORDS[w]) return w;
     if (/(xes|zes|ches|shes)$/.test(w)) return w.slice(0, -2);
     if (/s$/.test(w) && !/(ss|us|is)$/.test(w)) return w.slice(0, -1);
     return w;
   }
 
-  function tokenize(s) {
-    var words = normalizeText(s).split(' ').filter(Boolean);
+  /* Possible stems of one word in EN + ES: regular -s/-es plurals, Spanish
+     -ces→-z, -ies→-y and common English irregulars. Comparing forms avoids
+     mis-stemming words like "robles" (roble) or "cases" (case). */
+  function tokenForms(w) {
+    var out = {};
+    function add(x) { if (x && x.length >= 2) out[x] = 1; }
+    if (KEEP_S_WORDS[w]) return [w];
+    add(w);
+    add(stemToken(w));
+    if (w.length > 4 && /s$/.test(w) && !/(ss|us|is)$/.test(w)) add(w.slice(0, -1));
+    if (w.length > 4 && /es$/.test(w)) add(w.slice(0, -2));
+    if (w.length > 4 && /ces$/.test(w)) add(w.slice(0, -3) + 'z');
+    if (w.length > 4 && /ies$/.test(w)) add(w.slice(0, -3) + 'y');
+    if (IRREGULAR_PLURALS[w]) add(IRREGULAR_PLURALS[w]);
+    var syn = SYNONYM_FORMS[w];
+    if (syn) syn.forEach(add);
+    var vars = SPELLING_VARIANTS[w];
+    if (vars) vars.forEach(add);
+    return Object.keys(out);
+  }
+
+  function romanToInt(w) {
+    var total = 0, prev = 0;
+    for (var i = w.length - 1; i >= 0; i--) {
+      var v = ROMAN_VALUE[w.charAt(i)] || 0;
+      if (v < prev) total -= v; else { total += v; prev = v; }
+    }
+    return total;
+  }
+
+  function canonicalNumberToken(w) {
+    if (/^\d+$/.test(w)) return w.replace(/^0+(?=\d)/, '');
+    if (/^\d+(st|nd|rd|th)$/.test(w)) return w.replace(/(st|nd|rd|th)$/, '').replace(/^0+(?=\d)/, '');
+    if (Object.prototype.hasOwnProperty.call(NUMBER_WORDS, w)) return String(NUMBER_WORDS[w]);
+    if (w.length >= 2 && ROMAN_RE.test(w)) {
+      var n = romanToInt(w);
+      if (n > 0 && n <= 50) return String(n);
+    }
+    return w;
+  }
+
+  function makePart(word) {
+    if (!word || STOP_WORDS[word]) return null;
+    var canon = canonicalNumberToken(word);
+    if (/^\d+$/.test(canon)) {
+      return { key: canon, forms: [canon], numeric: true, singleRoman: false, word: word };
+    }
+    var singleRoman = word.length === 1 && Object.prototype.hasOwnProperty.call(ROMAN_VALUE, word);
+    return { key: stemToken(word), forms: tokenForms(word), numeric: false, singleRoman: singleRoman, word: word };
+  }
+
+  function tokenParts(s) {
+    var words = normalizeForTokens(s).split(' ').filter(Boolean);
     var out = [];
     words.forEach(function (w) {
       if (STOP_WORDS[w]) return;
       var exp = ABBREV[w];
       if (exp) {
-        exp.split(' ').forEach(function (e) { if (e && !STOP_WORDS[e]) out.push(stemToken(e)); });
+        exp.split(' ').forEach(function (e) {
+          var p = e ? makePart(e) : null;
+          if (p) out.push(p);
+        });
       } else {
-        out.push(stemToken(w));
+        var p = makePart(w);
+        if (p) out.push(p);
       }
     });
-    return out;
+    // Merge adjacent tens + units ("twenty one" / "treinta y..." style lists)
+    // so "21" and "twenty-one" compare equal.
+    var merged = [];
+    for (var i = 0; i < out.length; i++) {
+      var a = out[i], b = out[i + 1];
+      if (b && a.numeric && b.numeric && a.key.length === 2 && a.key.charAt(1) === '0' && /^[1-9]$/.test(b.key)) {
+        var sum = Number(a.key) + Number(b.key);
+        merged.push({ key: String(sum), forms: [String(sum)], numeric: true, singleRoman: false, word: a.word + ' ' + b.word });
+        i++;
+      } else {
+        merged.push(a);
+      }
+    }
+    return merged;
   }
+
+  function tokenize(s) { return tokenParts(s).map(function (p) { return p.key; }); }
 
   function prepareQuery(input) {
     var norm = normalizeText(input);
     if (!norm) return null;
     var compact = norm.replace(/ /g, '');
-    var toks = ABBREV[compact] ? tokenize(ABBREV[compact]) : tokenize(input);
-    return { norm: norm, compact: compact, toks: toks };
+    var source = ABBREV[compact] ? ABBREV[compact] : input;
+    var parts = tokenParts(source);
+    return { norm: norm, compact: compact, parts: parts, toks: parts.map(function (p) { return p.key; }) };
   }
 
-  /* Can one token stand in for another via a small typo?
-     Short words (≤4 chars) must match exactly: otherwise "cube" → Cuba, "cube" → cute etc.
-     Single-token typos of 5+ chars are handled by the whole-string edit layer. */
-  function tokenFuzzyOK(a, b) {
-    if (a === b) return true;
-    if (a.length < 5 || b.length < 5) return false;
-    var len = Math.max(a.length, b.length);
-    var d = levenshtein(a, b);
-    if (d === 1 && Math.abs(a.length - b.length) <= 1) return true;
-    if (d <= 2 && len >= 8 && d / len <= 0.25 && Math.abs(a.length - b.length) <= 2) return true;
+  function sharesForm(a, b) {
+    for (var i = 0; i < a.forms.length; i++) {
+      if (b.forms.indexOf(a.forms[i]) !== -1) return true;
+    }
     return false;
   }
 
-  /* Greedy minimum-distance alignment of two token lists (each token used once). */
-  function alignTokens(qToks, cToks) {
-    var pairs = [];
-    for (var i = 0; i < qToks.length; i++) {
-      for (var j = 0; j < cToks.length; j++) {
-        var q = qToks[i], c = cToks[j];
-        var d = levenshtein(q, c);
-        if (q === c || tokenFuzzyOK(q, c)) pairs.push({ i: i, j: j, d: d });
-      }
+  function partsExactEqual(a, b, allowSingleRoman) {
+    if (a.numeric || b.numeric) {
+      if (a.numeric && b.numeric) return a.key === b.key;
+      var num = a.numeric ? a : b, rom = a.numeric ? b : a;
+      return allowSingleRoman && rom.singleRoman && romanToInt(rom.word) === Number(num.key);
     }
-    pairs.sort(function (a, b) { return a.d - b.d || a.i - b.i || a.j - b.j; });
-    var usedQ = {}, usedC = {}, matched = 0, fuzzy = 0, dist = 0;
-    pairs.forEach(function (p) {
-      if (usedQ[p.i] || usedC[p.j]) return;
-      usedQ[p.i] = 1; usedC[p.j] = 1;
-      matched++; dist += p.d; if (p.d > 0) fuzzy++;
-    });
-    return { matched: matched, fuzzy: fuzzy, dist: dist };
-  }
-
-  var ACCEPT_MIN = 68;
-  var SUGGEST_MIN = 48;
-
-  /** Score one candidate name against a prepared query. Returns {score,kind,dist} or null. */
-  function scoreCandidate(q, name) {
-    var cNorm = normalizeText(name);
-    if (!cNorm) return null;
-    var cCompact = cNorm.replace(/ /g, '');
-    var cToks = tokenize(name);
-
-    if (q.norm === cNorm) return { score: 100, kind: 'exact', dist: 0 };
-    if (q.compact.length >= 2 && q.compact === cCompact) return { score: 99, kind: 'exact', dist: 0 };
-
-    var qt = q.toks, ct = cToks;
-    var qSet = qt.slice().sort().join('|');
-    var cSet = ct.slice().sort().join('|');
-    if (qt.length && ct.length && qSet === cSet) return { score: 96, kind: 'tokens', dist: 0 };
-
-    var best = null;
-    function consider(score, kind, dist) { if (!best || score > best.score) best = { score: score, kind: kind, dist: dist || 0 }; }
-
-    // A number the player typed must exist in the candidate (jaws 2 ≠ Jaws; Indiana Jones 3 alias is fine).
-    var qNums = qt.filter(function (t) { return /[0-9]/.test(t); });
-    var cNums = ct.filter(function (t) { return /[0-9]/.test(t); });
-    var numsMismatch = qNums.some(function (t) { return cNums.indexOf(t) === -1; });
-    if (numsMismatch) return best;
-
-    if (qt.length && ct.length) {
-      // Every query token found in the candidate (partial title / extra candidate words).
-      var al = alignTokens(qt, ct);
-      if (al.matched === qt.length) {
-        var cCover = al.matched / ct.length;
-        var strongSingle = qt.length === 1 && qt[0].length >= 6;
-        var enough = cCover >= 0.5 || (ct.length - al.matched) <= 1 || strongSingle;
-        if (enough) consider(88 - al.fuzzy * 6 - (cCover < 0.5 ? 6 : 0), al.fuzzy ? 'fuzzy-tokens' : 'tokens', al.dist);
-      }
-      // Every candidate token found in the query (player added context words).
-      // Must be exact: "munich film" is fine, "french guiana" must not become Guyana.
-      var al2 = alignTokens(ct, qt);
-      if (al2.matched === ct.length && al2.fuzzy === 0) {
-        var specific = ct.length >= 2 || (ct[0] && ct[0].length >= 5);
-        if (specific) consider(82, 'context', al2.dist);
-      }
-    }
-
-    // Whole-string edit distance on compact forms.
-    if (q.compact.length >= 5 && cCompact.length >= 3) {
-      var len = Math.max(q.compact.length, cCompact.length);
-      var diff = Math.abs(q.compact.length - cCompact.length);
-      var d = levenshtein(q.compact, cCompact);
-      if (d === 1 && diff <= 1 && len >= 5) consider(86, 'typo', 1);
-      else if (d <= 2 && diff <= 2 && len >= 8 && d / len <= 0.25) consider(72, 'typo', d);
-    }
-
-    // Distinctive prefix completion (argentin → argentina).
-    if (qt.length === 1) {
-      var qw = qt[0];
-      for (var k = 0; k < ct.length; k++) {
-        var cw = ct[k];
-        if (qw.length >= 6 && cw.length > qw.length && cw.indexOf(qw) === 0 && qw.length / cw.length >= 0.7) {
-          consider(70, 'prefix', cw.length - qw.length);
-        }
-      }
-    }
-
-    return best;
+    if (a.key === b.key) return true;
+    return sharesForm(a, b);
   }
 
   function levenshtein(a, b) {
@@ -1402,8 +1552,216 @@
     return prev[lb];
   }
 
+  /* Optimal-string-alignment Damerau-Levenshtein: adjacent transpositions count
+     as one typo ("barzil" ↔ "brazil", "zues" ↔ "zeus"). */
+  function damerauLevenshtein(a, b) {
+    if (a === b) return 0;
+    var la = a.length, lb = b.length;
+    if (!la) return lb;
+    if (!lb) return la;
+    var d = [], i, j;
+    for (i = 0; i <= la; i++) { d[i] = [i]; }
+    for (j = 0; j <= lb; j++) { d[0][j] = j; }
+    for (i = 1; i <= la; i++) {
+      for (j = 1; j <= lb; j++) {
+        var cost = a.charAt(i - 1) === b.charAt(j - 1) ? 0 : 1;
+        var best = Math.min(d[i - 1][j] + 1, d[i][j - 1] + 1, d[i - 1][j - 1] + cost);
+        if (i > 1 && j > 1 && a.charAt(i - 1) === b.charAt(j - 2) && a.charAt(i - 2) === b.charAt(j - 1)) {
+          best = Math.min(best, d[i - 2][j - 2] + 1);
+        }
+        d[i][j] = best;
+      }
+    }
+    return d[la][lb];
+  }
+
+  /* Can one token stand in for another via a small typo?
+     - first letters must agree (conservative against "while" → Chile)
+     - single tokens need 5+ characters; with multi-token context 4+ are fine
+       so short surname particles can take a typo ("Zues" → Zeus)
+     - adjacent transpositions need 7+ chars for a one-token name; shorter
+       words stay suggestion-only (barzil / chlie)
+     - short words (≤4 chars) never fuzzy-match a one-token query, so
+       cube ≠ Cuba / cubs / cute. */
+  function tokenFuzzy(a, b, multi, aIsQuery) {
+    if (a === b) return 0;
+    var la = a.length, lb = b.length;
+    if (!la || !lb) return 0;
+    if (a.charAt(0) !== b.charAt(0)) return 0;
+    var minLen = Math.min(la, lb), maxLen = Math.max(la, lb);
+    if (minLen < 4) return 0;
+    if (minLen < 5 && !multi) return 0;
+    var diff = Math.abs(la - lb);
+    var dLev = levenshtein(a, b);
+    var dDl = damerauLevenshtein(a, b);
+    var longer = la > lb ? a : b;
+    var queryLonger = aIsQuery ? la > lb : lb > la;
+    var shortInsertOk = minLen > 5 || /(.)\1/.test(longer) || !queryLonger;
+    if (dLev === 1 && diff <= 1 && ((diff > 0 && maxLen >= 6 && shortInsertOk) || (diff === 0 && maxLen >= 7))) return 1;
+    // True adjacent transposition only (Damerau 1 + Levenshtein 2); a plain
+    // substitution must not bypass the 5-char guard in multi-token context.
+    if (dDl === 1 && dLev === 2 && diff === 0 && (multi ? minLen >= 4 : maxLen >= 7)) return 1;
+    if (maxLen >= 8 && diff <= 2) {
+      var d = Math.min(dLev, dDl);
+      if (d <= 2 && d / maxLen <= 0.25) return d;
+    }
+    return 0;
+  }
+
+  /* Greedy minimum-distance alignment of two token lists (each token used once). */
+  function alignTokens(fromParts, toParts, allowSingleRoman, fromIsQuery) {
+    var pairs = [];
+    var multi = fromParts.length > 1 || toParts.length > 1;
+    for (var i = 0; i < fromParts.length; i++) {
+      for (var j = 0; j < toParts.length; j++) {
+        var a = fromParts[i], b = toParts[j];
+        if (partsExactEqual(a, b, allowSingleRoman)) {
+          pairs.push({ i: i, j: j, d: 0, fuzzy: false });
+        } else if (!a.numeric && !b.numeric) {
+          var fd = tokenFuzzy(a.key, b.key, multi, fromIsQuery);
+          if (fd > 0) pairs.push({ i: i, j: j, d: fd, fuzzy: true });
+        }
+      }
+    }
+    pairs.sort(function (x, y) { return Number(x.fuzzy) - Number(y.fuzzy) || x.d - y.d || x.i - y.i || x.j - y.j; });
+    var usedFrom = {}, usedTo = {}, matched = 0, fuzzy = 0, dist = 0;
+    pairs.forEach(function (p) {
+      if (usedFrom[p.i] || usedTo[p.j]) return;
+      usedFrom[p.i] = 1; usedTo[p.j] = 1;
+      matched++; dist += p.d; if (p.fuzzy) fuzzy++;
+    });
+    return { matched: matched, fuzzy: fuzzy, dist: dist, usedFrom: usedFrom, usedTo: usedTo };
+  }
+
+  function tokenSetsEqual(a, b, allowSingleRoman) {
+    if (!a.length || a.length !== b.length) return false;
+    var used = {};
+    for (var i = 0; i < a.length; i++) {
+      var found = false;
+      for (var j = 0; j < b.length; j++) {
+        if (used[j]) continue;
+        if (partsExactEqual(a[i], b[j], allowSingleRoman)) { used[j] = 1; found = true; break; }
+      }
+      if (!found) return false;
+    }
+    return true;
+  }
+
+  function contextExtrasAllowed(extraParts) {
+    if (!extraParts.length) return true;
+    for (var i = 0; i < extraParts.length; i++) {
+      var p = extraParts[i];
+      var ok = CONTEXT_WORDS[p.key] || CONTEXT_WORDS[p.word];
+      if (!ok) {
+        for (var j = 0; j < p.forms.length; j++) if (CONTEXT_WORDS[p.forms[j]]) { ok = true; break; }
+      }
+      if (!ok) return false;
+    }
+    return true;
+  }
+
+  var ACCEPT_MIN = 68;
+  var SUGGEST_MIN = 48;
+
+  /** Score one candidate name against a prepared query. Returns {score,kind,dist} or null. */
+  function scoreCandidate(q, name) {
+    var cNorm = normalizeText(name);
+    if (!cNorm) return null;
+    var cCompact = cNorm.replace(/ /g, '');
+    var cParts = tokenParts(name);
+
+    if (q.norm === cNorm) return { score: 100, kind: 'exact', dist: 0 };
+    // A single-character query only counts when it is an exact alias (H, C, V…).
+    if (q.norm.length === 1) return null;
+    if (q.compact.length >= 2 && q.compact === cCompact) return { score: 99, kind: 'exact', dist: 0 };
+
+    var qt = q.parts || tokenParts(q.norm), ct = cParts;
+    var allowRoman = qt.length > 1;
+    if (tokenSetsEqual(qt, ct, allowRoman)) return { score: 96, kind: 'tokens', dist: 0 };
+
+    var best = null;
+    function consider(score, kind, dist) { if (!best || score > best.score) best = { score: score, kind: kind, dist: dist || 0 }; }
+
+    // A number the player typed must exist in the candidate (jaws 2 ≠ Jaws;
+    // Indiana Jones 3 alias is fine). Arabic digits and single-letter Roman
+    // numerals are equivalent in both directions ("Charles V" = "Charles 5").
+    var qNums = qt.filter(function (p) { return /[0-9]/.test(p.key); }).map(function (p) { return p.key; });
+    var cNums = ct.filter(function (p) { return /[0-9]/.test(p.key); }).map(function (p) { return p.key; });
+    var cRomanValues = ct.filter(function (p) { return p.singleRoman; }).map(function (p) { return String(romanToInt(p.word)); });
+    var cNumish = cNums.concat(cRomanValues);
+    var qRomanParts = qt.filter(function (p) { return p.singleRoman; });
+    var numsMismatch = qNums.some(function (n) { return cNumish.indexOf(n) === -1; });
+    if (!numsMismatch) {
+      numsMismatch = qRomanParts.some(function (p) {
+        var val = String(romanToInt(p.word));
+        if (cNumish.indexOf(val) !== -1) return false;
+        return !ct.some(function (cp) { return cp.key === p.key; });
+      });
+    }
+    if (numsMismatch) return best;
+
+    if (qt.length && ct.length) {
+      // Every query token found in the candidate (partial title / extra candidate words).
+      // A lone token or number never scores as a subset of a longer multi-word answer.
+      var al = alignTokens(qt, ct, allowRoman, true);
+      if (al.matched === qt.length) {
+        var cCover = al.matched / ct.length;
+        var enough = cCover >= 0.5 || (ct.length - al.matched) <= 1;
+        if (qt.length < ct.length) {
+          if (qt.length === 1) enough = false;
+          else if (qt.some(function (p) {
+            return p.key.length < 2 || p.numeric || p.singleRoman || CONTEXT_WORDS[p.key] || INCOMPLETE_HEAD_WORDS[p.key];
+          })) enough = false;
+        }
+        if (enough) consider(88 - al.fuzzy * 6 - (cCover < 0.5 ? 6 : 0), al.fuzzy ? 'fuzzy-tokens' : 'tokens', al.dist);
+      }
+      // Every candidate token found in the query (player added context words).
+      // Extra query words must be generic descriptors: "munich film" is fine,
+      // but "french guyana" / "east germany" must not collapse to Guyana / Germany.
+      var al2 = alignTokens(ct, qt, allowRoman, false);
+      if (al2.matched === ct.length && al2.fuzzy === 0) {
+        var extras = [];
+        for (var qi = 0; qi < qt.length; qi++) if (!al2.usedTo[qi]) extras.push(qt[qi]);
+        if (contextExtrasAllowed(extras)) consider(82, 'context', al2.dist);
+      }
+    }
+
+    // Whole-string edit distance on compact forms (accentless, punctuation-free).
+    // Both sides need 5+ chars; same-length substitutions need 6+ chars so
+    // short distinct words (Junio/Julio, Plato/Pluto) are not swallowed.
+    var minCompact = Math.min(q.compact.length, cCompact.length);
+    if (minCompact >= 5 && q.compact.charAt(0) === cCompact.charAt(0)) {
+      var len = Math.max(q.compact.length, cCompact.length);
+      var diff = Math.abs(q.compact.length - cCompact.length);
+      var dLev = levenshtein(q.compact, cCompact);
+      var dDl = damerauLevenshtein(q.compact, cCompact);
+      var qLonger = q.compact.length > cCompact.length ? q.compact : cCompact;
+      var shortInsertOk = minCompact > 5 || /(.)\1/.test(qLonger) || q.compact.length < cCompact.length;
+      if (dLev === 1 && diff <= 1 && ((diff > 0 && minCompact >= 5 && shortInsertOk) || (diff === 0 && minCompact >= 7))) consider(86, 'typo', 1);
+      else if (dDl === 1 && dLev === 2 && diff === 0 && len >= 7) consider(84, 'typo', 1);
+      else {
+        var d = Math.min(dLev, dDl);
+        if (d <= 2 && diff <= 2 && len >= 8 && d / len <= 0.25) consider(72, 'typo', d);
+      }
+    }
+
+    // Distinctive prefix completion (argentin → argentina).
+    if (qt.length === 1 && !qt[0].numeric) {
+      var qw = qt[0].key;
+      var incompletePrefix = INCOMPLETE_HEAD_WORDS[qw] || (qt[0].forms && qt[0].forms.some(function (f) { return INCOMPLETE_HEAD_WORDS[f]; }));
+      if (!incompletePrefix) for (var k = 0; k < ct.length; k++) {
+        var cw = ct[k].key;
+        if (qw.length >= 6 && cw.length > qw.length && cw.indexOf(qw) === 0 && qw.length / cw.length >= 0.7) {
+          consider(70, 'prefix', cw.length - qw.length);
+        }
+      }
+    }
+
+    return best;
+  }
+
   function answerNames(a) {
-    return [a.en, a.es].concat(a.aliases || []).concat(a.synonyms || []);
+    return [a.en, a.es].concat(a.aliases || []).concat(a.synonyms || []).filter(function (n) { return n && String(n).trim(); });
   }
 
   /**
@@ -1415,18 +1773,22 @@
     var q = prepareQuery(input);
     if (!q) return null;
     var answers = prompt.answers || [];
-    var best = null;
+    var best = null, tied = false;
     for (var i = 0; i < answers.length; i++) {
       var ans = answers[i];
       var names = answerNames(ans);
       for (var j = 0; j < names.length; j++) {
         var sc = scoreCandidate(q, names[j]);
-        if (sc && (!best || sc.score > best.score)) {
+        if (!sc) continue;
+        if (!best || sc.score > best.score) {
           best = { answer: ans, score: sc.score, kind: sc.kind, dist: sc.dist, name: names[j] };
+          tied = false;
+        } else if (sc.score === best.score && best.score < 96 && ans !== best.answer) {
+          tied = true;
         }
       }
     }
-    if (best && best.score >= ACCEPT_MIN) return best;
+    if (best && best.score >= ACCEPT_MIN && !tied) return best;
     return null;
   }
 
@@ -1446,6 +1808,9 @@
     var q = prepareQuery(input);
     if (!q || q.norm.length < 3) return null;
     var answers = prompt.answers || [];
+    var qParts = q.parts || [];
+    var qNums = qParts.filter(function (p) { return /[0-9]/.test(p.key); }).map(function (p) { return p.key; });
+    var qRoman = qParts.filter(function (p) { return p.singleRoman; }).map(function (p) { return String(romanToInt(p.word)); });
     var best = null;
     function keep(cand) { if (cand && (!best || cand.score > best.score)) best = cand; }
 
@@ -1454,19 +1819,24 @@
       var names = answerNames(ans);
       for (var j = 0; j < names.length; j++) {
         var nm = names[j];
+        var cParts = tokenParts(nm);
+        var cNumish = cParts.filter(function (p) { return /[0-9]/.test(p.key); }).map(function (p) { return p.key; })
+          .concat(cParts.filter(function (p) { return p.singleRoman; }).map(function (p) { return String(romanToInt(p.word)); }));
+        if (qNums.some(function (n) { return cNumish.indexOf(n) === -1; })) continue;
+        if (qRoman.some(function (n) { return cNumish.indexOf(n) === -1; })) continue;
         var sc = scoreCandidate(q, nm);
         if (sc) keep({ answer: ans, name: nm, score: sc.score, dist: sc.dist });
 
         // Loose typo net for suggestions only (never used for acceptance).
         var cc = compactText(nm);
         if (cc.length >= 4 && q.compact.length >= 3) {
-          var d = levenshtein(q.compact, cc);
+          var d = Math.min(levenshtein(q.compact, cc), damerauLevenshtein(q.compact, cc));
           var len = Math.max(q.compact.length, cc.length);
           var diff = Math.abs(q.compact.length - cc.length);
           var sameStart = q.compact.charAt(0) === cc.charAt(0);
           var loose = false;
-          if (d <= 1 && diff <= 1 && len >= 4) loose = true;
-          else if (d <= 2 && diff <= 2 && len >= 5 && sameStart) loose = true;
+          if (d <= 1 && diff <= 1 && len >= 5 && sameStart) loose = true;
+          else if (d === 2 && diff <= 2 && len >= 6 && sameStart) loose = true;
           else if (len >= 9 && d <= 3 && diff <= 2 && d / len <= 0.3 && sameStart) loose = true;
           if (loose) keep({ answer: ans, name: nm, score: SUGGEST_MIN + 6 - d * 2 - diff, dist: d, loose: true });
         }
@@ -1497,14 +1867,16 @@
 
   var SHARE_COPY = {
     en: {
-      high: 'A near-perfect run. The trivia gods approve.',
-      mid: 'A properly satisfying mix of smarts.',
+      perfect: 'Perfect round. Nothing to add.',
+      high: 'Sharp round. I’m happy with that.',
+      mid: 'Solid round — a few sharp picks and a couple I’d rather forget.',
       low: 'Warm-up done. Tomorrow’s mix is mine.',
-      cta: 'Think you can beat my mix? Play Saber:'
+      cta: 'Think you can beat my score? Play Saber:'
     },
     es: {
-      high: 'Casi perfecto: hasta los dioses del trivia aplauden.',
-      mid: 'Un buen cóctel de ingenio, de los que enganchan.',
+      perfect: 'Ronda perfecta. Nada que añadir.',
+      high: 'Gran ronda. Así da gusto.',
+      mid: 'Buena ronda: unos cuantos aciertos finos y algún fallo tonto.',
       low: 'Solo era el calentamiento. La ronda de mañana es mía.',
       cta: '¿Te atreves a superar mi ronda? Juega a Saber:'
     }
@@ -1519,7 +1891,7 @@
     lines.push(opts.score + '/' + opts.max + (opts.streak ? ' · 🔥' + opts.streak : ''));
     if (opts.max && typeof opts.score === 'number') {
       var ratio = opts.score / opts.max;
-      lines.push(ratio >= 0.85 ? c.high : (ratio >= 0.5 ? c.mid : c.low));
+      lines.push(ratio >= 0.999 ? c.perfect : (ratio >= 0.85 ? c.high : (ratio >= 0.5 ? c.mid : c.low)));
     }
     lines.push(c.cta);
     return lines.join('\n');
@@ -1691,7 +2063,7 @@
     resolveMagnitudeGuess: resolveMagnitudeGuess,
     normalizeText: normalizeText, compactText: compactText, tokenize: tokenize,
     stemToken: stemToken, prepareQuery: prepareQuery, scoreCandidate: scoreCandidate,
-    matchRarity: matchRarity, levenshtein: levenshtein,
+    matchRarity: matchRarity, levenshtein: levenshtein, damerauLevenshtein: damerauLevenshtein,
     ACCEPT_MIN: ACCEPT_MIN, SUGGEST_MIN: SUGGEST_MIN,
     findRarityAnswer: findRarityAnswer, closestRarityName: closestRarityName,
     rarityPoints: rarityPoints, maxPointsFor: maxPointsFor, emojiFor: emojiFor,
