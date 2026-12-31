@@ -3,5 +3,6 @@ shots/
 # Local environment files (never commit secrets; see .env.example)
 .env
 .env.local
-# Supabase CLI local state
-supabase/.temp/
+# Local custom-backend SQLite data
+.data/
+data/
