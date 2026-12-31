@@ -3,18 +3,19 @@
 Status: custom-backend migration completed 2026-12-31 · Report: [REPORT.md](REPORT.md).
 
 Saber ships a playable solo PWA (daily mix, practice, Blitz, archive, Dive Log,
-Mix Lab, challenges, stats, presets/game modes) in EN/ES with zero runtime npm
-dependencies, plus live Groups & sessions and an optional custom backend for
-Google accounts, score/progress sync, suggestions and persisted group scores.
+Mix Lab, challenges, stats, presets/game modes) in EN/ES with a dependency-free
+frontend (vanilla JS, self-hosted assets) plus live Groups & sessions and a
+custom backend for Google accounts, score/progress sync, suggestions and
+persisted group scores.
 
 ## Working agreement
 
 - One feature per branch + PR against `main`; Conventional Commits; atomic commits.
-- Every change ships with tests (`tests/*.test.js`) and docs where relevant,
-  keeping the zero-npm-dependency runtime (Node 22+ built-ins only, including
-  `node:sqlite`).
-- No secrets in the repo. Google OAuth credentials and Railway variables live
-  in Railway/host environment variables only.
+- Every change ships with tests (`tests/*.test.js`) and docs where relevant.
+  The client stays dependency-free; the backend has one runtime dependency
+  (`pg` for PostgreSQL) and tests use `pg-mem` so CI needs no database service.
+- No secrets in the repo. Google OAuth credentials, `DATABASE_URL` and other
+  Railway variables live in Railway/host environment variables only.
 
 ## Workstreams
 
@@ -25,9 +26,9 @@ Google accounts, score/progress sync, suggestions and persisted group scores.
 | 2 | Answer units | unit selector/conversion, robust number parsing, tests | merged |
 | 3 | SEO | meta/OG/canonical/hreflang, JSON-LD, sitemap, robots, share image, runtime SITE_URL, tests | merged |
 | 4 | PWA | manifest, icon set, installable app, offline SW, update flow, tests | merged |
-| 5 | Custom backend persistence | SQLite schema/migrations, auth sessions, sync/scores, suggestions, persistent groups/match scores | merged |
+| 5 | Custom backend persistence | PostgreSQL schema/migrations (`pg`), auth sessions, sync/scores, suggestions, persistent groups/match scores | merged |
 | 6 | Google login (custom backend) | same-origin Google OAuth (PKCE/state/nonce), HttpOnly cookie sessions, account UI, graceful unconfigured mode, mock-tested | code merged · live pending Google credentials |
-| 7 | Production hardening + Railway | strict CSP, gzip, shutdown, Dockerfile/railway.json, volume, env vars, live verification | merged · live at https://web-production-66af03c7.up.railway.app |
+| 7 | Production hardening + Railway | strict CSP, gzip, shutdown, Dockerfile/railway.json, Railway Postgres `DATABASE_URL`, env vars, live verification | merged · live at https://web-production-66af03c7.up.railway.app |
 | 8 | Brand identity + icons | VectorCraft logo, favicon/PWA icon set, build script + tests | merged · live |
 
 ## Custom backend (Goals 5–6)
@@ -35,8 +36,10 @@ Google accounts, score/progress sync, suggestions and persisted group scores.
 - `src/migrations/001_init.sql` + `src/db.js`: users, sessions,
   oauth_transactions, daily_results, runs, user_settings, question_suggestions,
   user_presets, tournaments, groups, group_matches. Migrations run idempotently
-  at startup; storage is SQLite via Node's built-in `node:sqlite` on a Railway
-  volume (`DATA_DIR=/data`).
+  at startup; storage is PostgreSQL via the `pg` driver on a Railway Postgres
+  service referenced by `DATABASE_URL=${{Postgres.DATABASE_URL}}`. Local
+  development/tests fall back to an in-process PostgreSQL-compatible engine
+  (`pg-mem`) when `DATABASE_URL` is empty.
 - `src/auth.js`: Google OAuth 2.0 Authorization Code flow with PKCE (S256),
   `state` and OIDC `nonce` bound to a short-lived HttpOnly transaction cookie;
   server-side code exchange with redirects disabled; RS256 ID-token validation
@@ -63,9 +66,10 @@ Google accounts, score/progress sync, suggestions and persisted group scores.
 - Server: `HOST=0.0.0.0` in production, graceful shutdown, structured request
   logs, gzip, strict security headers/CSP, cache policy, body limits, input
   validation, suggestions rate limit, `/api/health` readiness details.
-- Deploy: `railway.json`/`Dockerfile`, healthcheck `/api/health`, restart
-  policy, env vars (`NODE_ENV`, `SITE_URL`, `DATA_DIR`, `LOG_LEVEL`, optional
-  `GOOGLE_CLIENT_ID/SECRET`), persistent volume at `/data`, live smoke tests.
+- Deploy: `railway.json`/`Dockerfile` (`npm ci --omit=dev`), healthcheck
+  `/api/health`, restart policy, env vars (`NODE_ENV`, `SITE_URL`,
+  `DATABASE_URL`, `LOG_LEVEL`, optional `GOOGLE_CLIENT_ID/SECRET`), Railway
+  Postgres service, live smoke tests.
 
 ## Verification matrix
 
@@ -74,7 +78,8 @@ Google accounts, score/progress sync, suggestions and persisted group scores.
 - `npm run questions:validate -- --strict` and
   `npm run questions:rework -- --check --strict`.
 - Live checks after deploy: smoke 10/10, `/api/health` features, `/api/config`
-  shape, group creation + persistence, Google OAuth when credentials exist.
+  shape, Postgres-backed suggestion/group persistence across redeploy, Google
+  OAuth when credentials exist.
 
 ## Remaining external blockers
 
@@ -82,6 +87,6 @@ Google accounts, score/progress sync, suggestions and persisted group scores.
    with redirect URI `<SITE_URL>/api/auth/google/callback` and set
    `GOOGLE_CLIENT_ID` + `GOOGLE_CLIENT_SECRET` on Railway. Code and mock-OIDC
    tests are complete; live Google consent still needs these credentials.
-2. **Railway volume backups**: attach persistent volume at `/data` and enable
-   backup schedules; run a restore drill.
+2. **Postgres backups**: enable/verify Railway Postgres backups and run a
+   restore drill.
 3. **GitHub Actions runners**: shared queueing issue is external to the repo.

@@ -1,6 +1,6 @@
 # Saber — product roadmap (from trends & player evidence, Dec 2026)
 
-> **Status:** PoC v4 ships items 1–6 below in simulated/local form on `main`, plus matcher v2 (accents, word order, articles, abbreviations, plurals, aliases/synonyms, typo tolerance, tappable “did you mean”, rejection of nonsense), EN/ES copy passes and design v4. **Live groups** (rooms with codes/invite links, host-paced synchronized 8-prompt sessions, reveal, final leaderboard + points matrix, rematch, sharing) are merged into `main` and deployed, now with persistent room/match-score storage in the custom SQLite backend. The custom backend also provides Google OAuth accounts, progress/score sync, presets/tournaments sync and stored suggestions. Remaining: real backend crowd counts/percentiles across devices, live Google OAuth credentials, real ads/IAP, more content.
+> **Status:** PoC v4 ships items 1–6 below in simulated/local form on `main`, plus matcher v2 (accents, word order, articles, abbreviations, plurals, aliases/synonyms, typo tolerance, tappable “did you mean”, rejection of nonsense), EN/ES copy passes and design v4. **Live groups** (rooms with codes/invite links, host-paced synchronized 8-prompt sessions, reveal, final leaderboard + points matrix, rematch, sharing) are merged into `main` and deployed, now with persistent room/match-score storage in the custom PostgreSQL backend on Railway. The custom backend also provides Google OAuth accounts, progress/score sync, presets/tournaments sync and stored suggestions. Remaining: real backend crowd counts/percentiles across devices, live Google OAuth credentials, real ads/IAP, more content.
 
 Evidence: `game-miner/studies/daily-trends/TRENDS_BRIEF.md` (review mining of 3,000 word-trivia reviews + 1,903 reviews of trending daily apps + Wordle / NYT Games / Krillion facts). Tags: `[FACT]` from the data, `[SOURCE]` external, `[H]` hypothesis to test.
 
@@ -20,7 +20,7 @@ A **daily knowledge ritual** where you *know it, estimate it, name it* — respe
 ### 1. "Dive log" result screen (percentile + answer distribution) **[needs tiny backend]**
 For every *Name one*: show the tier, **% of players who gave your answer**, and the full list of valid answers with frequencies; overall **"you outscored X% of players today"** + score curve.
 - Why: Krillion's dive log (% outscored, answer frequency, all answers) is the object players screenshot and stream; "rarity flex" is the shareable emotion. `[SOURCE: Wikipedia Krillion; FACT: Farout rarity/points mentions 12.1%]`
-- PoC shortcut: curated weights (already in `public/questions.js` tiers) → simulate distributions locally; then real counts aggregated from the custom backend SQLite store (daily_results/runs/suggestions per day+prompt+answer).
+- PoC shortcut: curated weights (already in `public/questions.js` tiers) → simulate distributions locally; then real counts aggregated from the custom backend PostgreSQL store (daily_results/runs/suggestions per day+prompt+answer).
 - Success: share rate ↑, D1/D7 of daily players ↑.
 
 ### 2. Challenge / compare with a friend
@@ -53,7 +53,7 @@ Krillion's Daily Dive is **7 prompts, almost all naming**; our 4/2/2 mix is more
 - Named group/room with a 6-letter code + invite link (`?group=CODE`); lobby with players and host controls; host picks Classic or Naming and starts a **synchronized 8-prompt session** (same mix/order for everyone).
 - Everyone answers the same question; **server-authoritative scoring** (same logic as solo, including matcher v2 and estimate parsing); answers/points stay hidden until the host reveals; reveal shows the correct answer, your result and **every player's answer + points**; host advances. Public room state exposes only separate public player ids (bearer tokens never leak), and a live session cannot be overwritten by a second start.
 - **Final leaderboard** with winner headline (ties handled), ranked bars and a question-by-question points matrix; host can *Play again* (same mix) or *New mix*; everyone can share the group result + code/link.
-- Bilingual EN/ES, styled with the v4 design; zero-dependency Node `server.js` (static + `/api/groups`, persistent SQLite rooms with 12 h TTL, 40 players/room, completed match score snapshots in `group_matches`), client polls every 1.5 s so it works through the Tailscale HTTPS proxy too.
+- Bilingual EN/ES, styled with the v4 design; Node `server.js` (static + `/api/groups`, persistent PostgreSQL rooms with 12 h TTL, 40 players/room, completed match score snapshots in `group_matches`), client polls every 1.5 s so it works through the Tailscale HTTPS proxy too.
 - Next for this pillar: link group scores to signed-in accounts for device-independent identity, WebSocket/push for instant updates, async duels for friends in different time zones, spectator/chat, and a curated “live pack” of faster questions.
 
 ## Later — after retention is proven

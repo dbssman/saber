@@ -9,10 +9,10 @@ Before/after any deploy, confirm the service variables in Railway:
 
 - [ ] `NODE_ENV=production` (host defaults to `0.0.0.0`, info logs enabled)
 - [ ] `PORT` left to Railway (injected at runtime); `HOST` unset
-- [ ] `SITE_URL=https://<public-domain>` matches the active domain (including
-      custom domains; also used for the Google OAuth redirect URI)
-- [ ] `DATA_DIR=/data` and a Railway volume is mounted at `/data` (SQLite
-      `saber.sqlite` survives deploys/restarts)
+- [ ] `SITE_URL=https://<public-domain>` matches the active domain (also used
+      for the Google OAuth redirect URI)
+- [ ] `DATABASE_URL=${{Postgres.DATABASE_URL}}` references the Railway Postgres
+      service (same project, private networking)
 - [ ] `GOOGLE_CLIENT_ID` + `GOOGLE_CLIENT_SECRET` both set to enable Google
       sign-in, or both empty for local-only mode (never commit the secret)
 - [ ] `LOG_LEVEL` is `info` (or `warn`/`error`; `silent` only if logs ship elsewhere)
@@ -25,12 +25,13 @@ and re-check `/robots.txt` + `/sitemap.xml`.
 ## Pre-deploy / post-deploy verification
 
 ```bash
+npm ci
 npm test                                          # full suite incl. backend.test.js + production.test.js
 npm run questions:validate -- --strict
 npm run questions:rework -- --check --strict
 
-# Local production-like check
-DATA_DIR=/tmp/saber-data NODE_ENV=production HOST=127.0.0.1 PORT=8080 SITE_URL=http://127.0.0.1:8080 \
+# Local production-like check (in-process pg-mem if DATABASE_URL unset)
+NODE_ENV=production HOST=127.0.0.1 PORT=8080 SITE_URL=http://127.0.0.1:8080 \
   node src/server.js
 node scripts/smoke.js http://127.0.0.1:8080
 
@@ -42,13 +43,13 @@ Post-deploy checklist:
 
 - [ ] `GET /api/health` → `200`, `ok:true`, `app:"saber"`, expected `version`,
       `features.auth` matches Google env config, `features.sync:true`,
-      `features.groups:true`, `groups` count from persistent store
+      `features.groups:true`, `groups` count from Postgres
 - [ ] `GET /api/config` → `{ ok:true, authEnabled:<bool>, provider:"google" }`
 - [ ] Smoke passes all 10 checks (health, SEO/PWA shell, robots/sitemap,
       manifest, SW no-cache, og-image, config, gzip, security headers)
 - [ ] Groups persistence: create a room, finish a session, redeploy/restart,
-      confirm the room still serves its final leaderboard and `/data` volume
-      contains `saber.sqlite`
+      confirm the room still serves its final leaderboard and `group_matches`
+      rows exist in Postgres
 - [ ] Auth flow (when Google credentials set): start sign-in → Google consent →
       callback → `saber_session` HttpOnly cookie → `/api/auth/me` returns user;
       sync persists a run (`POST/GET /api/sync`)
@@ -64,28 +65,31 @@ Post-deploy checklist:
 
 | Symptom | First checks | Action |
 |---|---|---|
-| Railway deploy fails / healthcheck times out | Build logs; runtime logs for `Saber failed to start` / `EADDRINUSE`; `PORT` not set manually; `/data` writable by `node` user | Fix env/volume or code, redeploy. Healthcheck is `/api/health`, timeout 30 s. |
+| Railway deploy fails / healthcheck times out | Build logs; runtime logs for `Saber failed to start` / database connection errors; `PORT` not set manually; `DATABASE_URL` reference resolves | Fix env/DB link or code, redeploy. Healthcheck is `/api/health`, timeout 30 s. |
 | Site stale / wrong canonical URLs | `SITE_URL` vs actual domain; `cache-control: no-cache` | Update `SITE_URL`, update Google redirect URI if domain changed, redeploy, rerun smoke. |
+| `/api/health` 500 or API storage errors | Postgres service status; `DATABASE_URL` reference; Railway Postgres logs/connection limits | Restart/verify the Postgres service; ensure `DATABASE_URL=${{Postgres.DATABASE_URL}}`; check pool exhaustion/logs. |
 | Sign-in modal shows "Google sign-in coming soon", `/api/config` says `authEnabled:false` | Both `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` set? Startup warning `partial Google OAuth`? | Set both variables and redeploy. Clear both to intentionally stay local-only. |
 | Google callback fails with `redirect_uri_mismatch` | Google Cloud authorized redirect URI vs `<SITE_URL>/api/auth/google/callback` | Add exact HTTPS callback URI (and localhost for local dev) in Google Cloud Console. |
 | Callback redirects `?auth=error&error=invalid_state` | Clock skew / expired 10 min transaction / browser blocked `saber_oauth` cookie / replay | Retry sign-in from the app; check HTTPS + `SITE_URL` and that cookies are not blocked. |
-| Data disappears after deploy / groups reset | Volume mounted at `/data`, `DATA_DIR=/data`, logs/storage errors | Attach persistent Railway volume at `/data`, redeploy; restore from volume backup if needed. |
-| `/api/suggestions` returns `429 rate_limited` | `Retry-After`; per-IP bucket 30 req/10 min (in-memory per instance) | Wait for window reset; scale single replica or move limiter to shared store. |
+| `/api/suggestions` returns `429 rate_limited` | `Retry-After`; per-IP bucket 30 req/10 min (in-memory per instance) | Wait for window reset; keep one replica or move limiter to shared store. |
 | `/api/suggestions` returns `401 invalid_session` | Stale `saber_session` cookie | Client refreshes `/api/auth/me`; user signs in again. |
 | `/api/sync` returns `401 unauthorized` | No/expired session cookie | Sign in; sessions last 30 days and are revoked on logout. |
-| Need to roll back | Railway Deployments history; recent merges to `main` | Redeploy previous good deployment or revert commit/PR; data schema migrations are additive; verify smoke + health. |
+| Need to roll back | Railway Deployments history; recent merges to `main` | Redeploy previous good deployment or revert commit/PR; schema migrations are additive; verify smoke + health. |
 
 ## Data, backups and secrets
 
-- SQLite data lives on the `/data` Railway volume (`saber.sqlite`, WAL/SHM
-  files). Enable Railway volume backup schedules and periodically test a
-  restore into a separate service/volume.
-- Manual backup: stop writes (or use SQLite `.backup`) and copy the database
-  files off the volume; restore by mounting the volume with the restored file.
-- Google client secret and Railway variables stay in Railway only; never in the
-  repo, `.env.example`, logs or browser JS. Rotate a leaked Google secret in
-  Google Cloud Console and update Railway variables; existing sessions remain
-  valid until expiry/logout unless revoked in `sessions`.
+- All persistent data lives in the Railway Postgres service (`users`,
+  `sessions`, `oauth_transactions`, `daily_results`, `runs`, `user_settings`,
+  `question_suggestions`, `user_presets`, `tournaments`, `groups`,
+  `group_matches`). Configure Postgres backups (Railway volume backup
+  schedules or scheduled `pg_dump`) and periodically test a restore.
+- Manual backup: `pg_dump "$DATABASE_URL" --format=custom --file=saber.dump`
+  from a machine with access (or Railway shell); restore with `pg_restore`.
+- Google client secret, `DATABASE_URL` and other Railway variables stay in
+  Railway only; never in the repo, `.env.example`, logs or browser JS. Rotate a
+  leaked Google secret in Google Cloud Console and update Railway variables;
+  existing sessions remain valid until expiry/logout unless revoked in
+  `sessions`.
 - Account/data deletion: `DELETE /api/auth/account` with `{ "confirm": true }`
   cascades user-owned rows and nulls suggestion ownership; `GET /api/auth/export`
   gives a JSON data export.

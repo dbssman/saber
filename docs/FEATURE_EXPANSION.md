@@ -2,8 +2,8 @@
 
 Status: **implemented** (all phases below shipped on `main`). This document is the source of
 truth for the new data model, scoring rules and UX vocabulary. All copy is bilingual EN/ES
-(natural Spain Spanish for ES) and all runtime additions stay zero-dependency and
-static-host friendly.
+(natural Spain Spanish for ES), all frontend additions stay dependency-free and
+static-host friendly, and server persistence uses the custom PostgreSQL backend.
 
 Shipped bank: **122 published prompts** — `mc` 50, `multi` 14, `numeric` 10, `magnitude` 24,
 `sizing` 8, `rarity` 16. New banks live in `content/bank/{multi,numeric,sizing}.json` and are
@@ -125,7 +125,7 @@ draw with the same builder from a random RNG.
   tournament gets the same round for that day.
 - Stored locally in `localStorage` (`saber.v1`: `customPresets`, `tournaments`) for offline play
   and synced to the custom backend when signed in: `src/sync.js` + `GET/POST /api/sync` persist
-  them in SQLite tables `user_presets` and `tournaments` (`src/migrations/001_init.sql`,
+  them in PostgreSQL tables `user_presets` and `tournaments` (`src/migrations/001_init.sql`,
   owner-scoped by session user). See [BACKEND.md](BACKEND.md).
 
 ## 5. Game modes (opt-in, hot-seat, pure engines in `public/logic.js`)

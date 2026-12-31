@@ -1,17 +1,16 @@
 # Saber — custom backend
 
-Saber's custom backend is the existing zero-dependency Node server (`src/server.js`)
-extended with a built-in SQLite persistence layer (Node's `node:sqlite`,
-`src/db.js`). There is no external backend or auth SaaS dependency: accounts,
-sessions, progress/scores, suggestions, presets, tournaments, live groups and
-finished group-match scores are all stored in one SQLite database managed by
-`src/migrations/001_init.sql`.
+Saber's custom backend is the existing Node server (`src/server.js`) extended
+with PostgreSQL persistence (`src/db.js` + migrations in `src/migrations/`).
+There is no external auth/database SaaS dependency: accounts, sessions,
+progress/scores, suggestions, presets, tournaments, live groups and finished
+group-match scores are stored in the Railway Postgres service (`DATABASE_URL`).
 
-Why this shape: the repo's existing custom backend was the Node API server (with
-in-memory groups); Node 22 ships `node:sqlite` built-in, so the migration keeps
-the zero-npm-dependency runtime, runs as one Railway service with one volume,
-and keeps all game/scoring logic (`public/logic.js`, `src/groups.js`) in its
-existing authoritative place.
+The runtime dependency is the PostgreSQL driver `pg` (frontend/client remains
+dependency-free vanilla JS). Migrations and queries are plain SQL so the same
+schema runs on Railway Postgres and on the in-process PostgreSQL-compatible
+engine (`pg-mem`, devDependency) used for local development/tests when
+`DATABASE_URL` is unset.
 
 ## Persistence and schema
 
@@ -19,11 +18,11 @@ Environment:
 
 | Variable | Purpose |
 |---|---|
-| `DATA_DIR` | Directory containing `saber.sqlite` (Docker image sets `/data`; mount a Railway volume there). |
-| `DATABASE_PATH` | Full SQLite file path override (`:memory:` for ephemeral runs/tests). |
-| default | Production without either variable uses `./.data/saber.sqlite`; development/test uses `:memory:`. |
+| `DATABASE_URL` | PostgreSQL connection URL. On Railway use the Postgres service reference `${{Postgres.DATABASE_URL}}` (private `postgres.railway.internal` networking). |
+| `DATABASE_SSL` / `PGSSLMODE` | Optional `require` if a connection needs TLS (Railway private networking does not). |
+| default (no `DATABASE_URL`) | Local dev/tests use an in-process Postgres-compatible database (`pg-mem`); `:memory:` is fresh per server, named test paths share in-process. |
 
-Migrations in `src/migrations/*.sql` are applied automatically and
+Migrations in `src/migrations/*.sql` (currently `001_init.sql`) are applied
 idempotently at startup (`schema_migrations` records applied versions). Tables:
 
 - `users` — one row per Google account (`google_sub` unique/stable key, email,
@@ -73,8 +72,8 @@ runs, presets, tournaments, syncedAt }`.
 
 `POST /api/sync` accepts JSON up to 64 KB with optional `settings`,
 `dailyResults` (max 400), `runs` (max 400), `presets` (max 50), `tournaments`
-(max 50), `deletedPresets`, `deletedTournaments`. Writes are transactional and
-scoped to the session user id. Deterministic merge rules:
+(max 50), `deletedPresets`, `deletedTournaments`. Writes run in a PostgreSQL
+transaction and are scoped to the session user id. Deterministic merge rules:
 
 | Record | Identity | Rule |
 |---|---|---|
@@ -104,23 +103,26 @@ id }`.
 ## Groups and scores
 
 `src/groups.js` keeps authoritative scoring in Node and persists room state to
-`groups` on every mutation/poll, loading active rooms on startup and deleting
-expired rooms on cleanup. When a host advances past the last question, the
-completed session snapshot is written once to `group_matches` (unique
-`session_id`) with per-question results, totals and winner ids. Rooms still
-expire after 12 h of inactivity; finished match history is retained.
+the PostgreSQL `groups` table on every mutation/poll, loading active rooms on
+startup and deleting expired rooms on cleanup. When a host advances past the
+last question, the completed session snapshot is written once to
+`group_matches` (`ON CONFLICT (session_id) DO NOTHING`) with per-question
+results, totals and winner ids. Rooms still expire after 12 h of inactivity;
+finished match history is retained.
 
 ## Tests
 
-`npm test` includes `tests/backend.test.js`: schema/migration checks, ID-token
-verification negatives, full mock-Google OAuth flow (PKCE/state/nonce/cookies),
-account deletion/export/logout, sync merge rules and validation, suggestions
-persistence/rate limits, and group/score persistence across server restarts.
+`npm test` includes `tests/backend.test.js`: schema/migration checks,
+ID-token verification negatives, full mock-Google OAuth flow
+(PKCE/state/nonce/cookies), account deletion/export/logout, sync merge rules
+and validation, suggestions persistence/rate limits, and group/score
+persistence across server restarts. Tests use `pg-mem` so no local Postgres is
+required; CI runs `npm ci` before `npm test`.
 
 ## Pending external setup
 
 - Google Cloud OAuth 2.0 Web client credentials and authorized redirect URI
   `<SITE_URL>/api/auth/google/callback` are required to enable live Google
   sign-in (set `GOOGLE_CLIENT_ID` + `GOOGLE_CLIENT_SECRET` on Railway).
-- Railway volume at `/data` and `DATA_DIR=/data` are required for durable
-  storage across deploys; configure volume backups.
+- Railway Postgres service connected via `DATABASE_URL=${{Postgres.DATABASE_URL}}`;
+  enable/verify Postgres backups and a restore drill.

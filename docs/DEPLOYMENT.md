@@ -1,49 +1,47 @@
 # Saber — Deployment (Railway + Docker)
 
 **Live:** https://web-production-66af03c7.up.railway.app — Railway project
-`saber` / service `web`, source GitHub `dbssman/saber` `main`. The app runs as
-one zero-dependency Node 22 process with a SQLite database on a persistent
-volume. Custom backend details: [docs/BACKEND.md](BACKEND.md). Runbook:
-[docs/OPERATIONS.md](OPERATIONS.md).
+`saber` / service `web`, source GitHub `dbssman/saber` `main`, with a Railway
+**Postgres** service in the same project. Custom backend details:
+[docs/BACKEND.md](BACKEND.md). Runbook: [docs/OPERATIONS.md](OPERATIONS.md).
 
 ## What ships in this repo
 
 | File | Purpose |
 |---|---|
-| `Dockerfile` | `node:22-alpine` image, `NODE_ENV=production`, `HOST=0.0.0.0`, `PORT=8080`, `DATA_DIR=/data`, copies `package.json`, `src/`, `public/`, creates writable `/data`, runs as `USER node`, `EXPOSE 8080`, `HEALTHCHECK` against `/api/health`. No package installation step (zero runtime dependencies). |
-| `.dockerignore` | Keeps `.git`, `node_modules`, `shots`, `.playwright-mcp`, `.env*`, `content/`, `docs/`, `tests/`, `assets/`, `scripts/`, local `.data`/`data` and editor/OS junk out of the image context. |
+| `Dockerfile` | `node:22-alpine` image, `NODE_ENV=production`, `HOST=0.0.0.0`, `PORT=8080`, copies `package.json` + `package-lock.json`, installs production dependency (`npm ci --omit=dev`, i.e. `pg`), copies `src/` + `public/`, runs as `USER node`, `EXPOSE 8080`, `HEALTHCHECK` against `/api/health`. |
+| `.dockerignore` | Keeps `.git`, `node_modules`, `shots`, `.playwright-mcp`, `.env*`, `content/`, `docs/`, `tests/`, `assets/`, `scripts/` and editor/OS junk out of image context; keeps `package-lock.json`. |
 | `railway.json` | Railway config-as-code: builder `DOCKERFILE`, `dockerfilePath: Dockerfile`, healthcheck `/api/health` (30 s), restart policy `ON_FAILURE` with max 3 retries. |
 | `.env.example` | Documented runtime env vars; no secrets. |
 | `src/server.js` / `src/config.js` | Static PWA/SEO server + custom backend routes (`/api/auth/*`, `/api/sync`, `/api/suggestions`, `/api/groups...`), security headers + strict self-only CSP, gzip, caching, structured logs, graceful shutdown. |
-| `src/db.js` + `src/migrations/001_init.sql` | Built-in `node:sqlite` persistence and idempotent schema migrations. |
+| `src/db.js` + `src/migrations/001_init.sql` | PostgreSQL (`pg`) pool wrapper and idempotent migrations. |
 | `src/auth.js` | Google OAuth + OIDC verification + opaque HttpOnly cookie sessions. |
-| `src/sync.js` | Score/progress settings/presets/tournaments sync merge rules. |
-| `src/groups.js` | Live groups API with persistent rooms and finished match scores. |
-| `scripts/smoke.js` | Zero-dependency live smoke test (`npm run smoke -- <baseUrl>`). |
-| `.github/workflows/ci.yml` | Node 22 CI: `npm test` (includes `tests/backend.test.js` and `tests/production.test.js`) + strict question bank validation/rework checks. |
+| `src/sync.js` | Transactional score/progress settings/presets/tournaments sync merge rules. |
+| `src/groups.js` | Live groups API with PostgreSQL-persisted rooms and finished match scores. |
+| `scripts/smoke.js` | Live smoke test (`npm run smoke -- <baseUrl>`). |
+| `.github/workflows/ci.yml` | Node 22 CI: `npm ci`, `npm test` (includes `tests/backend.test.js` with pg-mem + `tests/production.test.js`) + strict question validation/rework checks. |
 
 ## Railway deployment
 
-Railway runs the `Dockerfile` from `railway.json` and injects `PORT` at runtime.
-The server binds `HOST` (defaults to `0.0.0.0` when `NODE_ENV=production`) and
-`PORT`. Do **not** set `PORT` manually.
+The app runs as a Node service (`web`) and uses a Railway Postgres service in
+the same project over private networking. Railway injects `PORT`; the server
+binds `HOST` (`0.0.0.0` in production) and `PORT`. Do **not** set `PORT`.
 
-### Service variables
+### Service variables (`web`)
 
 | Variable | Value |
 |---|---|
 | `NODE_ENV` | `production` |
 | `SITE_URL` | `https://web-production-66af03c7.up.railway.app` (or custom domain) |
-| `DATA_DIR` | `/data` (must match the Railway volume mount path) |
+| `DATABASE_URL` | `${{Postgres.DATABASE_URL}}` (Railway reference variable to the Postgres service) |
 | `LOG_LEVEL` | `info` (optional; `silent` disables logs) |
 | `GOOGLE_CLIENT_ID` | Google OAuth Web client id (optional; enables sign-in with the secret below) |
 | `GOOGLE_CLIENT_SECRET` | Google OAuth Web client secret (server-only; never exposed via `/api/config` or logs) |
 | `COOKIE_SECURE` | optional `1`/`0`; auto-detects `https://` from `SITE_URL` (leave unset in production) |
 
-`HOST` and `PORT` stay unset on Railway. Attach **one Railway volume mounted at
-`/data`** to the `web` service so `saber.sqlite` (plus WAL files) survives
-deploys and restarts. Enable Railway volume backups (daily + weekly) or take
-scheduled SQLite backups.
+`HOST` and `PORT` stay unset on Railway. The Postgres service is private
+(`postgres.railway.internal`); do not create a public TCP proxy unless needed
+for external admin tooling.
 
 ### Google OAuth setup (live sign-in)
 
@@ -51,14 +49,14 @@ scheduled SQLite backups.
 2. Add authorized redirect URI:
    `https://web-production-66af03c7.up.railway.app/api/auth/google/callback`
    (plus `http://localhost:4173/api/auth/google/callback` for local testing).
-3. Set `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` on Railway and redeploy.
+3. Set `GOOGLE_CLIENT_ID` and `GOOGLE_CLIENT_SECRET` on `web` and redeploy.
 4. Verify `GET /api/config` returns `{ "ok": true, "authEnabled": true,
    "provider": "google" }` and complete a real sign-in; `/api/auth/me` should
    return the Google profile via an HttpOnly `saber_session` cookie.
 
 Without Google credentials, `authEnabled:false` and the app remains fully
-playable local-only. The custom backend auth/sessions/sync/suggestions/groups
-still work anonymously; signed-in features require the Google client.
+playable local-only. Anonymous suggestions and group rooms still persist in
+Postgres; signed-in features require the Google client.
 
 ### Domain setup and custom domain
 
@@ -72,10 +70,10 @@ still work anonymously; signed-in features require the Google client.
 ### Static hosts
 
 `public/` is a static PWA (solo play works offline), but auth, sync,
-suggestions, groups and score persistence require the Node custom backend.
-Static hosting needs `manifest.webmanifest` as `application/manifest+json`,
-`sw.js` with `Cache-Control: no-cache`, and regenerated SEO files via
-`SITE_URL=https://your.domain npm run seo:build`.
+suggestions, groups and score persistence require the Node custom backend plus
+PostgreSQL. Static hosting needs `manifest.webmanifest` as
+`application/manifest+json`, `sw.js` with `Cache-Control: no-cache`, and
+regenerated SEO files via `SITE_URL=https://your.domain npm run seo:build`.
 
 ## Environment variable matrix
 
@@ -85,17 +83,26 @@ Static hosting needs `manifest.webmanifest` as `application/manifest+json`,
 | `PORT` | provided by Railway | `4173` (Docker: `8080`) | Railway injects it; invalid/out-of-range values fall back to `4173`. |
 | `HOST` | optional | `127.0.0.1` dev · `0.0.0.0` production | Leave unset on Railway/Docker. |
 | `SITE_URL` | production: `https://<domain>` | `http://localhost:<PORT>`; `https://$RAILWAY_PUBLIC_DOMAIN` in production if set | Public origin for SEO plus Google OAuth redirect URI. |
-| `DATA_DIR` | production: `/data` | empty | Directory holding `saber.sqlite`; Docker sets `/data`; mount the Railway volume here. |
-| `DATABASE_PATH` | optional | empty | Full path override; `:memory:` for ephemeral runs/tests. |
+| `DATABASE_URL` | production: Postgres URL | empty | Railway Postgres reference `${{Postgres.DATABASE_URL}}`. Empty uses the in-process `pg-mem` dev/test engine (devDependencies installed). |
+| `DATABASE_SSL` / `PGSSLMODE` | optional | unset | Set `require` when TLS is needed (private Railway networking does not require it). |
 | `GOOGLE_CLIENT_ID` | optional | empty | Enables Google login only together with the secret. |
 | `GOOGLE_CLIENT_SECRET` | optional | empty | Server-only OAuth secret; never sent to browsers. |
 | `COOKIE_SECURE` | optional | auto from `SITE_URL` https | Override Secure cookie detection (`1`/`true` or `0`/`false`). |
 | `LOG_LEVEL` | optional | `info` | `debug`, `info`, `warn`, `error`, `silent`. Single-line JSON stdout. |
 | `RAILWAY_PUBLIC_DOMAIN` | auto (Railway) | — | Used as `SITE_URL` fallback in production when `SITE_URL` is unset. |
 
+## Startup and migrations
+
+At startup `src/server.js` opens the PostgreSQL pool and runs idempotent
+migrations from `src/migrations/*.sql` before accepting requests
+(`startServer` awaits `db.ready`). Schema creation uses `IF NOT EXISTS`; new
+migrations get the next numeric prefix and are recorded in
+`schema_migrations`. A connection failure prevents startup so Railway's
+healthcheck reports the failure instead of silently losing data.
+
 ## Healthcheck and runtime behaviour
 
-`GET /api/health` (fast, `Cache-Control: no-store`, no external calls):
+`GET /api/health` (fast, `Cache-Control: no-store`):
 
 ```json
 {
@@ -112,18 +119,19 @@ Static hosting needs `manifest.webmanifest` as `application/manifest+json`,
 - `features.auth` reflects whether `GOOGLE_CLIENT_ID` + `GOOGLE_CLIENT_SECRET`
   are both configured; `features.sync` is true (endpoint requires a session);
   `features.groups` is true and `groups` is the count of active persistent
-  rooms loaded from SQLite.
+  rooms loaded from Postgres.
 - `GET /api/config` returns only `{ ok, authEnabled, provider: "google" }`.
 - Request timeouts: 30 s request / 15 s headers. Graceful shutdown on
   `SIGTERM`/`SIGINT` stops accepting connections, closes idle keep-alive
   sockets, logs `shutdown`/`shutdown complete`, force-closes after ~10 s, and
-  closes the SQLite database.
+  closes the PostgreSQL pool.
 
 ### Security headers, compression and caching
 
 - Every response carries `Content-Security-Policy` (strict self-only
   `connect-src 'self'`; Google avatar images allowed in `img-src`),
-  `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`,
+  `X-Content-Type-Options: nosniff`,
+  `Referrer-Policy: strict-origin-when-cross-origin`,
   `X-Frame-Options: DENY`, `Permissions-Policy`, `Cross-Origin-Opener-Policy:
   same-origin-allow-popups`, and `Strict-Transport-Security` only on HTTPS.
 - Auth cookies are `HttpOnly`, `SameSite=Lax`, `Path=/` (transaction cookie
@@ -142,58 +150,60 @@ headers, cookies and tokens are never logged. `X-Request-Id` is returned.
 
 ## CI/CD flow
 
-1. **Pull requests** → GitHub Actions on Node 22: `npm test` (syntax, logic,
-   units, server, groups, features, SEO, PWA, questions, auth, backend,
-   production hardening/deploy) + `npm run questions:validate -- --strict` +
+1. **Pull requests** → GitHub Actions on Node 22: `npm ci`, `npm test`
+   (syntax, logic, units, server, groups, features, SEO, PWA, questions, auth,
+   backend, production hardening/deploy) +
+   `npm run questions:validate -- --strict` +
    `npm run questions:rework -- --check --strict`.
 2. **Merge to `main`** → Railway GitHub integration auto-deploys the commit.
 3. **Post-deploy**: `npm run smoke -- https://<domain>`; verify `/api/health`
    and `/api/config`; check sign-in when Google credentials are set.
-4. **Secrets**: none in the repo; Google client secret and Railway variables
-   live only in Railway. SQLite lives on the `/data` volume.
+4. **Secrets**: none in the repo; `GOOGLE_CLIENT_SECRET`, `DATABASE_URL` and
+   other Railway variables live only in Railway.
 
-## Local Docker run and smoke test
+## Local run and smoke test
+
+```bash
+# Dev/test without Postgres uses in-process pg-mem (install devDependencies first)
+npm install
+NODE_ENV=development PORT=4173 node src/server.js
+
+# Or against a real local Postgres
+DATABASE_URL=postgresql://localhost:5432/saber node src/server.js
+npm run smoke -- http://localhost:4173
+```
+
+Docker:
 
 ```bash
 docker build -t saber .
 docker run --rm -p 8080:8080 \
   -e SITE_URL=http://localhost:8080 \
-  -v saber-data:/data \
+  -e DATABASE_URL=postgresql://host.docker.internal:5432/saber \
   saber
-
-# another terminal
-curl -s http://localhost:8080/api/health
-npm run smoke -- http://localhost:8080
-```
-
-Without Docker:
-
-```bash
-DATA_DIR=/tmp/saber-data NODE_ENV=production HOST=127.0.0.1 PORT=8080 SITE_URL=http://127.0.0.1:8080 \
-  node src/server.js
-node scripts/smoke.js http://127.0.0.1:8080
 ```
 
 ## Rollback
 
 - **Railway dashboard**: service → Deployments → previous good deployment →
-  Redeploy. The SQLite volume is kept; schema migrations are additive and
-  idempotent.
+  Redeploy. Postgres data is untouched; migrations are additive and idempotent.
 - **Git**: revert the offending commit/PR on `main`; Railway redeploys.
 - **Env-only incident**: fix variables and restart/redeploy (e.g. clear Google
-  credentials to return to local-only auth without losing data).
-- **Data restore**: restore the `/data` volume from a Railway backup, or stop
-  writes and copy `saber.sqlite` (plus `-wal`/`-shm` if present) off the volume.
+  credentials to return to local-only auth without losing data; fix
+  `DATABASE_URL` reference if the Postgres service was recreated).
+- **Data restore**: use Railway Postgres backups or `pg_dump`/`psql` restore.
 
 ## Scaling notes
 
-- One replica is required while SQLite + in-memory rate limiting are used.
-  Static content and gzip caches are in-memory per process.
-- Rate limiting for `POST /api/suggestions` is per instance (30/10 min/IP);
-  auth/session writes are in SQLite. SQLite uses WAL + busy timeout for
-  single-node concurrency.
-- `GET /api/health` makes no external/DB network calls; it reads SQLite
-  synchronously from the local volume.
+- Multiple `web` replicas can share Postgres (sessions/groups/sync/suggestions
+  are all in Postgres). The only per-instance state is the in-memory
+  suggestions rate limiter (30/10 min/IP) and static/gzip memory caches; keep
+  one replica or move rate limiting to a shared store before scaling out.
+- PostgreSQL handles concurrent group/room updates; keep `DATABASE_URL` on the
+  private Railway network.
+- `GET /api/health` reads the current group count and runs expired-room
+  cleanup against PostgreSQL; keep the connection pool warm (server startup
+  already connects).
 
 ## Related docs
 
