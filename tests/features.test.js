@@ -432,4 +432,34 @@ const swSrc = fs.readFileSync(path.join(__dirname, '..', 'public', 'sw.js'), 'ut
 assert.ok(/const SW_VERSION = 'v[7-9]'/.test(swSrc) || /const SW_VERSION = 'v\d{2,}'/.test(swSrc), 'service worker cache version bumped for the expansion');
 console.log('ok UI wiring + bilingual copy for presets, categories, new question types, game modes, custom presets/tournaments');
 
+/* ---------- Supabase cloud-sync schema for user presets & tournaments ---------- */
+const migrationPath = path.join(__dirname, '..', 'supabase', 'migrations', '20261231000001_presets_tournaments.sql');
+assert.ok(fs.existsSync(migrationPath), 'presets/tournaments migration exists');
+const sql = fs.readFileSync(migrationPath, 'utf8');
+const compactSql = sql.replace(/\s+/g, ' ');
+for (const needle of [
+  'create table if not exists public.user_presets',
+  'create table if not exists public.tournaments',
+  'user_id uuid not null references auth.users (id) on delete cascade',
+  "categories text[] not null default array['*']::text[]",
+  "config jsonb not null",
+  'days integer not null check (days between 1 and 14)',
+  'preset_id text not null',
+  'unique (user_id, slug)',
+  'alter table public.user_presets enable row level security',
+  'alter table public.tournaments enable row level security',
+  'for each row execute function public.set_updated_at()'
+]) {
+  assert.ok(compactSql.includes(needle), 'migration contains: ' + needle);
+}
+for (const table of ['user_presets', 'tournaments']) {
+  for (const op of ['select', 'insert', 'update', 'delete']) {
+    assert.ok(new RegExp('create policy "' + table + ': ' + op + ' own"', 'i').test(sql), table + ' has owner ' + op + ' policy');
+  }
+  assert.ok(!new RegExp('grant[^;]*on table public\\.' + table + ' to [^;]*anon', 'i').test(sql), table + ' grants nothing to anon');
+  assert.ok(new RegExp('grant select, insert, update, delete on table public\\.' + table + ' to authenticated', 'i').test(sql), table + ' grants CRUD to authenticated');
+}
+assert.ok(/using \(\(select auth\.uid\(\)\) = user_id\)/.test(sql) && /with check \(\(select auth\.uid\(\)\) = user_id\)/.test(sql), 'RLS policies pin ownership to auth.uid()');
+console.log('ok Supabase migration: user_presets + tournaments schema, owner-only RLS, no anon grants');
+
 console.log('FEATURES-TESTS-OK');
