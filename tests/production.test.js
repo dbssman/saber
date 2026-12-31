@@ -149,16 +149,15 @@ function assertCommonSecurityHeaders(headers, label, expectHsts) {
 
 async function checkSecurityHeaders() {
   // Unit helpers.
+  assert.strictEqual(buildCsp(), BASE_CSP);
   assert.strictEqual(buildCsp(''), BASE_CSP);
-  assert.strictEqual(buildCsp('https://proj.supabase.co/rest/v1'), BASE_CSP.replace("connect-src 'self'", "connect-src 'self' https://proj.supabase.co wss://proj.supabase.co"));
-  assert.ok(buildCsp('http://127.0.0.1:54321').includes("connect-src 'self' http://127.0.0.1:54321 ws://127.0.0.1:54321"));
-  assert.strictEqual(buildCsp('javascript:alert(1)'), BASE_CSP);
+  assert.strictEqual(buildCsp('https://any.example/path'), BASE_CSP, 'CSP is always strict self-only');
   assert.strictEqual(isHttpsRequest({ socket: { encrypted: true }, headers: {} }), true);
   assert.strictEqual(isHttpsRequest({ socket: {}, headers: { 'x-forwarded-proto': 'https' } }), true);
   assert.strictEqual(isHttpsRequest({ socket: {}, headers: { 'x-forwarded-proto': 'https, http' } }), true);
   assert.strictEqual(isHttpsRequest({ socket: {}, headers: { 'x-forwarded-proto': 'http' } }), false);
   assert.strictEqual(isHttpsRequest({ socket: {}, headers: {} }), false);
-  assert.ok(buildSecurityHeaders({ socket: {}, headers: { 'x-forwarded-proto': 'https' } }, '').hasOwnProperty('Strict-Transport-Security'));
+  assert.ok(buildSecurityHeaders({ socket: {}, headers: { 'x-forwarded-proto': 'https' } }).hasOwnProperty('Strict-Transport-Security'));
 
   await withServer({ env: { NODE_ENV: 'test' } }, async (base) => {
     // HTML, static, API, 404/405 all carry headers.
@@ -191,30 +190,25 @@ async function checkSecurityHeaders() {
     assert.ok(httpsRes.headers['strict-transport-security'].startsWith('max-age=31536000'));
   });
 
-  // Supabase configured: CSP adds the derived origin + websocket origin.
-  await withServer({ config: { supabaseUrl: 'https://proj.supabase.co/', supabaseAnonKey: ' public-anon-key ' } }, async (base) => {
+  // Google auth configured: CSP stays self-only; config exposes booleans only.
+  await withServer({ env: { NODE_ENV: 'test', GOOGLE_CLIENT_ID: 'client-id', GOOGLE_CLIENT_SECRET: 'client-secret' } }, async (base) => {
     const res = await rawRequest(base, '/');
-    assert.ok(
-      res.headers['content-security-policy'].includes("connect-src 'self' https://proj.supabase.co wss://proj.supabase.co;"),
-      'CSP includes configured Supabase origin: ' + res.headers['content-security-policy']
-    );
-    assert.ok(!res.headers['content-security-policy'].includes("default-src 'self' https://"));
+    assert.strictEqual(res.headers['content-security-policy'], BASE_CSP, 'CSP remains strict self-only with auth enabled');
+    const configRes = await fetch(base + '/api/config');
+    const configJson = await configRes.json();
+    assert.deepStrictEqual(configJson, { ok: true, authEnabled: true, provider: 'google' });
     const health = await fetch(base + '/api/health');
     const healthJson = await health.json();
     assert.strictEqual(healthJson.features.auth, true);
+    assert.strictEqual(healthJson.features.sync, true);
   });
 
-  // Custom Supabase URL origin derived; partial/invalid config adds nothing.
-  await withServer({ config: { supabaseUrl: 'http://127.0.0.1:54321/path', supabaseAnonKey: 'anon' } }, async (base) => {
-    const res = await rawRequest(base, '/');
-    assert.ok(res.headers['content-security-policy'].includes("connect-src 'self' http://127.0.0.1:54321 ws://127.0.0.1:54321;"));
-    assert.ok(!res.headers['content-security-policy'].includes('/path'));
+  // Partial auth config keeps auth disabled.
+  await withServer({ env: { NODE_ENV: 'test', GOOGLE_CLIENT_ID: 'partial' } }, async (base) => {
+    const configJson = await (await fetch(base + '/api/config')).json();
+    assert.deepStrictEqual(configJson, { ok: true, authEnabled: false, provider: 'google' });
   });
-  await withServer({ config: { supabaseUrl: 'https://partial.supabase.co', supabaseAnonKey: '' } }, async (base) => {
-    const res = await rawRequest(base, '/');
-    assert.strictEqual(res.headers['content-security-policy'], BASE_CSP);
-  });
-  console.log('ok security headers: CSP (static + Supabase origin), nosniff/referrer/permissions/frame/COOP, HSTS over HTTPS only');
+  console.log('ok security headers: strict self-only CSP, nosniff/referrer/permissions/frame/COOP, HSTS over HTTPS only');
 }
 
 /* ---------------- 3. compression + HEAD ---------------- */
@@ -364,14 +358,15 @@ async function checkHealth() {
     assert.strictEqual(health.version, APP_VERSION);
     assert.strictEqual(typeof health.uptime, 'number');
     assert.ok(health.uptime >= 0, 'uptime seconds');
-    assert.deepStrictEqual(health.features, { auth: false, suggestions: true, groups: true });
+    assert.deepStrictEqual(health.features, { auth: false, suggestions: true, groups: true, sync: true });
     assert.strictEqual(health.groups, 0, 'live group count in health');
   });
 
-  await withServer({ config: { supabaseUrl: 'https://proj.supabase.co', supabaseAnonKey: 'anon-key' } }, async (base) => {
+  await withServer({ env: { NODE_ENV: 'test', GOOGLE_CLIENT_ID: 'client-id', GOOGLE_CLIENT_SECRET: 'client-secret' } }, async (base) => {
     const health = await (await fetch(base + '/api/health')).json();
     assert.strictEqual(health.features.auth, true);
     assert.strictEqual(health.features.suggestions, true);
+    assert.strictEqual(health.features.sync, true);
   });
   console.log('ok /api/health: ok/app/now/version/uptime/features + no-store');
 }
@@ -439,8 +434,10 @@ async function checkLogging() {
   // Default logger is silent when NODE_ENV=test; active otherwise.
   const testEnvServer = createSaberServer({ env: { NODE_ENV: 'test' } });
   assert.strictEqual(testEnvServer.logger.enabled, false);
-  const silentEnvServer = createSaberServer({ env: { NODE_ENV: 'production', LOG_LEVEL: 'silent' } });
+  testEnvServer.server.close();
+  const silentEnvServer = createSaberServer({ env: { NODE_ENV: 'production', LOG_LEVEL: 'silent', DATABASE_PATH: ':memory:' } });
   assert.strictEqual(silentEnvServer.logger.enabled, false);
+  silentEnvServer.server.close();
 
   // Integration: request log has method/path/status/duration/requestId and no
   // query string / token leakage.
@@ -545,7 +542,7 @@ async function checkStartServerAndShutdown() {
   // CLI wiring: production default host 0.0.0.0, PORT=0, SIGTERM logs + exits 0.
   const child = spawn(process.execPath, [path.join(ROOT, 'src', 'server.js')], {
     cwd: ROOT,
-    env: { PATH: process.env.PATH || '', NODE_ENV: 'production', PORT: '0', LOG_LEVEL: 'info' },
+    env: { PATH: process.env.PATH || '', NODE_ENV: 'production', PORT: '0', LOG_LEVEL: 'info', DATABASE_PATH: ':memory:' },
     stdio: ['ignore', 'pipe', 'pipe']
   });
   let stdout = '';
@@ -639,8 +636,11 @@ async function checkErrorsAndApi() {
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify({ promptId: 'rar-01', text: 'Okapi', lang: 'en' })
     });
-    assert.strictEqual(suggestion.status, 202);
-    assert.deepStrictEqual(await suggestion.json(), { ok: true, stored: false, reason: 'not_configured' });
+    assert.strictEqual(suggestion.status, 201);
+    const suggestionJson = await suggestion.json();
+    assert.strictEqual(suggestionJson.ok, true);
+    assert.strictEqual(suggestionJson.stored, true);
+    assert.ok(Number.isInteger(suggestionJson.id) && suggestionJson.id > 0);
   });
   console.log('ok 404/405: JSON APIs with Allow + no-store, plain static errors, traversal/null-byte blocked');
 }
@@ -665,7 +665,7 @@ function checkDeployConfig() {
 
   const dockerignore = fs.readFileSync(path.join(ROOT, '.dockerignore'), 'utf8');
   const ignoreLines = dockerignore.split('\n').map((l) => l.trim()).filter((l) => l && !l.startsWith('#'));
-  for (const entry of ['.git', 'node_modules', 'shots', '.playwright-mcp', '.env*', 'content', 'docs', 'tests', 'assets', 'supabase', 'scripts', '~*']) {
+  for (const entry of ['.git', 'node_modules', 'shots', '.playwright-mcp', '.env*', 'content', 'docs', 'tests', 'assets', 'scripts', '~*']) {
     assert.ok(ignoreLines.includes(entry), '.dockerignore excludes ' + entry);
   }
   for (const kept of ['public', 'public/', 'src', 'src/', 'package.json']) {
@@ -687,14 +687,15 @@ function checkDeployConfig() {
     const m = /^([A-Z][A-Z0-9_]*)=(.*)$/.exec(line.trim());
     if (m) envValues[m[1]] = m[2];
   }
-  for (const key of ['NODE_ENV', 'HOST', 'PORT', 'SITE_URL', 'SUPABASE_URL', 'SUPABASE_ANON_KEY', 'LOG_LEVEL']) {
+  for (const key of ['NODE_ENV', 'HOST', 'PORT', 'SITE_URL', 'DATA_DIR', 'DATABASE_PATH', 'GOOGLE_CLIENT_ID', 'GOOGLE_CLIENT_SECRET', 'COOKIE_SECURE', 'LOG_LEVEL']) {
     assert.ok(Object.prototype.hasOwnProperty.call(envValues, key), '.env.example documents ' + key);
   }
-  assert.strictEqual(envValues.SUPABASE_URL, '', 'no Supabase URL secret example');
-  assert.strictEqual(envValues.SUPABASE_ANON_KEY, '', 'no Supabase key secret example');
+  assert.strictEqual(envValues.GOOGLE_CLIENT_SECRET, '', 'no Google client secret example value');
+  assert.strictEqual(envValues.GOOGLE_CLIENT_ID, '', 'no Google client id example value');
   assert.ok(!/eyJ[a-zA-Z0-9_-]{10,}/.test(envExample), 'no JWT in .env.example');
   assert.ok(!/sb_secret_/.test(envExample), 'no secret key in .env.example');
   for (const key of Object.keys(envValues)) {
+    if (key === 'GOOGLE_CLIENT_SECRET') continue;
     assert.ok(!/SERVICE|SECRET|PASSWORD/.test(key), 'no secret env key: ' + key);
   }
   assert.ok(/Railway injects\s+PORT|Railway injects/i.test(envExample) || /Railway/.test(envExample), 'production notes mention Railway');
@@ -708,7 +709,9 @@ function checkDeployConfig() {
 
   assert.ok(pkg.scripts.smoke === 'node scripts/smoke.js', 'smoke npm script');
   assert.strictEqual(pkg.scripts['test:production'], 'node tests/production.test.js');
+  assert.strictEqual(pkg.scripts['test:backend'], 'node tests/backend.test.js');
   assert.ok(pkg.scripts.test.includes('tests/production.test.js'), 'npm test includes production tests');
+  assert.ok(pkg.scripts.test.includes('tests/backend.test.js'), 'npm test includes backend tests');
   assert.strictEqual(Object.keys(pkg.dependencies || {}).length, 0, 'zero runtime dependencies');
   console.log('ok deploy config: Dockerfile, .dockerignore, railway.json, .env.example, CI strict checks, scripts');
 }

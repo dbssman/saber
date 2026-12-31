@@ -1,11 +1,12 @@
-/* Node integration test for the static server + groups route wiring.
+/* Node integration test for the static server + groups/custom backend wiring.
    Run: node tests/server.test.js   (uses global fetch + an ephemeral port)
-   Full live-groups API coverage lives in tests/groups.test.js. */
+   Full live-groups API coverage lives in tests/groups.test.js; backend
+   persistence/auth/sync coverage lives in tests/backend.test.js. */
 'use strict';
 const assert = require('assert');
 const path = require('path');
 const { createSaberServer } = require(path.join(__dirname, '..', 'src', 'server.js'));
-const { loadConfig } = require(path.join(__dirname, '..', 'src', 'config.js'));
+const { loadConfig, getAuthConfig } = require(path.join(__dirname, '..', 'src', 'config.js'));
 
 function checkConfig() {
   const defaults = loadConfig({});
@@ -13,31 +14,36 @@ function checkConfig() {
   assert.strictEqual(defaults.host, '127.0.0.1');
   assert.strictEqual(defaults.nodeEnv, 'development');
   assert.strictEqual(defaults.siteUrl, 'http://localhost:4173');
-  assert.strictEqual(defaults.supabaseUrl, '');
-  assert.strictEqual(defaults.supabaseAnonKey, '');
+  assert.strictEqual(defaults.databasePath, ':memory:');
+  assert.strictEqual(defaults.googleClientId, '');
+  assert.strictEqual(defaults.googleClientSecret, '');
+  assert.deepStrictEqual(getAuthConfig(defaults), { authEnabled: false, provider: 'google' });
 
   const custom = loadConfig({
     PORT: '5000',
     HOST: '0.0.0.0',
     NODE_ENV: 'production',
     SITE_URL: 'https://saber.example',
-    SUPABASE_URL: 'https://project.supabase.co',
-    SUPABASE_ANON_KEY: 'anon-key'
+    DATA_DIR: '/tmp/saber-data',
+    GOOGLE_CLIENT_ID: 'client-123',
+    GOOGLE_CLIENT_SECRET: 'secret-456'
   });
   assert.strictEqual(custom.port, 5000);
   assert.strictEqual(custom.host, '0.0.0.0');
   assert.strictEqual(custom.nodeEnv, 'production');
   assert.strictEqual(custom.siteUrl, 'https://saber.example');
-  assert.strictEqual(custom.supabaseUrl, 'https://project.supabase.co');
-  assert.strictEqual(custom.supabaseAnonKey, 'anon-key');
+  assert.strictEqual(custom.databasePath, path.join('/tmp/saber-data', 'saber.sqlite'));
+  assert.strictEqual(custom.cookieSecure, true);
+  assert.deepStrictEqual(getAuthConfig(custom), { authEnabled: true, provider: 'google' });
   assert.strictEqual(loadConfig({ PORT: '5050' }).siteUrl, 'http://localhost:5050');
+  assert.deepStrictEqual(getAuthConfig(loadConfig({ GOOGLE_CLIENT_ID: 'only-id' })), { authEnabled: false, provider: 'google' });
   console.log('ok config defaults + overrides');
 }
 
 async function main() {
   checkConfig();
   const silentLogger = { debug() {}, info() {}, warn() {}, error() {} };
-  const { server } = createSaberServer({ logger: silentLogger });
+  const { server } = createSaberServer({ env: { NODE_ENV: 'test' }, logger: silentLogger });
   await new Promise((resolve) => server.listen(0, '127.0.0.1', resolve));
   const base = 'http://127.0.0.1:' + server.address().port;
   try {
@@ -68,13 +74,17 @@ async function main() {
     assert.strictEqual(health.app, 'saber');
     assert.strictEqual(health.groups, 0);
     assert.strictEqual(health.features.groups, true);
+    assert.strictEqual(health.features.sync, true);
+    r = await fetch(base + '/api/config');
+    assert.strictEqual(r.status, 200);
+    assert.deepStrictEqual(await r.json(), { ok: true, authEnabled: false, provider: 'google' });
     r = await fetch(base + '/api/groups');
     assert.strictEqual(r.status, 405);
     assert.strictEqual((await r.json()).error, 'method_not_allowed');
     console.log('ok static + health + groups route wiring');
     console.log('SERVER-TESTS-OK');
   } finally {
-    server.close();
+    await new Promise((resolve) => server.close(resolve));
   }
 }
 

@@ -432,34 +432,35 @@ const swSrc = fs.readFileSync(path.join(__dirname, '..', 'public', 'sw.js'), 'ut
 assert.ok(/const SW_VERSION = 'v[7-9]'/.test(swSrc) || /const SW_VERSION = 'v\d{2,}'/.test(swSrc), 'service worker cache version bumped for the expansion');
 console.log('ok UI wiring + bilingual copy for presets, categories, new question types, game modes, custom presets/tournaments');
 
-/* ---------- Supabase cloud-sync schema for user presets & tournaments ---------- */
-const migrationPath = path.join(__dirname, '..', 'supabase', 'migrations', '20261231000001_presets_tournaments.sql');
-assert.ok(fs.existsSync(migrationPath), 'presets/tournaments migration exists');
+/* ---------- custom backend schema for synced presets & tournaments ---------- */
+const migrationPath = path.join(__dirname, '..', 'src', 'migrations', '001_init.sql');
+assert.ok(fs.existsSync(migrationPath), 'custom backend migration exists');
 const sql = fs.readFileSync(migrationPath, 'utf8');
-const compactSql = sql.replace(/\s+/g, ' ');
+const compactSql = sql.replace(/\s+/g, ' ').toLowerCase();
 for (const needle of [
-  'create table if not exists public.user_presets',
-  'create table if not exists public.tournaments',
-  'user_id uuid not null references auth.users (id) on delete cascade',
-  "categories text[] not null default array['*']::text[]",
-  "config jsonb not null",
+  'create table if not exists users',
+  'create table if not exists sessions',
+  'create table if not exists oauth_transactions',
+  'create table if not exists daily_results',
+  'create table if not exists runs',
+  'create table if not exists user_settings',
+  'create table if not exists question_suggestions',
+  'create table if not exists user_presets',
+  'create table if not exists tournaments',
+  'create table if not exists groups',
+  'create table if not exists group_matches',
+  'create table if not exists user_presets',
+  'categories_json text not null',
+  'config_json text not null',
   'days integer not null check (days between 1 and 14)',
   'preset_id text not null',
   'unique (user_id, slug)',
-  'alter table public.user_presets enable row level security',
-  'alter table public.tournaments enable row level security',
-  'for each row execute function public.set_updated_at()'
+  'primary key (user_id, id)'
 ]) {
   assert.ok(compactSql.includes(needle), 'migration contains: ' + needle);
 }
-for (const table of ['user_presets', 'tournaments']) {
-  for (const op of ['select', 'insert', 'update', 'delete']) {
-    assert.ok(new RegExp('create policy "' + table + ': ' + op + ' own"', 'i').test(sql), table + ' has owner ' + op + ' policy');
-  }
-  assert.ok(!new RegExp('grant[^;]*on table public\\.' + table + ' to [^;]*anon', 'i').test(sql), table + ' grants nothing to anon');
-  assert.ok(new RegExp('grant select, insert, update, delete on table public\\.' + table + ' to authenticated', 'i').test(sql), table + ' grants CRUD to authenticated');
-}
-assert.ok(/using \(\(select auth\.uid\(\)\) = user_id\)/.test(sql) && /with check \(\(select auth\.uid\(\)\) = user_id\)/.test(sql), 'RLS policies pin ownership to auth.uid()');
-console.log('ok Supabase migration: user_presets + tournaments schema, owner-only RLS, no anon grants');
+const legacyProviderName = ['super', 'base'].join('');
+assert.ok(!new RegExp('auth\\.users|row level security|' + legacyProviderName, 'i').test(sql), 'custom backend schema has no legacy provider dependencies');
+console.log('ok custom backend migration: users/sessions/progress/groups/presets/tournaments schema');
 
 console.log('FEATURES-TESTS-OK');

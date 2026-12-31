@@ -149,9 +149,11 @@ async function runSmoke(baseUrl, options) {
     assert.ok(headerIncludes(res.headers.get('content-type'), 'application/json'), 'JSON content-type');
     assert.ok(headerIncludes(res.headers.get('cache-control'), 'no-store'), 'no-store cache');
     const raw = await res.text();
-    assert.ok(!/service[_-]?role|SUPABASE_SERVICE|sb_secret_/i.test(raw), 'no service-role/secret fields');
+    assert.ok(!/service[_-]?role|sb_secret_/i.test(raw), 'no service-role/secret fields');
     const body = JSON.parse(raw);
+    assert.strictEqual(body.ok, true, 'ok:true');
     assert.strictEqual(typeof body.authEnabled, 'boolean', 'authEnabled boolean');
+    assert.strictEqual(body.provider, 'google', 'provider google');
     for (const key of Object.keys(body)) {
       assert.ok(!/service|secret/i.test(key), 'no service/secret config key: ' + key);
     }
