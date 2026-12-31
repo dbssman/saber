@@ -248,9 +248,39 @@ function checkHtmlAndClient() {
     assert.ok(pwa.includes(token), 'pwa.js handles ' + token);
   }
   assert.ok(pwa.includes("appendChild(ui)") && pwa.includes("id = 'pwa-ui'"), 'PWA UI is appended outside #app');
+  const app = fs.readFileSync(path.join(PUBLIC, 'app.js'), 'utf8');
+  const stylesCss = fs.readFileSync(path.join(PUBLIC, 'styles.css'), 'utf8');
+  // Unobtrusive update flow: never over a run/modal, snooze on "Not now", fallback reload.
+  for (const token of ['data-view', 'isBusyView', 'isModalOpen', 'saber:ui', 'saber.pwa.updateSnoozedUntil', 'UPDATE_SNOOZE_MS', 'snoozeUpdate', 'syncUpdate', 'pwaUpdateLater', 'pwaUpdating', 'updateFallbackTimer']) {
+    assert.ok(pwa.includes(token), 'pwa.js update flow handles ' + token);
+  }
+  assert.ok(pwa.includes("v === 'play' || v === 'groups'"), 'update/install prompts stay hidden during active play/group sessions');
+  assert.ok(pwa.includes("action === 'later'") && pwa.includes('snoozeUpdate()'), '"Not now" snoozes the update prompt');
+  assert.ok(app.includes('saber:ui') && app.includes('data-view'), 'app.js publishes view/modal changes to the PWA UI');
+  // PWA surfaces use high-contrast light tokens (WCAG AA) instead of the old dark/orange gradient.
+  const pwaUpdateBlock = stylesCss.match(/\.pwa-update \{[\s\S]*?\n\}/);
+  assert.ok(pwaUpdateBlock && pwaUpdateBlock[0].includes('#fffefa') && pwaUpdateBlock[0].includes('color: var(--ink)'), 'update card is light with ink text');
+  assert.ok(!pwaUpdateBlock[0].includes('rgba(255, 138, 85'), 'old orange glow removed from update card');
+  const primaryBlock = stylesCss.match(/\.pwa-btn-primary \{[\s\S]*?\n\}/);
+  assert.ok(primaryBlock && primaryBlock[0].includes('background: #b83817') && primaryBlock[0].includes('color: #fffaf4'), 'update primary button uses solid deep persimmon + cream');
+  function luminance(hex) {
+    const rgb = [1, 3, 5].map((i) => parseInt(hex.slice(i, i + 2), 16) / 255).map((c) => (c <= 0.03928 ? c / 12.92 : Math.pow((c + 0.055) / 1.055, 2.4)));
+    return 0.2126 * rgb[0] + 0.7152 * rgb[1] + 0.0722 * rgb[2];
+  }
+  function contrast(a, b) {
+    const la = luminance(a), lb = luminance(b);
+    return (Math.max(la, lb) + 0.05) / (Math.min(la, lb) + 0.05);
+  }
+  assert.ok(contrast('#b83817', '#fffaf4') >= 4.5, 'update button contrast ≥ 4.5:1');
+  assert.ok(contrast('#1b1712', '#fffdf8') >= 7, 'update card text contrast ≥ 7:1');
+  assert.ok(contrast('#352d24', '#fffdf8') >= 7, 'update ghost button contrast ≥ 7:1');
+  assert.ok(contrast('#9a3316', '#fbe7da') >= 4.5, 'update icon contrast ≥ 4.5:1');
+  for (const key of ['pwaUpdating']) {
+    assert.ok(typeof I18N.en[key] === 'string' && I18N.en[key].trim().length > 0, 'EN PWA string: ' + key);
+    assert.ok(typeof I18N.es[key] === 'string' && I18N.es[key].trim().length > 0, 'ES PWA string: ' + key);
+  }
 
   // app.js handles manifest shortcuts safely.
-  const app = fs.readFileSync(path.join(PUBLIC, 'app.js'), 'utf8');
   assert.ok(app.includes("PARAMS.get('start')") && app.includes("searchParams.delete('start')"), 'app.js handles ?start=daily|practice once and cleans URL');
 
   // i18n keys exist in both EN and ES (logic.test.js also checks full parity).
@@ -268,7 +298,6 @@ function checkHtmlAndClient() {
   assert.ok(app.includes('auth-unavailable-note') && app.includes('aria-disabled="true"'), 'unconfigured Google button is visibly disabled');
   assert.ok(app.includes('function langSwitch()') && app.includes("opt('en', 'langEn', 'EN', 'English')") && app.includes("opt('es', 'langEs', 'ES', 'Español')"), 'language switch renders both EN and ES options');
   assert.ok(app.includes('aria-pressed=') && app.includes('data-lang="'), 'language switch exposes active state + explicit language values');
-  const stylesCss = fs.readFileSync(path.join(PUBLIC, 'styles.css'), 'utf8');
   assert.ok(stylesCss.includes('.lang-switch') && stylesCss.includes('.lang-opt.active'), 'language switch styling exists');
   for (const key of ['langEn', 'langEs', 'signInCta', 'signInAria', 'signInTitle', 'authUnavailableBody', 'authUnavailableBadge']) {
     assert.ok(typeof I18N.en[key] === 'string' && I18N.en[key].trim().length > 0, 'EN UX string: ' + key);

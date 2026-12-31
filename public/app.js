@@ -1794,14 +1794,19 @@
   }
 
   /* ---------------- modals ---------------- */
+  function notifyUiState() {
+    try { document.dispatchEvent(new Event('saber:ui')); } catch (e) {}
+  }
   function closeModal() {
     if (adTimer) { clearInterval(adTimer); adTimer = null; }
     chModal = null;
     authErrorRaw = '';
     document.getElementById('modal-root').innerHTML = '';
+    notifyUiState();
   }
   function openModal(inner) {
     document.getElementById('modal-root').innerHTML = '<div class="modal-backdrop" data-action="modal-close"><div class="modal" data-stop="1"><div class="sheet-handle"></div>' + inner + '</div></div>';
+    notifyUiState();
   }
   function openStore() {
     var n = S.adsToday ? S.adsToday.n : 0;
@@ -2479,8 +2484,14 @@
 
   var lastRenderKey = '';
   var lastPlayPhaseKey = '';
+  function syncViewAttribute() {
+    try {
+      if (document.body) document.body.setAttribute('data-view', view || 'home');
+    } catch (e) {}
+  }
   function render() {
     document.documentElement.lang = S.lang;
+    syncViewAttribute();
     if (view !== 'play') clearTimer();
     var renderKey;
     if (view === 'play' && run) {
@@ -2505,6 +2516,8 @@
     if (view === 'groups' && window.SaberGroups) {
       window.SaberGroups.render(groupRoute);
       groupRoute = null;
+      syncViewAttribute();
+      notifyUiState();
       return;
     }
     if (window.SaberGroups) window.SaberGroups.stop();
@@ -2515,6 +2528,7 @@
     } else if (view === 'divelog' && diveView) renderDiveLog();
     else if (view === 'stats') renderStats();
     else { view = 'home'; renderHome(); }
+    syncViewAttribute();
     // Entrance animations only on real screen/question transitions; in-question
     // repaints (hint, validation, fun vote, language switch) stay rock steady.
     var app = $app();
@@ -2523,6 +2537,7 @@
       if (transition) { void app.offsetWidth; app.classList.add('enter'); }
       else if (answered) { void app.offsetWidth; app.classList.add('answered'); }
     }
+    notifyUiState();
   }
 
   document.addEventListener('click', function (ev) {

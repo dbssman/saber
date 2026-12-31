@@ -1,8 +1,10 @@
 /* Saber — PWA client module (zero dependencies).
    Owns everything that lives outside #app (which app.js morphs in place):
-   - service worker registration (secure contexts only) + update prompt
-     (new worker waits; "Update" posts SKIP_WAITING and reloads once on
-     controllerchange; "Later" hides the bar for this page load);
+   - service worker registration (secure contexts only) + unobtrusive update
+     prompt: a new worker waits; the light update card only appears when the
+     player is not mid-round or in a modal, "Not now" snoozes it for 12 hours
+     (never nags on every reload), and "Update now" posts SKIP_WAITING and
+     reloads once on controllerchange with a short fallback;
    - install pill via beforeinstallprompt, or an iOS "Share → Add to Home Screen"
      hint when running in iOS Safari outside standalone mode;
    - subtle offline indicator driven by window online/offline events.
@@ -13,6 +15,8 @@
 
   var STATE_KEY = 'saber.v1';
   var INSTALL_DISMISS_KEY = 'saber.pwa.installDismissed';
+  var UPDATE_SNOOZE_KEY = 'saber.pwa.updateSnoozedUntil';
+  var UPDATE_SNOOZE_MS = 12 * 60 * 60 * 1000;
   var I18N = window.SABER_I18N || { en: {}, es: {} };
 
   var ui = null;
@@ -24,7 +28,10 @@
   var waitingWorker = null;
   var registration = null;
   var installAvailable = false;
+  var updateReady = false;
   var updateVisible = false;
+  var updateApplying = false;
+  var updateFallbackTimer = null;
   var iosHintOpen = false;
   var reloading = false;
 
@@ -73,6 +80,30 @@
     try { localStorage.setItem(INSTALL_DISMISS_KEY, '1'); } catch (e) {}
   }
 
+  function isUpdateSnoozed() {
+    try {
+      var until = Number(localStorage.getItem(UPDATE_SNOOZE_KEY) || 0);
+      return isFinite(until) && until > Date.now();
+    } catch (e) { return false; }
+  }
+
+  function snoozeUpdate() {
+    try { localStorage.setItem(UPDATE_SNOOZE_KEY, String(Date.now() + UPDATE_SNOOZE_MS)); } catch (e) {}
+  }
+
+  /* Never cover an active run or a modal: app.js mirrors app view into
+     body[data-view] and emits saber:ui whenever the view/modal changes. */
+  function isBusyView() {
+    var v = '';
+    try { v = (document.body && document.body.getAttribute('data-view')) || ''; } catch (e) {}
+    return v === 'play' || v === 'groups';
+  }
+
+  function isModalOpen() {
+    var root = document.getElementById('modal-root');
+    return !!(root && root.firstElementChild);
+  }
+
   function applyTexts() {
     if (!ui) return;
     var nodes = ui.querySelectorAll('[data-pwa-text]');
@@ -90,7 +121,7 @@
     var height = 0;
     if (stack) {
       for (var i = 0; i < stack.children.length; i++) {
-        if (!stack.children[i].hidden) { height = stack.offsetHeight; break; }
+        if (!stack.children[i].hidden) { height = stack.children[i].offsetHeight; break; }
       }
     }
     document.body.style.setProperty('--pwa-inset', height ? (height + 22) + 'px' : '0px');
@@ -118,10 +149,15 @@
       '    <button type="button" class="pwa-btn pwa-btn-ghost" data-pwa-action="ios-close" data-pwa-text="pwaClose"></button>',
       '  </div>',
       '  <div class="pwa-update" id="pwa-update" role="status" aria-live="polite" hidden>',
+      '    <span class="pwa-update-ic" aria-hidden="true">',
+      '      <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">',
+      '        <path d="M20 11a8 8 0 0 0-14.3-3.7L4 9"/><path d="M4 5v4h4"/><path d="M4 13a8 8 0 0 0 14.3 3.7L20 15"/><path d="M20 19v-4h-4"/>',
+      '      </svg>',
+      '    </span>',
       '    <span class="pwa-update-msg" data-pwa-text="pwaUpdate"></span>',
       '    <div class="pwa-update-actions">',
-      '      <button type="button" class="pwa-btn pwa-btn-primary" data-pwa-action="update" data-pwa-text="pwaUpdateNow"></button>',
       '      <button type="button" class="pwa-btn pwa-btn-ghost" data-pwa-action="later" data-pwa-text="pwaUpdateLater"></button>',
+      '      <button type="button" class="pwa-btn pwa-btn-primary" data-pwa-action="update" data-pwa-text="pwaUpdateNow"></button>',
       '    </div>',
       '  </div>',
       '  <div class="pwa-install" id="pwa-install" hidden>',
@@ -150,7 +186,7 @@
 
   function syncInstall() {
     if (!installWrap) return;
-    var show = installAvailable && !updateVisible && !isStandalone() && !isInstallDismissed();
+    var show = installAvailable && !updateVisible && !isBusyView() && !isModalOpen() && !isStandalone() && !isInstallDismissed();
     installWrap.hidden = !show;
     if (!show) {
       iosHintOpen = false;
@@ -158,6 +194,15 @@
     } else if (iosHintOpen && isIos()) {
       iosHint.hidden = false;
     }
+    syncBottomInset();
+  }
+
+  function syncUpdate() {
+    if (!updateBar) return;
+    var show = updateReady && !updateApplying && !isUpdateSnoozed() && !isBusyView() && !isModalOpen();
+    updateBar.hidden = !show;
+    updateVisible = show;
+    syncInstall();
     syncBottomInset();
   }
 
@@ -183,25 +228,49 @@
   function showUpdate(worker) {
     waitingWorker = worker;
     ensureUi();
-    updateVisible = true;
-    if (updateBar) updateBar.hidden = false;
-    syncInstall();
+    updateReady = true;
+    syncUpdate();
   }
 
   function hideUpdate() {
     updateVisible = false;
     if (updateBar) updateBar.hidden = true;
     syncInstall();
+    syncBottomInset();
+  }
+
+  function resetUpdateButton() {
+    if (!updateBar) return;
+    var btn = updateBar.querySelector('[data-action="update"]');
+    if (!btn) return;
+    btn.disabled = false;
+    btn.textContent = t('pwaUpdateNow');
   }
 
   function applyUpdate() {
-    if (!waitingWorker) return;
+    if (!waitingWorker || updateApplying) return;
+    updateApplying = true;
     reloading = true;
+    if (updateBar) {
+      var btn = updateBar.querySelector('[data-action="update"]');
+      if (btn) { btn.disabled = true; btn.textContent = t('pwaUpdating'); }
+    }
     try {
       waitingWorker.postMessage({ type: 'SKIP_WAITING' });
     } catch (e) {
+      updateApplying = false;
       reloading = false;
+      resetUpdateButton();
+      syncUpdate();
+      return;
     }
+    if (updateFallbackTimer) clearTimeout(updateFallbackTimer);
+    updateFallbackTimer = setTimeout(function () {
+      updateFallbackTimer = null;
+      if (!reloading) return;
+      reloading = false;
+      try { location.reload(); } catch (e) {}
+    }, 2000);
   }
 
   function onInstallClick() {
@@ -232,7 +301,7 @@
     else if (action === 'install-dismiss') { dismissInstall(); hideInstall(); }
     else if (action === 'ios-close') { iosHintOpen = false; if (iosHint) iosHint.hidden = true; syncBottomInset(); }
     else if (action === 'update') applyUpdate();
-    else if (action === 'later') hideUpdate();
+    else if (action === 'later') { snoozeUpdate(); hideUpdate(); }
   }
 
   function syncOffline() {
@@ -259,6 +328,7 @@
     sw.addEventListener('controllerchange', function () {
       if (!reloading) return;
       reloading = false;
+      if (updateFallbackTimer) { clearTimeout(updateFallbackTimer); updateFallbackTimer = null; }
       try { location.reload(); } catch (e) {}
     });
     sw.register('/sw.js').then(function (reg) {
@@ -298,8 +368,15 @@
           .observe(document.documentElement, { attributes: true, attributeFilter: ['lang'] });
       } catch (e) {}
     }
+    document.addEventListener('saber:ui', function () {
+      syncUpdate();
+      syncInstall();
+    });
     document.addEventListener('visibilitychange', function () {
-      if (document.visibilityState === 'visible' && registration && navigator.onLine !== false) {
+      if (document.visibilityState !== 'visible') return;
+      syncUpdate();
+      syncInstall();
+      if (registration && navigator.onLine !== false) {
         try { registration.update().catch(function () {}); } catch (e) {}
       }
     });

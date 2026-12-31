@@ -13,11 +13,11 @@ build-time `rsvg-convert` call for the icon PNGs.
 | Icon sources | `assets/icon.svg`, `assets/icon-maskable.svg` | Exported from the VectorCraft master: espresso `#1b1510` tile, cream `#fbf4e6` S, persimmon gradients `#ff8a55 → #d4431f`; the maskable source is full-bleed with the glyph scaled inside the 80 % safe circle |
 | Generated icons | `public/icons/icon-192.png`, `icon-512.png`, `icon-1024.png`, `icon-maskable-192.png`, `icon-maskable-512.png`, `public/apple-touch-icon.png`, `public/favicon-16.png`, `favicon-32.png`, `favicon-48.png`, `favicon.ico`, `favicon.svg` | PNGs exported from VectorCraft (and reproducible via `scripts/build-icons.js` / `npm run icons:build`, which also packs the 16/32/48 PNGs into `favicon.ico` and mirrors `favicon.svg`) |
 | Head wiring | `public/index.html` | `<link rel="icon" href="favicon.ico" sizes="any">`, SVG favicon, 16/32 PNG favicons, `apple-touch-icon` 180×180 (opaque full-bleed), manifest link |
-| Service worker | `public/sw.js` | Versioned precache (`saber-shell-v6`), network-first navigation with cached `index.html` fallback, stale-while-revalidate static assets, `/api/health` offline JSON, UI-controlled `SKIP_WAITING`; bilingual EN/ES offline fallback page |
-| Client PWA module | `public/pwa.js` | Secure-context SW registration, update bar, install pill (`beforeinstallprompt` + iOS Share hint), offline pill; owns `#pwa-ui` outside `#app` |
+| Service worker | `public/sw.js` | Versioned precache (`saber-shell-v9`), network-first navigation with cached `index.html` fallback, stale-while-revalidate static assets, `/api/health` offline JSON, UI-controlled `SKIP_WAITING`; bilingual EN/ES offline fallback page |
+| Client PWA module | `public/pwa.js` | Secure-context SW registration, unobtrusive update card (hidden during runs/modals, 12 h "Not now" snooze), install pill (`beforeinstallprompt` + iOS Share hint), offline pill; owns `#pwa-ui` outside `#app` |
 | Copy | `public/i18n.js` | `pwa*` keys in EN + ES (parity-checked by `tests/logic.test.js`) |
-| Styles | `public/styles.css` | `.pwa-*` components using the design tokens, safe-area insets, below modal z-index, reduced-motion friendly |
-| HTML wiring | `public/index.html` | `<link rel="manifest" href="manifest.webmanifest">`, existing apple/mobile web-app meta tags, `<script src="pwa.js?v=14">` after `app.js` |
+| Styles | `public/styles.css` | Light high-contrast `.pwa-*` surfaces (ink on warm paper, WCAG AA/AAA text and solid deep-persimmon primary button), safe-area insets, below modal z-index, reduced-motion friendly |
+| HTML wiring | `public/index.html` | `<link rel="manifest" href="manifest.webmanifest">`, existing apple/mobile web-app meta tags, `<script src="pwa.js?v=19">` after `app.js` |
 | Server | `src/server.js` | `.webmanifest` → `application/manifest+json; charset=utf-8`; `no-cache` for HTML/JS/CSS/manifest (incl. `sw.js`); 7-day cache for PNG/SVG/ICO/woff2; `Service-Worker-Allowed: /` on `/sw.js` |
 | Shortcuts | `public/app.js` | `?start=daily` / `?start=practice` auto-start once at boot, then strip the `start` param with `history.replaceState` |
 | Tests | `tests/pwa.test.js` | Manifest/icon/HTML/SW static checks, a VM harness exercising the SW fetch strategies, server header checks |
@@ -69,25 +69,31 @@ Cache misses for non-precached static files while offline return `504`.
    whenever the precache list or caching logic changes. `CACHE_NAME` is derived
    from it (`saber-shell-v2`), so `activate` removes the old cache.
 3. If a static asset changed, bump the `?v=` cache-busting query in
-   `public/index.html` (currently `?v=14`) so browsers and the SW refresh it
+   `public/index.html` (currently `?v=19`) so browsers and the SW refresh it
    even before the new worker activates.
 4. Run `npm test` (checks every `PRECACHE` URL maps to a file in `public/`).
 
-Flow for an open tab:
+Flow for an open tab (clean and unobtrusive — never nags or blocks play):
 
 - The browser fetches `/sw.js` (served `no-cache`). When a new worker reaches
-  `installed` while a controller exists, `pwa.js` shows the bottom update bar
-  ("A new version of Saber is ready." · **Update** / **Later**).
-- **Update** posts `{ type: 'SKIP_WAITING' }` to the waiting worker; the worker
-  calls `self.skipWaiting()`, activates, claims clients; `pwa.js` listens for
-  `controllerchange` and reloads the page exactly once (`reloading` guard, no
-  reload loop).
-- **Later** hides the bar for the current page load; the waiting worker is
-  kept, so the bar appears again on the next load/navigation until updated.
+  `installed` while a controller exists, `pwa.js` marks an update ready.
+- The light, high-contrast bottom update card ("A new version is ready." ·
+  **Not now** / **Update now**) only appears in idle views. `app.js` mirrors
+  `body[data-view]` and emits `saber:ui`, so the card is hidden during play,
+  group sessions and open modals; it appears when the player returns home or to
+  a result. Install/update prompts never change layout while hidden.
+- **Update now** posts `{ type: 'SKIP_WAITING' }` to the waiting worker (button
+  switches to "Updating…"); the worker calls `self.skipWaiting()`, activates,
+  claims clients; `pwa.js` reloads once on `controllerchange` with a short
+  fallback reload if needed (`reloading` guard, no reload loop).
+- **Not now** snoozes the prompt for 12 hours in
+  `localStorage['saber.pwa.updateSnoozedUntil']`; the waiting worker is kept,
+  so the update still applies at the next accepted prompt without nagging on
+  every reload.
 - `pwa.js` also calls `registration.update()` when the tab becomes visible
   again while online.
 - First-ever visit: there is no controller yet, so the worker installs and
-  activates normally without showing the update bar; `controllerchange` from
+  activates normally without showing the update card; `controllerchange` from
   the initial `clients.claim()` does not trigger a reload.
 
 ## Offline behaviour
@@ -197,8 +203,9 @@ Manual (Chrome/Edge DevTools):
 5. In the console offline: `fetch('/api/health').then(r => r.json())` →
    `{ ok: false, offline: true }` (status 503).
 6. Update flow: edit `SW_VERSION` to `v2` (and bump `?v=`), restart/reload
-   online. The update bar appears; **Later** hides it; **Update** reloads once
-   into the new version and old `saber-shell-v1` cache is removed.
+   online. The update card appears on home (not mid-round); **Not now** snoozes
+   it for 12 h; **Update now** reloads once into the new version and the old
+   cache is removed.
 7. **Lighthouse → Progressive Web App / Installability** (or Chrome's
    install icon in the address bar): installable, no manifest/SW errors.
 8. iOS: open in Safari (or responsive mode with an iOS UA) → install pill →
