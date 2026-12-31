@@ -280,9 +280,10 @@ function validateSyncPayload(body, options) {
         if (typeof raw.preset !== 'string' || !PRESET_ID_RE.test(raw.preset)) details.push(prefix + '.preset is invalid');
         const score = raw.score;
         const maxScore = raw.maxScore;
-        if (!Number.isInteger(score) || score < 0 || score > 40) details.push(prefix + '.score must be an integer 0-40');
-        if (!Number.isInteger(maxScore) || maxScore < 0 || maxScore > 40) details.push(prefix + '.maxScore must be an integer 0-40');
+        if (!Number.isInteger(score) || score < 0 || score > DAILY_MAX_POINTS) details.push(prefix + '.score must be an integer 0-' + DAILY_MAX_POINTS);
+        if (!Number.isInteger(maxScore) || maxScore <= 0 || maxScore > DAILY_MAX_POINTS) details.push(prefix + '.maxScore must be an integer 1-' + DAILY_MAX_POINTS);
         if (Number.isInteger(score) && Number.isInteger(maxScore) && score > maxScore) details.push(prefix + '.score cannot exceed maxScore');
+        const normalizedDaily = normalizeDailyScale(score, maxScore);
         const marks = raw.marks == null ? [] : raw.marks;
         const items = raw.items == null ? [] : raw.items;
         const answers = raw.answers == null ? [] : raw.answers;
@@ -305,8 +306,8 @@ function validateSyncPayload(body, options) {
         out.dailyResults.push({
           date: raw.date,
           preset: raw.preset,
-          score,
-          maxScore,
+          score: normalizedDaily.score,
+          maxScore: normalizedDaily.maxScore,
           marks,
           items,
           answers,
@@ -334,9 +335,10 @@ function validateSyncPayload(body, options) {
         if (typeof raw.preset !== 'string' || !PRESET_ID_RE.test(raw.preset)) details.push(prefix + '.preset is invalid');
         const score = raw.score;
         const maxScore = raw.maxScore;
-        if (!Number.isInteger(score) || score < 0 || score > 40) details.push(prefix + '.score must be an integer 0-40');
-        if (!Number.isInteger(maxScore) || maxScore < 0 || maxScore > 40) details.push(prefix + '.maxScore must be an integer 0-40');
+        if (!Number.isInteger(score) || score < 0 || score > DAILY_MAX_POINTS) details.push(prefix + '.score must be an integer 0-' + DAILY_MAX_POINTS);
+        if (!Number.isInteger(maxScore) || maxScore < 0 || maxScore > DAILY_MAX_POINTS) details.push(prefix + '.maxScore must be an integer 0-' + DAILY_MAX_POINTS);
         if (Number.isInteger(score) && Number.isInteger(maxScore) && score > maxScore) details.push(prefix + '.score cannot exceed maxScore');
+        const normRun = raw.mode === 'daily' && maxScore > 0 ? normalizeDailyScale(score, maxScore) : { score, maxScore };
         let fun = null;
         if (raw.fun != null) {
           if (typeof raw.fun !== 'boolean') details.push(prefix + '.fun must be a boolean or null');
@@ -350,8 +352,8 @@ function validateSyncPayload(body, options) {
           date: raw.date,
           mode: raw.mode,
           preset: raw.preset,
-          score,
-          maxScore,
+          score: normRun.score,
+          maxScore: normRun.maxScore,
           fun,
           clientUpdatedAt
         });
@@ -409,12 +411,23 @@ function validateSyncPayload(body, options) {
   return { ok: true, value: out };
 }
 
+const DAILY_MAX_POINTS = 40;
+
+function normalizeDailyScale(score, maxScore) {
+  if (!Number.isInteger(score) || !Number.isInteger(maxScore)) return { score, maxScore };
+  if (maxScore === DAILY_MAX_POINTS) return { score, maxScore: DAILY_MAX_POINTS };
+  if (maxScore <= 0) return { score: 0, maxScore: DAILY_MAX_POINTS };
+  const scaled = Math.max(0, Math.min(DAILY_MAX_POINTS, Math.round((score * DAILY_MAX_POINTS) / maxScore)));
+  return { score: scaled, maxScore: DAILY_MAX_POINTS };
+}
+
 function serializeDailyRow(row) {
+  const norm = normalizeDailyScale(row.score, row.max_score);
   return {
     date: row.date,
     preset: row.preset,
-    score: row.score,
-    maxScore: row.max_score,
+    score: norm.score,
+    maxScore: norm.maxScore,
     marks: parseJson(row.marks_json, []),
     items: parseJson(row.items_json, []),
     answers: parseJson(row.answers_json, []),

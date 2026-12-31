@@ -499,4 +499,15 @@ assert.strictEqual(D.mc.find((q) => q.id === 'mc-36').options[0].es, 'Open de Au
 assert.ok(!D.rarity.find((q) => q.id === 'rar-07').prompt.es.includes('planeta o planeta'), 'no duplicated planeta wording');
 console.log('ok i18n parity:', enKeys.length, 'keys,', categories.size, 'categories, Spain Spanish copy checks');
 
+/* ---------- fixed daily max points scale ---------- */
+assert.strictEqual(L.DAILY_PROMPT_COUNT, 8);
+assert.strictEqual(L.POINTS_PER_PROMPT, 5);
+assert.strictEqual(L.DAILY_MAX_POINTS, 40);
+assert.deepStrictEqual(L.normalizeDailyScore(32, 40), { score: 32, max: 40 });
+assert.deepStrictEqual(L.normalizeDailyScore(15, 20), { score: 30, max: 40 });
+assert.deepStrictEqual(L.normalizeDailyScore(12, 15), { score: 32, max: 40 });
+assert.deepStrictEqual(L.normalizeDailyScore(0, 20), { score: 0, max: 40 });
+assert.deepStrictEqual(L.normalizeDailyScore(55, 40), { score: 40, max: 40 });
+console.log('ok fixed daily max points scale: constant 40, legacy/short normalization');
+
 console.log('LOGIC-TESTS-OK');

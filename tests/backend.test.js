@@ -791,6 +791,10 @@ async function checkSync() {
       });
       assert.strictEqual(validated.ok, true);
       assert.strictEqual(validateSyncPayload({ dailyResults: [{ date: '2026-13-40', preset: 'classic', score: 1, maxScore: 40 }] }).ok, false);
+      const scaledSync = validateSyncPayload({ dailyResults: [{ date: '2026-12-28', preset: 'classic', score: 15, maxScore: 20 }] });
+      assert.strictEqual(scaledSync.ok, true);
+      assert.strictEqual(scaledSync.value.dailyResults[0].score, 30);
+      assert.strictEqual(scaledSync.value.dailyResults[0].maxScore, 40);
     });
     console.log('ok sync: settings LWW, daily score/fun/repair rules, idempotent runs, presets/tournaments + tombstones, isolation');
   } finally {

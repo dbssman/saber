@@ -118,6 +118,23 @@
         startDate: t.startDate || null, doneDays: Array.isArray(t.doneDays) ? t.doneDays.filter(function (n) { return Number.isInteger(n) && n >= 0; }) : [], createdAt: t.createdAt || null };
     });
     if (!s.dailyResults || typeof s.dailyResults !== 'object' || Array.isArray(s.dailyResults)) s.dailyResults = {};
+    /* Keep all past and current daily scores on the fixed DAILY_MAX_POINTS (40) scale. */
+    if (s.today && typeof s.today === 'object') {
+      var nt = L.normalizeDailyScore(s.today.score, s.today.max);
+      s.today.score = nt.score; s.today.max = nt.max;
+    }
+    Object.keys(s.dailyResults).forEach(function (dk) {
+      var dr = s.dailyResults[dk];
+      if (!dr || typeof dr !== 'object') return;
+      var nd = L.normalizeDailyScore(dr.score, dr.max);
+      dr.score = nd.score; dr.max = nd.max;
+    });
+    s.history.forEach(function (h) {
+      if (h && h.mode === 'daily') {
+        var nh = L.normalizeDailyScore(h.score, h.max);
+        h.score = nh.score; h.max = nh.max;
+      }
+    });
     if (!L.PRESETS[s.mix] && !s.customPresets.some(function (p) { return p.id === s.mix; })) s.mix = 'classic';
     if (s.category !== 'all' && !L.CATEGORIES[s.category]) s.category = 'all';
     /* Migrate old category-baked presets (geo-*) to a pure preset + category. */
@@ -354,10 +371,12 @@
     var s = kind === 'rarity' ? pick(item.prompt) : pick(item.question);
     return s.length > 56 ? s.slice(0, 55) + '…' : s;
   }
-  function rankFor(score) {
-    if (score >= 34) return t('resRank4');
-    if (score >= 26) return t('resRank3');
-    if (score >= 16) return t('resRank2');
+  function rankFor(score, max) {
+    var m = max || L.DAILY_MAX_POINTS;
+    var pct = m > 0 ? score / m : 0;
+    if (pct >= 0.85) return t('resRank4');
+    if (pct >= 0.65) return t('resRank3');
+    if (pct >= 0.4) return t('resRank2');
     return t('resRank1');
   }
   function toast(msg) {
@@ -630,7 +649,7 @@
 
     html += '<div class="stats">' +
       '<div class="stat' + (S.streak > 0 ? ' hot' : '') + '"><span class="sic">' + icon('flame') + '</span><div class="num">' + esc(streakTxt) + '</div><div class="lbl">' + esc(t('statStreak')) + '</div></div>' +
-      '<div class="stat"><span class="sic">' + icon('star') + '</span><div class="num">' + (S.best || 0) + '<small>/40</small></div><div class="lbl">' + esc(t('statBest')) + '</div></div>' +
+      '<div class="stat"><span class="sic">' + icon('star') + '</span><div class="num">' + (S.best || 0) + '<small>/' + L.DAILY_MAX_POINTS + '</small></div><div class="lbl">' + esc(t('statBest')) + '</div></div>' +
       '<div class="stat"><span class="sic">' + icon('calendar') + '</span><div class="num">' + (S.days || 0) + '</div><div class="lbl">' + esc(t('statDays')) + '</div></div>' +
       '</div>';
 
@@ -958,11 +977,14 @@
 
   function finishRun() {
     clearTimer();
-    var total = 0, max = run.mix.length * 5, marks = [], items = [];
+    var rawTotal = 0, rawMax = run.mix.length * L.POINTS_PER_PROMPT, marks = [], items = [];
     run.answers.forEach(function (a) {
-      total += a.pts; marks.push(L.emojiFor(a.pts, a.max));
+      rawTotal += a.pts; marks.push(L.emojiFor(a.pts, a.max));
       items.push({ kind: a.kind, id: a.id, pts: a.pts, max: a.max });
     });
+    var normDaily = run.isDaily ? L.normalizeDailyScore(rawTotal, rawMax) : null;
+    var total = normDaily ? normDaily.score : rawTotal;
+    var max = normDaily ? normDaily.max : rawMax;
     var tk = todayKey();
     var m = S.metrics;
     m.runs += 1;
@@ -971,9 +993,10 @@
     if (run.mode === 'challenge') m.challengeRuns += 1;
 
     var answersCopy = JSON.parse(JSON.stringify(run.answers));
+    var prevBest = S.best || 0;
     var rv = { isDaily: run.isDaily, mode: run.mode, date: run.date, preset: run.preset, category: run.category, blitz: run.blitz,
       archive: run.archive, challenge: null, tournament: run.tournament ? { id: run.tournament.id, day: run.tournament.day, days: run.tournament.days } : null,
-      score: total, max: max, marks: marks, items: items, answers: answersCopy, fun: null };
+      score: total, max: max, marks: marks, items: items, answers: answersCopy, fun: null, newBest: false };
 
     if (run.isDaily) {
       var prev = S.lastDailyDate;
@@ -984,7 +1007,8 @@
       else { newStreak = 1; }
       if (prev !== tk) { S.days = (S.days || 0) + 1; m.dailies += 1; }
       S.streak = newStreak; S.lastDailyDate = tk;
-      S.best = Math.max(S.best || 0, total);
+      rv.newBest = prevBest > 0 && total > prevBest;
+      S.best = Math.max(prevBest, total);
       S.today = { date: tk, preset: run.preset, category: run.category, score: total, max: max, marks: marks, items: items, answers: answersCopy, fun: null, repair: repair };
       if (!S.dailyResults || typeof S.dailyResults !== 'object') S.dailyResults = {};
       S.dailyResults[tk] = { date: tk, preset: run.preset, category: run.category, score: total, max: max, marks: marks, items: items, answers: answersCopy, fun: null, repair: repair, clientUpdatedAt: new Date().toISOString() };
@@ -1658,7 +1682,7 @@
       '<h1 class="res-title">' + esc(resultTitle(r)) + '</h1>' +
       '<div class="score-ring" style="--p:' + Math.round(100 * r.score / Math.max(1, r.max)) + '"><div class="score-ring-in">' +
       '<div class="result-score">' + r.score + '<small>/' + r.max + '</small></div></div></div>' +
-      '<div class="result-rank">' + esc(rankFor(r.score)) + '</div>' +
+      '<div class="result-rank">' + esc(rankFor(r.score, r.max)) + '</div>' +
       '<div class="result-marks">' + r.marks.join('') + '</div>' +
       '<div class="result-sub">' + esc(resultSubtitle(r)) + '</div>' +
       '</section>';
@@ -1748,7 +1772,7 @@
     html += '<section class="card hero result-hero"><div class="eyebrow">' + esc(t('diveTitle')) + ' · ' + esc(resultEyebrow(dv)) + '</div>' +
       '<div class="score-ring dive" style="--p:' + pct + '"><div class="score-ring-in"><div class="result-score">' + pct + '<small>%</small></div></div></div>' +
       '<div class="result-sub dive-outscored">' + esc(tpl('outscored', { p: pct })) + '</div>' +
-      '<div class="result-sub" style="margin-top:8px">' + dv.score + '/' + dv.max + ' · ' + esc(rankFor(dv.score)) + '</div>' +
+      '<div class="result-sub" style="margin-top:8px">' + dv.score + '/' + dv.max + ' · ' + esc(rankFor(dv.score, dv.max)) + '</div>' +
       '</section>';
     // histogram
     html += '<section class="card tight"><div class="eyebrow" style="margin-bottom:8px">' + esc(t('crowdHist')) + '</div><div class="hist">';
@@ -1846,7 +1870,7 @@
         var avg = arr.length ? Math.round(arr.reduce(function (s, h) { return s + h.score; }, 0) / arr.length * 10) / 10 : null;
         var fv = arr.filter(function (h) { return h.fun != null; });
         var funPct = fv.length ? Math.round(100 * fv.filter(function (h) { return h.fun; }).length / fv.length) + '% (' + fv.length + ')' : '—';
-        html += '<div class="trow mixrow"><span>' + esc(mixName(mx)) + '</span><span>' + arr.length + '</span><span>' + (avg == null ? '—' : avg + '/40') + '</span><span>' + esc(funPct) + '</span></div>';
+        html += '<div class="trow mixrow"><span>' + esc(mixName(mx)) + '</span><span>' + arr.length + '</span><span>' + (avg == null ? '—' : avg + '/' + L.DAILY_MAX_POINTS) + '</span><span>' + esc(funPct) + '</span></div>';
       });
     }
     html += '</section>';
@@ -2404,9 +2428,10 @@
     (data.dailyResults || []).forEach(function (d) {
       if (!d || typeof d.date !== 'string') return;
       var cur = S.dailyResults[d.date];
+      var normD = L.normalizeDailyScore(Number(d.score) || 0, Number(d.maxScore != null ? d.maxScore : d.max) || L.DAILY_MAX_POINTS);
       var incoming = {
         date: d.date, preset: d.preset, category: d.category || (cur && cur.category) || 'all',
-        score: Number(d.score) || 0, max: Number(d.maxScore != null ? d.maxScore : d.max) || 0,
+        score: normD.score, max: normD.max,
         marks: d.marks || [], items: d.items || [], answers: d.answers || [],
         fun: d.fun == null ? null : !!d.fun, repair: d.repair || null,
         clientUpdatedAt: d.clientUpdatedAt || stamp

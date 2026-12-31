@@ -38,6 +38,28 @@
   var MIX_TO_BANK = { mc: 'mc', multi: 'multi', numeric: 'numeric', mag: 'magnitude', sizing: 'sizing', rarity: 'rarity' };
   var BANK_TO_MIX = { mc: 'mc', multi: 'multi', numeric: 'numeric', magnitude: 'mag', sizing: 'sizing', rarity: 'rarity' };
 
+  /* Canonical daily scoring scale: fixed across all days so historical and
+     future daily scores are always comparable on the same 0–40 scale. */
+  var DAILY_PROMPT_COUNT = 8;
+  var POINTS_PER_PROMPT = 5;
+  var DAILY_MAX_POINTS = DAILY_PROMPT_COUNT * POINTS_PER_PROMPT;
+
+  /**
+   * Normalize any daily score onto the fixed DAILY_MAX_POINTS (40) scale.
+   * Standard 8-prompt rounds (max === 40) pass through unchanged; shorter or
+   * legacy rounds with a different max are scaled proportionally and clamped.
+   */
+  function normalizeDailyScore(score, max) {
+    var s = Number(score);
+    var m = Number(max);
+    if (!isFinite(s) || s <= 0) return { score: 0, max: DAILY_MAX_POINTS };
+    if (!isFinite(m) || m <= 0 || m === DAILY_MAX_POINTS) {
+      return { score: Math.max(0, Math.min(DAILY_MAX_POINTS, Math.round(s))), max: DAILY_MAX_POINTS };
+    }
+    var scaled = Math.round((s * DAILY_MAX_POINTS) / m);
+    return { score: Math.max(0, Math.min(DAILY_MAX_POINTS, scaled)), max: DAILY_MAX_POINTS };
+  }
+
   var CATEGORY_IDS = ['geography', 'science', 'history', 'spain', 'world', 'space', 'biology', 'film', 'music', 'sport', 'landmark', 'time', 'everyday'];
   var CATEGORIES = {};
   CATEGORY_IDS.forEach(function (id) { CATEGORIES[id] = { id: id }; });
@@ -1564,6 +1586,8 @@
 
   var api = {
     hashString: hashString, mulberry32: mulberry32, shuffle: shuffle,
+    DAILY_PROMPT_COUNT: DAILY_PROMPT_COUNT, POINTS_PER_PROMPT: POINTS_PER_PROMPT,
+    DAILY_MAX_POINTS: DAILY_MAX_POINTS, normalizeDailyScore: normalizeDailyScore,
     MIX_KINDS: MIX_KINDS, BANK_KINDS: BANK_KINDS, MIX_TO_BANK: MIX_TO_BANK, BANK_TO_MIX: BANK_TO_MIX,
     CATEGORY_IDS: CATEGORY_IDS, CATEGORIES: CATEGORIES,
     PRESETS: PRESETS, PRESET_IDS: PRESET_IDS, PRESET_CATALOG_IDS: PRESET_CATALOG_IDS,
