@@ -1,0 +1,60 @@
+{
+  "version": 1,
+  "seeds": [
+    {
+      "kind": "multi",
+      "category": "world",
+      "categories": ["world", "geography"],
+      "difficulty": 2,
+      "source": "https://www.britannica.com/topic/G7",
+      "sourceTitle": { "en": "Britannica — Group of Seven (G7)", "es": "Britannica — Grupo de los Siete (G7)" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "world:g7-member-nations",
+      "question": { "en": "Which of these nations are members of the G7 group of major economies?", "es": "¿Cuáles de estos países forman parte del G7?" },
+      "options": [
+        { "en": "Canada", "es": "Canadá" },
+        { "en": "Japan", "es": "Japón" },
+        { "en": "Australia", "es": "Australia" },
+        { "en": "Italy", "es": "Italia" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "The G7 comprises Canada, France, Germany, Italy, Japan, the UK and the US; Australia is not a member.", "es": "El G7 reúne a Alemania, Canadá, Estados Unidos, Francia, Italia, Japón y Reino Unido; Australia no es miembro." }
+    },
+    {
+      "kind": "multi",
+      "category": "history",
+      "categories": ["history", "science"],
+      "difficulty": 2,
+      "source": "https://www.britannica.com/event/Industrial-Revolution",
+      "sourceTitle": { "en": "Britannica — 19th-Century Inventions", "es": "Britannica — Inventos del siglo XIX" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "history:nineteenth-century-inventions",
+      "question": { "en": "Which of these technologies were first invented or patented in the 19th century?", "es": "¿Cuáles de estas tecnologías se inventaron o patentaron por primera vez en el siglo XIX?" },
+      "options": [
+        { "en": "Telephone", "es": "Teléfono" },
+        { "en": "Phonograph", "es": "Fonógrafo" },
+        { "en": "Transistor", "es": "Transistor" },
+        { "en": "Morse telegraph", "es": "Telégrafo de Morse" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "The telegraph (1830s–40s), telephone (1876) and phonograph (1877) were 19th-century inventions; the transistor arrived in 1947.", "es": "El telégrafo, el teléfono (1876) y el fonógrafo (1877) son del siglo XIX; el transistor nació en 1947." }
+    },
+    {
+      "kind": "numeric",
+      "category": "world",
+      "categories": ["world", "geography"],
+      "difficulty": 2,
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries_en",
+      "sourceTitle": { "en": "European Union — Member States", "es": "Unión Europea — Estados miembros" },
+      "sourceAccessedAt": "2026-12-31",
+      "asOf": "2026",
+      "reviewAfter": "2028-01-01",
+      "factKey": "world:eu-member-states-count",
+      "answer": 27,
+      "unit": { "en": "member states", "es": "Estados miembros" },
+      "question": { "en": "How many member states belong to the European Union (as of 2026)?", "es": "¿Cuántos Estados miembros forman parte de la Unión Europea (en 2026)?" },
+      "hint": { "en": "Between 20 and 35.", "es": "Entre 20 y 35." },
+      "explain": { "en": "Since the United Kingdom's departure in 2020, the European Union has 27 member states.", "es": "Desde la salida del Reino Unido en 2020, la Unión Europea cuenta con 27 Estados miembros." }
+    }
+  ]
+}

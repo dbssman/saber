@@ -1,0 +1,428 @@
+{
+  "version": 1,
+  "seeds": [
+    {
+      "kind": "multi",
+      "category": "geography",
+      "categories": ["geography", "world"],
+      "difficulty": 1,
+      "source": "https://www.britannica.com/place/Danube-River",
+      "sourceTitle": { "en": "Britannica — Danube River", "es": "Britannica — Río Danubio" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "geo:danube-capitals",
+      "question": { "en": "Which of these European capitals lie on the Danube River?", "es": "¿Cuáles de estas capitales europeas están situadas a orillas del río Danubio?" },
+      "variants": [
+        { "en": "Which of these capital cities does the Danube flow through?", "es": "¿Por cuáles de estas capitales pasa el río Danubio?" }
+      ],
+      "options": [
+        { "en": "Vienna", "es": "Viena" },
+        { "en": "Budapest", "es": "Budapest" },
+        { "en": "Prague", "es": "Praga" },
+        { "en": "Belgrade", "es": "Belgrado" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "The Danube flows through Vienna, Bratislava, Budapest and Belgrade; Prague sits on the Vltava.", "es": "El Danubio pasa por Viena, Bratislava, Budapest y Belgrado; Praga está junto al río Moldava." }
+    },
+    {
+      "kind": "multi",
+      "category": "geography",
+      "categories": ["geography", "world"],
+      "difficulty": 2,
+      "source": "https://www.britannica.com/place/Equator",
+      "sourceTitle": { "en": "Britannica — Equator", "es": "Britannica — Ecuador terrestre" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "geo:equator-countries",
+      "question": { "en": "Which of these countries are crossed by the Equator?", "es": "¿Cuáles de estos países son atravesados por la línea del ecuador?" },
+      "options": [
+        { "en": "Ecuador", "es": "Ecuador" },
+        { "en": "Kenya", "es": "Kenia" },
+        { "en": "Peru", "es": "Perú" },
+        { "en": "Indonesia", "es": "Indonesia" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "The Equator crosses Ecuador, Kenya and Indonesia (among 13 nations), but passes just north of Peru.", "es": "El ecuador atraviesa Ecuador, Kenia e Indonesia (entre 13 países), pero pasa justo al norte de Perú." }
+    },
+    {
+      "kind": "multi",
+      "category": "geography",
+      "categories": ["geography", "world"],
+      "difficulty": 2,
+      "source": "https://www.britannica.com/place/South-America",
+      "sourceTitle": { "en": "Britannica — Landlocked South America", "es": "Britannica — Países sin salida al mar en Sudamérica" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "geo:landlocked-south-america",
+      "question": { "en": "Which of these South American countries are landlocked?", "es": "¿Cuáles de estos países sudamericanos no tienen salida al mar?" },
+      "options": [
+        { "en": "Bolivia", "es": "Bolivia" },
+        { "en": "Paraguay", "es": "Paraguay" },
+        { "en": "Uruguay", "es": "Uruguay" },
+        { "en": "Ecuador", "es": "Ecuador" }
+      ],
+      "correctIndexes": [0, 1],
+      "explain": { "en": "Bolivia and Paraguay are the only two landlocked countries in South America.", "es": "Bolivia y Paraguay son los únicos dos países sin salida al mar de América del Sur." }
+    },
+    {
+      "kind": "multi",
+      "category": "geography",
+      "categories": ["geography", "spain"],
+      "difficulty": 1,
+      "source": "https://www.ign.es/web/ign/portal/ane-datos-geograficos",
+      "sourceTitle": { "en": "IGN — Spain Borders", "es": "IGN — Fronteras de España" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "spain:land-borders",
+      "question": { "en": "Which of these share a land border with Spain?", "es": "¿Cuáles de estos territorios comparten frontera terrestre con España?" },
+      "options": [
+        { "en": "Portugal", "es": "Portugal" },
+        { "en": "Andorra", "es": "Andorra" },
+        { "en": "Morocco", "es": "Marruecos" },
+        { "en": "Italy", "es": "Italia" }
+      ],
+      "correctIndexes": [0, 1, 2],
+      "explain": { "en": "Spain borders Portugal, France, Andorra, Gibraltar and Morocco (at Ceuta, Melilla and Peñón de Vélez).", "es": "España comparte frontera terrestre con Portugal, Francia, Andorra, Gibraltar y Marruecos (en Ceuta y Melilla)." }
+    },
+    {
+      "kind": "multi",
+      "category": "science",
+      "categories": ["science", "everyday"],
+      "difficulty": 1,
+      "source": "https://www.britannica.com/science/noble-gas",
+      "sourceTitle": { "en": "Britannica — Noble Gases", "es": "Britannica — Gases nobles" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "science:noble-gases-set",
+      "question": { "en": "Which of these chemical elements are noble gases?", "es": "¿Cuáles de estos elementos químicos son gases nobles?" },
+      "options": [
+        { "en": "Neon", "es": "Neón" },
+        { "en": "Argon", "es": "Argón" },
+        { "en": "Nitrogen", "es": "Nitrógeno" },
+        { "en": "Krypton", "es": "Kriptón" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Neon, argon and krypton sit in Group 18 (noble gases); nitrogen is in Group 15.", "es": "Neón, argón y kriptón pertenecen al grupo 18 (gases nobles); el nitrógeno es del grupo 15." }
+    },
+    {
+      "kind": "multi",
+      "category": "science",
+      "categories": ["science", "everyday"],
+      "difficulty": 2,
+      "source": "https://www.britannica.com/science/SI-unit",
+      "sourceTitle": { "en": "Britannica — SI Base Units", "es": "Britannica — Unidades básicas del SI" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "science:si-base-units",
+      "question": { "en": "Which of these are official SI base units?", "es": "¿Cuáles de estas son unidades básicas oficiales del Sistema Internacional (SI)?" },
+      "options": [
+        { "en": "Kelvin", "es": "Kelvin" },
+        { "en": "Ampere", "es": "Amperio" },
+        { "en": "Newton", "es": "Newton" },
+        { "en": "Mole", "es": "Mol" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Kelvin, ampere and mole are SI base units; the newton is a derived unit (kg·m/s²).", "es": "Kelvin, amperio y mol son unidades básicas del SI; el newton es una unidad derivada (kg·m/s²)." }
+    },
+    {
+      "kind": "multi",
+      "category": "science",
+      "categories": ["science", "history"],
+      "difficulty": 2,
+      "source": "https://www.nobelprize.org/prizes/facts/nobel-prize-facts/",
+      "sourceTitle": { "en": "Nobel Prize — Multiple Laureates", "es": "Premio Nobel — Múltiples galardonados" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "science:two-time-nobel-laureates",
+      "question": { "en": "Which of these scientists won two Nobel Prizes?", "es": "¿Cuáles de estos científicos ganaron dos Premios Nobel?" },
+      "options": [
+        { "en": "Marie Curie", "es": "Marie Curie" },
+        { "en": "Linus Pauling", "es": "Linus Pauling" },
+        { "en": "Albert Einstein", "es": "Albert Einstein" },
+        { "en": "John Bardeen", "es": "John Bardeen" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Curie (Physics/Chemistry), Pauling (Chemistry/Peace) and Bardeen (two in Physics) won twice; Einstein won once.", "es": "Curie (Física/Química), Pauling (Química/Paz) y Bardeen (dos en Física) ganaron dos veces; Einstein ganó uno." }
+    },
+    {
+      "kind": "multi",
+      "category": "space",
+      "categories": ["space", "science"],
+      "difficulty": 1,
+      "source": "https://science.nasa.gov/solar-system/planets/",
+      "sourceTitle": { "en": "NASA — Planets with Rings", "es": "NASA — Planetas con anillos" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "space:planets-with-rings",
+      "question": { "en": "Which of these Solar System planets have ring systems?", "es": "¿Cuáles de estos planetas del sistema solar tienen sistemas de anillos?" },
+      "options": [
+        { "en": "Saturn", "es": "Saturno" },
+        { "en": "Uranus", "es": "Urano" },
+        { "en": "Venus", "es": "Venus" },
+        { "en": "Jupiter", "es": "Júpiter" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "All four giant planets (Jupiter, Saturn, Uranus and Neptune) have rings; Venus has none.", "es": "Los cuatro planetas gigantes (Júpiter, Saturno, Urano y Neptuno) tienen anillos; Venus no tiene." }
+    },
+    {
+      "kind": "multi",
+      "category": "space",
+      "categories": ["space", "science"],
+      "difficulty": 2,
+      "source": "https://science.nasa.gov/jupiter/moons/",
+      "sourceTitle": { "en": "NASA — Galilean Moons", "es": "NASA — Lunas galileanas" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "space:galilean-moons",
+      "question": { "en": "Which of these are Galilean moons of Jupiter?", "es": "¿Cuáles de estas son lunas galileanas de Júpiter?" },
+      "options": [
+        { "en": "Europa", "es": "Europa" },
+        { "en": "Ganymede", "es": "Ganimedes" },
+        { "en": "Titan", "es": "Titán" },
+        { "en": "Io", "es": "Ío" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Galileo discovered Io, Europa, Ganymede and Callisto around Jupiter; Titan orbits Saturn.", "es": "Galileo descubrió Ío, Europa, Ganimedes y Calisto alrededor de Júpiter; Titán orbita Saturno." }
+    },
+    {
+      "kind": "multi",
+      "category": "space",
+      "categories": ["space", "science"],
+      "difficulty": 2,
+      "source": "https://science.nasa.gov/dwarf-planets/",
+      "sourceTitle": { "en": "NASA — Dwarf Planets", "es": "NASA — Planetas enanos" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "space:iau-dwarf-planets",
+      "question": { "en": "Which of these are officially recognised by the IAU as dwarf planets?", "es": "¿Cuáles de estos están reconocidos oficialmente por la UAI como planetas enanos?" },
+      "options": [
+        { "en": "Pluto", "es": "Plutón" },
+        { "en": "Ceres", "es": "Ceres" },
+        { "en": "Mercury", "es": "Mercurio" },
+        { "en": "Eris", "es": "Eris" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Pluto, Ceres, Eris, Haumea and Makemake are the five IAU-recognised dwarf planets; Mercury is a full planet.", "es": "Plutón, Ceres, Eris, Haumea y Makemake son los cinco planetas enanos reconocidos por la UAI; Mercurio es un planeta." }
+    },
+    {
+      "kind": "multi",
+      "category": "space",
+      "categories": ["space", "history"],
+      "difficulty": 2,
+      "source": "https://www.nasa.gov/mission/apollo-11/",
+      "sourceTitle": { "en": "NASA — Apollo 11 Crew", "es": "NASA — Tripulación del Apolo 11" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "space:apollo-11-moonwalkers",
+      "question": { "en": "Which of these astronauts walked on the Moon during Apollo 11?", "es": "¿Cuáles de estos astronautas caminaron sobre la Luna durante la misión Apolo 11?" },
+      "options": [
+        { "en": "Neil Armstrong", "es": "Neil Armstrong" },
+        { "en": "Buzz Aldrin", "es": "Buzz Aldrin" },
+        { "en": "Michael Collins", "es": "Michael Collins" },
+        { "en": "Yuri Gagarin", "es": "Yuri Gagarin" }
+      ],
+      "correctIndexes": [0, 1],
+      "explain": { "en": "Armstrong and Aldrin landed on the Moon while Michael Collins orbited above in the command module.", "es": "Armstrong y Aldrin alunizaron mientras Michael Collins permanecía en órbita en el módulo de mando." }
+    },
+    {
+      "kind": "multi",
+      "category": "biology",
+      "categories": ["biology", "science"],
+      "difficulty": 1,
+      "source": "https://www.britannica.com/animal/monotreme",
+      "sourceTitle": { "en": "Britannica — Monotremes", "es": "Britannica — Monotremas" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "bio:egg-laying-mammals",
+      "question": { "en": "Which of these mammals lay eggs?", "es": "¿Cuáles de estos mamíferos ponen huevos?" },
+      "options": [
+        { "en": "Platypus", "es": "Ornitorrinco" },
+        { "en": "Echidna", "es": "Equidna" },
+        { "en": "Koala", "es": "Koala" },
+        { "en": "Armadillo", "es": "Armadillo" }
+      ],
+      "correctIndexes": [0, 1],
+      "explain": { "en": "Only monotremes — the platypus and four species of echidna — lay eggs among living mammals.", "es": "Solo los monotremas —el ornitorrinco y las especies de equidna— ponen huevos entre los mamíferos actuales." }
+    },
+    {
+      "kind": "multi",
+      "category": "biology",
+      "categories": ["biology", "science"],
+      "difficulty": 1,
+      "source": "https://www.britannica.com/animal/cetacean",
+      "sourceTitle": { "en": "Britannica — Marine Mammals", "es": "Britannica — Mamíferos marinos" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "bio:marine-mammals-set",
+      "question": { "en": "Which of these marine animals are mammals?", "es": "¿Cuáles de estos animales marinos son mamíferos?" },
+      "options": [
+        { "en": "Orca", "es": "Orca" },
+        { "en": "Manatee", "es": "Manatí" },
+        { "en": "Whale shark", "es": "Tiburón ballena" },
+        { "en": "Sea otter", "es": "Nutria marina" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Orcas, manatees and sea otters are mammals; the whale shark is the world's largest fish.", "es": "Las orcas, los manatíes y las nutrias marinas son mamíferos; el tiburón ballena es el pez más grande del mundo." }
+    },
+    {
+      "kind": "multi",
+      "category": "biology",
+      "categories": ["biology", "everyday"],
+      "difficulty": 2,
+      "source": "https://www.britannica.com/science/blood-group",
+      "sourceTitle": { "en": "Britannica — ABO Blood Groups", "es": "Britannica — Grupos sanguíneos ABO" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "bio:abo-blood-types",
+      "question": { "en": "Which of these are standard blood types in the human ABO system?", "es": "¿Cuáles de estos son grupos sanguíneos estándar del sistema ABO humano?" },
+      "options": [
+        { "en": "A", "es": "A" },
+        { "en": "AB", "es": "AB" },
+        { "en": "C", "es": "C" },
+        { "en": "O", "es": "O" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "The ABO system consists of four blood types: A, B, AB and O (there is no type C).", "es": "El sistema ABO consta de cuatro grupos: A, B, AB y O (no existe el grupo C)." }
+    },
+    {
+      "kind": "multi",
+      "category": "biology",
+      "categories": ["biology", "science"],
+      "difficulty": 2,
+      "source": "https://www.britannica.com/animal/flightless-bird",
+      "sourceTitle": { "en": "Britannica — Flightless Birds", "es": "Britannica — Aves no voladoras" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "bio:flightless-birds-set",
+      "question": { "en": "Which of these birds are flightless?", "es": "¿Cuáles de estas aves no pueden volar?" },
+      "options": [
+        { "en": "Emu", "es": "Emú" },
+        { "en": "Kiwi", "es": "Kiwi" },
+        { "en": "Puffin", "es": "Frailecillo" },
+        { "en": "Cassowary", "es": "Casuario" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Emus, kiwis and cassowaries are flightless ratites; puffins are strong flyers as well as divers.", "es": "Emúes, kiwis y casuarios no vuelan; el frailecillo, en cambio, vuela y bucea con destreza." }
+    },
+    {
+      "kind": "multi",
+      "category": "spain",
+      "categories": ["spain", "geography"],
+      "difficulty": 1,
+      "source": "https://www.ign.es/web/ign/portal/ane-datos-geograficos",
+      "sourceTitle": { "en": "IGN — Balearic Islands", "es": "IGN — Islas Baleares" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "spain:balearic-islands-set",
+      "question": { "en": "Which of these islands belong to Spain's Balearic Islands?", "es": "¿Cuáles de estas islas pertenecen a las Islas Baleares?" },
+      "options": [
+        { "en": "Menorca", "es": "Menorca" },
+        { "en": "Formentera", "es": "Formentera" },
+        { "en": "Lanzarote", "es": "Lanzarote" },
+        { "en": "Ibiza", "es": "Ibiza" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Mallorca, Menorca, Ibiza and Formentera are the main Balearic Islands; Lanzarote is in the Canary Islands.", "es": "Mallorca, Menorca, Ibiza y Formentera son las principales Baleares; Lanzarote pertenece a Canarias." }
+    },
+    {
+      "kind": "multi",
+      "category": "spain",
+      "categories": ["spain", "world"],
+      "difficulty": 1,
+      "source": "https://www.congreso.es/consti/",
+      "sourceTitle": { "en": "Constitución Española — Lenguas cooficiales", "es": "Constitución Española — Lenguas cooficiales" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "spain:coofficial-languages",
+      "question": { "en": "Which of these languages have co-official status in autonomous communities of Spain?", "es": "¿Cuáles de estas lenguas tienen estatus cooficial en comunidades autónomas de España?" },
+      "options": [
+        { "en": "Basque (Euskara)", "es": "Euskera" },
+        { "en": "Galician", "es": "Gallego" },
+        { "en": "Portuguese", "es": "Portugués" },
+        { "en": "Catalan / Valencian", "es": "Catalán / Valenciano" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Basque, Galician, Catalan/Valencian and Aranese (Occitan) are co-official in their respective regions; Portuguese is not.", "es": "El euskera, el gallego, el catalán/valenciano y el aranés son cooficiales en sus territorios; el portugués no." }
+    },
+    {
+      "kind": "multi",
+      "category": "spain",
+      "categories": ["spain", "landmark"],
+      "difficulty": 2,
+      "source": "https://whc.unesco.org/en/statesparties/es",
+      "sourceTitle": { "en": "UNESCO — World Heritage in Spain", "es": "UNESCO — Patrimonio Mundial en España" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "spain:gaudi-barcelona-works",
+      "question": { "en": "Which of these Barcelona landmarks were designed by Antoni Gaudí?", "es": "¿Cuáles de estos monumentos de Barcelona fueron diseñados por Antoni Gaudí?" },
+      "options": [
+        { "en": "Casa Batlló", "es": "Casa Batlló" },
+        { "en": "Park Güell", "es": "Park Güell" },
+        { "en": "Palau de la Música Catalana", "es": "Palau de la Música Catalana" },
+        { "en": "Casa Milà (La Pedrera)", "es": "Casa Milà (La Pedrera)" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Gaudí designed Casa Batlló, Park Güell and La Pedrera; the Palau de la Música was designed by Lluís Domènech i Montaner.", "es": "Gaudí diseñó la Casa Batlló, el Park Güell y La Pedrera; el Palau de la Música es obra de Lluís Domènech i Montaner." }
+    },
+    {
+      "kind": "multi",
+      "category": "spain",
+      "categories": ["spain", "geography"],
+      "difficulty": 2,
+      "source": "https://www.ign.es/web/ign/portal/ane-datos-geograficos",
+      "sourceTitle": { "en": "IGN — Rivers of Spain", "es": "IGN — Ríos de España" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "spain:atlantic-rivers",
+      "question": { "en": "Which of these major Iberian rivers empty into the Atlantic Ocean?", "es": "¿Cuáles de estos grandes ríos ibéricos desembocan en el océano Atlántico?" },
+      "options": [
+        { "en": "Tagus (Tajo)", "es": "Tajo" },
+        { "en": "Guadalquivir", "es": "Guadalquivir" },
+        { "en": "Ebro", "es": "Ebro" },
+        { "en": "Douro (Duero)", "es": "Duero" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "The Tagus, Guadalquivir and Douro flow into the Atlantic; the Ebro empties into the Mediterranean.", "es": "El Tajo, el Guadalquivir y el Duero desembocan en el Atlántico; el Ebro vierte al Mediterráneo." }
+    },
+    {
+      "kind": "multi",
+      "category": "history",
+      "categories": ["history", "world"],
+      "difficulty": 1,
+      "source": "https://www.britannica.com/topic/Seven-Wonders-of-the-World",
+      "sourceTitle": { "en": "Britannica — Seven Wonders of the Ancient World", "es": "Britannica — Siete maravillas del mundo antiguo" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "history:ancient-wonders-set",
+      "question": { "en": "Which of these were among the Seven Wonders of the Ancient World?", "es": "¿Cuáles de estos monumentos formaban parte de las Siete Maravillas del Mundo Antiguo?" },
+      "options": [
+        { "en": "Great Pyramid of Giza", "es": "Gran Pirámide de Guiza" },
+        { "en": "Colossus of Rhodes", "es": "Coloso de Rodas" },
+        { "en": "Roman Colosseum", "es": "Coliseo de Roma" },
+        { "en": "Lighthouse of Alexandria", "es": "Faro de Alejandría" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Giza, Rhodes and Alexandria were on the classical list; the Colosseum was built later (completed 80 CE).", "es": "Guiza, Rodas y Alejandría integraban la lista clásica; el Coliseo se terminó más tarde (año 80 d. C.)." }
+    },
+    {
+      "kind": "multi",
+      "category": "history",
+      "categories": ["history", "world"],
+      "difficulty": 2,
+      "source": "https://www.britannica.com/event/Renaissance",
+      "sourceTitle": { "en": "Britannica — Italian Renaissance", "es": "Britannica — Renacimiento italiano" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "history:renaissance-masters",
+      "question": { "en": "Which of these artists were key figures of the Italian High Renaissance?", "es": "¿Cuáles de estos artistas fueron figuras clave del Alto Renacimiento italiano?" },
+      "options": [
+        { "en": "Leonardo da Vinci", "es": "Leonardo da Vinci" },
+        { "en": "Michelangelo", "es": "Miguel Ángel" },
+        { "en": "Raphael", "es": "Rafael" },
+        { "en": "Rembrandt", "es": "Rembrandt" }
+      ],
+      "correctIndexes": [0, 1, 2],
+      "explain": { "en": "Leonardo, Michelangelo and Raphael defined the Italian High Renaissance; Rembrandt was a 17th-century Dutch Baroque master.", "es": "Leonardo, Miguel Ángel y Rafael definieron el Alto Renacimiento italiano; Rembrandt fue un maestro barroco neerlandés del siglo XVII." }
+    },
+    {
+      "kind": "multi",
+      "category": "world",
+      "categories": ["world", "geography"],
+      "difficulty": 1,
+      "source": "https://european-union.europa.eu/institutions-law-budget/euro/countries-using-euro_en",
+      "sourceTitle": { "en": "European Union — Eurozone", "es": "Unión Europea — Zona euro" },
+      "sourceAccessedAt": "2026-12-31",
+      "asOf": "2026",
+      "reviewAfter": "2028-01-01",
+      "factKey": "world:eurozone-members",
+      "question": { "en": "Which of these European countries use the euro as their official currency?", "es": "¿Cuáles de estos países europeos utilizan el euro como moneda oficial?" },
+      "options": [
+        { "en": "Finland", "es": "Finlandia" },
+        { "en": "Croatia", "es": "Croacia" },
+        { "en": "Sweden", "es": "Suecia" },
+        { "en": "Ireland", "es": "Irlanda" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Finland, Ireland and Croatia (since 2023) use the euro; Sweden uses the Swedish krona.", "es": "Finlandia, Irlanda y Croacia (desde 2023) usan el euro; Suecia mantiene la corona sueca." }
+    }
+  ]
+}

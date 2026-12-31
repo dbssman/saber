@@ -1,0 +1,423 @@
+{
+  "version": 1,
+  "seeds": [
+    {
+      "kind": "multi",
+      "category": "world",
+      "categories": ["world", "history"],
+      "difficulty": 2,
+      "source": "https://www.un.org/securitycouncil/content/current-members",
+      "sourceTitle": { "en": "UN Security Council Permanent Members", "es": "Miembros permanentes del Consejo de Seguridad de la ONU" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "world:unsc-permanent-members",
+      "question": { "en": "Which of these countries are permanent members of the UN Security Council?", "es": "¿Cuáles de estos países son miembros permanentes del Consejo de Seguridad de la ONU?" },
+      "options": [
+        { "en": "France", "es": "Francia" },
+        { "en": "China", "es": "China" },
+        { "en": "Germany", "es": "Alemania" },
+        { "en": "United Kingdom", "es": "Reino Unido" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "The five permanent members are China, France, Russia, the United Kingdom and the United States.", "es": "Los cinco miembros permanentes son China, Francia, Rusia, Reino Unido y Estados Unidos." }
+    },
+    {
+      "kind": "multi",
+      "category": "world",
+      "categories": ["world", "geography"],
+      "difficulty": 2,
+      "source": "https://www.un.org/en/our-work/official-languages",
+      "sourceTitle": { "en": "UN Official Languages", "es": "Idiomas oficiales de la ONU" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "world:un-official-languages-set",
+      "question": { "en": "Which of these are official languages of the United Nations?", "es": "¿Cuáles de estos son idiomas oficiales de las Naciones Unidas?" },
+      "options": [
+        { "en": "Arabic", "es": "Árabe" },
+        { "en": "Spanish", "es": "Español" },
+        { "en": "Portuguese", "es": "Portugués" },
+        { "en": "Russian", "es": "Ruso" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "The six UN official languages are Arabic, Chinese, English, French, Russian and Spanish.", "es": "Los seis idiomas oficiales de la ONU son árabe, chino, español, francés, inglés y ruso." }
+    },
+    {
+      "kind": "multi",
+      "category": "film",
+      "categories": ["film", "world"],
+      "difficulty": 1,
+      "source": "https://www.britannica.com/biography/Hayao-Miyazaki",
+      "sourceTitle": { "en": "Britannica — Hayao Miyazaki", "es": "Britannica — Hayao Miyazaki" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "film:miyazaki-directed",
+      "question": { "en": "Which of these animated films were directed by Hayao Miyazaki?", "es": "¿Cuáles de estas películas de animación fueron dirigidas por Hayao Miyazaki?" },
+      "options": [
+        { "en": "Spirited Away", "es": "El viaje de Chihiro" },
+        { "en": "My Neighbor Totoro", "es": "Mi vecino Totoro" },
+        { "en": "Grave of the Fireflies", "es": "La tumba de las luciérnagas" },
+        { "en": "Princess Mononoke", "es": "La princesa Mononoke" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Miyazaki directed Spirited Away, Totoro and Princess Mononoke; Grave of the Fireflies was directed by Isao Takahata.", "es": "Miyazaki dirigió El viaje de Chihiro, Totoro y Mononoke; La tumba de las luciérnagas fue dirigida por Isao Takahata." }
+    },
+    {
+      "kind": "multi",
+      "category": "film",
+      "categories": ["film", "history"],
+      "difficulty": 2,
+      "source": "https://www.oscars.org/oscars/ceremonies",
+      "sourceTitle": { "en": "Academy Awards — 11-Oscar Films", "es": "Premios Óscar — Películas con 11 premios" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "film:eleven-oscar-winners",
+      "question": { "en": "Which of these films won a record-tying 11 Academy Awards?", "es": "¿Cuáles de estas películas ganaron el récord compartido de 11 premios Óscar?" },
+      "options": [
+        { "en": "Ben-Hur (1959)", "es": "Ben-Hur (1959)" },
+        { "en": "Titanic (1997)", "es": "Titanic (1997)" },
+        { "en": "The Godfather (1972)", "es": "El padrino (1972)" },
+        { "en": "The Return of the King (2003)", "es": "El retorno del rey (2003)" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Only Ben-Hur, Titanic and The Lord of the Rings: The Return of the King have won 11 Oscars.", "es": "Solo Ben-Hur, Titanic y El Señor de los Anillos: El retorno del rey han ganado 11 premios Óscar." }
+    },
+    {
+      "kind": "multi",
+      "category": "music",
+      "categories": ["music", "everyday"],
+      "difficulty": 1,
+      "source": "https://www.britannica.com/art/stringed-instrument",
+      "sourceTitle": { "en": "Britannica — Orchestral Strings", "es": "Britannica — Cuerda frotada" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "music:bowed-string-instruments",
+      "question": { "en": "Which of these are standard bowed string instruments in a symphony orchestra?", "es": "¿Cuáles de estos son instrumentos estándar de cuerda frotada en una orquesta sinfónica?" },
+      "options": [
+        { "en": "Viola", "es": "Viola" },
+        { "en": "Cello", "es": "Violonchelo" },
+        { "en": "Oboe", "es": "Oboe" },
+        { "en": "Double bass", "es": "Contrabajo" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Violin, viola, cello and double bass form the orchestral string section; the oboe is a woodwind.", "es": "Violín, viola, violonchelo y contrabajo forman la cuerda frotada; el oboe es de viento madera." }
+    },
+    {
+      "kind": "multi",
+      "category": "music",
+      "categories": ["music", "history"],
+      "difficulty": 1,
+      "source": "https://www.britannica.com/topic/the-Beatles",
+      "sourceTitle": { "en": "Britannica — The Beatles", "es": "Britannica — The Beatles" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "music:beatles-members",
+      "question": { "en": "Which of these musicians were members of The Beatles?", "es": "¿Cuáles de estos músicos formaron parte de The Beatles?" },
+      "options": [
+        { "en": "George Harrison", "es": "George Harrison" },
+        { "en": "Ringo Starr", "es": "Ringo Starr" },
+        { "en": "Keith Richards", "es": "Keith Richards" },
+        { "en": "Paul McCartney", "es": "Paul McCartney" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "The Beatles were John Lennon, Paul McCartney, George Harrison and Ringo Starr; Keith Richards is in The Rolling Stones.", "es": "The Beatles eran John Lennon, Paul McCartney, George Harrison y Ringo Starr; Keith Richards es de The Rolling Stones." }
+    },
+    {
+      "kind": "multi",
+      "category": "music",
+      "categories": ["music", "history"],
+      "difficulty": 2,
+      "source": "https://www.britannica.com/art/classical-music",
+      "sourceTitle": { "en": "Britannica — Classical & Baroque Composers", "es": "Britannica — Compositores alemanes" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "music:german-born-composers",
+      "question": { "en": "Which of these famous composers were born in present-day Germany?", "es": "¿Cuáles de estos célebres compositores nacieron en la actual Alemania?" },
+      "options": [
+        { "en": "Johann Sebastian Bach", "es": "Johann Sebastian Bach" },
+        { "en": "Ludwig van Beethoven", "es": "Ludwig van Beethoven" },
+        { "en": "Frédéric Chopin", "es": "Frédéric Chopin" },
+        { "en": "Johannes Brahms", "es": "Johannes Brahms" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Bach (Eisenach), Beethoven (Bonn) and Brahms (Hamburg) were born in Germany; Chopin was born in Poland.", "es": "Bach (Eisenach), Beethoven (Bonn) y Brahms (Hamburgo) nacieron en Alemania; Chopin nació en Polonia." }
+    },
+    {
+      "kind": "multi",
+      "category": "sport",
+      "categories": ["sport", "world"],
+      "difficulty": 1,
+      "source": "https://www.britannica.com/sports/Grand-Slam-tennis",
+      "sourceTitle": { "en": "Britannica — Tennis Grand Slam", "es": "Britannica — Grand Slam de tenis" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "sport:tennis-grand-slams",
+      "question": { "en": "Which of these tournaments are part of tennis's four Grand Slams?", "es": "¿Cuáles de estos torneos forman parte de los cuatro Grand Slams del tenis?" },
+      "options": [
+        { "en": "Roland-Garros", "es": "Roland Garros" },
+        { "en": "Wimbledon", "es": "Wimbledon" },
+        { "en": "Indian Wells", "es": "Indian Wells" },
+        { "en": "Australian Open", "es": "Abierto de Australia" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "The four Grand Slams are Australian Open, Roland-Garros, Wimbledon and the US Open; Indian Wells is a Masters 1000.", "es": "Los cuatro Grand Slams son Australia, Roland Garros, Wimbledon y el US Open; Indian Wells es un Masters 1000." }
+    },
+    {
+      "kind": "multi",
+      "category": "sport",
+      "categories": ["sport", "world"],
+      "difficulty": 1,
+      "source": "https://www.fifa.com/tournaments/mens/worldcup",
+      "sourceTitle": { "en": "FIFA — World Cup Winners", "es": "FIFA — Campeones del Mundial" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "sport:world-cup-winners-set",
+      "question": { "en": "Which of these nations have won the men's FIFA World Cup?", "es": "¿Cuáles de estas selecciones han ganado el Mundial masculino de fútbol de la FIFA?" },
+      "options": [
+        { "en": "Uruguay", "es": "Uruguay" },
+        { "en": "Spain", "es": "España" },
+        { "en": "Netherlands", "es": "Países Bajos" },
+        { "en": "Argentina", "es": "Argentina" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Uruguay (2), Spain (1) and Argentina (3) have lifted the trophy; the Netherlands reached three finals without winning.", "es": "Uruguay (2), España (1) y Argentina (3) han ganado el Mundial; Países Bajos perdió tres finales." }
+    },
+    {
+      "kind": "multi",
+      "category": "sport",
+      "categories": ["sport", "spain"],
+      "difficulty": 2,
+      "source": "https://www.olympics.com/en/athletes/rafael-nadal",
+      "sourceTitle": { "en": "Olympics — Cycling Grand Tours", "es": "Grandes Vueltas del ciclismo" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "sport:cycling-grand-tours",
+      "question": { "en": "Which of these stage races are cycling's three Grand Tours?", "es": "¿Cuáles de estas carreras por etapas son las tres Grandes Vueltas del ciclismo?" },
+      "options": [
+        { "en": "Tour de France", "es": "Tour de Francia" },
+        { "en": "Giro d'Italia", "es": "Giro de Italia" },
+        { "en": "Paris–Roubaix", "es": "París-Roubaix" },
+        { "en": "Vuelta a España", "es": "Vuelta a España" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "The Tour, Giro and Vuelta are the three three-week Grand Tours; Paris–Roubaix is a one-day classic.", "es": "El Tour, el Giro y la Vuelta son las tres Grandes Vueltas de tres semanas; la París-Roubaix es una clásica de un día." }
+    },
+    {
+      "kind": "multi",
+      "category": "landmark",
+      "categories": ["landmark", "geography"],
+      "difficulty": 1,
+      "source": "https://whc.unesco.org/en/list/",
+      "sourceTitle": { "en": "UNESCO — Italian Landmarks", "es": "UNESCO — Monumentos de Italia" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "landmark:italy-monuments",
+      "question": { "en": "Which of these famous landmarks are located in Italy?", "es": "¿Cuáles de estos monumentos famosos se encuentran en Italia?" },
+      "options": [
+        { "en": "Leaning Tower of Pisa", "es": "Torre inclinada de Pisa" },
+        { "en": "Trevi Fountain", "es": "Fontana di Trevi" },
+        { "en": "Acropolis of Athens", "es": "Acrópolis de Atenas" },
+        { "en": "St Mark's Basilica", "es": "Basílica de San Marcos" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Pisa, Rome's Trevi Fountain and Venice's St Mark's Basilica are in Italy; the Acropolis is in Greece.", "es": "La Torre de Pisa, la Fontana di Trevi (Roma) y San Marcos (Venecia) están en Italia; la Acrópolis está en Grecia." }
+    },
+    {
+      "kind": "multi",
+      "category": "landmark",
+      "categories": ["landmark", "world"],
+      "difficulty": 2,
+      "source": "https://whc.unesco.org/en/list/",
+      "sourceTitle": { "en": "UNESCO — New Seven Wonders", "es": "UNESCO — Monumentos de América" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "landmark:americas-monuments",
+      "question": { "en": "Which of these landmarks are located in the Americas?", "es": "¿Cuáles de estos monumentos se encuentran en América?" },
+      "options": [
+        { "en": "Machu Picchu", "es": "Machu Picchu" },
+        { "en": "Chichén Itzá", "es": "Chichén Itzá" },
+        { "en": "Petra", "es": "Petra" },
+        { "en": "Christ the Redeemer", "es": "Cristo Redentor" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Machu Picchu (Peru), Chichén Itzá (Mexico) and Christ the Redeemer (Brazil) are in the Americas; Petra is in Jordan.", "es": "Machu Picchu (Perú), Chichén Itzá (México) y el Cristo Redentor (Brasil) están en América; Petra está en Jordania." }
+    },
+    {
+      "kind": "multi",
+      "category": "landmark",
+      "categories": ["landmark", "geography"],
+      "difficulty": 2,
+      "source": "https://whc.unesco.org/en/list/",
+      "sourceTitle": { "en": "UNESCO — Paris Landmarks", "es": "UNESCO — Monumentos de París" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "landmark:paris-monuments",
+      "question": { "en": "Which of these landmarks are in Paris?", "es": "¿Cuáles de estos monumentos están en París?" },
+      "options": [
+        { "en": "Arc de Triomphe", "es": "Arco de Triunfo" },
+        { "en": "Notre-Dame Cathedral", "es": "Catedral de Notre Dame" },
+        { "en": "Brandenburg Gate", "es": "Puerta de Brandeburgo" },
+        { "en": "Sacré-Cœur Basilica", "es": "Basílica del Sagrado Corazón" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "The Arc de Triomphe, Notre-Dame and Sacré-Cœur are in Paris; the Brandenburg Gate is in Berlin.", "es": "El Arco de Triunfo, Notre Dame y el Sacré-Cœur están en París; la Puerta de Brandeburgo está en Berlín." }
+    },
+    {
+      "kind": "multi",
+      "category": "time",
+      "categories": ["time", "everyday"],
+      "difficulty": 1,
+      "source": "https://www.britannica.com/science/calendar",
+      "sourceTitle": { "en": "Britannica — 30-day Months", "es": "Britannica — Meses de 30 días" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "time:thirty-day-months",
+      "question": { "en": "Which of these calendar months have exactly 30 days?", "es": "¿Cuáles de estos meses del calendario tienen exactamente 30 días?" },
+      "options": [
+        { "en": "April", "es": "Abril" },
+        { "en": "June", "es": "Junio" },
+        { "en": "July", "es": "Julio" },
+        { "en": "November", "es": "Noviembre" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "April, June, September and November have 30 days; July has 31.", "es": "Abril, junio, septiembre y noviembre tienen 30 días; julio tiene 31." }
+    },
+    {
+      "kind": "multi",
+      "category": "time",
+      "categories": ["time", "history"],
+      "difficulty": 2,
+      "source": "https://www.britannica.com/science/leap-year",
+      "sourceTitle": { "en": "Britannica — Leap Year", "es": "Britannica — Año bisiesto" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "time:gregorian-leap-years",
+      "question": { "en": "Which of these years were leap years in the Gregorian calendar?", "es": "¿Cuáles de estos años fueron bisiestos en el calendario gregoriano?" },
+      "options": [
+        { "en": "2000", "es": "2000" },
+        { "en": "2024", "es": "2024" },
+        { "en": "1900", "es": "1900" },
+        { "en": "1996", "es": "1996" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Century years must be divisible by 400 to be leap years, so 2000 was a leap year but 1900 was not.", "es": "Los años seculares solo son bisiestos si son divisibles por 400: el 2000 lo fue, pero 1900 no." }
+    },
+    {
+      "kind": "multi",
+      "category": "time",
+      "categories": ["time", "history"],
+      "difficulty": 2,
+      "source": "https://www.britannica.com/science/geologic-time",
+      "sourceTitle": { "en": "Britannica — Mesozoic Era", "es": "Britannica — Era mesozoica" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "time:mesozoic-periods",
+      "question": { "en": "Which of these geological periods belong to the Mesozoic Era (the age of dinosaurs)?", "es": "¿Cuáles de estos periodos geológicos pertenecen a la era Mesozoica (la era de los dinosaurios)?" },
+      "options": [
+        { "en": "Triassic", "es": "Triásico" },
+        { "en": "Jurassic", "es": "Jurásico" },
+        { "en": "Cambrian", "es": "Cámbrico" },
+        { "en": "Cretaceous", "es": "Cretácico" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "The Mesozoic comprises the Triassic, Jurassic and Cretaceous periods; the Cambrian opened the Paleozoic.", "es": "El Mesozoico comprende el Triásico, el Jurásico y el Cretácico; el Cámbrico abrió el Paleozoico." }
+    },
+    {
+      "kind": "multi",
+      "category": "everyday",
+      "categories": ["everyday", "biology"],
+      "difficulty": 1,
+      "source": "https://www.britannica.com/plant/botanical-fruit",
+      "sourceTitle": { "en": "Britannica — Botanical Fruits", "es": "Britannica — Frutos botánicos" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "everyday:botanical-fruits-set",
+      "question": { "en": "Which of these kitchen staples are botanically fruits (developing from a flower's ovary)?", "es": "¿Cuáles de estos alimentos de cocina son botánicamente frutos?" },
+      "options": [
+        { "en": "Tomato", "es": "Tomate" },
+        { "en": "Cucumber", "es": "Pepino" },
+        { "en": "Carrot", "es": "Zanahoria" },
+        { "en": "Avocado", "es": "Aguacate" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Tomatoes, cucumbers and avocados are botanical fruits containing seeds; carrots are taproots.", "es": "Tomate, pepino y aguacate son frutos botánicos con semillas; la zanahoria es una raíz." }
+    },
+    {
+      "kind": "multi",
+      "category": "everyday",
+      "categories": ["everyday", "science"],
+      "difficulty": 1,
+      "source": "https://www.britannica.com/science/primary-color",
+      "sourceTitle": { "en": "Britannica — RGB Additive Primaries", "es": "Britannica — Colores primarios aditivos RGB" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "everyday:rgb-primary-colors",
+      "question": { "en": "Which of these are the three additive primary colours of light used in digital screens (RGB)?", "es": "¿Cuáles son los tres colores primarios aditivos de la luz que usan las pantallas digitales (RGB)?" },
+      "options": [
+        { "en": "Red", "es": "Rojo" },
+        { "en": "Green", "es": "Verde" },
+        { "en": "Yellow", "es": "Amarillo" },
+        { "en": "Blue", "es": "Azul" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Screens mix red, green and blue light (RGB); yellow is formed by combining red and green light.", "es": "Las pantallas mezclan luz roja, verde y azul (RGB); el amarillo resulta de sumar rojo y verde." }
+    },
+    {
+      "kind": "multi",
+      "category": "everyday",
+      "categories": ["everyday", "spain"],
+      "difficulty": 1,
+      "source": "https://www.britannica.com/topic/paella",
+      "sourceTitle": { "en": "Britannica — Gazpacho Andaluz", "es": "Britannica — Gazpacho andaluz" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "everyday:gazpacho-ingredients",
+      "question": { "en": "Which of these are classic ingredients of traditional Andalusian gazpacho?", "es": "¿Cuáles de estos son ingredientes clásicos del gazpacho andaluz tradicional?" },
+      "options": [
+        { "en": "Tomato", "es": "Tomate" },
+        { "en": "Olive oil", "es": "Aceite de oliva" },
+        { "en": "Potato", "es": "Patata" },
+        { "en": "Garlic", "es": "Ajo" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Traditional gazpacho blends ripe tomato, pepper, cucumber, garlic, olive oil, vinegar and salt — never potato.", "es": "El gazpacho tradicional lleva tomate maduro, pimiento, pepino, ajo, aceite de oliva, vinagre y sal; nunca patata." }
+    },
+    {
+      "kind": "multi",
+      "category": "space",
+      "categories": ["space", "science"],
+      "difficulty": 1,
+      "source": "https://science.nasa.gov/solar-system/planets/",
+      "sourceTitle": { "en": "NASA — Rocky Planets", "es": "NASA — Planetas rocosos" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "space:rocky-inner-planets",
+      "question": { "en": "Which of these are rocky (terrestrial) planets of the Solar System?", "es": "¿Cuáles de estos son planetas rocosos (terrestres) del sistema solar?" },
+      "options": [
+        { "en": "Mercury", "es": "Mercurio" },
+        { "en": "Venus", "es": "Venus" },
+        { "en": "Neptune", "es": "Neptuno" },
+        { "en": "Mars", "es": "Marte" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Mercury, Venus, Earth and Mars are the four rocky inner planets; Neptune is an ice giant.", "es": "Mercurio, Venus, la Tierra y Marte son los cuatro planetas rocosos interiores; Neptuno es un gigante helado." }
+    },
+    {
+      "kind": "multi",
+      "category": "science",
+      "categories": ["science", "everyday"],
+      "difficulty": 2,
+      "source": "https://www.britannica.com/science/metal-chemistry",
+      "sourceTitle": { "en": "Britannica — Ferromagnetic Metals", "es": "Britannica — Metales ferromagnéticos" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "science:magnetic-metals",
+      "question": { "en": "Which of these metals are strongly ferromagnetic at room temperature?", "es": "¿Cuáles de estos metales son fuertemente ferromagnéticos a temperatura ambiente?" },
+      "options": [
+        { "en": "Iron", "es": "Hierro" },
+        { "en": "Nickel", "es": "Níquel" },
+        { "en": "Copper", "es": "Cobre" },
+        { "en": "Cobalt", "es": "Cobalto" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Iron, nickel and cobalt are the three classic room-temperature ferromagnetic elements; copper is diamagnetic.", "es": "Hierro, níquel y cobalto son los tres elementos ferromagnéticos clásicos a temperatura ambiente; el cobre no lo es." }
+    },
+    {
+      "kind": "multi",
+      "category": "geography",
+      "categories": ["geography", "world"],
+      "difficulty": 2,
+      "source": "https://www.britannica.com/place/Mediterranean-Sea",
+      "sourceTitle": { "en": "Britannica — Mediterranean Sea", "es": "Britannica — Mar Mediterráneo" },
+      "sourceAccessedAt": "2026-12-31",
+      "factKey": "geo:mediterranean-coast-countries",
+      "question": { "en": "Which of these countries have a coastline on the Mediterranean Sea?", "es": "¿Cuáles de estos países tienen costa en el mar Mediterráneo?" },
+      "options": [
+        { "en": "Tunisia", "es": "Túnez" },
+        { "en": "Greece", "es": "Grecia" },
+        { "en": "Portugal", "es": "Portugal" },
+        { "en": "Lebanon", "es": "Líbano" }
+      ],
+      "correctIndexes": [0, 1, 3],
+      "explain": { "en": "Tunisia, Greece and Lebanon border the Mediterranean; Portugal's entire coast faces the Atlantic Ocean.", "es": "Túnez, Grecia y Líbano tienen costa mediterránea; todo el litoral de Portugal da al océano Atlántico." }
+    }
+  ]
+}

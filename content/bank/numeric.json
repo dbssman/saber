@@ -25,7 +25,10 @@
       "explain": {
         "en": "About 203 million according to the 2022 census.",
         "es": "Unos 203 millones según el censo de 2022."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "num-02",
@@ -50,7 +53,10 @@
       "explain": {
         "en": "Around 26.6 million in 2023 — a bit more than the population of Madrid and Barcelona combined.",
         "es": "Unos 26,6 millones en 2023, algo más que la población de Madrid y Barcelona juntas."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "num-03",
@@ -75,7 +81,10 @@
       "explain": {
         "en": "About 335 million in 2023.",
         "es": "Unos 335 millones en 2023."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "num-04",
@@ -101,7 +110,10 @@
         "en": "3,715 metres above sea level on Tenerife, according to Spain’s National Geographic Institute (IGN).",
         "es": "3.715 metros sobre el nivel del mar en Tenerife, según el Instituto Geográfico Nacional (IGN)."
       },
-      "dimension": "length"
+      "dimension": "length",
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "num-05",
@@ -126,7 +138,10 @@
       "explain": {
         "en": "Spain is divided into 50 provinces across 17 autonomous communities, plus Ceuta and Melilla.",
         "es": "España se divide en 50 provincias repartidas en 17 comunidades autónomas, más Ceuta y Melilla."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "num-06",
@@ -152,7 +167,10 @@
       "explain": {
         "en": "About 88 Earth days — the shortest year in the Solar System.",
         "es": "Unos 88 días terrestres: el año más corto del sistema solar."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "num-07",
@@ -177,7 +195,10 @@
       "explain": {
         "en": "About 109 Earths would fit across the Sun’s diameter.",
         "es": "Unos 109 diámetros terrestres caben a lo ancho del Sol."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "num-08",
@@ -202,7 +223,10 @@
       "explain": {
         "en": "Adults have 206 bones; babies start with around 270, some of which fuse.",
         "es": "Los adultos tenemos 206 huesos; los bebés nacen con unos 270 que después se fusionan."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "num-09",
@@ -227,7 +251,10 @@
       "explain": {
         "en": "46 chromosomes organised in 23 pairs.",
         "es": "46 cromosomas organizados en 23 parejas."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "num-10",
@@ -252,7 +279,472 @@
       "explain": {
         "en": "147 points: potting all 15 reds with 15 blacks (120) followed by the six colours in order (27).",
         "es": "147 puntos: embocar las 15 bolas rojas siempre con la negra (120) y después las seis de color en orden (27)."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "num-draft-9af27212",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.britannica.com/science/periodic-table",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 118,
+      "unit": {
+        "en": "elements",
+        "es": "elementos"
+      },
+      "question": {
+        "en": "How many confirmed chemical elements are in the periodic table?",
+        "es": "¿Cuántos elementos químicos confirmados tiene la tabla periódica?"
+      },
+      "hint": {
+        "en": "Between 100 and 130.",
+        "es": "Entre 100 y 130."
+      },
+      "explain": {
+        "en": "There are 118 confirmed elements, from hydrogen (1) to oganesson (118).",
+        "es": "Hay 118 elementos confirmados, desde el hidrógeno (1) hasta el oganesón (118)."
+      },
+      "categories": [
+        "science",
+        "everyday"
+      ],
+      "factKey": "science:periodic-table-elements",
+      "variants": [
+        {
+          "en": "What is the total number of recognised elements on the periodic table?",
+          "es": "¿Cuál es el número total de elementos reconocidos en la tabla periódica?"
+        }
+      ],
+      "sourceTitle": {
+        "en": "Britannica — Periodic Table",
+        "es": "Britannica — Tabla periódica"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "num-draft-93b6bb99",
+      "category": "history",
+      "status": "published",
+      "source": "https://www.britannica.com/event/Treaty-of-Tordesillas",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 1494,
+      "unit": {
+        "en": "calendar year",
+        "es": "año calendario"
+      },
+      "question": {
+        "en": "In what year was the Treaty of Tordesillas signed?",
+        "es": "¿En qué año se firmó el Tratado de Tordesillas?"
+      },
+      "hint": {
+        "en": "Two years after Columbus reached the Americas.",
+        "es": "Dos años después de la llegada de Colón a América."
+      },
+      "explain": {
+        "en": "Castile and Portugal signed the Treaty of Tordesillas on 7 June 1494.",
+        "es": "Castilla y Portugal firmaron el Tratado de Tordesillas el 7 de junio de 1494."
+      },
+      "categories": [
+        "history",
+        "world"
+      ],
+      "factKey": "history:treaty-tordesillas-1494",
+      "sourceTitle": {
+        "en": "Britannica — Treaty of Tordesillas",
+        "es": "Britannica — Tratado de Tordesillas"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "num-draft-4f6ceefa",
+      "category": "film",
+      "status": "published",
+      "source": "https://www.oscars.org/oscars/ceremonies/1929",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 1929,
+      "unit": {
+        "en": "calendar year",
+        "es": "año calendario"
+      },
+      "question": {
+        "en": "In what year were the first Academy Awards (Oscars) presented?",
+        "es": "¿En qué año se entregaron los primeros premios Óscar?"
+      },
+      "hint": {
+        "en": "Late 1920s, just before the Wall Street Crash.",
+        "es": "A finales de los años 20, justo antes del crac del 29."
+      },
+      "explain": {
+        "en": "The 1st Academy Awards took place on 16 May 1929 at the Hollywood Roosevelt Hotel.",
+        "es": "La 1.ª ceremonia de los Óscar se celebró el 16 de mayo de 1929 en el hotel Hollywood Roosevelt."
+      },
+      "categories": [
+        "film",
+        "history"
+      ],
+      "factKey": "film:first-oscars-1929",
+      "sourceTitle": {
+        "en": "Academy Awards — 1st Ceremony",
+        "es": "Premios Óscar — 1.ª ceremonia"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "num-draft-0c06db0e",
+      "category": "music",
+      "status": "published",
+      "source": "https://www.britannica.com/art/piano",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 88,
+      "unit": {
+        "en": "keys",
+        "es": "teclas"
+      },
+      "question": {
+        "en": "How many keys does a standard modern piano have?",
+        "es": "¿Cuántas teclas tiene un piano moderno estándar?"
+      },
+      "hint": {
+        "en": "52 white keys plus 36 black keys.",
+        "es": "52 teclas blancas más 36 negras."
+      },
+      "explain": {
+        "en": "A standard modern piano has 88 keys spanning just over seven octaves, from A0 to C8.",
+        "es": "Un piano estándar tiene 88 teclas que abarcan algo más de siete octavas, desde La0 hasta Do8."
+      },
+      "categories": [
+        "music",
+        "everyday"
+      ],
+      "factKey": "music:standard-piano-keys",
+      "variants": [
+        {
+          "en": "How many total black and white keys are on a full-size piano?",
+          "es": "¿Cuántas teclas blancas y negras suma un piano de tamaño completo?"
+        }
+      ],
+      "sourceTitle": {
+        "en": "Britannica — Piano",
+        "es": "Britannica — Piano"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "num-draft-37d5e7ce",
+      "category": "landmark",
+      "status": "published",
+      "source": "https://www.britannica.com/topic/Burj-Khalifa",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 828,
+      "unit": {
+        "en": "m",
+        "es": "m"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "How tall is the Burj Khalifa in Dubai, in metres?",
+        "es": "¿Cuánto mide de altura el Burj Khalifa de Dubái, en metros?"
+      },
+      "hint": {
+        "en": "Over 800 metres, under 1 km.",
+        "es": "Más de 800 metros y menos de 1 km."
+      },
+      "explain": {
+        "en": "Completed in 2010, the Burj Khalifa reaches 828 metres to its tip across 163 habitable floors.",
+        "es": "Inaugurado en 2010, el Burj Khalifa alcanza 828 metros hasta su aguja y tiene 163 plantas habitables."
+      },
+      "categories": [
+        "landmark",
+        "geography"
+      ],
+      "factKey": "landmark:burj-khalifa-height",
+      "sourceTitle": {
+        "en": "Britannica — Burj Khalifa",
+        "es": "Britannica — Burj Khalifa"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "num-draft-2c52941e",
+      "category": "time",
+      "status": "published",
+      "source": "https://www.britannica.com/science/day",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 86400,
+      "unit": {
+        "en": "seconds",
+        "es": "segundos"
+      },
+      "dimension": "time",
+      "question": {
+        "en": "How many seconds are there in a standard 24-hour day?",
+        "es": "¿Cuántos segundos hay en un día estándar de 24 horas?"
+      },
+      "hint": {
+        "en": "24 × 60 × 60.",
+        "es": "24 × 60 × 60."
+      },
+      "explain": {
+        "en": "24 hours × 60 minutes × 60 seconds equals exactly 86,400 seconds.",
+        "es": "24 horas × 60 minutos × 60 segundos son exactamente 86.400 segundos."
+      },
+      "categories": [
+        "time",
+        "everyday"
+      ],
+      "factKey": "time:seconds-in-a-day",
+      "sourceTitle": {
+        "en": "Britannica — Day",
+        "es": "Britannica — Día"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "num-draft-3ffcc4a9",
+      "category": "everyday",
+      "status": "published",
+      "source": "https://www.britannica.com/topic/chess",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 64,
+      "unit": {
+        "en": "squares",
+        "es": "casillas"
+      },
+      "question": {
+        "en": "How many squares are on a standard chessboard?",
+        "es": "¿Cuántas casillas tiene un tablero de ajedrez estándar?"
+      },
+      "hint": {
+        "en": "An 8 by 8 grid.",
+        "es": "Una cuadrícula de 8 por 8."
+      },
+      "explain": {
+        "en": "A standard chessboard has 8 rows and 8 columns, making 64 alternating light and dark squares.",
+        "es": "Un tablero de ajedrez tiene 8 filas y 8 columnas, lo que suma 64 casillas claras y oscuras."
+      },
+      "categories": [
+        "everyday",
+        "sport"
+      ],
+      "factKey": "everyday:chessboard-squares",
+      "sourceTitle": {
+        "en": "Britannica — Chess",
+        "es": "Britannica — Ajedrez"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "num-draft-763f8c60",
+      "category": "sport",
+      "status": "published",
+      "source": "https://www.olympics.com/en/olympic-games/athens-1896",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 1896,
+      "unit": {
+        "en": "calendar year",
+        "es": "año calendario"
+      },
+      "question": {
+        "en": "In what year were the first modern Olympic Games held in Athens?",
+        "es": "¿En qué año se celebraron los primeros Juegos Olímpicos modernos en Atenas?"
+      },
+      "hint": {
+        "en": "Right at the end of the 19th century.",
+        "es": "Justo al final del siglo XIX."
+      },
+      "explain": {
+        "en": "The first modern Olympic Games opened in Athens on 6 April 1896.",
+        "es": "Los primeros Juegos Olímpicos modernos se inauguraron en Atenas el 6 de abril de 1896."
+      },
+      "categories": [
+        "sport",
+        "history"
+      ],
+      "factKey": "sport:modern-olympics-1896",
+      "sourceTitle": {
+        "en": "Olympics — Athens 1896",
+        "es": "Juegos Olímpicos — Atenas 1896"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "num-draft-0f10a662",
+      "category": "spain",
+      "status": "published",
+      "source": "https://www.congreso.es/consti/",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 1978,
+      "unit": {
+        "en": "calendar year",
+        "es": "año calendario"
+      },
+      "question": {
+        "en": "In what year was Spain's current Constitution approved by referendum?",
+        "es": "¿En qué año se aprobó en referéndum la actual Constitución española?"
+      },
+      "hint": {
+        "en": "Late 1970s, during the Spanish Transition.",
+        "es": "A finales de los años 70, durante la Transición."
+      },
+      "explain": {
+        "en": "Spanish voters approved the Constitution on 6 December 1978.",
+        "es": "La ciudadanía española aprobó la Constitución el 6 de diciembre de 1978."
+      },
+      "categories": [
+        "spain",
+        "history"
+      ],
+      "factKey": "spain:constitution-1978",
+      "sourceTitle": {
+        "en": "Congreso de los Diputados — Constitución Española",
+        "es": "Congreso de los Diputados — Constitución Española"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "num-draft-6d51c4b9",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.britannica.com/science/speed-of-sound",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 343,
+      "unit": {
+        "en": "m/s",
+        "es": "m/s"
+      },
+      "dimension": "speed",
+      "question": {
+        "en": "Roughly how fast does sound travel through dry air at 20 °C, in metres per second?",
+        "es": "¿A qué velocidad aproximada viaja el sonido por el aire seco a 20 °C, en metros por segundo?"
+      },
+      "hint": {
+        "en": "Around one kilometre every three seconds.",
+        "es": "Alrededor de un kilómetro cada tres segundos."
+      },
+      "explain": {
+        "en": "At 20 °C, sound travels at about 343 m/s (roughly 1,235 km/h).",
+        "es": "A 20 °C el sonido viaja a unos 343 m/s (alrededor de 1.235 km/h)."
+      },
+      "categories": [
+        "science",
+        "everyday"
+      ],
+      "factKey": "science:speed-of-sound-air",
+      "sourceTitle": {
+        "en": "Britannica — Speed of sound",
+        "es": "Britannica — Velocidad del sonido"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "num-draft-e1e9477f",
+      "category": "sport",
+      "status": "published",
+      "source": "https://www.worldathletics.org/disciplines/road-running/marathon",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 42.195,
+      "unit": {
+        "en": "km",
+        "es": "km"
+      },
+      "dimension": "length",
+      "question": {
+        "en": "What is the official distance of a marathon in kilometres?",
+        "es": "¿Cuál es la distancia oficial de un maratón en kilómetros?"
+      },
+      "hint": {
+        "en": "Just over 42 km.",
+        "es": "Algo más de 42 km."
+      },
+      "explain": {
+        "en": "Standardised in 1921 from the 1908 London Olympics course, a marathon is 42.195 km (26 miles 385 yards).",
+        "es": "Estandarizado en 1921 a partir del recorrido olímpico de Londres 1908, un maratón mide 42,195 km."
+      },
+      "categories": [
+        "sport",
+        "everyday"
+      ],
+      "factKey": "sport:marathon-distance-km",
+      "sourceTitle": {
+        "en": "World Athletics — Marathon",
+        "es": "World Athletics — Maratón"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "num-draft-c502d6bd",
+      "category": "world",
+      "status": "published",
+      "source": "https://european-union.europa.eu/principles-countries-history/eu-countries_en",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 27,
+      "unit": {
+        "en": "member states",
+        "es": "Estados miembros"
+      },
+      "question": {
+        "en": "How many member states belong to the European Union (as of 2026)?",
+        "es": "¿Cuántos Estados miembros forman parte de la Unión Europea (en 2026)?"
+      },
+      "hint": {
+        "en": "Between 20 and 35.",
+        "es": "Entre 20 y 35."
+      },
+      "explain": {
+        "en": "Since the United Kingdom's departure in 2020, the European Union has 27 member states.",
+        "es": "Desde la salida del Reino Unido en 2020, la Unión Europea cuenta con 27 Estados miembros."
+      },
+      "categories": [
+        "world",
+        "geography"
+      ],
+      "factKey": "world:eu-member-states-count",
+      "sourceTitle": {
+        "en": "European Union — Member States",
+        "es": "Unión Europea — Estados miembros"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "asOf": "2026",
+      "reviewAfter": "2028-01-01"
     }
   ]
 }

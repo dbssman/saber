@@ -27,7 +27,10 @@
       "explain": {
         "en": "A football pitch is about 105 m long and a tennis court 23.77 m, so roughly 4.4 times.",
         "es": "Un campo de fútbol mide unos 105 m y una pista de tenis 23,77 m: unas 4,4 veces."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "siz-02",
@@ -54,7 +57,10 @@
       "explain": {
         "en": "330 m compared with 93 m including the pedestal gives about 3.55×.",
         "es": "330 m frente a 93 m con pedestal dan unas 3,55 veces."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "siz-03",
@@ -81,7 +87,10 @@
       "explain": {
         "en": "172.5 divided by 104 is about 1.66.",
         "es": "172,5 entre 104 da unas 1,66 veces."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "siz-04",
@@ -108,7 +117,10 @@
       "explain": {
         "en": "About 150 tonnes versus 6 tonnes — roughly 25 times.",
         "es": "Unas 150 toneladas frente a 6: alrededor de 25 veces."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "siz-05",
@@ -135,7 +147,10 @@
       "explain": {
         "en": "About 282,000 km across versus 12,742 km — roughly 22 times.",
         "es": "Unos 282.000 km de diámetro frente a 12.742 km: aproximadamente 22 veces."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "siz-06",
@@ -162,7 +177,10 @@
       "explain": {
         "en": "297 mm divided by 210 mm is about 1.41, the square root of 2.",
         "es": "297 mm entre 210 mm son unas 1,41 veces, la raíz de 2."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "siz-07",
@@ -189,7 +207,10 @@
       "explain": {
         "en": "About 146.6 m tall versus roughly 1.7 m — around 86 times.",
         "es": "Unos 146,6 m frente a 1,70 m: alrededor de 86 veces."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "siz-08",
@@ -216,7 +237,564 @@
       "explain": {
         "en": "10.44 m/s versus 1.39 m/s — about 7.5 times faster.",
         "es": "10,44 m/s frente a 1,39 m/s: unas 7,5 veces más rápido."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "siz-draft-ad829f21",
+      "category": "science",
+      "status": "published",
+      "source": "https://science.nasa.gov/jupiter/facts/",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 11.2,
+      "min": 2,
+      "max": 50,
+      "unit": {
+        "en": "× wider",
+        "es": "× más ancho"
+      },
+      "question": {
+        "en": "About how many times wider is Jupiter's diameter than Earth's?",
+        "es": "¿Aproximadamente cuántas veces mayor es el diámetro de Júpiter que el de la Tierra?"
+      },
+      "hint": {
+        "en": "Over a thousand Earths fit by volume, so take the cube root.",
+        "es": "Por volumen caben más de mil Tierras; piensa en la raíz cúbica."
+      },
+      "explain": {
+        "en": "Jupiter's equatorial diameter is ~142,984 km versus Earth's ~12,742 km — about 11.2 times wider.",
+        "es": "El diámetro ecuatorial de Júpiter es de ~142.984 km frente a los ~12.742 km de la Tierra: unas 11,2 veces más ancho."
+      },
+      "categories": [
+        "science",
+        "space"
+      ],
+      "factKey": "space:jupiter-vs-earth-diameter",
+      "variants": [
+        {
+          "en": "Roughly how many Earths could sit side by side across Jupiter's equator?",
+          "es": "¿Aproximadamente cuántas Tierras cabrían en fila a lo largo del ecuador de Júpiter?"
+        }
+      ],
+      "sourceTitle": {
+        "en": "NASA — Jupiter Facts",
+        "es": "NASA — Datos de Júpiter"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "siz-draft-034048c6",
+      "category": "history",
+      "status": "published",
+      "source": "https://www.britannica.com/place/Roman-Empire",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 2,
+      "min": 0.5,
+      "max": 10,
+      "unit": {
+        "en": "× longer",
+        "es": "× más largo"
+      },
+      "question": {
+        "en": "About how many times longer did the Western Roman Empire last (27 BCE–476 CE) than the United States has existed (since 1776)?",
+        "es": "¿Aproximadamente cuántas veces más duró el Imperio romano de Occidente (27 a. C.–476 d. C.) que la existencia actual de Estados Unidos (desde 1776)?"
+      },
+      "hint": {
+        "en": "Roughly 500 years versus roughly 250 years.",
+        "es": "Unos 500 años frente a unos 250 años."
+      },
+      "explain": {
+        "en": "The Western Roman Empire spanned about 503 years, roughly twice the ~250 years since 1776.",
+        "es": "El Imperio romano de Occidente abarcó unos 503 años, aproximadamente el doble de los ~250 años transcurridos desde 1776."
+      },
+      "categories": [
+        "history",
+        "time"
+      ],
+      "factKey": "history:roman-empire-vs-usa-age",
+      "sourceTitle": {
+        "en": "Britannica — Roman Empire",
+        "es": "Britannica — Imperio romano"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "siz-draft-81781471",
+      "category": "world",
+      "status": "published",
+      "source": "https://www.britannica.com/place/Russia",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 33.8,
+      "min": 5,
+      "max": 100,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "About how many times larger in land area is Russia than Spain?",
+        "es": "¿Aproximadamente cuántas veces mayor en superficie es Rusia que España?"
+      },
+      "hint": {
+        "en": "Russia spans 11 time zones; Spain is roughly half a million km².",
+        "es": "Rusia abarca 11 husos horarios; España ronda el medio millón de km²."
+      },
+      "explain": {
+        "en": "Russia covers ~17.1 million km² versus Spain's ~506,000 km² — about 33.8 times larger.",
+        "es": "Rusia ocupa ~17,1 millones de km² frente a los ~506.000 km² de España: unas 33,8 veces más grande."
+      },
+      "categories": [
+        "world",
+        "geography"
+      ],
+      "factKey": "world:russia-vs-spain-area",
+      "sourceTitle": {
+        "en": "Britannica — Russia & Spain Area",
+        "es": "Britannica — Superficie de Rusia y España"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "siz-draft-d2d8ae70",
+      "category": "film",
+      "status": "published",
+      "source": "https://www.britannica.com/topic/The-Lord-of-the-Rings-film-series",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 6.2,
+      "min": 1.5,
+      "max": 20,
+      "unit": {
+        "en": "× longer",
+        "es": "× más larga"
+      },
+      "question": {
+        "en": "About how many times longer is the extended Lord of the Rings trilogy than a typical 110-minute feature film?",
+        "es": "¿Aproximadamente cuántas veces más dura la trilogía extendida de El Señor de los Anillos que un largometraje típico de 110 minutos?"
+      },
+      "hint": {
+        "en": "The three extended cuts total over 11 hours.",
+        "es": "Las tres versiones extendidas suman más de 11 horas."
+      },
+      "explain": {
+        "en": "The extended trilogy runs 683 minutes (~11 h 23 min), about 6.2 times a 110-minute film.",
+        "es": "La trilogía extendida dura 683 minutos (11 h 23 min), unas 6,2 veces una película de 110 minutos."
+      },
+      "categories": [
+        "film",
+        "time"
+      ],
+      "factKey": "film:lotr-trilogy-vs-feature",
+      "sourceTitle": {
+        "en": "Britannica — The Lord of the Rings (films)",
+        "es": "Britannica — El Señor de los Anillos (trilogía)"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "siz-draft-7085312c",
+      "category": "music",
+      "status": "published",
+      "source": "https://www.britannica.com/science/octave-music",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 152,
+      "min": 20,
+      "max": 500,
+      "unit": {
+        "en": "× higher",
+        "es": "× más aguda"
+      },
+      "question": {
+        "en": "About how many times higher in frequency is the highest note on a piano (C8) than the lowest note (A0)?",
+        "es": "¿Aproximadamente cuántas veces mayor es la frecuencia de la nota más aguda de un piano (Do8) que la más grave (La0)?"
+      },
+      "hint": {
+        "en": "Each octave doubles frequency; a piano spans just over 7 octaves.",
+        "es": "Cada octava duplica la frecuencia y un piano abarca algo más de 7 octavas."
+      },
+      "explain": {
+        "en": "C8 vibrates at 4,186 Hz while A0 is 27.5 Hz — a ratio of about 152×.",
+        "es": "Do8 vibra a 4.186 Hz frente a los 27,5 Hz de La0: una relación de unas 152 veces."
+      },
+      "categories": [
+        "music",
+        "science"
+      ],
+      "factKey": "music:piano-frequency-ratio",
+      "sourceTitle": {
+        "en": "Britannica — Octave",
+        "es": "Britannica — Octava musical"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "siz-draft-0bb158af",
+      "category": "time",
+      "status": "published",
+      "source": "https://science.nasa.gov/moon/facts/",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 12.4,
+      "min": 3,
+      "max": 40,
+      "unit": {
+        "en": "× longer",
+        "es": "× más largo"
+      },
+      "question": {
+        "en": "About how many times longer is a solar year than one full cycle of Moon phases (synodic month)?",
+        "es": "¿Aproximadamente cuántas veces más dura un año solar que un ciclo completo de fases lunares (mes sinódico)?"
+      },
+      "hint": {
+        "en": "Think of how many full moons occur in a year.",
+        "es": "Piensa en cuántas lunas llenas hay en un año."
+      },
+      "explain": {
+        "en": "A year (365.24 days) divided by a synodic month (29.53 days) is about 12.4 lunar cycles.",
+        "es": "Un año (365,24 días) dividido por un mes sinódico (29,53 días) da unos 12,4 ciclos lunares."
+      },
+      "categories": [
+        "time",
+        "space"
+      ],
+      "factKey": "time:year-vs-lunar-month",
+      "sourceTitle": {
+        "en": "NASA — Moon Orbit",
+        "es": "NASA — Órbita lunar"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "siz-draft-8ec30764",
+      "category": "everyday",
+      "status": "published",
+      "source": "https://www.britannica.com/science/sound-physics",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 10.3,
+      "min": 2,
+      "max": 40,
+      "unit": {
+        "en": "× faster",
+        "es": "× más rápido"
+      },
+      "question": {
+        "en": "About how many times faster does sound travel in air than a car cruising at 120 km/h on a motorway?",
+        "es": "¿Aproximadamente cuántas veces más rápido viaja el sonido en el aire que un coche circulando a 120 km/h por autovía?"
+      },
+      "hint": {
+        "en": "Sound in air is roughly 1,235 km/h.",
+        "es": "El sonido en el aire supera los 1.200 km/h."
+      },
+      "explain": {
+        "en": "At 1,235 km/h, sound travels about 10.3 times faster than a car at 120 km/h.",
+        "es": "A 1.235 km/h, el sonido viaja unas 10,3 veces más rápido que un coche a 120 km/h."
+      },
+      "categories": [
+        "everyday",
+        "science"
+      ],
+      "factKey": "everyday:sound-vs-car-speed",
+      "sourceTitle": {
+        "en": "Britannica — Speed of Sound vs Highway",
+        "es": "Britannica — Velocidad del sonido"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "siz-draft-d4d7051b",
+      "category": "landmark",
+      "status": "published",
+      "source": "https://www.britannica.com/topic/Burj-Khalifa",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 2.5,
+      "min": 0.8,
+      "max": 10,
+      "unit": {
+        "en": "× taller",
+        "es": "× más alto"
+      },
+      "question": {
+        "en": "About how many times taller is the Burj Khalifa in Dubai than the Eiffel Tower (including its antenna)?",
+        "es": "¿Aproximadamente cuántas veces más alto es el Burj Khalifa de Dubái que la Torre Eiffel (con su antena)?"
+      },
+      "hint": {
+        "en": "Between double and triple.",
+        "es": "Entre el doble y el triple."
+      },
+      "explain": {
+        "en": "At 828 m versus 330 m, the Burj Khalifa is roughly 2.5 times taller than the Eiffel Tower.",
+        "es": "Con 828 m frente a 330 m, el Burj Khalifa es aproximadamente 2,5 veces más alto que la Torre Eiffel."
+      },
+      "categories": [
+        "landmark",
+        "geography"
+      ],
+      "factKey": "landmark:burj-vs-eiffel-height",
+      "sourceTitle": {
+        "en": "Britannica — Burj Khalifa & Eiffel Tower",
+        "es": "Britannica — Burj Khalifa y Torre Eiffel"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "siz-draft-d3f4806e",
+      "category": "biology",
+      "status": "published",
+      "source": "https://www.britannica.com/animal/cheetah-mammal",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 2.7,
+      "min": 1,
+      "max": 10,
+      "unit": {
+        "en": "× faster",
+        "es": "× más rápido"
+      },
+      "question": {
+        "en": "About how many times faster is a sprinting cheetah's top speed than Usain Bolt's peak sprint speed?",
+        "es": "¿Aproximadamente cuántas veces más rápida es la velocidad punta de un guepardo que la velocidad máxima de Usain Bolt?"
+      },
+      "hint": {
+        "en": "A cheetah exceeds 110 km/h; Bolt peaked near 45 km/h.",
+        "es": "Un guepardo supera los 110 km/h; Bolt rozó los 45 km/h."
+      },
+      "explain": {
+        "en": "A cheetah's top burst (~120 km/h) is roughly 2.7 times Usain Bolt's peak of 44.7 km/h.",
+        "es": "La velocidad punta de un guepardo (~120 km/h) es unas 2,7 veces la marca máxima de Bolt (44,7 km/h)."
+      },
+      "categories": [
+        "biology",
+        "science"
+      ],
+      "factKey": "bio:cheetah-vs-sprinter-speed",
+      "sourceTitle": {
+        "en": "Britannica — Cheetah",
+        "es": "Britannica — Guepardo"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "siz-draft-2f2e7bb8",
+      "category": "sport",
+      "status": "published",
+      "source": "https://www.fifa.com/technical/football-technology",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 27.4,
+      "min": 5,
+      "max": 100,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "About how many times larger in area is a standard international football pitch than a doubles tennis court?",
+        "es": "¿Aproximadamente cuántas veces mayor en superficie es un campo de fútbol internacional que una pista de tenis de dobles?"
+      },
+      "hint": {
+        "en": "Over twenty tennis courts could fit inside a football pitch.",
+        "es": "Caben más de veinte pistas de tenis dentro de un campo de fútbol."
+      },
+      "explain": {
+        "en": "A 105 × 68 m pitch (7,140 m²) is about 27.4 times a 23.77 × 10.97 m doubles court (260.8 m²).",
+        "es": "Un campo de 105 × 68 m (7.140 m²) es unas 27,4 veces una pista de dobles de 260,8 m²."
+      },
+      "categories": [
+        "sport",
+        "everyday"
+      ],
+      "factKey": "sport:football-pitch-vs-tennis-court",
+      "sourceTitle": {
+        "en": "FIFA — Football Pitch vs Tennis Court",
+        "es": "FIFA — Campo de fútbol y pista de tenis"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "siz-draft-0507e04e",
+      "category": "spain",
+      "status": "published",
+      "source": "https://www.ine.es/dyngs/INEbase/operacion.htm?c=Estadistica_C&cid=1254736177012&menu=ultiDatos&idp=1254734710990",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 4.9,
+      "min": 1.2,
+      "max": 20,
+      "unit": {
+        "en": "× more people",
+        "es": "× más habitantes"
+      },
+      "question": {
+        "en": "About how many times more people live in the municipality of Madrid than in the municipality of Seville?",
+        "es": "¿Aproximadamente cuántas veces más habitantes tiene el municipio de Madrid que el de Sevilla?"
+      },
+      "hint": {
+        "en": "Around 3.4 million versus around 700,000.",
+        "es": "Unos 3,4 millones frente a unos 700.000."
+      },
+      "explain": {
+        "en": "Madrid (~3.42 million) has roughly 4.9 times the municipal population of Seville (~690,000).",
+        "es": "Madrid (~3,42 millones) tiene casi 4,9 veces la población municipal de Sevilla (~690.000)."
+      },
+      "categories": [
+        "spain",
+        "geography"
+      ],
+      "factKey": "spain:madrid-vs-seville-pop",
+      "sourceTitle": {
+        "en": "INE — Population of Madrid vs Seville",
+        "es": "INE — Población de Madrid y Sevilla"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "asOf": "2025",
+      "reviewAfter": "2028-01-01"
+    },
+    {
+      "id": "siz-draft-746fb5c7",
+      "category": "geography",
+      "status": "published",
+      "source": "https://www.britannica.com/place/Pacific-Ocean",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 1.9,
+      "min": 0.6,
+      "max": 8,
+      "unit": {
+        "en": "× larger",
+        "es": "× más grande"
+      },
+      "question": {
+        "en": "About how many times larger in surface area is the Pacific Ocean than the Atlantic Ocean?",
+        "es": "¿Aproximadamente cuántas veces mayor en superficie es el océano Pacífico que el océano Atlántico?"
+      },
+      "hint": {
+        "en": "Nearly double.",
+        "es": "Casi el doble."
+      },
+      "explain": {
+        "en": "The Pacific (~165 million km²) is roughly 1.9 times the area of the Atlantic (~85 million km²).",
+        "es": "El Pacífico (~165 millones de km²) tiene casi 1,9 veces la superficie del Atlántico (~85 millones de km²)."
+      },
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "factKey": "geo:pacific-vs-atlantic-area",
+      "sourceTitle": {
+        "en": "Britannica — Pacific Ocean",
+        "es": "Britannica — Océano Pacífico"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "siz-draft-b905078a",
+      "category": "space",
+      "status": "published",
+      "source": "https://science.nasa.gov/neptune/facts/",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 30,
+      "min": 5,
+      "max": 120,
+      "unit": {
+        "en": "× farther",
+        "es": "× más lejos"
+      },
+      "question": {
+        "en": "About how many times farther from the Sun is Neptune than Earth is?",
+        "es": "¿Aproximadamente cuántas veces más lejos del Sol está Neptuno que la Tierra?"
+      },
+      "hint": {
+        "en": "Earth is 1 AU from the Sun; Neptune is in the tens of AU.",
+        "es": "La Tierra está a 1 UA del Sol; Neptuno está a decenas de UA."
+      },
+      "explain": {
+        "en": "Neptune orbits at an average distance of 30.1 astronomical units — about 30 times Earth's distance from the Sun.",
+        "es": "Neptuno orbita a una media de 30,1 unidades astronómicas, unas 30 veces la distancia de la Tierra al Sol."
+      },
+      "categories": [
+        "space",
+        "science"
+      ],
+      "factKey": "space:neptune-vs-earth-sun-distance",
+      "sourceTitle": {
+        "en": "NASA — Neptune Orbit",
+        "es": "NASA — Órbita de Neptuno"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "siz-draft-ad261a35",
+      "category": "biology",
+      "status": "published",
+      "source": "https://www.britannica.com/animal/African-elephant",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "answer": 80,
+      "min": 15,
+      "max": 300,
+      "unit": {
+        "en": "× heavier",
+        "es": "× más pesado"
+      },
+      "question": {
+        "en": "About how many times heavier is a large adult male African savannah elephant than a 75 kg human?",
+        "es": "¿Aproximadamente cuántas veces más pesa un elefante africano macho adulto grande que una persona de 75 kg?"
+      },
+      "hint": {
+        "en": "A big bull elephant weighs around 6 tonnes.",
+        "es": "Un macho adulto grande ronda las 6 toneladas."
+      },
+      "explain": {
+        "en": "At roughly 6,000 kg, a large bull African elephant weighs about 80 times a 75 kg person.",
+        "es": "Con unos 6.000 kg, un gran elefante africano macho pesa unas 80 veces una persona de 75 kg."
+      },
+      "categories": [
+        "biology",
+        "everyday"
+      ],
+      "factKey": "bio:elephant-vs-human-mass",
+      "sourceTitle": {
+        "en": "Britannica — African Elephant",
+        "es": "Britannica — Elefante africano"
+      },
+      "sourceAccessedAt": "2026-12-31"
     }
   ]
 }

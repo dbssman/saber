@@ -87,7 +87,10 @@
             "Suriname"
           ]
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-02",
@@ -232,7 +235,10 @@
             "Rioja"
           ]
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-03",
@@ -306,7 +312,10 @@
             "Og"
           ]
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-04",
@@ -489,7 +498,10 @@
             "Artificial Intelligence"
           ]
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-05",
@@ -710,7 +722,10 @@
             "bodhran"
           ]
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-06",
@@ -833,7 +848,10 @@
           "es": "Guinea Ecuatorial",
           "tier": 5
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-07",
@@ -922,7 +940,10 @@
           "es": "Makemake",
           "tier": 5
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-08",
@@ -1055,7 +1076,10 @@
             "Y"
           ]
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-09",
@@ -1117,7 +1141,10 @@
           "es": "Liechtenstein",
           "tier": 5
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-10",
@@ -1184,7 +1211,10 @@
             "Reino Unido de Gran Bretaña e Irlanda del Norte"
           ]
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-11",
@@ -1249,7 +1279,10 @@
           "es": "Uruguay",
           "tier": 4
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-12",
@@ -1311,7 +1344,10 @@
             "Ferro"
           ]
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-13",
@@ -1405,7 +1441,10 @@
             "Tomb of Mausolus"
           ]
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-14",
@@ -1460,7 +1499,10 @@
           "es": "Árabe",
           "tier": 3
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-15",
@@ -1513,7 +1555,10 @@
           "es": "Diciembre",
           "tier": 3
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "rar-16",
@@ -1571,7 +1616,4219 @@
           "es": "Alfil",
           "tier": 3
         }
-      ]
+      ],
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-76c85365",
+      "category": "geography",
+      "status": "published",
+      "source": "https://www.britannica.com/place/Mediterranean-Sea",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name an island in the Mediterranean Sea.",
+        "es": "Di una isla del mar Mediterráneo."
+      },
+      "hint": {
+        "en": "From Sicily and Mallorca to Cyprus and Malta.",
+        "es": "Desde Sicilia y Mallorca hasta Chipre y Malta."
+      },
+      "answers": [
+        {
+          "en": "Sicily",
+          "es": "Sicilia",
+          "tier": 2
+        },
+        {
+          "en": "Mallorca",
+          "es": "Mallorca",
+          "tier": 2,
+          "aliases": [
+            "Majorca"
+          ]
+        },
+        {
+          "en": "Ibiza",
+          "es": "Ibiza",
+          "tier": 2,
+          "aliases": [
+            "Eivissa"
+          ]
+        },
+        {
+          "en": "Sardinia",
+          "es": "Cerdeña",
+          "tier": 3
+        },
+        {
+          "en": "Corsica",
+          "es": "Córcega",
+          "tier": 3
+        },
+        {
+          "en": "Crete",
+          "es": "Creta",
+          "tier": 3
+        },
+        {
+          "en": "Cyprus",
+          "es": "Chipre",
+          "tier": 3
+        },
+        {
+          "en": "Malta",
+          "es": "Malta",
+          "tier": 3
+        },
+        {
+          "en": "Menorca",
+          "es": "Menorca",
+          "tier": 3,
+          "aliases": [
+            "Minorca"
+          ]
+        },
+        {
+          "en": "Rhodes",
+          "es": "Rodas",
+          "tier": 4
+        },
+        {
+          "en": "Corfu",
+          "es": "Corfú",
+          "tier": 4
+        },
+        {
+          "en": "Formentera",
+          "es": "Formentera",
+          "tier": 4
+        },
+        {
+          "en": "Elba",
+          "es": "Elba",
+          "tier": 5
+        },
+        {
+          "en": "Lesbos",
+          "es": "Lesbos",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "factKey": "geo:mediterranean-islands",
+      "sourceTitle": {
+        "en": "Britannica — Mediterranean Islands",
+        "es": "Britannica — Islas del Mediterráneo"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-2736a74e",
+      "category": "geography",
+      "status": "published",
+      "source": "https://www.britannica.com/place/desert",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a major desert in the world.",
+        "es": "Di un gran desierto del mundo."
+      },
+      "hint": {
+        "en": "Hot or cold — from the Sahara to Atacama or Gobi.",
+        "es": "Cálido o frío: del Sáhara al de Atacama o Gobi."
+      },
+      "answers": [
+        {
+          "en": "Sahara",
+          "es": "Sáhara",
+          "tier": 2
+        },
+        {
+          "en": "Gobi",
+          "es": "Gobi",
+          "tier": 2
+        },
+        {
+          "en": "Atacama",
+          "es": "Atacama",
+          "tier": 3
+        },
+        {
+          "en": "Kalahari",
+          "es": "Kalahari",
+          "tier": 3
+        },
+        {
+          "en": "Arabian Desert",
+          "es": "Desierto de Arabia",
+          "tier": 3,
+          "aliases": [
+            "Arabia"
+          ]
+        },
+        {
+          "en": "Mojave",
+          "es": "Mojave",
+          "tier": 3
+        },
+        {
+          "en": "Sonoran",
+          "es": "Sonora",
+          "tier": 4
+        },
+        {
+          "en": "Namib",
+          "es": "Namib",
+          "tier": 4
+        },
+        {
+          "en": "Thar",
+          "es": "Thar",
+          "tier": 4
+        },
+        {
+          "en": "Patagonian Desert",
+          "es": "Desierto de la Patagonia",
+          "tier": 4,
+          "aliases": [
+            "Patagonia"
+          ]
+        },
+        {
+          "en": "Taklamakan",
+          "es": "Taklamakán",
+          "tier": 5
+        },
+        {
+          "en": "Karakum",
+          "es": "Karakum",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "factKey": "geo:major-world-deserts",
+      "sourceTitle": {
+        "en": "Britannica — Major World Deserts",
+        "es": "Britannica — Grandes desiertos del mundo"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-a5e2294d",
+      "category": "geography",
+      "status": "published",
+      "source": "https://www.britannica.com/place/mountain-range",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a major mountain range on Earth.",
+        "es": "Di una gran cordillera de la Tierra."
+      },
+      "hint": {
+        "en": "From the Andes and Alps to the Urals or Atlas.",
+        "es": "Desde los Andes y los Alpes hasta los Urales o el Atlas."
+      },
+      "answers": [
+        {
+          "en": "Himalayas",
+          "es": "Himalaya",
+          "tier": 2
+        },
+        {
+          "en": "Andes",
+          "es": "Andes",
+          "tier": 2
+        },
+        {
+          "en": "Alps",
+          "es": "Alpes",
+          "tier": 2
+        },
+        {
+          "en": "Rocky Mountains",
+          "es": "Montañas Rocosas",
+          "tier": 2,
+          "aliases": [
+            "Rockies",
+            "Rocosas"
+          ]
+        },
+        {
+          "en": "Pyrenees",
+          "es": "Pirineos",
+          "tier": 2
+        },
+        {
+          "en": "Appalachians",
+          "es": "Apalaches",
+          "tier": 3
+        },
+        {
+          "en": "Ural Mountains",
+          "es": "Montes Urales",
+          "tier": 3,
+          "aliases": [
+            "Urals",
+            "Urales"
+          ]
+        },
+        {
+          "en": "Atlas Mountains",
+          "es": "Cordillera del Atlas",
+          "tier": 3,
+          "aliases": [
+            "Atlas"
+          ]
+        },
+        {
+          "en": "Caucasus",
+          "es": "Cáucaso",
+          "tier": 4
+        },
+        {
+          "en": "Carpathians",
+          "es": "Cárpatos",
+          "tier": 4
+        },
+        {
+          "en": "Apennines",
+          "es": "Apeninos",
+          "tier": 4
+        },
+        {
+          "en": "Karakoram",
+          "es": "Karakórum",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "factKey": "geo:major-mountain-ranges",
+      "sourceTitle": {
+        "en": "Britannica — Mountain Ranges",
+        "es": "Britannica — Cordilleras del mundo"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-2665344d",
+      "category": "world",
+      "status": "published",
+      "source": "https://www.un.org/en/our-work/official-languages",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name one of the six official languages of the United Nations.",
+        "es": "Di uno de los seis idiomas oficiales de las Naciones Unidas."
+      },
+      "hint": {
+        "en": "There are six.",
+        "es": "Hay seis."
+      },
+      "answers": [
+        {
+          "en": "English",
+          "es": "Inglés",
+          "tier": 2
+        },
+        {
+          "en": "Spanish",
+          "es": "Español",
+          "tier": 2,
+          "aliases": [
+            "Castellano"
+          ]
+        },
+        {
+          "en": "French",
+          "es": "Francés",
+          "tier": 2
+        },
+        {
+          "en": "Chinese",
+          "es": "Chino",
+          "tier": 3,
+          "aliases": [
+            "Mandarin",
+            "Chino mandarín"
+          ]
+        },
+        {
+          "en": "Russian",
+          "es": "Ruso",
+          "tier": 3
+        },
+        {
+          "en": "Arabic",
+          "es": "Árabe",
+          "tier": 4
+        }
+      ],
+      "categories": [
+        "world",
+        "geography"
+      ],
+      "factKey": "world:un-official-languages-rarity",
+      "sourceTitle": {
+        "en": "UN Official Languages",
+        "es": "Idiomas oficiales de la ONU"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-233ed83a",
+      "category": "world",
+      "status": "published",
+      "source": "https://www.iso.org/iso-4217-currency-codes.html",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name an official national currency in use today.",
+        "es": "Di una moneda oficial de curso legal en uso hoy en día."
+      },
+      "hint": {
+        "en": "Euro, yen, peso, rupee, baht, zloty…",
+        "es": "Euro, yen, peso, rupia, baht, esloti…"
+      },
+      "answers": [
+        {
+          "en": "Euro",
+          "es": "Euro",
+          "tier": 2
+        },
+        {
+          "en": "US Dollar",
+          "es": "Dólar estadounidense",
+          "tier": 2,
+          "aliases": [
+            "Dollar",
+            "Dólar"
+          ]
+        },
+        {
+          "en": "Pound sterling",
+          "es": "Libra esterlina",
+          "tier": 2,
+          "aliases": [
+            "Pound",
+            "Libra"
+          ]
+        },
+        {
+          "en": "Japanese yen",
+          "es": "Yen japonés",
+          "tier": 2,
+          "aliases": [
+            "Yen"
+          ]
+        },
+        {
+          "en": "Swiss franc",
+          "es": "Franco suizo",
+          "tier": 3,
+          "aliases": [
+            "Franc",
+            "Franco"
+          ]
+        },
+        {
+          "en": "Mexican peso",
+          "es": "Peso mexicano",
+          "tier": 3,
+          "aliases": [
+            "Peso"
+          ]
+        },
+        {
+          "en": "Indian rupee",
+          "es": "Rupia india",
+          "tier": 3,
+          "aliases": [
+            "Rupee",
+            "Rupia"
+          ]
+        },
+        {
+          "en": "Chinese yuan",
+          "es": "Yuan chino",
+          "tier": 3,
+          "aliases": [
+            "Yuan",
+            "Renminbi"
+          ]
+        },
+        {
+          "en": "Brazilian real",
+          "es": "Real brasileño",
+          "tier": 3,
+          "aliases": [
+            "Real"
+          ]
+        },
+        {
+          "en": "Polish zloty",
+          "es": "Esloti polaco",
+          "tier": 4,
+          "aliases": [
+            "Zloty"
+          ]
+        },
+        {
+          "en": "Thai baht",
+          "es": "Baht tailandés",
+          "tier": 4,
+          "aliases": [
+            "Baht"
+          ]
+        },
+        {
+          "en": "South African rand",
+          "es": "Rand sudafricano",
+          "tier": 4,
+          "aliases": [
+            "Rand"
+          ]
+        },
+        {
+          "en": "Hungarian forint",
+          "es": "Forinto húngaro",
+          "tier": 5,
+          "aliases": [
+            "Forint"
+          ]
+        },
+        {
+          "en": "Moroccan dirham",
+          "es": "Dírham marroquí",
+          "tier": 5,
+          "aliases": [
+            "Dirham",
+            "Dírham"
+          ]
+        }
+      ],
+      "categories": [
+        "world",
+        "everyday"
+      ],
+      "factKey": "world:official-currencies",
+      "sourceTitle": {
+        "en": "ISO 4217 — World Currencies",
+        "es": "ISO 4217 — Monedas del mundo"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-dc28ba6a",
+      "category": "world",
+      "status": "published",
+      "source": "https://www.britannica.com/place/Africa",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name the capital city of an African country.",
+        "es": "Di la capital de un país africano."
+      },
+      "hint": {
+        "en": "Cairo, Nairobi, Rabat, Dakar, Accra…",
+        "es": "El Cairo, Nairobi, Rabat, Dakar, Acra…"
+      },
+      "answers": [
+        {
+          "en": "Cairo",
+          "es": "El Cairo",
+          "tier": 2
+        },
+        {
+          "en": "Nairobi",
+          "es": "Nairobi",
+          "tier": 2
+        },
+        {
+          "en": "Rabat",
+          "es": "Rabat",
+          "tier": 2
+        },
+        {
+          "en": "Algiers",
+          "es": "Argel",
+          "tier": 3
+        },
+        {
+          "en": "Tunis",
+          "es": "Túnez",
+          "tier": 3
+        },
+        {
+          "en": "Dakar",
+          "es": "Dakar",
+          "tier": 3
+        },
+        {
+          "en": "Addis Ababa",
+          "es": "Adís Abeba",
+          "tier": 3
+        },
+        {
+          "en": "Accra",
+          "es": "Acra",
+          "tier": 4
+        },
+        {
+          "en": "Abuja",
+          "es": "Abuya",
+          "tier": 4
+        },
+        {
+          "en": "Pretoria",
+          "es": "Pretoria",
+          "tier": 4
+        },
+        {
+          "en": "Luanda",
+          "es": "Luanda",
+          "tier": 4
+        },
+        {
+          "en": "Kampala",
+          "es": "Kampala",
+          "tier": 4
+        },
+        {
+          "en": "Kigali",
+          "es": "Kigali",
+          "tier": 5
+        },
+        {
+          "en": "Windhoek",
+          "es": "Windhoek",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "world",
+        "geography"
+      ],
+      "factKey": "world:african-capitals",
+      "sourceTitle": {
+        "en": "Britannica — African Capitals",
+        "es": "Britannica — Capitales de África"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-50b319ff",
+      "category": "spain",
+      "status": "published",
+      "source": "https://www.ign.es/web/ign/portal/ane-datos-geograficos",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name one of Spain's Canary Islands.",
+        "es": "Di una de las Islas Canarias."
+      },
+      "hint": {
+        "en": "There are eight inhabited islands.",
+        "es": "Hay ocho islas habitadas."
+      },
+      "answers": [
+        {
+          "en": "Tenerife",
+          "es": "Tenerife",
+          "tier": 2
+        },
+        {
+          "en": "Gran Canaria",
+          "es": "Gran Canaria",
+          "tier": 2
+        },
+        {
+          "en": "Lanzarote",
+          "es": "Lanzarote",
+          "tier": 2
+        },
+        {
+          "en": "Fuerteventura",
+          "es": "Fuerteventura",
+          "tier": 3
+        },
+        {
+          "en": "La Palma",
+          "es": "La Palma",
+          "tier": 3
+        },
+        {
+          "en": "La Gomera",
+          "es": "La Gomera",
+          "tier": 4
+        },
+        {
+          "en": "El Hierro",
+          "es": "El Hierro",
+          "tier": 4
+        },
+        {
+          "en": "La Graciosa",
+          "es": "La Graciosa",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "spain",
+        "geography"
+      ],
+      "factKey": "spain:canary-islands",
+      "sourceTitle": {
+        "en": "IGN — Canary Islands",
+        "es": "IGN — Islas Canarias"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-070a96ba",
+      "category": "spain",
+      "status": "published",
+      "source": "https://www.ine.es/",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name one of the eight provinces of Andalusia, Spain.",
+        "es": "Di una de las ocho provincias de Andalucía."
+      },
+      "hint": {
+        "en": "From Seville and Málaga to Jaén and Almería.",
+        "es": "De Sevilla y Málaga a Jaén y Almería."
+      },
+      "answers": [
+        {
+          "en": "Seville",
+          "es": "Sevilla",
+          "tier": 2
+        },
+        {
+          "en": "Málaga",
+          "es": "Málaga",
+          "tier": 2,
+          "aliases": [
+            "Malaga"
+          ]
+        },
+        {
+          "en": "Granada",
+          "es": "Granada",
+          "tier": 2
+        },
+        {
+          "en": "Córdoba",
+          "es": "Córdoba",
+          "tier": 3,
+          "aliases": [
+            "Cordoba"
+          ]
+        },
+        {
+          "en": "Cádiz",
+          "es": "Cádiz",
+          "tier": 3,
+          "aliases": [
+            "Cadiz"
+          ]
+        },
+        {
+          "en": "Almería",
+          "es": "Almería",
+          "tier": 4,
+          "aliases": [
+            "Almeria"
+          ]
+        },
+        {
+          "en": "Huelva",
+          "es": "Huelva",
+          "tier": 4
+        },
+        {
+          "en": "Jaén",
+          "es": "Jaén",
+          "tier": 4,
+          "aliases": [
+            "Jaen"
+          ]
+        }
+      ],
+      "categories": [
+        "spain",
+        "geography"
+      ],
+      "factKey": "spain:andalusia-provinces",
+      "sourceTitle": {
+        "en": "INE — Provincial Capitals of Andalusia",
+        "es": "INE — Capitales de provincia de Andalucía"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-85576fc8",
+      "category": "spain",
+      "status": "published",
+      "source": "https://www.britannica.com/topic/Spanish-cuisine",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a traditional Spanish dish.",
+        "es": "Di un plato tradicional de la gastronomía española."
+      },
+      "hint": {
+        "en": "Paella, gazpacho, fabada, pulpo a la gallega…",
+        "es": "Paella, gazpacho, fabada, pulpo a la gallega…"
+      },
+      "answers": [
+        {
+          "en": "Paella",
+          "es": "Paella",
+          "tier": 2
+        },
+        {
+          "en": "Spanish omelette",
+          "es": "Tortilla de patatas",
+          "tier": 2,
+          "aliases": [
+            "Tortilla",
+            "Tortilla española"
+          ]
+        },
+        {
+          "en": "Gazpacho",
+          "es": "Gazpacho",
+          "tier": 2
+        },
+        {
+          "en": "Croquettes",
+          "es": "Croquetas",
+          "tier": 2
+        },
+        {
+          "en": "Salmorejo",
+          "es": "Salmorejo",
+          "tier": 3
+        },
+        {
+          "en": "Fabada",
+          "es": "Fabada asturiana",
+          "tier": 3,
+          "aliases": [
+            "Fabada"
+          ]
+        },
+        {
+          "en": "Patatas bravas",
+          "es": "Patatas bravas",
+          "tier": 3,
+          "aliases": [
+            "Bravas"
+          ]
+        },
+        {
+          "en": "Cocido madrileño",
+          "es": "Cocido madrileño",
+          "tier": 3,
+          "aliases": [
+            "Cocido"
+          ]
+        },
+        {
+          "en": "Galician octopus",
+          "es": "Pulpo a la gallega",
+          "tier": 3,
+          "aliases": [
+            "Pulpo a feira"
+          ]
+        },
+        {
+          "en": "Pisto",
+          "es": "Pisto manchego",
+          "tier": 4,
+          "aliases": [
+            "Pisto"
+          ]
+        },
+        {
+          "en": "Marmitako",
+          "es": "Marmitako",
+          "tier": 4
+        },
+        {
+          "en": "Migas",
+          "es": "Migas",
+          "tier": 4
+        },
+        {
+          "en": "Fideuà",
+          "es": "Fideuá",
+          "tier": 4,
+          "aliases": [
+            "Fideua"
+          ]
+        },
+        {
+          "en": "Ajoblanco",
+          "es": "Ajoblanco",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "spain",
+        "everyday"
+      ],
+      "factKey": "spain:traditional-dishes",
+      "sourceTitle": {
+        "en": "Britannica — Spanish Dishes",
+        "es": "Britannica — Gastronomía española"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-9cd426e4",
+      "category": "spain",
+      "status": "published",
+      "source": "https://www.museodelprado.es/en/the-collection/artists",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a famous Spanish painter.",
+        "es": "Di un pintor o pintora célebre de España."
+      },
+      "hint": {
+        "en": "From Velázquez and Goya to Picasso, Dalí or Sorolla.",
+        "es": "De Velázquez y Goya a Picasso, Dalí o Sorolla."
+      },
+      "answers": [
+        {
+          "en": "Pablo Picasso",
+          "es": "Pablo Picasso",
+          "tier": 2,
+          "aliases": [
+            "Picasso"
+          ]
+        },
+        {
+          "en": "Salvador Dalí",
+          "es": "Salvador Dalí",
+          "tier": 2,
+          "aliases": [
+            "Dali",
+            "Dalí"
+          ]
+        },
+        {
+          "en": "Diego Velázquez",
+          "es": "Diego Velázquez",
+          "tier": 2,
+          "aliases": [
+            "Velazquez",
+            "Velázquez"
+          ]
+        },
+        {
+          "en": "Francisco de Goya",
+          "es": "Francisco de Goya",
+          "tier": 2,
+          "aliases": [
+            "Goya"
+          ]
+        },
+        {
+          "en": "Joan Miró",
+          "es": "Joan Miró",
+          "tier": 3,
+          "aliases": [
+            "Miro",
+            "Miró"
+          ]
+        },
+        {
+          "en": "Joaquín Sorolla",
+          "es": "Joaquín Sorolla",
+          "tier": 3,
+          "aliases": [
+            "Sorolla"
+          ]
+        },
+        {
+          "en": "Bartolomé Esteban Murillo",
+          "es": "Murillo",
+          "tier": 4,
+          "aliases": [
+            "Murillo"
+          ]
+        },
+        {
+          "en": "Francisco de Zurbarán",
+          "es": "Zurbarán",
+          "tier": 4,
+          "aliases": [
+            "Zurbaran",
+            "Zurbarán"
+          ]
+        },
+        {
+          "en": "Juan Gris",
+          "es": "Juan Gris",
+          "tier": 4
+        },
+        {
+          "en": "Maruja Mallo",
+          "es": "Maruja Mallo",
+          "tier": 5
+        },
+        {
+          "en": "Remedios Varo",
+          "es": "Remedios Varo",
+          "tier": 5
+        },
+        {
+          "en": "Antoni Tàpies",
+          "es": "Antoni Tàpies",
+          "tier": 5,
+          "aliases": [
+            "Tapies"
+          ]
+        }
+      ],
+      "categories": [
+        "spain",
+        "history"
+      ],
+      "factKey": "spain:famous-painters",
+      "sourceTitle": {
+        "en": "Museo del Prado — Spanish Painters",
+        "es": "Museo del Prado — Pintores españoles"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-95014f0a",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.britannica.com/science/chemical-element",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a metallic chemical element from the periodic table.",
+        "es": "Di un elemento químico metálico de la tabla periódica."
+      },
+      "hint": {
+        "en": "Iron, gold, copper, lithium, tungsten…",
+        "es": "Hierro, oro, cobre, litio, wolframio…"
+      },
+      "answers": [
+        {
+          "en": "Iron",
+          "es": "Hierro",
+          "tier": 2
+        },
+        {
+          "en": "Gold",
+          "es": "Oro",
+          "tier": 2
+        },
+        {
+          "en": "Silver",
+          "es": "Plata",
+          "tier": 2
+        },
+        {
+          "en": "Copper",
+          "es": "Cobre",
+          "tier": 2
+        },
+        {
+          "en": "Aluminium",
+          "es": "Aluminio",
+          "tier": 2,
+          "aliases": [
+            "Aluminum"
+          ]
+        },
+        {
+          "en": "Mercury",
+          "es": "Mercurio",
+          "tier": 3
+        },
+        {
+          "en": "Titanium",
+          "es": "Titanio",
+          "tier": 3
+        },
+        {
+          "en": "Platinum",
+          "es": "Platino",
+          "tier": 3
+        },
+        {
+          "en": "Lithium",
+          "es": "Litio",
+          "tier": 3
+        },
+        {
+          "en": "Zinc",
+          "es": "Zinc",
+          "tier": 3,
+          "aliases": [
+            "Cinc"
+          ]
+        },
+        {
+          "en": "Nickel",
+          "es": "Níquel",
+          "tier": 4
+        },
+        {
+          "en": "Tungsten",
+          "es": "Wolframio",
+          "tier": 4,
+          "aliases": [
+            "Tungsteno"
+          ]
+        },
+        {
+          "en": "Cobalt",
+          "es": "Cobalto",
+          "tier": 4
+        },
+        {
+          "en": "Osmium",
+          "es": "Osmio",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "science",
+        "everyday"
+      ],
+      "factKey": "science:chemical-metals",
+      "sourceTitle": {
+        "en": "Britannica — Metals",
+        "es": "Britannica — Metales de la tabla periódica"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-9c2138af",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.britannica.com/science/SI-unit",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name an official unit of measurement in the International System (SI).",
+        "es": "Di una unidad oficial de medida del Sistema Internacional (SI)."
+      },
+      "hint": {
+        "en": "Base or derived: metre, second, watt, joule, tesla…",
+        "es": "Básica o derivada: metro, segundo, vatio, julio, tesla…"
+      },
+      "answers": [
+        {
+          "en": "Metre",
+          "es": "Metro",
+          "tier": 2,
+          "aliases": [
+            "Meter"
+          ]
+        },
+        {
+          "en": "Kilogram",
+          "es": "Kilogramo",
+          "tier": 2
+        },
+        {
+          "en": "Second",
+          "es": "Segundo",
+          "tier": 2
+        },
+        {
+          "en": "Watt",
+          "es": "Vatio",
+          "tier": 2
+        },
+        {
+          "en": "Volt",
+          "es": "Voltio",
+          "tier": 3
+        },
+        {
+          "en": "Newton",
+          "es": "Newton",
+          "tier": 3
+        },
+        {
+          "en": "Joule",
+          "es": "Julio",
+          "tier": 3
+        },
+        {
+          "en": "Kelvin",
+          "es": "Kelvin",
+          "tier": 3
+        },
+        {
+          "en": "Ampere",
+          "es": "Amperio",
+          "tier": 3
+        },
+        {
+          "en": "Hertz",
+          "es": "Hercio",
+          "tier": 3
+        },
+        {
+          "en": "Pascal",
+          "es": "Pascal",
+          "tier": 4
+        },
+        {
+          "en": "Ohm",
+          "es": "Ohmio",
+          "tier": 4
+        },
+        {
+          "en": "Tesla",
+          "es": "Tesla",
+          "tier": 4
+        },
+        {
+          "en": "Candela",
+          "es": "Candela",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "science",
+        "everyday"
+      ],
+      "factKey": "science:si-units-list",
+      "sourceTitle": {
+        "en": "Britannica — SI Units",
+        "es": "Britannica — Unidades del Sistema Internacional"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-857a0ceb",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.nobelprize.org/prizes/lists/all-nobel-prizes-in-physics/",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a famous physicist in history.",
+        "es": "Di un físico o física célebre de la historia."
+      },
+      "hint": {
+        "en": "Newton, Einstein, Curie, Feynman, Hawking, Bohr…",
+        "es": "Newton, Einstein, Curie, Feynman, Hawking, Bohr…"
+      },
+      "answers": [
+        {
+          "en": "Albert Einstein",
+          "es": "Albert Einstein",
+          "tier": 2,
+          "aliases": [
+            "Einstein"
+          ]
+        },
+        {
+          "en": "Isaac Newton",
+          "es": "Isaac Newton",
+          "tier": 2,
+          "aliases": [
+            "Newton"
+          ]
+        },
+        {
+          "en": "Marie Curie",
+          "es": "Marie Curie",
+          "tier": 2,
+          "aliases": [
+            "Curie"
+          ]
+        },
+        {
+          "en": "Stephen Hawking",
+          "es": "Stephen Hawking",
+          "tier": 2,
+          "aliases": [
+            "Hawking"
+          ]
+        },
+        {
+          "en": "Galileo Galilei",
+          "es": "Galileo Galilei",
+          "tier": 2,
+          "aliases": [
+            "Galileo"
+          ]
+        },
+        {
+          "en": "Nikola Tesla",
+          "es": "Nikola Tesla",
+          "tier": 3,
+          "aliases": [
+            "Tesla"
+          ]
+        },
+        {
+          "en": "Richard Feynman",
+          "es": "Richard Feynman",
+          "tier": 3,
+          "aliases": [
+            "Feynman"
+          ]
+        },
+        {
+          "en": "Niels Bohr",
+          "es": "Niels Bohr",
+          "tier": 3,
+          "aliases": [
+            "Bohr"
+          ]
+        },
+        {
+          "en": "Max Planck",
+          "es": "Max Planck",
+          "tier": 3,
+          "aliases": [
+            "Planck"
+          ]
+        },
+        {
+          "en": "Erwin Schrödinger",
+          "es": "Erwin Schrödinger",
+          "tier": 3,
+          "aliases": [
+            "Schrodinger",
+            "Schrödinger"
+          ]
+        },
+        {
+          "en": "James Clerk Maxwell",
+          "es": "James Clerk Maxwell",
+          "tier": 4,
+          "aliases": [
+            "Maxwell"
+          ]
+        },
+        {
+          "en": "Michael Faraday",
+          "es": "Michael Faraday",
+          "tier": 4,
+          "aliases": [
+            "Faraday"
+          ]
+        },
+        {
+          "en": "Lise Meitner",
+          "es": "Lise Meitner",
+          "tier": 5,
+          "aliases": [
+            "Meitner"
+          ]
+        },
+        {
+          "en": "Emmy Noether",
+          "es": "Emmy Noether",
+          "tier": 5,
+          "aliases": [
+            "Noether"
+          ]
+        }
+      ],
+      "categories": [
+        "science",
+        "history"
+      ],
+      "factKey": "science:famous-physicists",
+      "sourceTitle": {
+        "en": "Nobel Prize — Physicists",
+        "es": "Premio Nobel — Físicos"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-fe5d281a",
+      "category": "biology",
+      "status": "published",
+      "source": "https://www.britannica.com/animal/feline",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a species of wild cat (Felidae).",
+        "es": "Di una especie de felino salvaje (familia Felidae)."
+      },
+      "hint": {
+        "en": "Lion, tiger, lynx, ocelot, snow leopard…",
+        "es": "León, tigre, lince, ocelote, leopardo de las nieves…"
+      },
+      "answers": [
+        {
+          "en": "Lion",
+          "es": "León",
+          "tier": 2
+        },
+        {
+          "en": "Tiger",
+          "es": "Tigre",
+          "tier": 2
+        },
+        {
+          "en": "Leopard",
+          "es": "Leopardo",
+          "tier": 2
+        },
+        {
+          "en": "Cheetah",
+          "es": "Guepardo",
+          "tier": 2
+        },
+        {
+          "en": "Jaguar",
+          "es": "Jaguar",
+          "tier": 2
+        },
+        {
+          "en": "Cougar",
+          "es": "Puma",
+          "tier": 3,
+          "aliases": [
+            "Puma",
+            "Mountain lion"
+          ]
+        },
+        {
+          "en": "Lynx",
+          "es": "Lince",
+          "tier": 3,
+          "aliases": [
+            "Iberian lynx",
+            "Lince ibérico"
+          ]
+        },
+        {
+          "en": "Snow leopard",
+          "es": "Leopardo de las nieves",
+          "tier": 3
+        },
+        {
+          "en": "Ocelot",
+          "es": "Ocelote",
+          "tier": 4
+        },
+        {
+          "en": "Serval",
+          "es": "Serval",
+          "tier": 4
+        },
+        {
+          "en": "Caracal",
+          "es": "Caracal",
+          "tier": 4
+        },
+        {
+          "en": "Bobcat",
+          "es": "Lince rojo",
+          "tier": 4
+        },
+        {
+          "en": "Clouded leopard",
+          "es": "Pantera nebulosa",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "biology",
+        "science"
+      ],
+      "factKey": "bio:wild-cat-species",
+      "sourceTitle": {
+        "en": "Britannica — Wild Cats (Felidae)",
+        "es": "Britannica — Félidos salvajes"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-1d6a2d4b",
+      "category": "biology",
+      "status": "published",
+      "source": "https://www.britannica.com/science/human-body",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a bone in the human body.",
+        "es": "Di un hueso del cuerpo humano."
+      },
+      "hint": {
+        "en": "Femur, tibia, clavicle, scapula, stapes…",
+        "es": "Fémur, tibia, clavícula, escápula, estribo…"
+      },
+      "answers": [
+        {
+          "en": "Femur",
+          "es": "Fémur",
+          "tier": 2
+        },
+        {
+          "en": "Skull",
+          "es": "Cráneo",
+          "tier": 2,
+          "aliases": [
+            "Cranium"
+          ]
+        },
+        {
+          "en": "Rib",
+          "es": "Costilla",
+          "tier": 2
+        },
+        {
+          "en": "Tibia",
+          "es": "Tibia",
+          "tier": 2
+        },
+        {
+          "en": "Humerus",
+          "es": "Húmero",
+          "tier": 3
+        },
+        {
+          "en": "Radius",
+          "es": "Radio",
+          "tier": 3
+        },
+        {
+          "en": "Ulna",
+          "es": "Cúbito",
+          "tier": 3
+        },
+        {
+          "en": "Clavicle",
+          "es": "Clavícula",
+          "tier": 3,
+          "aliases": [
+            "Collarbone"
+          ]
+        },
+        {
+          "en": "Fibula",
+          "es": "Peroné",
+          "tier": 3
+        },
+        {
+          "en": "Sternum",
+          "es": "Esternón",
+          "tier": 3
+        },
+        {
+          "en": "Patella",
+          "es": "Rótula",
+          "tier": 3,
+          "aliases": [
+            "Kneecap"
+          ]
+        },
+        {
+          "en": "Scapula",
+          "es": "Escápula",
+          "tier": 4,
+          "aliases": [
+            "Omóplato"
+          ]
+        },
+        {
+          "en": "Mandible",
+          "es": "Mandíbula",
+          "tier": 4
+        },
+        {
+          "en": "Stapes",
+          "es": "Estribo",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "biology",
+        "everyday"
+      ],
+      "factKey": "bio:human-bone-names",
+      "sourceTitle": {
+        "en": "Britannica — Human Bones",
+        "es": "Britannica — Huesos del cuerpo humano"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-6f39a5fb",
+      "category": "biology",
+      "status": "published",
+      "source": "https://www.britannica.com/animal/bird-of-prey",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a bird of prey (raptor).",
+        "es": "Di un ave rapaz."
+      },
+      "hint": {
+        "en": "Eagle, owl, falcon, vulture, osprey, kestrel…",
+        "es": "Águila, búho, halcón, buitre, cernícalo…"
+      },
+      "answers": [
+        {
+          "en": "Eagle",
+          "es": "Águila",
+          "tier": 2
+        },
+        {
+          "en": "Owl",
+          "es": "Búho",
+          "tier": 2,
+          "aliases": [
+            "Lechuza"
+          ]
+        },
+        {
+          "en": "Falcon",
+          "es": "Halcón",
+          "tier": 2
+        },
+        {
+          "en": "Hawk",
+          "es": "Gavilán",
+          "tier": 2
+        },
+        {
+          "en": "Vulture",
+          "es": "Buitre",
+          "tier": 3
+        },
+        {
+          "en": "Condor",
+          "es": "Cóndor",
+          "tier": 3
+        },
+        {
+          "en": "Kestrel",
+          "es": "Cernícalo",
+          "tier": 4
+        },
+        {
+          "en": "Osprey",
+          "es": "Águila pescadora",
+          "tier": 4
+        },
+        {
+          "en": "Kite",
+          "es": "Milano",
+          "tier": 4
+        },
+        {
+          "en": "Buzzard",
+          "es": "Busardo",
+          "tier": 4,
+          "aliases": [
+            "Ratonero"
+          ]
+        },
+        {
+          "en": "Harrier",
+          "es": "Aguilucho",
+          "tier": 5
+        },
+        {
+          "en": "Secretarybird",
+          "es": "Secretario",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "biology",
+        "science"
+      ],
+      "factKey": "bio:birds-of-prey",
+      "sourceTitle": {
+        "en": "Britannica — Birds of Prey",
+        "es": "Britannica — Aves rapaces"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-f1d33fcf",
+      "category": "biology",
+      "status": "published",
+      "source": "https://www.britannica.com/plant/tree",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a species or type of tree.",
+        "es": "Di una especie o tipo de árbol."
+      },
+      "hint": {
+        "en": "Oak, pine, olive, birch, baobab, sequoia…",
+        "es": "Roble, pino, olivo, abedul, baobab, secuoya…"
+      },
+      "answers": [
+        {
+          "en": "Oak",
+          "es": "Roble",
+          "tier": 2,
+          "aliases": [
+            "Encina"
+          ]
+        },
+        {
+          "en": "Pine",
+          "es": "Pino",
+          "tier": 2
+        },
+        {
+          "en": "Olive",
+          "es": "Olivo",
+          "tier": 2
+        },
+        {
+          "en": "Maple",
+          "es": "Arce",
+          "tier": 2
+        },
+        {
+          "en": "Birch",
+          "es": "Abedul",
+          "tier": 3
+        },
+        {
+          "en": "Willow",
+          "es": "Sauce",
+          "tier": 3
+        },
+        {
+          "en": "Cypress",
+          "es": "Ciprés",
+          "tier": 3
+        },
+        {
+          "en": "Eucalyptus",
+          "es": "Eucalipto",
+          "tier": 3
+        },
+        {
+          "en": "Sequoia",
+          "es": "Secuoya",
+          "tier": 3,
+          "aliases": [
+            "Redwood"
+          ]
+        },
+        {
+          "en": "Baobab",
+          "es": "Baobab",
+          "tier": 3
+        },
+        {
+          "en": "Beech",
+          "es": "Haya",
+          "tier": 4
+        },
+        {
+          "en": "Cedar",
+          "es": "Cedro",
+          "tier": 4
+        },
+        {
+          "en": "Elm",
+          "es": "Olmo",
+          "tier": 4
+        },
+        {
+          "en": "Ginkgo",
+          "es": "Ginkgo",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "biology",
+        "everyday"
+      ],
+      "factKey": "bio:common-trees",
+      "sourceTitle": {
+        "en": "Britannica — Trees",
+        "es": "Britannica — Árboles"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-551162ac",
+      "category": "space",
+      "status": "published",
+      "source": "https://science.nasa.gov/solar-system/moons/",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a natural moon in our Solar System (other than Earth's Moon).",
+        "es": "Di una luna natural de nuestro sistema solar (distinta de la Luna de la Tierra)."
+      },
+      "hint": {
+        "en": "Europa, Titan, Phobos, Triton, Enceladus…",
+        "es": "Europa, Titán, Fobos, Tritón, Encélado…"
+      },
+      "answers": [
+        {
+          "en": "Titan",
+          "es": "Titán",
+          "tier": 2
+        },
+        {
+          "en": "Europa",
+          "es": "Europa",
+          "tier": 2
+        },
+        {
+          "en": "Ganymede",
+          "es": "Ganimedes",
+          "tier": 3
+        },
+        {
+          "en": "Io",
+          "es": "Ío",
+          "tier": 3
+        },
+        {
+          "en": "Phobos",
+          "es": "Fobos",
+          "tier": 3
+        },
+        {
+          "en": "Deimos",
+          "es": "Deimos",
+          "tier": 3
+        },
+        {
+          "en": "Callisto",
+          "es": "Calisto",
+          "tier": 3
+        },
+        {
+          "en": "Enceladus",
+          "es": "Encélado",
+          "tier": 4
+        },
+        {
+          "en": "Triton",
+          "es": "Tritón",
+          "tier": 4
+        },
+        {
+          "en": "Charon",
+          "es": "Caronte",
+          "tier": 4
+        },
+        {
+          "en": "Mimas",
+          "es": "Mimas",
+          "tier": 5
+        },
+        {
+          "en": "Oberon",
+          "es": "Oberón",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "space",
+        "science"
+      ],
+      "factKey": "space:solar-system-moons",
+      "sourceTitle": {
+        "en": "NASA — Solar System Moons",
+        "es": "NASA — Lunas del sistema solar"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-c98a58c5",
+      "category": "space",
+      "status": "published",
+      "source": "https://www.iau.org/public/themes/constellations/",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name an official constellation of the night sky.",
+        "es": "Di una constelación oficial del cielo nocturno."
+      },
+      "hint": {
+        "en": "Orion, Ursa Major, Cassiopeia, Scorpius…",
+        "es": "Orión, Osa Mayor, Casiopea, Escorpio…"
+      },
+      "answers": [
+        {
+          "en": "Orion",
+          "es": "Orión",
+          "tier": 2
+        },
+        {
+          "en": "Ursa Major",
+          "es": "Osa Mayor",
+          "tier": 2
+        },
+        {
+          "en": "Ursa Minor",
+          "es": "Osa Menor",
+          "tier": 2
+        },
+        {
+          "en": "Cassiopeia",
+          "es": "Casiopea",
+          "tier": 3
+        },
+        {
+          "en": "Scorpius",
+          "es": "Escorpio",
+          "tier": 3,
+          "aliases": [
+            "Scorpio"
+          ]
+        },
+        {
+          "en": "Leo",
+          "es": "Leo",
+          "tier": 3
+        },
+        {
+          "en": "Taurus",
+          "es": "Tauro",
+          "tier": 3
+        },
+        {
+          "en": "Andromeda",
+          "es": "Andrómeda",
+          "tier": 3
+        },
+        {
+          "en": "Pegasus",
+          "es": "Pegaso",
+          "tier": 3
+        },
+        {
+          "en": "Cygnus",
+          "es": "Cisne",
+          "tier": 4
+        },
+        {
+          "en": "Crux",
+          "es": "Cruz del Sur",
+          "tier": 4,
+          "aliases": [
+            "Southern Cross"
+          ]
+        },
+        {
+          "en": "Lyra",
+          "es": "Lira",
+          "tier": 4
+        },
+        {
+          "en": "Draco",
+          "es": "Dragón",
+          "tier": 4
+        },
+        {
+          "en": "Centaurus",
+          "es": "Centauro",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "space",
+        "science"
+      ],
+      "factKey": "space:iau-constellations",
+      "sourceTitle": {
+        "en": "IAU — 88 Constellations",
+        "es": "UAI — 88 constelaciones"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-4fa44064",
+      "category": "space",
+      "status": "published",
+      "source": "https://www.nasa.gov/missions/",
+      "difficulty": 3,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a famous robotic or crewed space mission / spacecraft.",
+        "es": "Di una misión espacial o nave espacial famosa."
+      },
+      "hint": {
+        "en": "Apollo 11, Voyager, Hubble, Curiosity, Rosetta…",
+        "es": "Apolo 11, Voyager, Hubble, Curiosity, Rosetta…"
+      },
+      "answers": [
+        {
+          "en": "Apollo 11",
+          "es": "Apolo 11",
+          "tier": 2
+        },
+        {
+          "en": "Voyager 1",
+          "es": "Voyager 1",
+          "tier": 2,
+          "aliases": [
+            "Voyager"
+          ]
+        },
+        {
+          "en": "Hubble",
+          "es": "Hubble",
+          "tier": 2
+        },
+        {
+          "en": "James Webb",
+          "es": "James Webb",
+          "tier": 2,
+          "aliases": [
+            "JWST"
+          ]
+        },
+        {
+          "en": "Sputnik 1",
+          "es": "Sputnik 1",
+          "tier": 2,
+          "aliases": [
+            "Sputnik"
+          ]
+        },
+        {
+          "en": "Curiosity",
+          "es": "Curiosity",
+          "tier": 3
+        },
+        {
+          "en": "Perseverance",
+          "es": "Perseverance",
+          "tier": 3
+        },
+        {
+          "en": "Cassini",
+          "es": "Cassini",
+          "tier": 4,
+          "aliases": [
+            "Cassini-Huygens"
+          ]
+        },
+        {
+          "en": "New Horizons",
+          "es": "New Horizons",
+          "tier": 4
+        },
+        {
+          "en": "Rosetta",
+          "es": "Rosetta",
+          "tier": 4
+        },
+        {
+          "en": "Juno",
+          "es": "Juno",
+          "tier": 4
+        },
+        {
+          "en": "Pioneer 10",
+          "es": "Pioneer 10",
+          "tier": 5,
+          "aliases": [
+            "Pioneer"
+          ]
+        }
+      ],
+      "categories": [
+        "space",
+        "history"
+      ],
+      "factKey": "space:famous-spacecraft",
+      "sourceTitle": {
+        "en": "NASA — Historic Space Missions",
+        "es": "NASA — Misiones espaciales históricas"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-1415ed9b",
+      "category": "history",
+      "status": "published",
+      "source": "https://www.britannica.com/topic/ancient-civilization",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name an ancient civilization or empire.",
+        "es": "Di una civilización o imperio de la Antigüedad."
+      },
+      "hint": {
+        "en": "Roman, Egyptian, Maya, Inca, Persian, Sumerian…",
+        "es": "Romana, egipcia, maya, inca, persa, sumeria…"
+      },
+      "answers": [
+        {
+          "en": "Roman Empire",
+          "es": "Imperio romano",
+          "tier": 2,
+          "aliases": [
+            "Rome",
+            "Roma"
+          ]
+        },
+        {
+          "en": "Ancient Egypt",
+          "es": "Antiguo Egipto",
+          "tier": 2,
+          "aliases": [
+            "Egypt",
+            "Egipto"
+          ]
+        },
+        {
+          "en": "Ancient Greece",
+          "es": "Antigua Grecia",
+          "tier": 2,
+          "aliases": [
+            "Greece",
+            "Grecia"
+          ]
+        },
+        {
+          "en": "Maya",
+          "es": "Maya",
+          "tier": 2
+        },
+        {
+          "en": "Inca",
+          "es": "Inca",
+          "tier": 2
+        },
+        {
+          "en": "Aztec",
+          "es": "Azteca",
+          "tier": 2
+        },
+        {
+          "en": "Persian Empire",
+          "es": "Imperio persa",
+          "tier": 3,
+          "aliases": [
+            "Persia"
+          ]
+        },
+        {
+          "en": "Babylon",
+          "es": "Babilonia",
+          "tier": 3
+        },
+        {
+          "en": "Carthage",
+          "es": "Cartago",
+          "tier": 3
+        },
+        {
+          "en": "Sumer",
+          "es": "Sumeria",
+          "tier": 4,
+          "aliases": [
+            "Mesopotamia"
+          ]
+        },
+        {
+          "en": "Phoenicia",
+          "es": "Fenicia",
+          "tier": 4
+        },
+        {
+          "en": "Hittite Empire",
+          "es": "Imperio hitita",
+          "tier": 5,
+          "aliases": [
+            "Hititas"
+          ]
+        },
+        {
+          "en": "Assyria",
+          "es": "Asiria",
+          "tier": 4
+        }
+      ],
+      "categories": [
+        "history",
+        "world"
+      ],
+      "factKey": "history:ancient-civilizations",
+      "sourceTitle": {
+        "en": "Britannica — Ancient Civilizations",
+        "es": "Britannica — Civilizaciones antiguas"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-b5213b36",
+      "category": "history",
+      "status": "published",
+      "source": "https://www.britannica.com/topic/Roman-emperor",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name an emperor of the Roman Empire.",
+        "es": "Di un emperador del Imperio romano."
+      },
+      "hint": {
+        "en": "Augustus, Nero, Trajan, Marcus Aurelius, Constantine…",
+        "es": "Augusto, Nerón, Trajano, Marco Aurelio, Constantino…"
+      },
+      "answers": [
+        {
+          "en": "Augustus",
+          "es": "Augusto",
+          "tier": 2
+        },
+        {
+          "en": "Nero",
+          "es": "Nerón",
+          "tier": 2
+        },
+        {
+          "en": "Caligula",
+          "es": "Calígula",
+          "tier": 2
+        },
+        {
+          "en": "Marcus Aurelius",
+          "es": "Marco Aurelio",
+          "tier": 2
+        },
+        {
+          "en": "Constantine",
+          "es": "Constantino",
+          "tier": 3
+        },
+        {
+          "en": "Trajan",
+          "es": "Trajano",
+          "tier": 3
+        },
+        {
+          "en": "Hadrian",
+          "es": "Adriano",
+          "tier": 3
+        },
+        {
+          "en": "Tiberius",
+          "es": "Tiberio",
+          "tier": 3
+        },
+        {
+          "en": "Claudius",
+          "es": "Claudio",
+          "tier": 3
+        },
+        {
+          "en": "Vespasian",
+          "es": "Vespasiano",
+          "tier": 4
+        },
+        {
+          "en": "Diocletian",
+          "es": "Diocleciano",
+          "tier": 4
+        },
+        {
+          "en": "Commodus",
+          "es": "Cómodo",
+          "tier": 4
+        },
+        {
+          "en": "Theodosius",
+          "es": "Teodosio",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "history",
+        "world"
+      ],
+      "factKey": "history:roman-emperors",
+      "sourceTitle": {
+        "en": "Britannica — Roman Emperors",
+        "es": "Britannica — Emperadores romanos"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-026d9a28",
+      "category": "history",
+      "status": "published",
+      "source": "https://www.britannica.com/biography/explorer",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a famous historical explorer.",
+        "es": "Di un explorador o exploradora célebre de la historia."
+      },
+      "hint": {
+        "en": "Marco Polo, Magellan, Elcano, Amundsen, Cook…",
+        "es": "Marco Polo, Magallanes, Elcano, Amundsen, Cook…"
+      },
+      "answers": [
+        {
+          "en": "Christopher Columbus",
+          "es": "Cristóbal Colón",
+          "tier": 2,
+          "aliases": [
+            "Columbus",
+            "Colón"
+          ]
+        },
+        {
+          "en": "Marco Polo",
+          "es": "Marco Polo",
+          "tier": 2
+        },
+        {
+          "en": "Ferdinand Magellan",
+          "es": "Fernando de Magallanes",
+          "tier": 2,
+          "aliases": [
+            "Magellan",
+            "Magallanes"
+          ]
+        },
+        {
+          "en": "Vasco da Gama",
+          "es": "Vasco da Gama",
+          "tier": 3
+        },
+        {
+          "en": "James Cook",
+          "es": "James Cook",
+          "tier": 3,
+          "aliases": [
+            "Cook"
+          ]
+        },
+        {
+          "en": "Roald Amundsen",
+          "es": "Roald Amundsen",
+          "tier": 3,
+          "aliases": [
+            "Amundsen"
+          ]
+        },
+        {
+          "en": "Juan Sebastián Elcano",
+          "es": "Juan Sebastián Elcano",
+          "tier": 3,
+          "aliases": [
+            "Elcano"
+          ]
+        },
+        {
+          "en": "Ernest Shackleton",
+          "es": "Ernest Shackleton",
+          "tier": 4,
+          "aliases": [
+            "Shackleton"
+          ]
+        },
+        {
+          "en": "Ibn Battuta",
+          "es": "Ibn Battuta",
+          "tier": 4
+        },
+        {
+          "en": "Zheng He",
+          "es": "Zheng He",
+          "tier": 4
+        },
+        {
+          "en": "Alexander von Humboldt",
+          "es": "Alexander von Humboldt",
+          "tier": 4,
+          "aliases": [
+            "Humboldt"
+          ]
+        },
+        {
+          "en": "Nellie Bly",
+          "es": "Nellie Bly",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "history",
+        "science"
+      ],
+      "factKey": "history:famous-explorers",
+      "sourceTitle": {
+        "en": "Britannica — Historic Explorers",
+        "es": "Britannica — Exploradores históricos"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-3f37b850",
+      "category": "history",
+      "status": "published",
+      "source": "https://www.britannica.com/topic/Greek-mythology",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name one of the major Olympian gods of ancient Greek mythology.",
+        "es": "Di uno de los principales dioses olímpicos de la mitología griega."
+      },
+      "hint": {
+        "en": "Zeus, Athena, Apollo, Artemis, Hephaestus…",
+        "es": "Zeus, Atenea, Apolo, Artemisa, Hefesto…"
+      },
+      "answers": [
+        {
+          "en": "Zeus",
+          "es": "Zeus",
+          "tier": 2
+        },
+        {
+          "en": "Poseidon",
+          "es": "Poseidón",
+          "tier": 2
+        },
+        {
+          "en": "Athena",
+          "es": "Atenea",
+          "tier": 2
+        },
+        {
+          "en": "Aphrodite",
+          "es": "Afrodita",
+          "tier": 2
+        },
+        {
+          "en": "Apollo",
+          "es": "Apolo",
+          "tier": 2
+        },
+        {
+          "en": "Hera",
+          "es": "Hera",
+          "tier": 3
+        },
+        {
+          "en": "Ares",
+          "es": "Ares",
+          "tier": 3
+        },
+        {
+          "en": "Hermes",
+          "es": "Hermes",
+          "tier": 3
+        },
+        {
+          "en": "Artemis",
+          "es": "Artemisa",
+          "tier": 3
+        },
+        {
+          "en": "Dionysus",
+          "es": "Dioniso",
+          "tier": 3
+        },
+        {
+          "en": "Demeter",
+          "es": "Deméter",
+          "tier": 4
+        },
+        {
+          "en": "Hephaestus",
+          "es": "Hefesto",
+          "tier": 4
+        },
+        {
+          "en": "Hestia",
+          "es": "Hestia",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "history",
+        "world"
+      ],
+      "factKey": "history:olympian-gods",
+      "sourceTitle": {
+        "en": "Britannica — Twelve Olympians",
+        "es": "Britannica — Dioses olímpicos"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-3b7066ab",
+      "category": "landmark",
+      "status": "published",
+      "source": "https://whc.unesco.org/en/list/",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a famous UNESCO World Heritage monument or site.",
+        "es": "Di un monumento o lugar famoso declarado Patrimonio de la Humanidad por la UNESCO."
+      },
+      "hint": {
+        "en": "Alhambra, Machu Picchu, Petra, Angkor Wat, Stonehenge…",
+        "es": "Alhambra, Machu Picchu, Petra, Angkor Wat, Stonehenge…"
+      },
+      "answers": [
+        {
+          "en": "Machu Picchu",
+          "es": "Machu Picchu",
+          "tier": 2
+        },
+        {
+          "en": "Taj Mahal",
+          "es": "Taj Mahal",
+          "tier": 2
+        },
+        {
+          "en": "Colosseum",
+          "es": "Coliseo",
+          "tier": 2
+        },
+        {
+          "en": "Great Wall of China",
+          "es": "Gran Muralla china",
+          "tier": 2,
+          "aliases": [
+            "Great Wall"
+          ]
+        },
+        {
+          "en": "Alhambra",
+          "es": "Alhambra",
+          "tier": 2
+        },
+        {
+          "en": "Pyramids of Giza",
+          "es": "Pirámides de Guiza",
+          "tier": 2,
+          "aliases": [
+            "Giza"
+          ]
+        },
+        {
+          "en": "Petra",
+          "es": "Petra",
+          "tier": 3
+        },
+        {
+          "en": "Stonehenge",
+          "es": "Stonehenge",
+          "tier": 3
+        },
+        {
+          "en": "Acropolis of Athens",
+          "es": "Acrópolis de Atenas",
+          "tier": 3,
+          "aliases": [
+            "Acropolis",
+            "Parthenon"
+          ]
+        },
+        {
+          "en": "Chichén Itzá",
+          "es": "Chichén Itzá",
+          "tier": 3
+        },
+        {
+          "en": "Angkor Wat",
+          "es": "Angkor Wat",
+          "tier": 4
+        },
+        {
+          "en": "Mont-Saint-Michel",
+          "es": "Monte Saint-Michel",
+          "tier": 4
+        },
+        {
+          "en": "Borobudur",
+          "es": "Borobudur",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "landmark",
+        "world"
+      ],
+      "factKey": "landmark:unesco-monuments",
+      "sourceTitle": {
+        "en": "UNESCO — World Heritage Monuments",
+        "es": "UNESCO — Monumentos Patrimonio Mundial"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-440ed3ec",
+      "category": "landmark",
+      "status": "published",
+      "source": "https://www.britannica.com/technology/bridge-engineering",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a famous bridge in the world.",
+        "es": "Di un puente famoso del mundo."
+      },
+      "hint": {
+        "en": "Golden Gate, Tower Bridge, Rialto, Brooklyn, Millau…",
+        "es": "Golden Gate, Tower Bridge, Rialto, Brooklyn, Millau…"
+      },
+      "answers": [
+        {
+          "en": "Golden Gate Bridge",
+          "es": "Puente Golden Gate",
+          "tier": 2,
+          "aliases": [
+            "Golden Gate"
+          ]
+        },
+        {
+          "en": "Tower Bridge",
+          "es": "Puente de la Torre",
+          "tier": 2
+        },
+        {
+          "en": "Brooklyn Bridge",
+          "es": "Puente de Brooklyn",
+          "tier": 2
+        },
+        {
+          "en": "Sydney Harbour Bridge",
+          "es": "Puente de la Bahía de Sídney",
+          "tier": 3
+        },
+        {
+          "en": "Rialto Bridge",
+          "es": "Puente de Rialto",
+          "tier": 3,
+          "aliases": [
+            "Rialto"
+          ]
+        },
+        {
+          "en": "Ponte Vecchio",
+          "es": "Ponte Vecchio",
+          "tier": 3
+        },
+        {
+          "en": "Charles Bridge",
+          "es": "Puente de Carlos",
+          "tier": 3
+        },
+        {
+          "en": "Pont Neuf",
+          "es": "Pont Neuf",
+          "tier": 4
+        },
+        {
+          "en": "Millau Viaduct",
+          "es": "Viaducto de Millau",
+          "tier": 4,
+          "aliases": [
+            "Millau"
+          ]
+        },
+        {
+          "en": "Akashi Kaikyo Bridge",
+          "es": "Puente de Akashi Kaikyo",
+          "tier": 5
+        },
+        {
+          "en": "Puente Nuevo (Ronda)",
+          "es": "Puente Nuevo de Ronda",
+          "tier": 4,
+          "aliases": [
+            "Puente Nuevo"
+          ]
+        },
+        {
+          "en": "Øresund Bridge",
+          "es": "Puente de Oresund",
+          "tier": 5,
+          "aliases": [
+            "Oresund"
+          ]
+        }
+      ],
+      "categories": [
+        "landmark",
+        "geography"
+      ],
+      "factKey": "landmark:famous-bridges",
+      "sourceTitle": {
+        "en": "Britannica — Famous Bridges",
+        "es": "Britannica — Puentes famosos"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-f2543aab",
+      "category": "landmark",
+      "status": "published",
+      "source": "https://whc.unesco.org/en/statesparties/es",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a famous monument or landmark in Spain.",
+        "es": "Di un monumento o lugar emblemático famoso de España."
+      },
+      "hint": {
+        "en": "Sagrada Família, Alhambra, Aqueduct of Segovia, Guggenheim…",
+        "es": "Sagrada Familia, Alhambra, Acueducto de Segovia, Guggenheim…"
+      },
+      "answers": [
+        {
+          "en": "Sagrada Família",
+          "es": "Sagrada Familia",
+          "tier": 2,
+          "aliases": [
+            "Sagrada Familia"
+          ]
+        },
+        {
+          "en": "Alhambra",
+          "es": "Alhambra",
+          "tier": 2
+        },
+        {
+          "en": "Prado Museum",
+          "es": "Museo del Prado",
+          "tier": 2,
+          "aliases": [
+            "El Prado"
+          ]
+        },
+        {
+          "en": "Aqueduct of Segovia",
+          "es": "Acueducto de Segovia",
+          "tier": 2
+        },
+        {
+          "en": "Mosque–Cathedral of Córdoba",
+          "es": "Mezquita de Córdoba",
+          "tier": 3,
+          "aliases": [
+            "Mezquita"
+          ]
+        },
+        {
+          "en": "Giralda",
+          "es": "La Giralda",
+          "tier": 3
+        },
+        {
+          "en": "Santiago de Compostela Cathedral",
+          "es": "Catedral de Santiago",
+          "tier": 3
+        },
+        {
+          "en": "Guggenheim Bilbao",
+          "es": "Museo Guggenheim Bilbao",
+          "tier": 3,
+          "aliases": [
+            "Guggenheim"
+          ]
+        },
+        {
+          "en": "El Escorial",
+          "es": "Monasterio de El Escorial",
+          "tier": 3
+        },
+        {
+          "en": "Alcázar of Segovia",
+          "es": "Alcázar de Segovia",
+          "tier": 4
+        },
+        {
+          "en": "Tower of Hercules",
+          "es": "Torre de Hércules",
+          "tier": 4
+        },
+        {
+          "en": "Roman Theatre of Mérida",
+          "es": "Teatro Romano de Mérida",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "landmark",
+        "spain"
+      ],
+      "factKey": "landmark:spanish-monuments",
+      "sourceTitle": {
+        "en": "UNESCO — Spanish Landmarks",
+        "es": "UNESCO — Monumentos de España"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-46c776ab",
+      "category": "film",
+      "status": "published",
+      "source": "https://www.oscars.org/oscars/ceremonies",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a film that won the Academy Award for Best Picture.",
+        "es": "Di una película que haya ganado el Óscar a la mejor película."
+      },
+      "hint": {
+        "en": "The Godfather, Titanic, Parasite, Oppenheimer, Casablanca…",
+        "es": "El padrino, Titanic, Parásitos, Oppenheimer, Casablanca…"
+      },
+      "answers": [
+        {
+          "en": "Titanic",
+          "es": "Titanic",
+          "tier": 2
+        },
+        {
+          "en": "The Godfather",
+          "es": "El padrino",
+          "tier": 2
+        },
+        {
+          "en": "Parasite",
+          "es": "Parásitos",
+          "tier": 2
+        },
+        {
+          "en": "Oppenheimer",
+          "es": "Oppenheimer",
+          "tier": 2
+        },
+        {
+          "en": "Gladiator",
+          "es": "Gladiator",
+          "tier": 2
+        },
+        {
+          "en": "Forrest Gump",
+          "es": "Forrest Gump",
+          "tier": 2
+        },
+        {
+          "en": "Casablanca",
+          "es": "Casablanca",
+          "tier": 3
+        },
+        {
+          "en": "Schindler's List",
+          "es": "La lista de Schindler",
+          "tier": 3
+        },
+        {
+          "en": "The Return of the King",
+          "es": "El retorno del rey",
+          "tier": 3
+        },
+        {
+          "en": "The Silence of the Lambs",
+          "es": "El silencio de los corderos",
+          "tier": 3
+        },
+        {
+          "en": "No Country for Old Men",
+          "es": "No es país para viejos",
+          "tier": 4
+        },
+        {
+          "en": "Moonlight",
+          "es": "Moonlight",
+          "tier": 4
+        },
+        {
+          "en": "Amadeus",
+          "es": "Amadeus",
+          "tier": 4
+        },
+        {
+          "en": "Wings",
+          "es": "Alas",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "film",
+        "world"
+      ],
+      "factKey": "film:oscar-best-picture-winners",
+      "sourceTitle": {
+        "en": "Academy Awards — Best Picture",
+        "es": "Premios Óscar — Mejor película"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-24ca9457",
+      "category": "film",
+      "status": "published",
+      "source": "https://www.pixar.com/feature-films-launch",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a feature film produced by Pixar.",
+        "es": "Di un largometraje producido por Pixar."
+      },
+      "hint": {
+        "en": "Toy Story, Finding Nemo, Coco, Inside Out, WALL-E…",
+        "es": "Toy Story, Buscando a Nemo, Coco, Del revés, WALL-E…"
+      },
+      "answers": [
+        {
+          "en": "Toy Story",
+          "es": "Toy Story",
+          "tier": 2
+        },
+        {
+          "en": "Finding Nemo",
+          "es": "Buscando a Nemo",
+          "tier": 2
+        },
+        {
+          "en": "Up",
+          "es": "Up",
+          "tier": 2
+        },
+        {
+          "en": "Coco",
+          "es": "Coco",
+          "tier": 2
+        },
+        {
+          "en": "Inside Out",
+          "es": "Del revés",
+          "tier": 2,
+          "aliases": [
+            "Intensa-Mente"
+          ]
+        },
+        {
+          "en": "Monsters, Inc.",
+          "es": "Monstruos, S. A.",
+          "tier": 2,
+          "aliases": [
+            "Monsters Inc"
+          ]
+        },
+        {
+          "en": "Ratatouille",
+          "es": "Ratatouille",
+          "tier": 3
+        },
+        {
+          "en": "WALL-E",
+          "es": "WALL-E",
+          "tier": 3,
+          "aliases": [
+            "Wall E"
+          ]
+        },
+        {
+          "en": "The Incredibles",
+          "es": "Los Increíbles",
+          "tier": 3
+        },
+        {
+          "en": "Cars",
+          "es": "Cars",
+          "tier": 3
+        },
+        {
+          "en": "Soul",
+          "es": "Soul",
+          "tier": 4
+        },
+        {
+          "en": "Brave",
+          "es": "Brave",
+          "tier": 4,
+          "aliases": [
+            "Indomable"
+          ]
+        },
+        {
+          "en": "Luca",
+          "es": "Luca",
+          "tier": 4
+        },
+        {
+          "en": "A Bug's Life",
+          "es": "Bichos",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "film",
+        "world"
+      ],
+      "factKey": "film:pixar-features",
+      "sourceTitle": {
+        "en": "Pixar — Feature Films",
+        "es": "Pixar — Largometrajes"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-039e7b32",
+      "category": "film",
+      "status": "published",
+      "source": "https://www.britannica.com/art/film-director",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a famous film director.",
+        "es": "Di un director o directora de cine famoso."
+      },
+      "hint": {
+        "en": "Spielberg, Hitchcock, Kubrick, Almodóvar, Kurosawa…",
+        "es": "Spielberg, Hitchcock, Kubrick, Almodóvar, Kurosawa…"
+      },
+      "answers": [
+        {
+          "en": "Steven Spielberg",
+          "es": "Steven Spielberg",
+          "tier": 2,
+          "aliases": [
+            "Spielberg"
+          ]
+        },
+        {
+          "en": "Christopher Nolan",
+          "es": "Christopher Nolan",
+          "tier": 2,
+          "aliases": [
+            "Nolan"
+          ]
+        },
+        {
+          "en": "Quentin Tarantino",
+          "es": "Quentin Tarantino",
+          "tier": 2,
+          "aliases": [
+            "Tarantino"
+          ]
+        },
+        {
+          "en": "Martin Scorsese",
+          "es": "Martin Scorsese",
+          "tier": 2,
+          "aliases": [
+            "Scorsese"
+          ]
+        },
+        {
+          "en": "Alfred Hitchcock",
+          "es": "Alfred Hitchcock",
+          "tier": 2,
+          "aliases": [
+            "Hitchcock"
+          ]
+        },
+        {
+          "en": "Stanley Kubrick",
+          "es": "Stanley Kubrick",
+          "tier": 3,
+          "aliases": [
+            "Kubrick"
+          ]
+        },
+        {
+          "en": "Pedro Almodóvar",
+          "es": "Pedro Almodóvar",
+          "tier": 3,
+          "aliases": [
+            "Almodovar",
+            "Almodóvar"
+          ]
+        },
+        {
+          "en": "Hayao Miyazaki",
+          "es": "Hayao Miyazaki",
+          "tier": 3,
+          "aliases": [
+            "Miyazaki"
+          ]
+        },
+        {
+          "en": "Greta Gerwig",
+          "es": "Greta Gerwig",
+          "tier": 3,
+          "aliases": [
+            "Gerwig"
+          ]
+        },
+        {
+          "en": "Akira Kurosawa",
+          "es": "Akira Kurosawa",
+          "tier": 4,
+          "aliases": [
+            "Kurosawa"
+          ]
+        },
+        {
+          "en": "Federico Fellini",
+          "es": "Federico Fellini",
+          "tier": 4,
+          "aliases": [
+            "Fellini"
+          ]
+        },
+        {
+          "en": "Ingmar Bergman",
+          "es": "Ingmar Bergman",
+          "tier": 4,
+          "aliases": [
+            "Bergman"
+          ]
+        },
+        {
+          "en": "Agnès Varda",
+          "es": "Agnès Varda",
+          "tier": 5,
+          "aliases": [
+            "Varda"
+          ]
+        }
+      ],
+      "categories": [
+        "film",
+        "world"
+      ],
+      "factKey": "film:famous-directors",
+      "sourceTitle": {
+        "en": "Britannica — Film Directors",
+        "es": "Britannica — Directores de cine"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-c545e426",
+      "category": "music",
+      "status": "published",
+      "source": "https://www.britannica.com/art/musical-instrument",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a woodwind or brass wind instrument.",
+        "es": "Di un instrumento musical de viento (madera o metal)."
+      },
+      "hint": {
+        "en": "Flute, trumpet, saxophone, clarinet, bassoon…",
+        "es": "Flauta, trompeta, saxofón, clarinete, fagot…"
+      },
+      "answers": [
+        {
+          "en": "Flute",
+          "es": "Flauta",
+          "tier": 2
+        },
+        {
+          "en": "Trumpet",
+          "es": "Trompeta",
+          "tier": 2
+        },
+        {
+          "en": "Saxophone",
+          "es": "Saxofón",
+          "tier": 2,
+          "aliases": [
+            "Sax"
+          ]
+        },
+        {
+          "en": "Clarinet",
+          "es": "Clarinete",
+          "tier": 2
+        },
+        {
+          "en": "Trombone",
+          "es": "Trombón",
+          "tier": 3
+        },
+        {
+          "en": "Tuba",
+          "es": "Tuba",
+          "tier": 3
+        },
+        {
+          "en": "Oboe",
+          "es": "Oboe",
+          "tier": 3
+        },
+        {
+          "en": "French horn",
+          "es": "Trompa",
+          "tier": 3,
+          "aliases": [
+            "Horn"
+          ]
+        },
+        {
+          "en": "Harmonica",
+          "es": "Armónica",
+          "tier": 3
+        },
+        {
+          "en": "Bagpipes",
+          "es": "Gaita",
+          "tier": 4
+        },
+        {
+          "en": "Bassoon",
+          "es": "Fagot",
+          "tier": 4
+        },
+        {
+          "en": "Piccolo",
+          "es": "Flautín",
+          "tier": 4
+        },
+        {
+          "en": "Didgeridoo",
+          "es": "Didgeridoo",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "music",
+        "everyday"
+      ],
+      "factKey": "music:wind-instruments",
+      "sourceTitle": {
+        "en": "Britannica — Musical Instruments",
+        "es": "Britannica — Instrumentos musicales"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-7de3fe5d",
+      "category": "music",
+      "status": "published",
+      "source": "https://www.britannica.com/art/opera-music",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a famous classical music composer.",
+        "es": "Di un compositor o compositora célebre de música clásica."
+      },
+      "hint": {
+        "en": "Mozart, Beethoven, Bach, Vivaldi, Debussy, Falla…",
+        "es": "Mozart, Beethoven, Bach, Vivaldi, Debussy, Falla…"
+      },
+      "answers": [
+        {
+          "en": "Wolfgang Amadeus Mozart",
+          "es": "Wolfgang Amadeus Mozart",
+          "tier": 2,
+          "aliases": [
+            "Mozart"
+          ]
+        },
+        {
+          "en": "Ludwig van Beethoven",
+          "es": "Ludwig van Beethoven",
+          "tier": 2,
+          "aliases": [
+            "Beethoven"
+          ]
+        },
+        {
+          "en": "Johann Sebastian Bach",
+          "es": "Johann Sebastian Bach",
+          "tier": 2,
+          "aliases": [
+            "Bach"
+          ]
+        },
+        {
+          "en": "Antonio Vivaldi",
+          "es": "Antonio Vivaldi",
+          "tier": 2,
+          "aliases": [
+            "Vivaldi"
+          ]
+        },
+        {
+          "en": "Frédéric Chopin",
+          "es": "Frédéric Chopin",
+          "tier": 3,
+          "aliases": [
+            "Chopin"
+          ]
+        },
+        {
+          "en": "Pyotr Ilyich Tchaikovsky",
+          "es": "Piotr Ilich Chaikovski",
+          "tier": 3,
+          "aliases": [
+            "Tchaikovsky",
+            "Chaikovski"
+          ]
+        },
+        {
+          "en": "Giuseppe Verdi",
+          "es": "Giuseppe Verdi",
+          "tier": 3,
+          "aliases": [
+            "Verdi"
+          ]
+        },
+        {
+          "en": "Claude Debussy",
+          "es": "Claude Debussy",
+          "tier": 3,
+          "aliases": [
+            "Debussy"
+          ]
+        },
+        {
+          "en": "Richard Wagner",
+          "es": "Richard Wagner",
+          "tier": 3,
+          "aliases": [
+            "Wagner"
+          ]
+        },
+        {
+          "en": "Franz Schubert",
+          "es": "Franz Schubert",
+          "tier": 4,
+          "aliases": [
+            "Schubert"
+          ]
+        },
+        {
+          "en": "Manuel de Falla",
+          "es": "Manuel de Falla",
+          "tier": 4,
+          "aliases": [
+            "Falla"
+          ]
+        },
+        {
+          "en": "Clara Schumann",
+          "es": "Clara Schumann",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "music",
+        "history"
+      ],
+      "factKey": "music:classical-composers",
+      "sourceTitle": {
+        "en": "Britannica — Classical Composers",
+        "es": "Britannica — Compositores clásicos"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-37521410",
+      "category": "music",
+      "status": "published",
+      "source": "https://www.britannica.com/art/popular-music",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a widely recognised music genre.",
+        "es": "Di un género musical ampliamente reconocido."
+      },
+      "hint": {
+        "en": "Jazz, rock, flamenco, reggae, bossa nova, techno…",
+        "es": "Jazz, rock, flamenco, reggae, bossa nova, techno…"
+      },
+      "answers": [
+        {
+          "en": "Rock",
+          "es": "Rock",
+          "tier": 2
+        },
+        {
+          "en": "Pop",
+          "es": "Pop",
+          "tier": 2
+        },
+        {
+          "en": "Jazz",
+          "es": "Jazz",
+          "tier": 2
+        },
+        {
+          "en": "Classical",
+          "es": "Música clásica",
+          "tier": 2
+        },
+        {
+          "en": "Hip hop",
+          "es": "Hip hop",
+          "tier": 2,
+          "aliases": [
+            "Rap"
+          ]
+        },
+        {
+          "en": "Flamenco",
+          "es": "Flamenco",
+          "tier": 3
+        },
+        {
+          "en": "Reggae",
+          "es": "Reggae",
+          "tier": 3
+        },
+        {
+          "en": "Blues",
+          "es": "Blues",
+          "tier": 3
+        },
+        {
+          "en": "Salsa",
+          "es": "Salsa",
+          "tier": 3
+        },
+        {
+          "en": "Techno",
+          "es": "Techno",
+          "tier": 3
+        },
+        {
+          "en": "Bossa nova",
+          "es": "Bossa nova",
+          "tier": 4
+        },
+        {
+          "en": "Fado",
+          "es": "Fado",
+          "tier": 4
+        },
+        {
+          "en": "Bluegrass",
+          "es": "Bluegrass",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "music",
+        "world"
+      ],
+      "factKey": "music:musical-genres",
+      "sourceTitle": {
+        "en": "Britannica — Music Genres",
+        "es": "Britannica — Géneros musicales"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-c081ab7e",
+      "category": "sport",
+      "status": "published",
+      "source": "https://www.olympics.com/en/sports/",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a Summer Olympic sport.",
+        "es": "Di un deporte de los Juegos Olímpicos de verano."
+      },
+      "hint": {
+        "en": "Athletics, swimming, judo, fencing, rowing, archery…",
+        "es": "Atletismo, natación, judo, esgrima, remo, tiro con arco…"
+      },
+      "answers": [
+        {
+          "en": "Athletics",
+          "es": "Atletismo",
+          "tier": 2,
+          "aliases": [
+            "Track and field"
+          ]
+        },
+        {
+          "en": "Swimming",
+          "es": "Natación",
+          "tier": 2
+        },
+        {
+          "en": "Football",
+          "es": "Fútbol",
+          "tier": 2,
+          "aliases": [
+            "Soccer"
+          ]
+        },
+        {
+          "en": "Basketball",
+          "es": "Baloncesto",
+          "tier": 2
+        },
+        {
+          "en": "Tennis",
+          "es": "Tenis",
+          "tier": 2
+        },
+        {
+          "en": "Gymnastics",
+          "es": "Gimnasia",
+          "tier": 2
+        },
+        {
+          "en": "Cycling",
+          "es": "Ciclismo",
+          "tier": 3
+        },
+        {
+          "en": "Judo",
+          "es": "Judo",
+          "tier": 3
+        },
+        {
+          "en": "Fencing",
+          "es": "Esgrima",
+          "tier": 3
+        },
+        {
+          "en": "Rowing",
+          "es": "Remo",
+          "tier": 3
+        },
+        {
+          "en": "Archery",
+          "es": "Tiro con arco",
+          "tier": 3
+        },
+        {
+          "en": "Badminton",
+          "es": "Bádminton",
+          "tier": 4
+        },
+        {
+          "en": "Water polo",
+          "es": "Waterpolo",
+          "tier": 4
+        },
+        {
+          "en": "Modern pentathlon",
+          "es": "Pentatlón moderno",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "sport",
+        "world"
+      ],
+      "factKey": "sport:summer-olympic-sports",
+      "sourceTitle": {
+        "en": "Olympics — Summer Sports",
+        "es": "Juegos Olímpicos — Deportes de verano"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-4e81e25b",
+      "category": "sport",
+      "status": "published",
+      "source": "https://www.laliga.com/en-GB/laliga-easports/standing",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a Spanish football club that has won LaLiga.",
+        "es": "Di un club español de fútbol que haya ganado LaLiga."
+      },
+      "hint": {
+        "en": "Nine clubs have won the title since 1929.",
+        "es": "Nueve clubes han ganado el título desde 1929."
+      },
+      "answers": [
+        {
+          "en": "Real Madrid",
+          "es": "Real Madrid",
+          "tier": 2
+        },
+        {
+          "en": "FC Barcelona",
+          "es": "FC Barcelona",
+          "tier": 2,
+          "aliases": [
+            "Barcelona",
+            "Barça"
+          ]
+        },
+        {
+          "en": "Atlético de Madrid",
+          "es": "Atlético de Madrid",
+          "tier": 2,
+          "aliases": [
+            "Atletico Madrid",
+            "Atleti"
+          ]
+        },
+        {
+          "en": "Athletic Club",
+          "es": "Athletic Club",
+          "tier": 3,
+          "aliases": [
+            "Athletic Bilbao"
+          ]
+        },
+        {
+          "en": "Valencia CF",
+          "es": "Valencia CF",
+          "tier": 3,
+          "aliases": [
+            "Valencia"
+          ]
+        },
+        {
+          "en": "Real Sociedad",
+          "es": "Real Sociedad",
+          "tier": 4
+        },
+        {
+          "en": "Sevilla FC",
+          "es": "Sevilla FC",
+          "tier": 4,
+          "aliases": [
+            "Sevilla"
+          ]
+        },
+        {
+          "en": "Real Betis",
+          "es": "Real Betis",
+          "tier": 4,
+          "aliases": [
+            "Betis"
+          ]
+        },
+        {
+          "en": "Deportivo de La Coruña",
+          "es": "Deportivo de La Coruña",
+          "tier": 5,
+          "aliases": [
+            "Deportivo",
+            "Depor"
+          ]
+        }
+      ],
+      "categories": [
+        "sport",
+        "spain"
+      ],
+      "factKey": "sport:spanish-la-liga-clubs",
+      "sourceTitle": {
+        "en": "LaLiga — Spanish Football Clubs",
+        "es": "LaLiga — Clubes españoles de fútbol"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-d307c357",
+      "category": "time",
+      "status": "published",
+      "source": "https://www.britannica.com/science/geologic-time",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a geological period in Earth's history.",
+        "es": "Di un periodo geológico de la historia de la Tierra."
+      },
+      "hint": {
+        "en": "Jurassic, Cretaceous, Cambrian, Devonian, Quaternary…",
+        "es": "Jurásico, Cretácico, Cámbrico, Devónico, Cuaternario…"
+      },
+      "answers": [
+        {
+          "en": "Jurassic",
+          "es": "Jurásico",
+          "tier": 2
+        },
+        {
+          "en": "Cretaceous",
+          "es": "Cretácico",
+          "tier": 2
+        },
+        {
+          "en": "Triassic",
+          "es": "Triásico",
+          "tier": 2
+        },
+        {
+          "en": "Cambrian",
+          "es": "Cámbrico",
+          "tier": 3
+        },
+        {
+          "en": "Quaternary",
+          "es": "Cuaternario",
+          "tier": 3
+        },
+        {
+          "en": "Permian",
+          "es": "Pérmico",
+          "tier": 3
+        },
+        {
+          "en": "Carboniferous",
+          "es": "Carbonífero",
+          "tier": 4
+        },
+        {
+          "en": "Devonian",
+          "es": "Devónico",
+          "tier": 4
+        },
+        {
+          "en": "Ordovician",
+          "es": "Ordovícico",
+          "tier": 5
+        },
+        {
+          "en": "Silurian",
+          "es": "Silúrico",
+          "tier": 5
+        },
+        {
+          "en": "Neogene",
+          "es": "Neógeno",
+          "tier": 5
+        },
+        {
+          "en": "Paleogene",
+          "es": "Paleógeno",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "time",
+        "science"
+      ],
+      "factKey": "time:geological-periods",
+      "sourceTitle": {
+        "en": "Britannica — Geological Periods",
+        "es": "Britannica — Periodos geológicos"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-74d97df0",
+      "category": "time",
+      "status": "published",
+      "source": "https://www.britannica.com/science/time",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a unit used to measure time.",
+        "es": "Di una unidad que se utilice para medir el tiempo."
+      },
+      "hint": {
+        "en": "Second, hour, fortnight, century, millennium, nanosecond…",
+        "es": "Segundo, hora, quincena, siglo, milenio, nanosegundo…"
+      },
+      "answers": [
+        {
+          "en": "Second",
+          "es": "Segundo",
+          "tier": 2
+        },
+        {
+          "en": "Minute",
+          "es": "Minuto",
+          "tier": 2
+        },
+        {
+          "en": "Hour",
+          "es": "Hora",
+          "tier": 2
+        },
+        {
+          "en": "Day",
+          "es": "Día",
+          "tier": 2
+        },
+        {
+          "en": "Week",
+          "es": "Semana",
+          "tier": 2
+        },
+        {
+          "en": "Month",
+          "es": "Mes",
+          "tier": 2
+        },
+        {
+          "en": "Year",
+          "es": "Año",
+          "tier": 2
+        },
+        {
+          "en": "Decade",
+          "es": "Década",
+          "tier": 3
+        },
+        {
+          "en": "Century",
+          "es": "Siglo",
+          "tier": 3
+        },
+        {
+          "en": "Millennium",
+          "es": "Milenio",
+          "tier": 3
+        },
+        {
+          "en": "Millisecond",
+          "es": "Milisegundo",
+          "tier": 3
+        },
+        {
+          "en": "Nanosecond",
+          "es": "Nanosegundo",
+          "tier": 4
+        },
+        {
+          "en": "Fortnight",
+          "es": "Quincena",
+          "tier": 4
+        },
+        {
+          "en": "Lustrum",
+          "es": "Lustro",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "time",
+        "everyday"
+      ],
+      "factKey": "time:units-of-time",
+      "sourceTitle": {
+        "en": "Britannica — Units of Time",
+        "es": "Britannica — Unidades de tiempo"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-45a19e3a",
+      "category": "time",
+      "status": "published",
+      "source": "https://www.britannica.com/science/calendar",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a historical or modern calendar system.",
+        "es": "Di un sistema de calendario histórico o moderno."
+      },
+      "hint": {
+        "en": "Gregorian, Julian, Islamic, Hebrew, Chinese, Mayan…",
+        "es": "Gregoriano, juliano, islámico, hebreo, chino, maya…"
+      },
+      "answers": [
+        {
+          "en": "Gregorian calendar",
+          "es": "Calendario gregoriano",
+          "tier": 2,
+          "aliases": [
+            "Gregorian",
+            "Gregoriano"
+          ]
+        },
+        {
+          "en": "Julian calendar",
+          "es": "Calendario juliano",
+          "tier": 2,
+          "aliases": [
+            "Julian",
+            "Juliano"
+          ]
+        },
+        {
+          "en": "Chinese calendar",
+          "es": "Calendario chino",
+          "tier": 2,
+          "aliases": [
+            "Chinese",
+            "Chino"
+          ]
+        },
+        {
+          "en": "Islamic calendar",
+          "es": "Calendario islámico",
+          "tier": 3,
+          "aliases": [
+            "Hijri",
+            "Islámico"
+          ]
+        },
+        {
+          "en": "Hebrew calendar",
+          "es": "Calendario hebreo",
+          "tier": 3,
+          "aliases": [
+            "Hebrew",
+            "Hebreo"
+          ]
+        },
+        {
+          "en": "Mayan calendar",
+          "es": "Calendario maya",
+          "tier": 3,
+          "aliases": [
+            "Mayan",
+            "Maya"
+          ]
+        },
+        {
+          "en": "Egyptian calendar",
+          "es": "Calendario egipcio",
+          "tier": 4,
+          "aliases": [
+            "Egipcio"
+          ]
+        },
+        {
+          "en": "Persian calendar",
+          "es": "Calendario persa",
+          "tier": 4,
+          "aliases": [
+            "Iranian",
+            "Persa"
+          ]
+        },
+        {
+          "en": "Ethiopian calendar",
+          "es": "Calendario etíope",
+          "tier": 5,
+          "aliases": [
+            "Etíope"
+          ]
+        }
+      ],
+      "categories": [
+        "time",
+        "history"
+      ],
+      "factKey": "time:calendar-systems",
+      "sourceTitle": {
+        "en": "Britannica — Calendar Systems",
+        "es": "Britannica — Sistemas de calendario"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-8f6c9353",
+      "category": "everyday",
+      "status": "published",
+      "source": "https://www.britannica.com/topic/spice-food",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a culinary spice.",
+        "es": "Di una especia culinaria."
+      },
+      "hint": {
+        "en": "Cinnamon, cumin, saffron, turmeric, cardamom…",
+        "es": "Canela, comino, azafrán, cúrcuma, cardamomo…"
+      },
+      "answers": [
+        {
+          "en": "Cinnamon",
+          "es": "Canela",
+          "tier": 2
+        },
+        {
+          "en": "Black pepper",
+          "es": "Pimienta negra",
+          "tier": 2,
+          "aliases": [
+            "Pepper",
+            "Pimienta"
+          ]
+        },
+        {
+          "en": "Paprika",
+          "es": "Pimentón",
+          "tier": 2
+        },
+        {
+          "en": "Cumin",
+          "es": "Comino",
+          "tier": 2
+        },
+        {
+          "en": "Saffron",
+          "es": "Azafrán",
+          "tier": 3
+        },
+        {
+          "en": "Turmeric",
+          "es": "Cúrcuma",
+          "tier": 3
+        },
+        {
+          "en": "Ginger",
+          "es": "Jengibre",
+          "tier": 3
+        },
+        {
+          "en": "Nutmeg",
+          "es": "Nuez moscada",
+          "tier": 3
+        },
+        {
+          "en": "Clove",
+          "es": "Clavo",
+          "tier": 3
+        },
+        {
+          "en": "Cardamom",
+          "es": "Cardamomo",
+          "tier": 4
+        },
+        {
+          "en": "Star anise",
+          "es": "Anís estrellado",
+          "tier": 4,
+          "aliases": [
+            "Anise",
+            "Anís"
+          ]
+        },
+        {
+          "en": "Coriander",
+          "es": "Cilantro",
+          "tier": 4
+        },
+        {
+          "en": "Sumac",
+          "es": "Zumaque",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "everyday",
+        "biology"
+      ],
+      "factKey": "everyday:culinary-spices",
+      "sourceTitle": {
+        "en": "Britannica — Culinary Spices",
+        "es": "Britannica — Especias culinarias"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "rar-draft-2e67b4b6",
+      "category": "everyday",
+      "status": "published",
+      "source": "https://www.britannica.com/topic/board-game",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "prompt": {
+        "en": "Name a classic or modern board game.",
+        "es": "Di un juego de mesa clásico o moderno."
+      },
+      "hint": {
+        "en": "Chess, Monopoly, Catan, Go, Risk, Carcassonne…",
+        "es": "Ajedrez, Monopoly, Catán, Go, Risk, Carcassonne…"
+      },
+      "answers": [
+        {
+          "en": "Chess",
+          "es": "Ajedrez",
+          "tier": 2
+        },
+        {
+          "en": "Monopoly",
+          "es": "Monopoly",
+          "tier": 2
+        },
+        {
+          "en": "Scrabble",
+          "es": "Scrabble",
+          "tier": 2
+        },
+        {
+          "en": "Catan",
+          "es": "Catán",
+          "tier": 2
+        },
+        {
+          "en": "Checkers",
+          "es": "Damas",
+          "tier": 2,
+          "aliases": [
+            "Draughts"
+          ]
+        },
+        {
+          "en": "Risk",
+          "es": "Risk",
+          "tier": 3
+        },
+        {
+          "en": "Trivial Pursuit",
+          "es": "Trivial Pursuit",
+          "tier": 3,
+          "aliases": [
+            "Trivial"
+          ]
+        },
+        {
+          "en": "Cluedo",
+          "es": "Cluedo",
+          "tier": 3,
+          "aliases": [
+            "Clue"
+          ]
+        },
+        {
+          "en": "Backgammon",
+          "es": "Backgammon",
+          "tier": 3
+        },
+        {
+          "en": "Go",
+          "es": "Go",
+          "tier": 3
+        },
+        {
+          "en": "Parchís",
+          "es": "Parchís",
+          "tier": 3,
+          "aliases": [
+            "Ludo"
+          ]
+        },
+        {
+          "en": "Carcassonne",
+          "es": "Carcassonne",
+          "tier": 4
+        },
+        {
+          "en": "Ticket to Ride",
+          "es": "Aventureros al Tren",
+          "tier": 4
+        },
+        {
+          "en": "Mancala",
+          "es": "Mancala",
+          "tier": 5
+        }
+      ],
+      "categories": [
+        "everyday",
+        "sport"
+      ],
+      "factKey": "everyday:classic-board-games",
+      "sourceTitle": {
+        "en": "Britannica — Classic Board Games",
+        "es": "Britannica — Juegos de mesa clásicos"
+      },
+      "sourceAccessedAt": "2026-12-31"
     }
   ]
 }

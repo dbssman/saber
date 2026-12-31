@@ -38,7 +38,10 @@
       "explain": {
         "en": "Bolivia and Paraguay are landlocked; Peru and Chile both have Pacific coastlines.",
         "es": "Bolivia y Paraguay no tienen salida al mar; Perú y Chile sí tienen costa en el Pacífico."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "mul-02",
@@ -76,7 +79,10 @@
       "explain": {
         "en": "The Amazon and the Tagus flow into the Atlantic; the Danube reaches the Black Sea and the Nile the Mediterranean.",
         "es": "El Amazonas y el Tajo desembocan en el Atlántico; el Danubio va al mar Negro y el Nilo, al Mediterráneo."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "mul-03",
@@ -114,7 +120,10 @@
       "explain": {
         "en": "Spain and France are EU members; Norway and Switzerland stay outside the EU.",
         "es": "España y Francia son miembros de la UE; Noruega y Suiza se quedan fuera."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "mul-04",
@@ -152,7 +161,10 @@
       "explain": {
         "en": "Spain and Italy have Mediterranean coasts; Portugal faces the Atlantic and Hungary is landlocked.",
         "es": "España e Italia tienen costa mediterránea; Portugal mira al Atlántico y Hungría no tiene salida al mar."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "mul-05",
@@ -190,7 +202,10 @@
       "explain": {
         "en": "Catalan and Basque are co-official in their regions alongside Spanish; Portuguese and French are not official in Spain.",
         "es": "El catalán y el euskera son cooficiales en sus territorios junto al castellano; el portugués y el francés no son oficiales en España."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "mul-06",
@@ -228,7 +243,10 @@
       "explain": {
         "en": "Catalonia and Aragon share the Pyrenees border with France; Navarre and the Basque Country do too, while Castile and León and Galicia do not.",
         "es": "Cataluña y Aragón comparten la frontera pirenaica con Francia; Navarra y el País Vasco también, mientras que Castilla y León y Galicia no."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "mul-07",
@@ -266,7 +284,10 @@
       "explain": {
         "en": "Helium and neon sit in group 18 of the periodic table; nitrogen and oxygen are not noble gases.",
         "es": "El helio y el neón están en el grupo 18 de la tabla periódica; el nitrógeno y el oxígeno no son gases nobles."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "mul-08",
@@ -304,7 +325,10 @@
       "explain": {
         "en": "Bats and dolphins are mammals; penguins are birds and sharks are fish.",
         "es": "Los murciélagos y los delfines son mamíferos; los pingüinos son aves y los tiburones, peces."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "mul-09",
@@ -342,7 +366,10 @@
       "explain": {
         "en": "Jupiter and Saturn are gas giants; Mars and Venus are rocky planets.",
         "es": "Júpiter y Saturno son gigantes gaseosos; Marte y Venus son planetas rocosos."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "mul-10",
@@ -380,7 +407,10 @@
       "explain": {
         "en": "The United Kingdom and the Soviet Union fought with the Allies; Italy and Japan were Axis powers.",
         "es": "El Reino Unido y la Unión Soviética lucharon con los Aliados; Italia y Japón eran potencias del Eje."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "mul-11",
@@ -418,7 +448,10 @@
       "explain": {
         "en": "The Giza pyramid and Sphinx are ancient Egyptian; the Colosseum is Roman and the Parthenon Greek.",
         "es": "La pirámide y la Esfinge de Guiza son del antiguo Egipto; el Coliseo es romano y el Partenón, griego."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "mul-12",
@@ -456,7 +489,10 @@
       "explain": {
         "en": "Spielberg directed Jaws and Jurassic Park; Pulp Fiction is Tarantino’s and The Godfather is Coppola’s.",
         "es": "Spielberg dirigió Tiburón y Parque Jurásico; Pulp Fiction es de Tarantino y El padrino, de Coppola."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "mul-13",
@@ -494,7 +530,10 @@
       "explain": {
         "en": "Toy Story and Finding Nemo are Pixar films; Shrek is DreamWorks and Ice Age is Blue Sky.",
         "es": "Toy Story y Buscando a Nemo son de Pixar; Shrek es de DreamWorks e Ice Age, de Blue Sky."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
     },
     {
       "id": "mul-14",
@@ -532,7 +571,2209 @@
       "explain": {
         "en": "The violin and cello are bowed string instruments; the flute and trumpet are wind instruments.",
         "es": "El violín y el violonchelo son instrumentos de cuerda frotada; la flauta y la trompeta son de viento."
-      }
+      },
+      "reviewedBy": "Saber Editorial",
+      "reviewedAt": "2026-12-31",
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-ac221b0f",
+      "category": "geography",
+      "status": "published",
+      "source": "https://www.britannica.com/place/Danube-River",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "question": {
+        "en": "Which of these European capitals lie on the Danube River?",
+        "es": "¿Cuáles de estas capitales europeas están situadas a orillas del río Danubio?"
+      },
+      "options": [
+        {
+          "en": "Vienna",
+          "es": "Viena"
+        },
+        {
+          "en": "Budapest",
+          "es": "Budapest"
+        },
+        {
+          "en": "Prague",
+          "es": "Praga"
+        },
+        {
+          "en": "Belgrade",
+          "es": "Belgrado"
+        }
+      ],
+      "explain": {
+        "en": "The Danube flows through Vienna, Bratislava, Budapest and Belgrade; Prague sits on the Vltava.",
+        "es": "El Danubio pasa por Viena, Bratislava, Budapest y Belgrado; Praga está junto al río Moldava."
+      },
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "factKey": "geo:danube-capitals",
+      "variants": [
+        {
+          "en": "Which of these capital cities does the Danube flow through?",
+          "es": "¿Por cuáles de estas capitales pasa el río Danubio?"
+        }
+      ],
+      "sourceTitle": {
+        "en": "Britannica — Danube River",
+        "es": "Britannica — Río Danubio"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-f1e43821",
+      "category": "geography",
+      "status": "published",
+      "source": "https://www.britannica.com/place/Equator",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these countries are crossed by the Equator?",
+        "es": "¿Cuáles de estos países son atravesados por la línea del ecuador?"
+      },
+      "options": [
+        {
+          "en": "Peru",
+          "es": "Perú"
+        },
+        {
+          "en": "Kenya",
+          "es": "Kenia"
+        },
+        {
+          "en": "Ecuador",
+          "es": "Ecuador"
+        },
+        {
+          "en": "Indonesia",
+          "es": "Indonesia"
+        }
+      ],
+      "explain": {
+        "en": "The Equator crosses Ecuador, Kenya and Indonesia (among 13 nations), but passes just north of Peru.",
+        "es": "El ecuador atraviesa Ecuador, Kenia e Indonesia (entre 13 países), pero pasa justo al norte de Perú."
+      },
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "factKey": "geo:equator-countries",
+      "sourceTitle": {
+        "en": "Britannica — Equator",
+        "es": "Britannica — Ecuador terrestre"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-3175220f",
+      "category": "geography",
+      "status": "published",
+      "source": "https://www.ign.es/web/ign/portal/ane-datos-geograficos",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "question": {
+        "en": "Which of these share a land border with Spain?",
+        "es": "¿Cuáles de estos territorios comparten frontera terrestre con España?"
+      },
+      "options": [
+        {
+          "en": "Morocco",
+          "es": "Marruecos"
+        },
+        {
+          "en": "Portugal",
+          "es": "Portugal"
+        },
+        {
+          "en": "Italy",
+          "es": "Italia"
+        },
+        {
+          "en": "Andorra",
+          "es": "Andorra"
+        }
+      ],
+      "explain": {
+        "en": "Spain borders Portugal, France, Andorra, Gibraltar and Morocco (at Ceuta, Melilla and Peñón de Vélez).",
+        "es": "España comparte frontera terrestre con Portugal, Francia, Andorra, Gibraltar y Marruecos (en Ceuta y Melilla)."
+      },
+      "categories": [
+        "geography",
+        "spain"
+      ],
+      "factKey": "spain:land-borders",
+      "sourceTitle": {
+        "en": "IGN — Spain Borders",
+        "es": "IGN — Fronteras de España"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-1498389b",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.britannica.com/science/noble-gas",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these chemical elements are noble gases?",
+        "es": "¿Cuáles de estos elementos químicos son gases nobles?"
+      },
+      "options": [
+        {
+          "en": "Nitrogen",
+          "es": "Nitrógeno"
+        },
+        {
+          "en": "Argon",
+          "es": "Argón"
+        },
+        {
+          "en": "Neon",
+          "es": "Neón"
+        },
+        {
+          "en": "Krypton",
+          "es": "Kriptón"
+        }
+      ],
+      "explain": {
+        "en": "Neon, argon and krypton sit in Group 18 (noble gases); nitrogen is in Group 15.",
+        "es": "Neón, argón y kriptón pertenecen al grupo 18 (gases nobles); el nitrógeno es del grupo 15."
+      },
+      "categories": [
+        "science",
+        "everyday"
+      ],
+      "factKey": "science:noble-gases-set",
+      "sourceTitle": {
+        "en": "Britannica — Noble Gases",
+        "es": "Britannica — Gases nobles"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-0e2cdaac",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.britannica.com/science/SI-unit",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these are official SI base units?",
+        "es": "¿Cuáles de estas son unidades básicas oficiales del Sistema Internacional (SI)?"
+      },
+      "options": [
+        {
+          "en": "Newton",
+          "es": "Newton"
+        },
+        {
+          "en": "Ampere",
+          "es": "Amperio"
+        },
+        {
+          "en": "Mole",
+          "es": "Mol"
+        },
+        {
+          "en": "Kelvin",
+          "es": "Kelvin"
+        }
+      ],
+      "explain": {
+        "en": "Kelvin, ampere and mole are SI base units; the newton is a derived unit (kg·m/s²).",
+        "es": "Kelvin, amperio y mol son unidades básicas del SI; el newton es una unidad derivada (kg·m/s²)."
+      },
+      "categories": [
+        "science",
+        "everyday"
+      ],
+      "factKey": "science:si-base-units",
+      "sourceTitle": {
+        "en": "Britannica — SI Base Units",
+        "es": "Britannica — Unidades básicas del SI"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-fab6234b",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.nobelprize.org/prizes/facts/nobel-prize-facts/",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "question": {
+        "en": "Which of these scientists won two Nobel Prizes?",
+        "es": "¿Cuáles de estos científicos ganaron dos Premios Nobel?"
+      },
+      "options": [
+        {
+          "en": "John Bardeen",
+          "es": "John Bardeen"
+        },
+        {
+          "en": "Marie Curie",
+          "es": "Marie Curie"
+        },
+        {
+          "en": "Albert Einstein",
+          "es": "Albert Einstein"
+        },
+        {
+          "en": "Linus Pauling",
+          "es": "Linus Pauling"
+        }
+      ],
+      "explain": {
+        "en": "Curie (Physics/Chemistry), Pauling (Chemistry/Peace) and Bardeen (two in Physics) won twice; Einstein won once.",
+        "es": "Curie (Física/Química), Pauling (Química/Paz) y Bardeen (dos en Física) ganaron dos veces; Einstein ganó uno."
+      },
+      "categories": [
+        "science",
+        "history"
+      ],
+      "factKey": "science:two-time-nobel-laureates",
+      "sourceTitle": {
+        "en": "Nobel Prize — Multiple Laureates",
+        "es": "Premio Nobel — Múltiples galardonados"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-6ee6ef33",
+      "category": "space",
+      "status": "published",
+      "source": "https://science.nasa.gov/solar-system/planets/",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these Solar System planets have ring systems?",
+        "es": "¿Cuáles de estos planetas del sistema solar tienen sistemas de anillos?"
+      },
+      "options": [
+        {
+          "en": "Uranus",
+          "es": "Urano"
+        },
+        {
+          "en": "Venus",
+          "es": "Venus"
+        },
+        {
+          "en": "Jupiter",
+          "es": "Júpiter"
+        },
+        {
+          "en": "Saturn",
+          "es": "Saturno"
+        }
+      ],
+      "explain": {
+        "en": "All four giant planets (Jupiter, Saturn, Uranus and Neptune) have rings; Venus has none.",
+        "es": "Los cuatro planetas gigantes (Júpiter, Saturno, Urano y Neptuno) tienen anillos; Venus no tiene."
+      },
+      "categories": [
+        "space",
+        "science"
+      ],
+      "factKey": "space:planets-with-rings",
+      "sourceTitle": {
+        "en": "NASA — Planets with Rings",
+        "es": "NASA — Planetas con anillos"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-12aceec4",
+      "category": "space",
+      "status": "published",
+      "source": "https://science.nasa.gov/jupiter/moons/",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these are Galilean moons of Jupiter?",
+        "es": "¿Cuáles de estas son lunas galileanas de Júpiter?"
+      },
+      "options": [
+        {
+          "en": "Ganymede",
+          "es": "Ganimedes"
+        },
+        {
+          "en": "Titan",
+          "es": "Titán"
+        },
+        {
+          "en": "Europa",
+          "es": "Europa"
+        },
+        {
+          "en": "Io",
+          "es": "Ío"
+        }
+      ],
+      "explain": {
+        "en": "Galileo discovered Io, Europa, Ganymede and Callisto around Jupiter; Titan orbits Saturn.",
+        "es": "Galileo descubrió Ío, Europa, Ganimedes y Calisto alrededor de Júpiter; Titán orbita Saturno."
+      },
+      "categories": [
+        "space",
+        "science"
+      ],
+      "factKey": "space:galilean-moons",
+      "sourceTitle": {
+        "en": "NASA — Galilean Moons",
+        "es": "NASA — Lunas galileanas"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-737956ed",
+      "category": "space",
+      "status": "published",
+      "source": "https://science.nasa.gov/dwarf-planets/",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these are officially recognised by the IAU as dwarf planets?",
+        "es": "¿Cuáles de estos están reconocidos oficialmente por la UAI como planetas enanos?"
+      },
+      "options": [
+        {
+          "en": "Mercury",
+          "es": "Mercurio"
+        },
+        {
+          "en": "Eris",
+          "es": "Eris"
+        },
+        {
+          "en": "Ceres",
+          "es": "Ceres"
+        },
+        {
+          "en": "Pluto",
+          "es": "Plutón"
+        }
+      ],
+      "explain": {
+        "en": "Pluto, Ceres, Eris, Haumea and Makemake are the five IAU-recognised dwarf planets; Mercury is a full planet.",
+        "es": "Plutón, Ceres, Eris, Haumea y Makemake son los cinco planetas enanos reconocidos por la UAI; Mercurio es un planeta."
+      },
+      "categories": [
+        "space",
+        "science"
+      ],
+      "factKey": "space:iau-dwarf-planets",
+      "sourceTitle": {
+        "en": "NASA — Dwarf Planets",
+        "es": "NASA — Planetas enanos"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-8d1e0f12",
+      "category": "space",
+      "status": "published",
+      "source": "https://www.nasa.gov/mission/apollo-11/",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these astronauts walked on the Moon during Apollo 11?",
+        "es": "¿Cuáles de estos astronautas caminaron sobre la Luna durante la misión Apolo 11?"
+      },
+      "options": [
+        {
+          "en": "Michael Collins",
+          "es": "Michael Collins"
+        },
+        {
+          "en": "Neil Armstrong",
+          "es": "Neil Armstrong"
+        },
+        {
+          "en": "Buzz Aldrin",
+          "es": "Buzz Aldrin"
+        },
+        {
+          "en": "Yuri Gagarin",
+          "es": "Yuri Gagarin"
+        }
+      ],
+      "explain": {
+        "en": "Armstrong and Aldrin landed on the Moon while Michael Collins orbited above in the command module.",
+        "es": "Armstrong y Aldrin alunizaron mientras Michael Collins permanecía en órbita en el módulo de mando."
+      },
+      "categories": [
+        "space",
+        "history"
+      ],
+      "factKey": "space:apollo-11-moonwalkers",
+      "sourceTitle": {
+        "en": "NASA — Apollo 11 Crew",
+        "es": "NASA — Tripulación del Apolo 11"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-81d7fa07",
+      "category": "biology",
+      "status": "published",
+      "source": "https://www.britannica.com/animal/monotreme",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these mammals lay eggs?",
+        "es": "¿Cuáles de estos mamíferos ponen huevos?"
+      },
+      "options": [
+        {
+          "en": "Koala",
+          "es": "Koala"
+        },
+        {
+          "en": "Platypus",
+          "es": "Ornitorrinco"
+        },
+        {
+          "en": "Echidna",
+          "es": "Equidna"
+        },
+        {
+          "en": "Armadillo",
+          "es": "Armadillo"
+        }
+      ],
+      "explain": {
+        "en": "Only monotremes — the platypus and four species of echidna — lay eggs among living mammals.",
+        "es": "Solo los monotremas —el ornitorrinco y las especies de equidna— ponen huevos entre los mamíferos actuales."
+      },
+      "categories": [
+        "biology",
+        "science"
+      ],
+      "factKey": "bio:egg-laying-mammals",
+      "sourceTitle": {
+        "en": "Britannica — Monotremes",
+        "es": "Britannica — Monotremas"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-6651f40f",
+      "category": "biology",
+      "status": "published",
+      "source": "https://www.britannica.com/science/blood-group",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these are standard blood types in the human ABO system?",
+        "es": "¿Cuáles de estos son grupos sanguíneos estándar del sistema ABO humano?"
+      },
+      "options": [
+        {
+          "en": "O",
+          "es": "O"
+        },
+        {
+          "en": "A",
+          "es": "A"
+        },
+        {
+          "en": "AB",
+          "es": "AB"
+        },
+        {
+          "en": "C",
+          "es": "C"
+        }
+      ],
+      "explain": {
+        "en": "The ABO system consists of four blood types: A, B, AB and O (there is no type C).",
+        "es": "El sistema ABO consta de cuatro grupos: A, B, AB y O (no existe el grupo C)."
+      },
+      "categories": [
+        "biology",
+        "everyday"
+      ],
+      "factKey": "bio:abo-blood-types",
+      "sourceTitle": {
+        "en": "Britannica — ABO Blood Groups",
+        "es": "Britannica — Grupos sanguíneos ABO"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-28ed59c0",
+      "category": "biology",
+      "status": "published",
+      "source": "https://www.britannica.com/animal/flightless-bird",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these birds are flightless?",
+        "es": "¿Cuáles de estas aves no pueden volar?"
+      },
+      "options": [
+        {
+          "en": "Kiwi",
+          "es": "Kiwi"
+        },
+        {
+          "en": "Puffin",
+          "es": "Frailecillo"
+        },
+        {
+          "en": "Emu",
+          "es": "Emú"
+        },
+        {
+          "en": "Cassowary",
+          "es": "Casuario"
+        }
+      ],
+      "explain": {
+        "en": "Emus, kiwis and cassowaries are flightless ratites; puffins are strong flyers as well as divers.",
+        "es": "Emúes, kiwis y casuarios no vuelan; el frailecillo, en cambio, vuela y bucea con destreza."
+      },
+      "categories": [
+        "biology",
+        "science"
+      ],
+      "factKey": "bio:flightless-birds-set",
+      "sourceTitle": {
+        "en": "Britannica — Flightless Birds",
+        "es": "Britannica — Aves no voladoras"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-e6b381d2",
+      "category": "spain",
+      "status": "published",
+      "source": "https://www.ign.es/web/ign/portal/ane-datos-geograficos",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these islands belong to Spain's Balearic Islands?",
+        "es": "¿Cuáles de estas islas pertenecen a las Islas Baleares?"
+      },
+      "options": [
+        {
+          "en": "Formentera",
+          "es": "Formentera"
+        },
+        {
+          "en": "Ibiza",
+          "es": "Ibiza"
+        },
+        {
+          "en": "Menorca",
+          "es": "Menorca"
+        },
+        {
+          "en": "Lanzarote",
+          "es": "Lanzarote"
+        }
+      ],
+      "explain": {
+        "en": "Mallorca, Menorca, Ibiza and Formentera are the main Balearic Islands; Lanzarote is in the Canary Islands.",
+        "es": "Mallorca, Menorca, Ibiza y Formentera son las principales Baleares; Lanzarote pertenece a Canarias."
+      },
+      "categories": [
+        "spain",
+        "geography"
+      ],
+      "factKey": "spain:balearic-islands-set",
+      "sourceTitle": {
+        "en": "IGN — Balearic Islands",
+        "es": "IGN — Islas Baleares"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-19353d57",
+      "category": "spain",
+      "status": "published",
+      "source": "https://www.congreso.es/consti/",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these languages have co-official status in autonomous communities of Spain?",
+        "es": "¿Cuáles de estas lenguas tienen estatus cooficial en comunidades autónomas de España?"
+      },
+      "options": [
+        {
+          "en": "Portuguese",
+          "es": "Portugués"
+        },
+        {
+          "en": "Basque (Euskara)",
+          "es": "Euskera"
+        },
+        {
+          "en": "Galician",
+          "es": "Gallego"
+        },
+        {
+          "en": "Catalan / Valencian",
+          "es": "Catalán / Valenciano"
+        }
+      ],
+      "explain": {
+        "en": "Basque, Galician, Catalan/Valencian and Aranese (Occitan) are co-official in their respective regions; Portuguese is not.",
+        "es": "El euskera, el gallego, el catalán/valenciano y el aranés son cooficiales en sus territorios; el portugués no."
+      },
+      "categories": [
+        "spain",
+        "world"
+      ],
+      "factKey": "spain:coofficial-languages",
+      "sourceTitle": {
+        "en": "Constitución Española — Lenguas cooficiales",
+        "es": "Constitución Española — Lenguas cooficiales"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-20262ccb",
+      "category": "spain",
+      "status": "published",
+      "source": "https://whc.unesco.org/en/statesparties/es",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these Barcelona landmarks were designed by Antoni Gaudí?",
+        "es": "¿Cuáles de estos monumentos de Barcelona fueron diseñados por Antoni Gaudí?"
+      },
+      "options": [
+        {
+          "en": "Palau de la Música Catalana",
+          "es": "Palau de la Música Catalana"
+        },
+        {
+          "en": "Park Güell",
+          "es": "Park Güell"
+        },
+        {
+          "en": "Casa Batlló",
+          "es": "Casa Batlló"
+        },
+        {
+          "en": "Casa Milà (La Pedrera)",
+          "es": "Casa Milà (La Pedrera)"
+        }
+      ],
+      "explain": {
+        "en": "Gaudí designed Casa Batlló, Park Güell and La Pedrera; the Palau de la Música was designed by Lluís Domènech i Montaner.",
+        "es": "Gaudí diseñó la Casa Batlló, el Park Güell y La Pedrera; el Palau de la Música es obra de Lluís Domènech i Montaner."
+      },
+      "categories": [
+        "spain",
+        "landmark"
+      ],
+      "factKey": "spain:gaudi-barcelona-works",
+      "sourceTitle": {
+        "en": "UNESCO — World Heritage in Spain",
+        "es": "UNESCO — Patrimonio Mundial en España"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-c21b06a0",
+      "category": "history",
+      "status": "published",
+      "source": "https://www.britannica.com/topic/Seven-Wonders-of-the-World",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these were among the Seven Wonders of the Ancient World?",
+        "es": "¿Cuáles de estos monumentos formaban parte de las Siete Maravillas del Mundo Antiguo?"
+      },
+      "options": [
+        {
+          "en": "Roman Colosseum",
+          "es": "Coliseo de Roma"
+        },
+        {
+          "en": "Great Pyramid of Giza",
+          "es": "Gran Pirámide de Guiza"
+        },
+        {
+          "en": "Colossus of Rhodes",
+          "es": "Coloso de Rodas"
+        },
+        {
+          "en": "Lighthouse of Alexandria",
+          "es": "Faro de Alejandría"
+        }
+      ],
+      "explain": {
+        "en": "Giza, Rhodes and Alexandria were on the classical list; the Colosseum was built later (completed 80 CE).",
+        "es": "Guiza, Rodas y Alejandría integraban la lista clásica; el Coliseo se terminó más tarde (año 80 d. C.)."
+      },
+      "categories": [
+        "history",
+        "world"
+      ],
+      "factKey": "history:ancient-wonders-set",
+      "sourceTitle": {
+        "en": "Britannica — Seven Wonders of the Ancient World",
+        "es": "Britannica — Siete maravillas del mundo antiguo"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-15c3933a",
+      "category": "history",
+      "status": "published",
+      "source": "https://www.britannica.com/event/Renaissance",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "question": {
+        "en": "Which of these artists were key figures of the Italian High Renaissance?",
+        "es": "¿Cuáles de estos artistas fueron figuras clave del Alto Renacimiento italiano?"
+      },
+      "options": [
+        {
+          "en": "Raphael",
+          "es": "Rafael"
+        },
+        {
+          "en": "Leonardo da Vinci",
+          "es": "Leonardo da Vinci"
+        },
+        {
+          "en": "Rembrandt",
+          "es": "Rembrandt"
+        },
+        {
+          "en": "Michelangelo",
+          "es": "Miguel Ángel"
+        }
+      ],
+      "explain": {
+        "en": "Leonardo, Michelangelo and Raphael defined the Italian High Renaissance; Rembrandt was a 17th-century Dutch Baroque master.",
+        "es": "Leonardo, Miguel Ángel y Rafael definieron el Alto Renacimiento italiano; Rembrandt fue un maestro barroco neerlandés del siglo XVII."
+      },
+      "categories": [
+        "history",
+        "world"
+      ],
+      "factKey": "history:renaissance-masters",
+      "sourceTitle": {
+        "en": "Britannica — Italian Renaissance",
+        "es": "Britannica — Renacimiento italiano"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-f275bb8c",
+      "category": "world",
+      "status": "published",
+      "source": "https://european-union.europa.eu/institutions-law-budget/euro/countries-using-euro_en",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "question": {
+        "en": "Which of these European countries use the euro as their official currency?",
+        "es": "¿Cuáles de estos países europeos utilizan el euro como moneda oficial?"
+      },
+      "options": [
+        {
+          "en": "Ireland",
+          "es": "Irlanda"
+        },
+        {
+          "en": "Finland",
+          "es": "Finlandia"
+        },
+        {
+          "en": "Sweden",
+          "es": "Suecia"
+        },
+        {
+          "en": "Croatia",
+          "es": "Croacia"
+        }
+      ],
+      "explain": {
+        "en": "Finland, Ireland and Croatia (since 2023) use the euro; Sweden uses the Swedish krona.",
+        "es": "Finlandia, Irlanda y Croacia (desde 2023) usan el euro; Suecia mantiene la corona sueca."
+      },
+      "categories": [
+        "world",
+        "geography"
+      ],
+      "factKey": "world:eurozone-members",
+      "sourceTitle": {
+        "en": "European Union — Eurozone",
+        "es": "Unión Europea — Zona euro"
+      },
+      "sourceAccessedAt": "2026-12-31",
+      "asOf": "2026",
+      "reviewAfter": "2028-01-01"
+    },
+    {
+      "id": "mul-draft-d0c6f951",
+      "category": "world",
+      "status": "published",
+      "source": "https://www.un.org/securitycouncil/content/current-members",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these countries are permanent members of the UN Security Council?",
+        "es": "¿Cuáles de estos países son miembros permanentes del Consejo de Seguridad de la ONU?"
+      },
+      "options": [
+        {
+          "en": "United Kingdom",
+          "es": "Reino Unido"
+        },
+        {
+          "en": "China",
+          "es": "China"
+        },
+        {
+          "en": "France",
+          "es": "Francia"
+        },
+        {
+          "en": "Germany",
+          "es": "Alemania"
+        }
+      ],
+      "explain": {
+        "en": "The five permanent members are China, France, Russia, the United Kingdom and the United States.",
+        "es": "Los cinco miembros permanentes son China, Francia, Rusia, Reino Unido y Estados Unidos."
+      },
+      "categories": [
+        "world",
+        "history"
+      ],
+      "factKey": "world:unsc-permanent-members",
+      "sourceTitle": {
+        "en": "UN Security Council Permanent Members",
+        "es": "Miembros permanentes del Consejo de Seguridad de la ONU"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-30ce6e7f",
+      "category": "world",
+      "status": "published",
+      "source": "https://www.un.org/en/our-work/official-languages",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these are official languages of the United Nations?",
+        "es": "¿Cuáles de estos son idiomas oficiales de las Naciones Unidas?"
+      },
+      "options": [
+        {
+          "en": "Arabic",
+          "es": "Árabe"
+        },
+        {
+          "en": "Portuguese",
+          "es": "Portugués"
+        },
+        {
+          "en": "Spanish",
+          "es": "Español"
+        },
+        {
+          "en": "Russian",
+          "es": "Ruso"
+        }
+      ],
+      "explain": {
+        "en": "The six UN official languages are Arabic, Chinese, English, French, Russian and Spanish.",
+        "es": "Los seis idiomas oficiales de la ONU son árabe, chino, español, francés, inglés y ruso."
+      },
+      "categories": [
+        "world",
+        "geography"
+      ],
+      "factKey": "world:un-official-languages-set",
+      "sourceTitle": {
+        "en": "UN Official Languages",
+        "es": "Idiomas oficiales de la ONU"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-ce5ac7b8",
+      "category": "film",
+      "status": "published",
+      "source": "https://www.britannica.com/biography/Hayao-Miyazaki",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these animated films were directed by Hayao Miyazaki?",
+        "es": "¿Cuáles de estas películas de animación fueron dirigidas por Hayao Miyazaki?"
+      },
+      "options": [
+        {
+          "en": "Grave of the Fireflies",
+          "es": "La tumba de las luciérnagas"
+        },
+        {
+          "en": "Princess Mononoke",
+          "es": "La princesa Mononoke"
+        },
+        {
+          "en": "Spirited Away",
+          "es": "El viaje de Chihiro"
+        },
+        {
+          "en": "My Neighbor Totoro",
+          "es": "Mi vecino Totoro"
+        }
+      ],
+      "explain": {
+        "en": "Miyazaki directed Spirited Away, Totoro and Princess Mononoke; Grave of the Fireflies was directed by Isao Takahata.",
+        "es": "Miyazaki dirigió El viaje de Chihiro, Totoro y Mononoke; La tumba de las luciérnagas fue dirigida por Isao Takahata."
+      },
+      "categories": [
+        "film",
+        "world"
+      ],
+      "factKey": "film:miyazaki-directed",
+      "sourceTitle": {
+        "en": "Britannica — Hayao Miyazaki",
+        "es": "Britannica — Hayao Miyazaki"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-ab45c59e",
+      "category": "film",
+      "status": "published",
+      "source": "https://www.oscars.org/oscars/ceremonies",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these films won a record-tying 11 Academy Awards?",
+        "es": "¿Cuáles de estas películas ganaron el récord compartido de 11 premios Óscar?"
+      },
+      "options": [
+        {
+          "en": "Titanic (1997)",
+          "es": "Titanic (1997)"
+        },
+        {
+          "en": "The Return of the King (2003)",
+          "es": "El retorno del rey (2003)"
+        },
+        {
+          "en": "Ben-Hur (1959)",
+          "es": "Ben-Hur (1959)"
+        },
+        {
+          "en": "The Godfather (1972)",
+          "es": "El padrino (1972)"
+        }
+      ],
+      "explain": {
+        "en": "Only Ben-Hur, Titanic and The Lord of the Rings: The Return of the King have won 11 Oscars.",
+        "es": "Solo Ben-Hur, Titanic y El Señor de los Anillos: El retorno del rey han ganado 11 premios Óscar."
+      },
+      "categories": [
+        "film",
+        "history"
+      ],
+      "factKey": "film:eleven-oscar-winners",
+      "sourceTitle": {
+        "en": "Academy Awards — 11-Oscar Films",
+        "es": "Premios Óscar — Películas con 11 premios"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-0fd60936",
+      "category": "music",
+      "status": "published",
+      "source": "https://www.britannica.com/art/stringed-instrument",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these are standard bowed string instruments in a symphony orchestra?",
+        "es": "¿Cuáles de estos son instrumentos estándar de cuerda frotada en una orquesta sinfónica?"
+      },
+      "options": [
+        {
+          "en": "Double bass",
+          "es": "Contrabajo"
+        },
+        {
+          "en": "Cello",
+          "es": "Violonchelo"
+        },
+        {
+          "en": "Viola",
+          "es": "Viola"
+        },
+        {
+          "en": "Oboe",
+          "es": "Oboe"
+        }
+      ],
+      "explain": {
+        "en": "Violin, viola, cello and double bass form the orchestral string section; the oboe is a woodwind.",
+        "es": "Violín, viola, violonchelo y contrabajo forman la cuerda frotada; el oboe es de viento madera."
+      },
+      "categories": [
+        "music",
+        "everyday"
+      ],
+      "factKey": "music:bowed-string-instruments",
+      "sourceTitle": {
+        "en": "Britannica — Orchestral Strings",
+        "es": "Britannica — Cuerda frotada"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-82dc681b",
+      "category": "music",
+      "status": "published",
+      "source": "https://www.britannica.com/topic/the-Beatles",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these musicians were members of The Beatles?",
+        "es": "¿Cuáles de estos músicos formaron parte de The Beatles?"
+      },
+      "options": [
+        {
+          "en": "Ringo Starr",
+          "es": "Ringo Starr"
+        },
+        {
+          "en": "George Harrison",
+          "es": "George Harrison"
+        },
+        {
+          "en": "Paul McCartney",
+          "es": "Paul McCartney"
+        },
+        {
+          "en": "Keith Richards",
+          "es": "Keith Richards"
+        }
+      ],
+      "explain": {
+        "en": "The Beatles were John Lennon, Paul McCartney, George Harrison and Ringo Starr; Keith Richards is in The Rolling Stones.",
+        "es": "The Beatles eran John Lennon, Paul McCartney, George Harrison y Ringo Starr; Keith Richards es de The Rolling Stones."
+      },
+      "categories": [
+        "music",
+        "history"
+      ],
+      "factKey": "music:beatles-members",
+      "sourceTitle": {
+        "en": "Britannica — The Beatles",
+        "es": "Britannica — The Beatles"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-31d681cc",
+      "category": "music",
+      "status": "published",
+      "source": "https://www.britannica.com/art/classical-music",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these famous composers were born in present-day Germany?",
+        "es": "¿Cuáles de estos célebres compositores nacieron en la actual Alemania?"
+      },
+      "options": [
+        {
+          "en": "Ludwig van Beethoven",
+          "es": "Ludwig van Beethoven"
+        },
+        {
+          "en": "Johannes Brahms",
+          "es": "Johannes Brahms"
+        },
+        {
+          "en": "Johann Sebastian Bach",
+          "es": "Johann Sebastian Bach"
+        },
+        {
+          "en": "Frédéric Chopin",
+          "es": "Frédéric Chopin"
+        }
+      ],
+      "explain": {
+        "en": "Bach (Eisenach), Beethoven (Bonn) and Brahms (Hamburg) were born in Germany; Chopin was born in Poland.",
+        "es": "Bach (Eisenach), Beethoven (Bonn) y Brahms (Hamburgo) nacieron en Alemania; Chopin nació en Polonia."
+      },
+      "categories": [
+        "music",
+        "history"
+      ],
+      "factKey": "music:german-born-composers",
+      "sourceTitle": {
+        "en": "Britannica — Classical & Baroque Composers",
+        "es": "Britannica — Compositores alemanes"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-746ef403",
+      "category": "sport",
+      "status": "published",
+      "source": "https://www.britannica.com/sports/Grand-Slam-tennis",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these tournaments are part of tennis's four Grand Slams?",
+        "es": "¿Cuáles de estos torneos forman parte de los cuatro Grand Slams del tenis?"
+      },
+      "options": [
+        {
+          "en": "Roland-Garros",
+          "es": "Roland Garros"
+        },
+        {
+          "en": "Australian Open",
+          "es": "Abierto de Australia"
+        },
+        {
+          "en": "Wimbledon",
+          "es": "Wimbledon"
+        },
+        {
+          "en": "Indian Wells",
+          "es": "Indian Wells"
+        }
+      ],
+      "explain": {
+        "en": "The four Grand Slams are Australian Open, Roland-Garros, Wimbledon and the US Open; Indian Wells is a Masters 1000.",
+        "es": "Los cuatro Grand Slams son Australia, Roland Garros, Wimbledon y el US Open; Indian Wells es un Masters 1000."
+      },
+      "categories": [
+        "sport",
+        "world"
+      ],
+      "factKey": "sport:tennis-grand-slams",
+      "sourceTitle": {
+        "en": "Britannica — Tennis Grand Slam",
+        "es": "Britannica — Grand Slam de tenis"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-8cce83f6",
+      "category": "sport",
+      "status": "published",
+      "source": "https://www.fifa.com/tournaments/mens/worldcup",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these nations have won the men's FIFA World Cup?",
+        "es": "¿Cuáles de estas selecciones han ganado el Mundial masculino de fútbol de la FIFA?"
+      },
+      "options": [
+        {
+          "en": "Netherlands",
+          "es": "Países Bajos"
+        },
+        {
+          "en": "Argentina",
+          "es": "Argentina"
+        },
+        {
+          "en": "Spain",
+          "es": "España"
+        },
+        {
+          "en": "Uruguay",
+          "es": "Uruguay"
+        }
+      ],
+      "explain": {
+        "en": "Uruguay (2), Spain (1) and Argentina (3) have lifted the trophy; the Netherlands reached three finals without winning.",
+        "es": "Uruguay (2), España (1) y Argentina (3) han ganado el Mundial; Países Bajos perdió tres finales."
+      },
+      "categories": [
+        "sport",
+        "world"
+      ],
+      "factKey": "sport:world-cup-winners-set",
+      "sourceTitle": {
+        "en": "FIFA — World Cup Winners",
+        "es": "FIFA — Campeones del Mundial"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-e7197029",
+      "category": "sport",
+      "status": "published",
+      "source": "https://www.olympics.com/en/athletes/rafael-nadal",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these stage races are cycling's three Grand Tours?",
+        "es": "¿Cuáles de estas carreras por etapas son las tres Grandes Vueltas del ciclismo?"
+      },
+      "options": [
+        {
+          "en": "Giro d'Italia",
+          "es": "Giro de Italia"
+        },
+        {
+          "en": "Tour de France",
+          "es": "Tour de Francia"
+        },
+        {
+          "en": "Vuelta a España",
+          "es": "Vuelta a España"
+        },
+        {
+          "en": "Paris–Roubaix",
+          "es": "París-Roubaix"
+        }
+      ],
+      "explain": {
+        "en": "The Tour, Giro and Vuelta are the three three-week Grand Tours; Paris–Roubaix is a one-day classic.",
+        "es": "El Tour, el Giro y la Vuelta son las tres Grandes Vueltas de tres semanas; la París-Roubaix es una clásica de un día."
+      },
+      "categories": [
+        "sport",
+        "spain"
+      ],
+      "factKey": "sport:cycling-grand-tours",
+      "sourceTitle": {
+        "en": "Olympics — Cycling Grand Tours",
+        "es": "Grandes Vueltas del ciclismo"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-378df294",
+      "category": "landmark",
+      "status": "published",
+      "source": "https://whc.unesco.org/en/list/",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these famous landmarks are located in Italy?",
+        "es": "¿Cuáles de estos monumentos famosos se encuentran en Italia?"
+      },
+      "options": [
+        {
+          "en": "Trevi Fountain",
+          "es": "Fontana di Trevi"
+        },
+        {
+          "en": "Acropolis of Athens",
+          "es": "Acrópolis de Atenas"
+        },
+        {
+          "en": "St Mark's Basilica",
+          "es": "Basílica de San Marcos"
+        },
+        {
+          "en": "Leaning Tower of Pisa",
+          "es": "Torre inclinada de Pisa"
+        }
+      ],
+      "explain": {
+        "en": "Pisa, Rome's Trevi Fountain and Venice's St Mark's Basilica are in Italy; the Acropolis is in Greece.",
+        "es": "La Torre de Pisa, la Fontana di Trevi (Roma) y San Marcos (Venecia) están en Italia; la Acrópolis está en Grecia."
+      },
+      "categories": [
+        "landmark",
+        "geography"
+      ],
+      "factKey": "landmark:italy-monuments",
+      "sourceTitle": {
+        "en": "UNESCO — Italian Landmarks",
+        "es": "UNESCO — Monumentos de Italia"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-cf6a4a09",
+      "category": "landmark",
+      "status": "published",
+      "source": "https://whc.unesco.org/en/list/",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these landmarks are located in the Americas?",
+        "es": "¿Cuáles de estos monumentos se encuentran en América?"
+      },
+      "options": [
+        {
+          "en": "Machu Picchu",
+          "es": "Machu Picchu"
+        },
+        {
+          "en": "Christ the Redeemer",
+          "es": "Cristo Redentor"
+        },
+        {
+          "en": "Chichén Itzá",
+          "es": "Chichén Itzá"
+        },
+        {
+          "en": "Petra",
+          "es": "Petra"
+        }
+      ],
+      "explain": {
+        "en": "Machu Picchu (Peru), Chichén Itzá (Mexico) and Christ the Redeemer (Brazil) are in the Americas; Petra is in Jordan.",
+        "es": "Machu Picchu (Perú), Chichén Itzá (México) y el Cristo Redentor (Brasil) están en América; Petra está en Jordania."
+      },
+      "categories": [
+        "landmark",
+        "world"
+      ],
+      "factKey": "landmark:americas-monuments",
+      "sourceTitle": {
+        "en": "UNESCO — New Seven Wonders",
+        "es": "UNESCO — Monumentos de América"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-33c88e26",
+      "category": "landmark",
+      "status": "published",
+      "source": "https://whc.unesco.org/en/list/",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these landmarks are in Paris?",
+        "es": "¿Cuáles de estos monumentos están en París?"
+      },
+      "options": [
+        {
+          "en": "Sacré-Cœur Basilica",
+          "es": "Basílica del Sagrado Corazón"
+        },
+        {
+          "en": "Brandenburg Gate",
+          "es": "Puerta de Brandeburgo"
+        },
+        {
+          "en": "Notre-Dame Cathedral",
+          "es": "Catedral de Notre Dame"
+        },
+        {
+          "en": "Arc de Triomphe",
+          "es": "Arco de Triunfo"
+        }
+      ],
+      "explain": {
+        "en": "The Arc de Triomphe, Notre-Dame and Sacré-Cœur are in Paris; the Brandenburg Gate is in Berlin.",
+        "es": "El Arco de Triunfo, Notre Dame y el Sacré-Cœur están en París; la Puerta de Brandeburgo está en Berlín."
+      },
+      "categories": [
+        "landmark",
+        "geography"
+      ],
+      "factKey": "landmark:paris-monuments",
+      "sourceTitle": {
+        "en": "UNESCO — Paris Landmarks",
+        "es": "UNESCO — Monumentos de París"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-da3d64d2",
+      "category": "time",
+      "status": "published",
+      "source": "https://www.britannica.com/science/calendar",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these calendar months have exactly 30 days?",
+        "es": "¿Cuáles de estos meses del calendario tienen exactamente 30 días?"
+      },
+      "options": [
+        {
+          "en": "July",
+          "es": "Julio"
+        },
+        {
+          "en": "April",
+          "es": "Abril"
+        },
+        {
+          "en": "June",
+          "es": "Junio"
+        },
+        {
+          "en": "November",
+          "es": "Noviembre"
+        }
+      ],
+      "explain": {
+        "en": "April, June, September and November have 30 days; July has 31.",
+        "es": "Abril, junio, septiembre y noviembre tienen 30 días; julio tiene 31."
+      },
+      "categories": [
+        "time",
+        "everyday"
+      ],
+      "factKey": "time:thirty-day-months",
+      "sourceTitle": {
+        "en": "Britannica — 30-day Months",
+        "es": "Britannica — Meses de 30 días"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-5227a300",
+      "category": "time",
+      "status": "published",
+      "source": "https://www.britannica.com/science/leap-year",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these years were leap years in the Gregorian calendar?",
+        "es": "¿Cuáles de estos años fueron bisiestos en el calendario gregoriano?"
+      },
+      "options": [
+        {
+          "en": "2000",
+          "es": "2000"
+        },
+        {
+          "en": "1996",
+          "es": "1996"
+        },
+        {
+          "en": "2024",
+          "es": "2024"
+        },
+        {
+          "en": "1900",
+          "es": "1900"
+        }
+      ],
+      "explain": {
+        "en": "Century years must be divisible by 400 to be leap years, so 2000 was a leap year but 1900 was not.",
+        "es": "Los años seculares solo son bisiestos si son divisibles por 400: el 2000 lo fue, pero 1900 no."
+      },
+      "categories": [
+        "time",
+        "history"
+      ],
+      "factKey": "time:gregorian-leap-years",
+      "sourceTitle": {
+        "en": "Britannica — Leap Year",
+        "es": "Britannica — Año bisiesto"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-aaed63d7",
+      "category": "time",
+      "status": "published",
+      "source": "https://www.britannica.com/science/geologic-time",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these geological periods belong to the Mesozoic Era (the age of dinosaurs)?",
+        "es": "¿Cuáles de estos periodos geológicos pertenecen a la era Mesozoica (la era de los dinosaurios)?"
+      },
+      "options": [
+        {
+          "en": "Cambrian",
+          "es": "Cámbrico"
+        },
+        {
+          "en": "Cretaceous",
+          "es": "Cretácico"
+        },
+        {
+          "en": "Jurassic",
+          "es": "Jurásico"
+        },
+        {
+          "en": "Triassic",
+          "es": "Triásico"
+        }
+      ],
+      "explain": {
+        "en": "The Mesozoic comprises the Triassic, Jurassic and Cretaceous periods; the Cambrian opened the Paleozoic.",
+        "es": "El Mesozoico comprende el Triásico, el Jurásico y el Cretácico; el Cámbrico abrió el Paleozoico."
+      },
+      "categories": [
+        "time",
+        "history"
+      ],
+      "factKey": "time:mesozoic-periods",
+      "sourceTitle": {
+        "en": "Britannica — Mesozoic Era",
+        "es": "Britannica — Era mesozoica"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-6c245c38",
+      "category": "everyday",
+      "status": "published",
+      "source": "https://www.britannica.com/plant/botanical-fruit",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these kitchen staples are botanically fruits (developing from a flower's ovary)?",
+        "es": "¿Cuáles de estos alimentos de cocina son botánicamente frutos?"
+      },
+      "options": [
+        {
+          "en": "Tomato",
+          "es": "Tomate"
+        },
+        {
+          "en": "Avocado",
+          "es": "Aguacate"
+        },
+        {
+          "en": "Cucumber",
+          "es": "Pepino"
+        },
+        {
+          "en": "Carrot",
+          "es": "Zanahoria"
+        }
+      ],
+      "explain": {
+        "en": "Tomatoes, cucumbers and avocados are botanical fruits containing seeds; carrots are taproots.",
+        "es": "Tomate, pepino y aguacate son frutos botánicos con semillas; la zanahoria es una raíz."
+      },
+      "categories": [
+        "everyday",
+        "biology"
+      ],
+      "factKey": "everyday:botanical-fruits-set",
+      "sourceTitle": {
+        "en": "Britannica — Botanical Fruits",
+        "es": "Britannica — Frutos botánicos"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-1b6a9796",
+      "category": "everyday",
+      "status": "published",
+      "source": "https://www.britannica.com/science/primary-color",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these are the three additive primary colours of light used in digital screens (RGB)?",
+        "es": "¿Cuáles son los tres colores primarios aditivos de la luz que usan las pantallas digitales (RGB)?"
+      },
+      "options": [
+        {
+          "en": "Blue",
+          "es": "Azul"
+        },
+        {
+          "en": "Yellow",
+          "es": "Amarillo"
+        },
+        {
+          "en": "Red",
+          "es": "Rojo"
+        },
+        {
+          "en": "Green",
+          "es": "Verde"
+        }
+      ],
+      "explain": {
+        "en": "Screens mix red, green and blue light (RGB); yellow is formed by combining red and green light.",
+        "es": "Las pantallas mezclan luz roja, verde y azul (RGB); el amarillo resulta de sumar rojo y verde."
+      },
+      "categories": [
+        "everyday",
+        "science"
+      ],
+      "factKey": "everyday:rgb-primary-colors",
+      "sourceTitle": {
+        "en": "Britannica — RGB Additive Primaries",
+        "es": "Britannica — Colores primarios aditivos RGB"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-e27a1415",
+      "category": "everyday",
+      "status": "published",
+      "source": "https://www.britannica.com/topic/paella",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these are classic ingredients of traditional Andalusian gazpacho?",
+        "es": "¿Cuáles de estos son ingredientes clásicos del gazpacho andaluz tradicional?"
+      },
+      "options": [
+        {
+          "en": "Olive oil",
+          "es": "Aceite de oliva"
+        },
+        {
+          "en": "Garlic",
+          "es": "Ajo"
+        },
+        {
+          "en": "Tomato",
+          "es": "Tomate"
+        },
+        {
+          "en": "Potato",
+          "es": "Patata"
+        }
+      ],
+      "explain": {
+        "en": "Traditional gazpacho blends ripe tomato, pepper, cucumber, garlic, olive oil, vinegar and salt — never potato.",
+        "es": "El gazpacho tradicional lleva tomate maduro, pimiento, pepino, ajo, aceite de oliva, vinagre y sal; nunca patata."
+      },
+      "categories": [
+        "everyday",
+        "spain"
+      ],
+      "factKey": "everyday:gazpacho-ingredients",
+      "sourceTitle": {
+        "en": "Britannica — Gazpacho Andaluz",
+        "es": "Britannica — Gazpacho andaluz"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-fe86249e",
+      "category": "space",
+      "status": "published",
+      "source": "https://science.nasa.gov/solar-system/planets/",
+      "difficulty": 1,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "question": {
+        "en": "Which of these are rocky (terrestrial) planets of the Solar System?",
+        "es": "¿Cuáles de estos son planetas rocosos (terrestres) del sistema solar?"
+      },
+      "options": [
+        {
+          "en": "Mars",
+          "es": "Marte"
+        },
+        {
+          "en": "Venus",
+          "es": "Venus"
+        },
+        {
+          "en": "Neptune",
+          "es": "Neptuno"
+        },
+        {
+          "en": "Mercury",
+          "es": "Mercurio"
+        }
+      ],
+      "explain": {
+        "en": "Mercury, Venus, Earth and Mars are the four rocky inner planets; Neptune is an ice giant.",
+        "es": "Mercurio, Venus, la Tierra y Marte son los cuatro planetas rocosos interiores; Neptuno es un gigante helado."
+      },
+      "categories": [
+        "space",
+        "science"
+      ],
+      "factKey": "space:rocky-inner-planets",
+      "sourceTitle": {
+        "en": "NASA — Rocky Planets",
+        "es": "NASA — Planetas rocosos"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-ba863422",
+      "category": "science",
+      "status": "published",
+      "source": "https://www.britannica.com/science/metal-chemistry",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these metals are strongly ferromagnetic at room temperature?",
+        "es": "¿Cuáles de estos metales son fuertemente ferromagnéticos a temperatura ambiente?"
+      },
+      "options": [
+        {
+          "en": "Iron",
+          "es": "Hierro"
+        },
+        {
+          "en": "Copper",
+          "es": "Cobre"
+        },
+        {
+          "en": "Nickel",
+          "es": "Níquel"
+        },
+        {
+          "en": "Cobalt",
+          "es": "Cobalto"
+        }
+      ],
+      "explain": {
+        "en": "Iron, nickel and cobalt are the three classic room-temperature ferromagnetic elements; copper is diamagnetic.",
+        "es": "Hierro, níquel y cobalto son los tres elementos ferromagnéticos clásicos a temperatura ambiente; el cobre no lo es."
+      },
+      "categories": [
+        "science",
+        "everyday"
+      ],
+      "factKey": "science:magnetic-metals",
+      "sourceTitle": {
+        "en": "Britannica — Ferromagnetic Metals",
+        "es": "Britannica — Metales ferromagnéticos"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-5a665463",
+      "category": "geography",
+      "status": "published",
+      "source": "https://www.britannica.com/place/Mediterranean-Sea",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        1,
+        2,
+        3
+      ],
+      "question": {
+        "en": "Which of these countries have a coastline on the Mediterranean Sea?",
+        "es": "¿Cuáles de estos países tienen costa en el mar Mediterráneo?"
+      },
+      "options": [
+        {
+          "en": "Portugal",
+          "es": "Portugal"
+        },
+        {
+          "en": "Tunisia",
+          "es": "Túnez"
+        },
+        {
+          "en": "Greece",
+          "es": "Grecia"
+        },
+        {
+          "en": "Lebanon",
+          "es": "Líbano"
+        }
+      ],
+      "explain": {
+        "en": "Tunisia, Greece and Lebanon border the Mediterranean; Portugal's entire coast faces the Atlantic Ocean.",
+        "es": "Túnez, Grecia y Líbano tienen costa mediterránea; todo el litoral de Portugal da al océano Atlántico."
+      },
+      "categories": [
+        "geography",
+        "world"
+      ],
+      "factKey": "geo:mediterranean-coast-countries",
+      "sourceTitle": {
+        "en": "Britannica — Mediterranean Sea",
+        "es": "Britannica — Mar Mediterráneo"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-9429586f",
+      "category": "world",
+      "status": "published",
+      "source": "https://www.britannica.com/topic/G7",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        2
+      ],
+      "question": {
+        "en": "Which of these nations are members of the G7 group of major economies?",
+        "es": "¿Cuáles de estos países forman parte del G7?"
+      },
+      "options": [
+        {
+          "en": "Italy",
+          "es": "Italia"
+        },
+        {
+          "en": "Japan",
+          "es": "Japón"
+        },
+        {
+          "en": "Canada",
+          "es": "Canadá"
+        },
+        {
+          "en": "Australia",
+          "es": "Australia"
+        }
+      ],
+      "explain": {
+        "en": "The G7 comprises Canada, France, Germany, Italy, Japan, the UK and the US; Australia is not a member.",
+        "es": "El G7 reúne a Alemania, Canadá, Estados Unidos, Francia, Italia, Japón y Reino Unido; Australia no es miembro."
+      },
+      "categories": [
+        "world",
+        "geography"
+      ],
+      "factKey": "world:g7-member-nations",
+      "sourceTitle": {
+        "en": "Britannica — Group of Seven (G7)",
+        "es": "Britannica — Grupo de los Siete (G7)"
+      },
+      "sourceAccessedAt": "2026-12-31"
+    },
+    {
+      "id": "mul-draft-4b1992f3",
+      "category": "history",
+      "status": "published",
+      "source": "https://www.britannica.com/event/Industrial-Revolution",
+      "difficulty": 2,
+      "addedAt": "2026-12-31",
+      "reviewedAt": "2026-12-31",
+      "reviewedBy": "Saber Editorial",
+      "correct": [
+        0,
+        1,
+        3
+      ],
+      "question": {
+        "en": "Which of these technologies were first invented or patented in the 19th century?",
+        "es": "¿Cuáles de estas tecnologías se inventaron o patentaron por primera vez en el siglo XIX?"
+      },
+      "options": [
+        {
+          "en": "Phonograph",
+          "es": "Fonógrafo"
+        },
+        {
+          "en": "Telephone",
+          "es": "Teléfono"
+        },
+        {
+          "en": "Transistor",
+          "es": "Transistor"
+        },
+        {
+          "en": "Morse telegraph",
+          "es": "Telégrafo de Morse"
+        }
+      ],
+      "explain": {
+        "en": "The telegraph (1830s–40s), telephone (1876) and phonograph (1877) were 19th-century inventions; the transistor arrived in 1947.",
+        "es": "El telégrafo, el teléfono (1876) y el fonógrafo (1877) son del siglo XIX; el transistor nació en 1947."
+      },
+      "categories": [
+        "history",
+        "science"
+      ],
+      "factKey": "history:nineteenth-century-inventions",
+      "sourceTitle": {
+        "en": "Britannica — 19th-Century Inventions",
+        "es": "Britannica — Inventos del siglo XIX"
+      },
+      "sourceAccessedAt": "2026-12-31"
     }
   ]
 }
