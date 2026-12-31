@@ -77,23 +77,49 @@ function applyMigrations(db) {
 }
 
 /* Opens (and migrates) the custom backend database. `path` may be ':memory:'
-   or a filesystem path; parent directories are created for file databases. */
+   or a filesystem path; parent directories are created for file databases.
+   Open failures include path/user/permission diagnostics for operators. */
 function openDatabase(options) {
   const opts = options || {};
   const dbPath = opts.path || ':memory:';
   const memory = dbPath === ':memory:';
-  if (!memory) {
-    fs.mkdirSync(path.dirname(dbPath), { recursive: true });
+  const dir = memory ? ':memory:' : path.dirname(dbPath);
+  try {
+    if (!memory) {
+      fs.mkdirSync(dir, { recursive: true });
+    }
+    const db = new DatabaseSync(dbPath);
+    db.exec('PRAGMA foreign_keys = ON');
+    db.exec('PRAGMA busy_timeout = 5000');
+    if (!memory) {
+      try { db.exec('PRAGMA journal_mode = WAL'); } catch (err) { /* ignore */ }
+      try { db.exec('PRAGMA synchronous = NORMAL'); } catch (err) { /* ignore */ }
+    }
+    applyMigrations(db);
+    return db;
+  } catch (err) {
+    let diagnostics = '';
+    if (!memory) {
+      let dirStat = 'unknown';
+      try {
+        const st = fs.statSync(dir);
+        dirStat = `uid=${st.uid} gid=${st.gid} mode=${(st.mode & 0o777).toString(8)}`;
+      } catch (statErr) {
+        dirStat = 'stat_error=' + (statErr.code || statErr.message);
+      }
+      let writable = 'unknown';
+      try {
+        fs.accessSync(dir, fs.constants.W_OK);
+        writable = 'yes';
+      } catch (accessErr) {
+        writable = 'no:' + (accessErr.code || accessErr.message);
+      }
+      diagnostics = ` [path=${dbPath} uid=${typeof process.getuid === 'function' ? process.getuid() : '-'} dir=${dir} ${dirStat} writable=${writable}]`;
+    }
+    const wrapped = new Error((err && err.message ? err.message : String(err)) + diagnostics);
+    wrapped.cause = err;
+    throw wrapped;
   }
-  const db = new DatabaseSync(dbPath);
-  db.exec('PRAGMA foreign_keys = ON');
-  db.exec('PRAGMA busy_timeout = 5000');
-  if (!memory) {
-    try { db.exec('PRAGMA journal_mode = WAL'); } catch (err) { /* ignore */ }
-    try { db.exec('PRAGMA synchronous = NORMAL'); } catch (err) { /* ignore */ }
-  }
-  applyMigrations(db);
-  return db;
 }
 
 function withTransaction(db, fn) {

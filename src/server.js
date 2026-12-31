@@ -541,7 +541,24 @@ function createSaberServer(options) {
   });
   const fetchImpl = opts.fetchImpl || ((url, init) => fetch(url, init));
   const now = typeof opts.now === 'function' ? opts.now : () => Date.now();
-  const db = opts.db || openDatabase({ path: config.databasePath });
+  let db = null;
+  let storageFallback = false;
+  if (opts.db) {
+    db = opts.db;
+  } else {
+    try {
+      db = openDatabase({ path: config.databasePath });
+    } catch (err) {
+      if (config.databasePath === ':memory:') throw err;
+      // Keep the public app playable if a configured persistent volume is
+      // temporarily unwritable; log the exact path/permission diagnostics.
+      if (typeof logger.error === 'function') {
+        logger.error('Saber: persistent database unavailable, falling back to in-memory storage: ' + (err && err.message ? err.message : err));
+      }
+      db = openDatabase({ path: ':memory:' });
+      storageFallback = true;
+    }
+  }
   const ownsDb = !opts.db;
   const authService = createAuthService({
     db,
@@ -913,6 +930,7 @@ function createSaberServer(options) {
     groups: groupsApi.store,
     storeGroups: groupsApi.store.groups,
     db,
+    storageFallback,
     auth: authService,
     sync: syncService
   };
