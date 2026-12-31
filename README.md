@@ -5,7 +5,7 @@
 > - **Presets, question types & categories** (cleanly separated): game presets are category-agnostic recipes — Classic and Full mix on the home screen, with **More presets** for Trivia only, Naming and custom presets; the six question types are shown separately; the category picker (General + 13 topics) narrows any preset independently. Legacy `geo-trivia`/`geo-classic` ids/saves migrate to Classic/Trivia only + Geography.
 > - **Game modes** (opt-in, hot-seat, practice-style so streaks stay untouched): Turn-based duel (Trivial Pursuit style categories/wedges), Golden Bullet (sudden-death pot sections) and Answer grid (claim tiles from prompts with many valid answers; valid keeps the turn, a miss passes it).
 > - **Custom presets & tournaments:** create 8-prompt recipes (categories + type counts) and single quick-run or multi-day tournaments; persisted locally and synced to the custom backend (`user_presets`, `tournaments` tables) when signed in.
-> - **Content:** 122 published bilingual prompts (50 mc · 14 multi · 10 numeric · 24 magnitude · 8 sizing · 16 rarity), strict-validated. Full design/data model: [docs/FEATURE_EXPANSION.md](docs/FEATURE_EXPANSION.md). Tests: `tests/features.test.js` (`npm run test:features`).
+> - **Content:** 254 published bilingual prompts (62 mc · 57 multi · 22 numeric · 35 magnitude · 22 sizing · 56 rarity), strict-validated. Full design/data model: [docs/FEATURE_EXPANSION.md](docs/FEATURE_EXPANSION.md). Tests: `tests/features.test.js` (`npm run test:features`).
 
 A small, testable **web PoC** of the trivia concept — mixing three core formats in one 3-minute daily ritual, now with **live group sessions**, **optional Google accounts**, **synced progress/scores** and a **PostgreSQL-backed custom backend**:
 
@@ -18,6 +18,7 @@ A small, testable **web PoC** of the trivia concept — mixing three core format
 Max 40 points per day. Bilingual **EN / ES**, mobile-first, self-contained (self-hosted fonts, dependency-free frontend), **installable PWA** with offline play. Backend runs on Node 22 + PostgreSQL (`pg` is the only runtime dependency).
 
 **Live:** https://web-production-66af03c7.up.railway.app · **Status report:** [docs/REPORT.md](docs/REPORT.md) · **Backend:** [docs/BACKEND.md](docs/BACKEND.md) · **Plan:** [docs/PLAN.md](docs/PLAN.md)
+**Product docs:** [Architecture](docs/ARCHITECTURE.md) · [Decision record](docs/DECISIONS.md) · [Player complaints review & action plan](docs/PLAYER_COMPLAINTS_ACTION_PLAN.md) · [Research briefs](docs/research/README.md)
 
 ## Run it
 
@@ -115,7 +116,7 @@ Create a named room, share the **6-character code** or invite link (`?group=CODE
 - **Accounts & sync (optional)** — custom backend Google login + HttpOnly cookie sessions (`public/auth.js`, dependency-free; active when `GOOGLE_CLIENT_ID` + `GOOGLE_CLIENT_SECRET` are configured), account modal EN/ES (avatar, sign-out, delete account), `GET/POST /api/sync` progress/scores/settings/presets/tournaments merge, `GET /api/auth/export`, `POST /api/suggestions` stored in PostgreSQL. Without Google credentials auth stays disabled and the app is local-only with zero console errors.
 - **PWA** — installable web app: `manifest.webmanifest`, VectorCraft logo + generated favicon/icon set, offline service worker (`public/sw.js` precaches app shell incl. `groups.js`, network-first navigation with cached `index.html` fallback, SWR static assets, `/api/health` offline JSON, network-only other APIs), unobtrusive light high-contrast update card (hidden during play/group sessions/modals; **Not now** snoozes 12 h; **Update now** applies + reloads once), install/iOS hint, offline pill, EN/ES copy. See [docs/PWA.md](docs/PWA.md).
 - **Live groups** — see above.
-- **Content** — 122 published bilingual prompts (50 trivia · 14 multiple-correct · 10 numeric · 24 estimate · 8 sizing · 16 name-one) with aliases/synonyms and sources, compiled from `content/bank/`.
+- **Content** — 254 published bilingual prompts (62 single-choice · 57 multiple-correct · 22 numeric · 35 estimate · 22 sizing · 56 name-one) with aliases/synonyms and sources, compiled from `content/bank/`.
 
 ## Architecture (files)
 
@@ -148,7 +149,7 @@ assets/                  source artwork (logo/saber-logo.vectorcraft, icon*.svg,
 scripts/
   check-syntax.js · smoke.js · build-seo.js · build-og.js · build-icons.js · questions/*
 tests/                   logic · features · units · server · groups · seo · pwa · questions · auth · backend · production
-docs/                    BACKEND.md · REPORT.md · PLAN.md · QUESTIONS_PIPELINE.md · ANSWER_UNITS.md · SEO.md · PWA.md · DEPLOYMENT.md · OPERATIONS.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md · FEATURE_EXPANSION.md
+docs/                    BACKEND.md · REPORT.md · PLAN.md · QUESTIONS_PIPELINE.md · ANSWER_UNITS.md · SEO.md · PWA.md · DEPLOYMENT.md · OPERATIONS.md · ADS_ASSESSMENT.md · WEB_VS_NATIVE.md · WORKTREES.md · ROADMAP.md · FEATURE_EXPANSION.md · ARCHITECTURE.md · DECISIONS.md · PLAYER_COMPLAINTS_ACTION_PLAN.md · research/
 
 Dockerfile               node:22-alpine production image (npm ci --omit=dev for pg, non-root, EXPOSE 8080, HEALTHCHECK /api/health)
 .dockerignore            excludes .git/node_modules/shots/.env*/content/docs/tests/assets/scripts from image context
@@ -162,10 +163,10 @@ URLs are unchanged: `public/index.html` is served at `/`, and `public/<file>` at
 ## Known limits (on purpose)
 
 - Local-only state (localStorage) is the offline source of truth; signed-in sync merges runs/daily scores/settings/presets/tournaments to PostgreSQL. Device-specific counters (`metrics`, `adsToday`) stay local.
-- Live groups rooms persist in PostgreSQL (12 h TTL) and finished match snapshots are retained in `group_matches`; rooms still expire after inactivity, with no accounts/kick/host-transfer/chat and ~1.5 s poll latency. Postgres supports multiple app replicas, but the in-memory suggestions rate limiter is per instance.
+- Live groups rooms persist in PostgreSQL (12 h TTL) and finished match snapshots are retained in `group_matches`; rooms still expire after inactivity, with no accounts/kick/host-transfer/chat and ~1.5 s poll latency. Because room state is cached in-process, live groups currently require a single app replica; the in-memory suggestions rate limiter is also per instance.
 - Curated name-one lists: missing valid answers score 0 → suggestion button + tappable suggestions mitigate; moderation of stored suggestions is out-of-band (status defaults `pending`).
 - Facts and funny copy are curated for the PoC; verify sources before production.
-- Two languages, 122 prompts; new kinds (`multi`, `numeric`, `sizing`) are solo/game-mode only in live rooms; rooms stay on Classic/Naming until room UI renders them.
+- Two languages, 254 prompts; new kinds (`multi`, `numeric`, `sizing`) are solo/game-mode only in live rooms; rooms stay on Classic/Naming until room UI renders them.
 - No sound/haptics; accessibility basics only (big targets, `focus-visible`, reduced-motion, aria-live root, localized labels).
 
 ## Product direction
