@@ -80,7 +80,8 @@
     var lang = 'en';
     try { if ((navigator.language || '').toLowerCase().indexOf('es') === 0) lang = 'es'; } catch (e) {}
     return { lang: lang, mix: 'classic', category: 'all', customPresets: [], tournaments: [],
-      lastDailyDate: null, streak: 0, best: 0, days: 0, today: null,
+      lastDailyDate: null, streak: 0, best: 0, days: 0, today: null, dailyResults: {},
+      settingsUpdatedAt: null,
       adsToday: { date: null, n: 0 }, history: [], metrics: defaultMetrics() };
   }
   function loadState() {
@@ -116,11 +117,20 @@
       return { id: t.id, name: t.name, presetId: t.presetId, category: t.category || 'all', days: t.days || 1,
         startDate: t.startDate || null, doneDays: Array.isArray(t.doneDays) ? t.doneDays.filter(function (n) { return Number.isInteger(n) && n >= 0; }) : [], createdAt: t.createdAt || null };
     });
+    if (!s.dailyResults || typeof s.dailyResults !== 'object' || Array.isArray(s.dailyResults)) s.dailyResults = {};
     if (!L.PRESETS[s.mix] && !s.customPresets.some(function (p) { return p.id === s.mix; })) s.mix = 'classic';
     if (s.category !== 'all' && !L.CATEGORIES[s.category]) s.category = 'all';
     return s;
   }
-  function saveState() { try { localStorage.setItem(STORAGE_KEY, JSON.stringify(S)); } catch (e) {} }
+  function saveState(noSync) {
+    try {
+      var fp = settingsSnapshot();
+      if (lastSettingsSnapshot !== null && fp !== lastSettingsSnapshot) S.settingsUpdatedAt = new Date().toISOString();
+      lastSettingsSnapshot = fp;
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(S));
+    } catch (e) {}
+    if (!noSync) scheduleSyncPush();
+  }
   function loadSuggestions() { try { var a = JSON.parse(localStorage.getItem(SUG_KEY) || '[]'); return Array.isArray(a) ? a : []; } catch (e) { return []; } }
   function saveSuggestions(arr) { try { localStorage.setItem(SUG_KEY, JSON.stringify(arr)); } catch (e) {} }
 
@@ -139,6 +149,11 @@
   var authReady = false;
   var authErrorRaw = '';
   var authBusy = false;
+  var lastSettingsSnapshot = null;
+  var syncTimer = null;
+  var syncInFlight = false;
+  var syncLastAt = null;
+  lastSettingsSnapshot = settingsSnapshot();
 
   var CH = parseChallengeParams();
 
@@ -360,12 +375,12 @@
   function authDisplayName(user) {
     if (!user) return '';
     var meta = user.user_metadata || {};
-    var name = meta.full_name || meta.name || user.name || user.email || '';
+    var name = user.displayName || meta.full_name || meta.name || user.name || user.email || '';
     return String(name).trim();
   }
   /* Topbar account entry point: always visible so sign-in is reachable on
-     mobile and desktop. When Supabase is configured the modal runs the Google
-     PKCE flow; when it is not, the modal explains the local-only mode. */
+     mobile and desktop. When the custom backend has Google auth configured the
+     modal starts the same-origin OAuth flow; otherwise it explains local-only mode. */
   function authAccountPill() {
     if (isSignedInClient()) {
       var user = null;
@@ -895,6 +910,8 @@
       S.streak = newStreak; S.lastDailyDate = tk;
       S.best = Math.max(S.best || 0, total);
       S.today = { date: tk, preset: run.preset, category: run.category, score: total, max: max, marks: marks, items: items, answers: answersCopy, fun: null, repair: repair };
+      if (!S.dailyResults || typeof S.dailyResults !== 'object') S.dailyResults = {};
+      S.dailyResults[tk] = { date: tk, preset: run.preset, category: run.category, score: total, max: max, marks: marks, items: items, answers: answersCopy, fun: null, repair: repair, clientUpdatedAt: new Date().toISOString() };
     }
     if (run.tournament) {
       for (var ti = 0; ti < S.tournaments.length; ti++) {
@@ -914,7 +931,8 @@
       rv.challenge = { name: ch.name, score: ch.score, you: total, result: d > 0 ? 'win' : (d < 0 ? 'lose' : 'tie'), diff: Math.abs(d) };
       if (d > 0) m.challengesWon += 1; else if (d < 0) m.challengesLost += 1;
     }
-    S.history.push({ date: run.date, mix: run.preset, mode: run.mode, score: total, max: max, fun: null });
+    S.history.push({ date: run.date, mix: run.preset, preset: run.preset, mode: run.mode, score: total, max: max, fun: null,
+      clientId: makeRunId(), clientUpdatedAt: new Date().toISOString() });
     if (S.history.length > 80) S.history = S.history.slice(-80);
     saveState();
     resultView = rv;
@@ -1983,6 +2001,7 @@
         '</div></div>' +
         '<div class="auth-local-note">' + icon('check') + '<span>' + esc(t('accountLocalNote')) + '</span></div>' +
         '<button class="btn accent" data-action="sign-out">' + esc(t('signOut')) + '</button>' +
+        '<button class="btn secondary" data-action="account-delete">' + esc(t('deleteAccount')) + '</button>' +
         '<button class="btn secondary" data-action="modal-close">' + esc(t('close')) + '</button>');
       return;
     }
@@ -2093,10 +2112,12 @@
     if (!r || r.fun != null) return;
     r.fun = !!v;
     if (v) S.metrics.funUp += 1; else S.metrics.funDown += 1;
-    if (r.mode === 'daily' && S.today && S.today.date === r.date) S.today.fun = r.fun;
+    var stamp = new Date().toISOString();
+    if (S.today && S.today.date === r.date) { S.today.fun = r.fun; if (S.dailyResults && S.dailyResults[r.date]) S.dailyResults[r.date].fun = r.fun, S.dailyResults[r.date].clientUpdatedAt = stamp; }
+    if (S.dailyResults && S.dailyResults[r.date]) { S.dailyResults[r.date].fun = r.fun; S.dailyResults[r.date].clientUpdatedAt = stamp; }
     for (var i = S.history.length - 1; i >= 0; i--) {
       var h = S.history[i];
-      if (h.date === r.date && h.mode === r.mode && h.score === r.score && h.fun == null) { h.fun = r.fun; break; }
+      if (h.date === r.date && h.mode === r.mode && h.score === r.score && h.fun == null) { h.fun = r.fun; h.clientUpdatedAt = stamp; break; }
     }
     saveState();
     toast(t('funThanks'));
@@ -2107,6 +2128,10 @@
     showAdModal(function () {
       S.streak = S.today.repair.oldStreak + 1;
       S.today.repair = null;
+      if (S.dailyResults && S.dailyResults[S.today.date]) {
+        S.dailyResults[S.today.date].repair = null;
+        S.dailyResults[S.today.date].clientUpdatedAt = new Date().toISOString();
+      }
       S.adsToday.n += 1; S.metrics.repairs = (S.metrics.repairs || 0) + 1;
       saveState();
       toast(t('repaired'));
@@ -2120,25 +2145,18 @@
     startRun({ isDaily: false, preset: ch.mix, category: 'all', date: ch.date, mode: 'challenge', challenge: ch, customMix: ch.mixItems || null });
   }
   /* Best-effort remote copy of a suggestion (POST /api/suggestions). Local
-     storage stays the source of truth when offline or unconfigured. */
+     storage stays the source of truth when offline; the same-origin session
+     cookie is sent automatically by the browser. */
   function sendSuggestionRemote(promptId, text) {
     try {
       var payload = JSON.stringify({ promptId: promptId, text: text, lang: S.lang, date: todayKey() });
-      function post(token) {
-        var headers = { 'Content-Type': 'application/json' };
-        if (token) headers.Authorization = 'Bearer ' + token;
-        try {
-          var p = fetch('/api/suggestions', { method: 'POST', headers: headers, body: payload });
-          if (p && typeof p.catch === 'function') p.catch(function () {});
-        } catch (e) {}
-      }
-      if (AUTH && authReady && AUTH.isConfigured() && isSignedInClient() && typeof AUTH.getAccessToken === 'function') {
-        Promise.resolve().then(function () { return AUTH.getAccessToken(); }).then(function (token) {
-          post(token || null);
-        }, function () { post(null); });
-      } else {
-        post(null);
-      }
+      var p = fetch('/api/suggestions', {
+        method: 'POST',
+        credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json' },
+        body: payload
+      });
+      if (p && typeof p.catch === 'function') p.catch(function () {});
     } catch (e) {}
   }
   function onSuggest(promptId) {
@@ -2164,7 +2182,242 @@
       esc(exportText) + '</div><button class="btn" data-action="modal-close">' + esc(t('close')) + '</button>');
   }
 
-  /* ---------------- auth (Supabase Google login via auth.js) ---------------- */
+  /* ---------------- custom backend sync (progress, scores, presets, tournaments) ---------------- */
+  function nowStamp() { return new Date().toISOString(); }
+  function makeRunId() {
+    return 'run-' + Date.now().toString(36) + '-' + Math.random().toString(36).slice(2, 10);
+  }
+  function settingsSnapshot() {
+    try {
+      return JSON.stringify({ lang: S.lang, mix: S.mix, presets: S.customPresets || [], tournaments: S.tournaments || [] });
+    } catch (e) { return ''; }
+  }
+  function syncLegacyClientId(h) {
+    var seed = String(h.date || '') + '|' + String(h.mode || '') + '|' + String(h.mix || '') + '|' + String(h.score || 0) + '|' + String(h.max || 0);
+    return 'legacy-' + String(h.date || '1970-01-01') + '-' + String(h.mode || 'practice') + '-' + L.hashString(seed).toString(36);
+  }
+  function buildSyncPayload() {
+    var stamp = nowStamp();
+    var payload = { settings: { lang: S.lang, mix: S.mix, clientUpdatedAt: S.settingsUpdatedAt || stamp } };
+    var daily = [];
+    var map = S.dailyResults || {};
+    Object.keys(map).forEach(function (date) {
+      var d = map[date];
+      if (!d || !d.date) return;
+      var max = Number(d.max != null ? d.max : d.maxScore) || 0;
+      daily.push({
+        date: d.date, preset: d.preset || S.mix, score: Number(d.score) || 0, maxScore: max,
+        marks: d.marks || [], items: d.items || [], answers: d.answers || [],
+        fun: d.fun == null ? null : !!d.fun, repair: d.repair || null,
+        clientUpdatedAt: d.clientUpdatedAt || stamp
+      });
+    });
+    if (S.today && S.today.date && !map[S.today.date]) {
+      daily.push({
+        date: S.today.date, preset: S.today.preset || S.mix, score: Number(S.today.score) || 0,
+        maxScore: Number(S.today.max != null ? S.today.max : S.today.maxScore) || 0,
+        marks: S.today.marks || [], items: S.today.items || [], answers: S.today.answers || [],
+        fun: S.today.fun == null ? null : !!S.today.fun, repair: S.today.repair || null,
+        clientUpdatedAt: nowStamp()
+      });
+    }
+    var runs = (S.history || []).map(function (h) {
+      var mode = ['daily', 'practice', 'blitz', 'archive', 'challenge', 'turn', 'golden', 'grid', 'tournament'].indexOf(h.mode) !== -1 ? h.mode : 'practice';
+      return {
+        clientId: h.clientId || syncLegacyClientId(h),
+        date: h.date,
+        mode: mode,
+        preset: h.preset || h.mix || 'classic',
+        score: Number(h.score) || 0,
+        maxScore: Number(h.max != null ? h.max : h.maxScore) || 40,
+        fun: h.fun == null ? null : !!h.fun,
+        clientUpdatedAt: h.clientUpdatedAt || (String(h.date || '1970-01-01') + 'T12:00:00.000Z')
+      };
+    });
+    var presets = (S.customPresets || []).map(function (p) {
+      return { id: p.id, name: p.name, categories: p.categories || ['*'], pattern: p.pattern, counts: p.counts, modes: p.modes, clientUpdatedAt: stamp };
+    });
+    var tournaments = (S.tournaments || []).map(function (t) {
+      return {
+        id: t.id, name: t.name, presetId: t.presetId, category: t.category || 'all', days: t.days || 1,
+        startDate: t.startDate || null, doneDays: t.doneDays || [], createdAt: t.createdAt || null, updatedAt: stamp
+      };
+    });
+    if (daily.length) payload.dailyResults = daily;
+    if (runs.length) payload.runs = runs;
+    if (presets.length) payload.presets = presets;
+    if (tournaments.length) payload.tournaments = tournaments;
+    if (Array.isArray(S.deletedPresets) && S.deletedPresets.length) payload.deletedPresets = S.deletedPresets.slice();
+    if (Array.isArray(S.deletedTournaments) && S.deletedTournaments.length) payload.deletedTournaments = S.deletedTournaments.slice();
+    return payload;
+  }
+  function recomputeProgress() {
+    var dates = Object.keys(S.dailyResults || {}).sort();
+    if (!dates.length) return;
+    var best = S.best || 0;
+    dates.forEach(function (d) {
+      var entry = S.dailyResults[d];
+      if (entry && Number(entry.score) > best) best = Number(entry.score);
+    });
+    S.best = best;
+    var tk = todayKey();
+    // Existing local state may predate per-day sync records (only today is
+    // stored locally); do not shrink a longer local streak/days counter when
+    // the merged daily set has fewer than two dated entries.
+    if (dates.length <= 1 && Number(S.days) > dates.length) {
+      if (S.dailyResults[tk]) S.today = Object.assign({ date: tk }, S.dailyResults[tk]);
+      return;
+    }
+    var set = {};
+    dates.forEach(function (d) { set[d] = true; });
+    if (S.today && S.today.date) set[S.today.date] = true;
+    var cursor = tk;
+    if (!set[cursor]) {
+      var prev = addDays(tk, -1);
+      if (set[prev]) cursor = prev; else cursor = null;
+    }
+    var streak = 0;
+    while (cursor && set[cursor]) { streak += 1; cursor = addDays(cursor, -1); }
+    S.days = dates.length;
+    S.streak = streak;
+    S.lastDailyDate = dates[dates.length - 1];
+    if (S.dailyResults[tk]) S.today = Object.assign({ date: tk }, S.dailyResults[tk]);
+  }
+  function applyRemoteState(data) {
+    if (!data || typeof data !== 'object') return;
+    var before = JSON.stringify({ lang: S.lang, mix: S.mix, presets: S.customPresets, tours: S.tournaments, history: S.history, daily: S.dailyResults, today: S.today });
+    var stamp = nowStamp();
+    if (data.settings) {
+      if ((data.settings.lang === 'en' || data.settings.lang === 'es') && data.settings.lang !== S.lang) S.lang = data.settings.lang;
+      if (typeof data.settings.mix === 'string' && data.settings.mix !== S.mix) {
+        if (L.PRESETS[data.settings.mix] || (S.customPresets || []).some(function (p) { return p.id === data.settings.mix; })) S.mix = data.settings.mix;
+      }
+      if (data.settings.clientUpdatedAt) S.settingsUpdatedAt = data.settings.clientUpdatedAt;
+    }
+    var deletedPresets = {};
+    (S.deletedPresets || []).forEach(function (id) { deletedPresets[id] = true; });
+    var presetMap = {};
+    (S.customPresets || []).forEach(function (p) { if (p && p.id && !deletedPresets[p.id]) presetMap[p.id] = p; });
+    (data.presets || []).forEach(function (p) {
+      var v = L.validateCustomPreset(p);
+      if (!v.ok) return;
+      var id = p.id && /^custom-[a-z0-9-]{1,44}$/.test(p.id) ? p.id : v.preset.id;
+      if (deletedPresets[id]) return;
+      v.preset.id = id;
+      presetMap[id] = v.preset;
+    });
+    S.customPresets = Object.keys(presetMap).map(function (k) { return presetMap[k]; });
+    var deletedTours = {};
+    (S.deletedTournaments || []).forEach(function (id) { deletedTours[id] = true; });
+    var tourMap = {};
+    (S.tournaments || []).forEach(function (t) { if (t && t.id && !deletedTours[t.id]) tourMap[t.id] = t; });
+    (data.tournaments || []).forEach(function (t) {
+      var v = L.validateTournament(t, S.customPresets);
+      if (!v.ok) return;
+      if (deletedTours[v.tournament.id]) return;
+      var originalId = typeof t.id === 'string' ? t.id : v.tournament.id;
+      tourMap[originalId] = {
+        id: originalId, name: v.tournament.name, presetId: v.tournament.presetId, category: v.tournament.category,
+        days: v.tournament.days, startDate: v.tournament.startDate || null,
+        doneDays: Array.isArray(t.doneDays) ? t.doneDays.filter(function (n) { return Number.isInteger(n) && n >= 0; }) : [],
+        createdAt: t.createdAt || null
+      };
+    });
+    S.tournaments = Object.keys(tourMap).map(function (k) { return tourMap[k]; });
+    if (!S.dailyResults || typeof S.dailyResults !== 'object') S.dailyResults = {};
+    (data.dailyResults || []).forEach(function (d) {
+      if (!d || typeof d.date !== 'string') return;
+      var cur = S.dailyResults[d.date];
+      var incoming = {
+        date: d.date, preset: d.preset, category: d.category || (cur && cur.category) || 'all',
+        score: Number(d.score) || 0, max: Number(d.maxScore != null ? d.maxScore : d.max) || 0,
+        marks: d.marks || [], items: d.items || [], answers: d.answers || [],
+        fun: d.fun == null ? null : !!d.fun, repair: d.repair || null,
+        clientUpdatedAt: d.clientUpdatedAt || stamp
+      };
+      var incomingMs = Date.parse(incoming.clientUpdatedAt) || 0;
+      var curMs = cur ? (Date.parse(cur.clientUpdatedAt) || 0) : -1;
+      if (!cur || incoming.score > cur.score || (incoming.score === cur.score && incomingMs >= curMs)) {
+        S.dailyResults[d.date] = incoming;
+      }
+    });
+    var remoteRuns = Array.isArray(data.runs) ? data.runs : [];
+    if (remoteRuns.length) {
+      var byClient = {};
+      (S.history || []).forEach(function (h) { byClient[h.clientId || syncLegacyClientId(h)] = h; });
+      remoteRuns.forEach(function (r) {
+        if (!r || !r.clientId) return;
+        var current = byClient[r.clientId];
+        var fun = r.fun == null ? (current && current.fun != null ? current.fun : null) : !!r.fun;
+        byClient[r.clientId] = {
+          date: r.date, mix: r.preset, preset: r.preset, mode: r.mode, score: r.score, max: r.maxScore,
+          fun: fun, clientId: r.clientId,
+          clientUpdatedAt: r.clientUpdatedAt || (current && current.clientUpdatedAt) || null
+        };
+      });
+      var list = Object.keys(byClient).map(function (k) { return byClient[k]; });
+      list.sort(function (a, b) {
+        return String(a.date || '').localeCompare(String(b.date || '')) ||
+          ((Date.parse(a.clientUpdatedAt) || 0) - (Date.parse(b.clientUpdatedAt) || 0));
+      });
+      if (list.length > 80) list = list.slice(-80);
+      S.history = list;
+    }
+    recomputeProgress();
+    var after = JSON.stringify({ lang: S.lang, mix: S.mix, presets: S.customPresets, tours: S.tournaments, history: S.history, daily: S.dailyResults, today: S.today });
+    if (before !== after) {
+      lastSettingsSnapshot = settingsSnapshot();
+      saveState(true);
+      render();
+    }
+  }
+  function runSyncPost() {
+    if (!AUTH || !authReady || !isSignedInClient()) return Promise.resolve(null);
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) return Promise.resolve(null);
+    var payload;
+    try { payload = JSON.stringify(buildSyncPayload()); } catch (e) { return Promise.resolve(null); }
+    return fetch('/api/sync', {
+      method: 'POST',
+      credentials: 'same-origin',
+      headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+      body: payload
+    }).then(function (res) {
+      if (!res || !res.ok) return null;
+      return res.json();
+    }).then(function (data) {
+      if (!data) return null;
+      try { if (!localStorage.getItem(STORAGE_KEY + '.premerge')) localStorage.setItem(STORAGE_KEY + '.premerge', localStorage.getItem(STORAGE_KEY) || ''); } catch (e) {}
+      S.deletedPresets = [];
+      S.deletedTournaments = [];
+      applyRemoteState(data);
+      syncLastAt = new Date().toISOString();
+      return data;
+    }).catch(function () { return null; });
+  }
+  function syncWithServer() {
+    if (syncInFlight) return Promise.resolve(null);
+    syncInFlight = true;
+    return runSyncPost().then(function (data) {
+      syncInFlight = false;
+      return data;
+    }, function () {
+      syncInFlight = false;
+      return null;
+    });
+  }
+  function scheduleSyncPush() {
+    if (!AUTH || !authReady || !isSignedInClient()) return;
+    if (typeof navigator !== 'undefined' && navigator.onLine === false) return;
+    if (syncTimer) clearTimeout(syncTimer);
+    syncTimer = setTimeout(function () {
+      syncTimer = null;
+      if (syncInFlight) { scheduleSyncPush(); return; }
+      syncInFlight = true;
+      runSyncPost().then(function () { syncInFlight = false; }, function () { syncInFlight = false; });
+    }, 500);
+  }
+
+  /* ---------------- auth (custom backend Google login via auth.js) ---------------- */
   /* Loads /api/config and handles ?auth=callback without blocking the first
      render; any failure leaves the solo app fully usable and local-only. */
   function initAuth() {
@@ -2181,6 +2434,9 @@
         if (document.querySelector('[data-action="login-google"]')) openAccountModal();
         render();
       });
+      window.addEventListener('online', function () {
+        if (AUTH.isConfigured() && isSignedInClient()) syncWithServer();
+      });
     } catch (e) {}
     Promise.resolve().then(function () { return AUTH.loadConfig(); }).then(function (cfg) {
       if (!cfg || !cfg.authEnabled || !AUTH.isConfigured()) return null;
@@ -2189,8 +2445,15 @@
       if (openModalEl && openModalEl.querySelector('.auth-unavailable-note')) openAccountModal();
       var href = '';
       try { href = location.href || ''; } catch (e) {}
-      var hasCallback = /[?&](auth=callback|code=|error=)/.test(href) || /(?:^|[#&])(access_token|error)=/.test(location.hash || '');
-      if (!hasCallback) { render(); return null; }
+      var hasCallback = /[?&](auth=|code=|error=)/.test(href) || /(?:^|[#&])(access_token|error)=/.test(location.hash || '');
+      if (!hasCallback) {
+        render();
+        return AUTH.refresh().then(function () {
+          render();
+          if (isSignedInClient()) return syncWithServer();
+          return null;
+        });
+      }
       return AUTH.handleCallback(href).then(function (result) {
         render();
         if (result && result.status === 'error') {
@@ -2200,6 +2463,7 @@
         } else if (result && result.status === 'signed_in') {
           authErrorRaw = '';
           toast(t('authSignedInToast'));
+          return syncWithServer();
         }
         return null;
       });
@@ -2314,6 +2578,22 @@
       });
       return;
     }
+    if (a === 'account-delete') {
+      if (!AUTH || authBusy || !isSignedInClient()) return;
+      try { if (typeof window.confirm === 'function' && !window.confirm(t('deleteAccount') + '?')) return; } catch (e) {}
+      authBusy = true;
+      el.disabled = true;
+      fetch('/api/auth/account', {
+        method: 'DELETE', credentials: 'same-origin',
+        headers: { 'Content-Type': 'application/json', Accept: 'application/json' },
+        body: JSON.stringify({ confirm: true })
+      }).then(function (res) {
+        authBusy = false;
+        if (!res || !res.ok) { openAccountModal(); return; }
+        return AUTH.refresh().then(function () { closeModal(); render(); });
+      }).catch(function () { authBusy = false; });
+      return;
+    }
     if (a === 'mix') {
       var wantedMix = el.getAttribute('data-mix');
       if (wantedMix && (L.PRESETS[wantedMix] || customPresetById(wantedMix))) {
@@ -2337,11 +2617,15 @@
       var delId = el.getAttribute('data-id');
       S.customPresets = S.customPresets.filter(function (p) { return p.id !== delId; });
       if (S.mix === delId) S.mix = 'classic';
+      if (!Array.isArray(S.deletedPresets)) S.deletedPresets = [];
+      if (S.deletedPresets.indexOf(delId) === -1) S.deletedPresets.push(delId);
       saveState(); render(); return;
     }
     if (a === 'tournament-delete') {
       var delTour = el.getAttribute('data-id');
       S.tournaments = S.tournaments.filter(function (x) { return x.id !== delTour; });
+      if (!Array.isArray(S.deletedTournaments)) S.deletedTournaments = [];
+      if (S.deletedTournaments.indexOf(delTour) === -1) S.deletedTournaments.push(delTour);
       saveState(); render(); return;
     }
     if (a === 'play-tournament') { onPlayTournament(el.getAttribute('data-id')); return; }
@@ -2535,7 +2819,7 @@
     else startRun({ randomMix: true, preset: S.mix, mode: 'practice' });
   })();
 
-  // Optional Supabase auth: never blocks the first render; hides the account
-  // pill entirely when /api/config reports auth disabled.
+  // Optional custom-backend auth: never blocks the first render; the account
+  // pill stays visible and explains local-only mode when auth is disabled.
   initAuth();
 })();
