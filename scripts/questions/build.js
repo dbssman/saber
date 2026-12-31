@@ -33,14 +33,35 @@ function renderQuestionsJson(data) {
   return JSON.stringify(out, null, 2) + '\n';
 }
 
-/** Compile in-memory banks into the two output file payloads. */
+function renderLegacyJs(data) {
+  return [
+    '/* Saber — GENERATED FILE, do not edit by hand.',
+    '   Retired items kept only so past archive/challenge links still resolve.',
+    '   Source: content/bank/{mc,multi,numeric,magnitude,sizing,rarity}.json (status "retired").',
+    '   Run `npm run questions:build`. */',
+    '(function (root) {',
+    "  'use strict';",
+    '',
+    '  var DATA = ' + JSON.stringify(data, null, 2) + ';',
+    '',
+    '  root.SABER_LEGACY_DATA = DATA;',
+    "  if (typeof module !== 'undefined' && module.exports) module.exports = DATA;",
+    "})(typeof window !== 'undefined' ? window : globalThis);",
+    ''
+  ].join('\n');
+}
+
+/** Compile in-memory banks into the output file payloads. */
 function compile(banks) {
   const data = lib.runtimeData(banks);
+  const legacy = lib.legacyData(banks);
   return {
     data,
+    legacy,
     files: {
       'questions.js': renderQuestionsJs(data),
-      'questions.json': renderQuestionsJson(data)
+      'questions.json': renderQuestionsJson(data),
+      'questions-legacy.js': renderLegacyJs(legacy)
     }
   };
 }
@@ -131,6 +152,7 @@ if (require.main === module) {
 module.exports = {
   renderQuestionsJs,
   renderQuestionsJson,
+  renderLegacyJs,
   compile,
   build,
   main

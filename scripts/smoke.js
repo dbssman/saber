@@ -144,6 +144,25 @@ async function runSmoke(baseUrl, options) {
     return manifest.icons.length + ' icons';
   });
 
+  await check('GET /schedule.json (frozen daily manifest)', async () => {
+    const res = await fetchImpl(base + '/schedule.json');
+    assert.strictEqual(res.status, 200, 'status ' + res.status);
+    assert.ok(headerIncludes(res.headers.get('content-type'), 'application/json'), 'JSON content-type');
+    const manifest = await res.json();
+    assert.strictEqual(manifest.version, 1, 'schedule version 1');
+    assert.ok(Array.isArray(manifest.presets) && manifest.presets.length >= 4, 'presets present');
+    assert.ok(manifest.days && typeof manifest.days === 'object' && Object.keys(manifest.days).length >= 28, '30+ days queued');
+    assert.ok(Number.isInteger(manifest.cooldownDays) && manifest.cooldownDays >= 14, 'cooldownDays >= 14');
+    assert.ok(Number.isInteger(manifest.bufferTargetDays) && manifest.bufferTargetDays >= 28, 'buffer target >= 28 days');
+    assert.ok(manifest.futureDaysQueued >= manifest.bufferTargetDays, 'buffer target met');
+    assert.strictEqual(manifest.meetsBufferTarget, true, 'meetsBufferTarget true');
+    const firstDay = Object.keys(manifest.days).sort()[0];
+    const firstPreset = manifest.presets[0];
+    const slots = manifest.days[firstDay] && manifest.days[firstDay][firstPreset] && manifest.days[firstDay][firstPreset].all;
+    assert.ok(Array.isArray(slots) && slots.length === 8, '8 frozen slots on first day');
+    return manifest.horizonDays + ' days, ' + manifest.futureDaysQueued + '/' + manifest.bufferTargetDays + ' buffer, cooldown ' + manifest.cooldownDays + 'd';
+  });
+
   await check('GET /sw.js', async () => {
     const res = await fetchImpl(base + '/sw.js');
     assert.strictEqual(res.status, 200, 'status ' + res.status);

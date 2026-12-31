@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node src/server.js",
     "dev": "node src/server.js",
-    "test": "node scripts/check-syntax.js && node tests/logic.test.js && node tests/units.test.js && node tests/matcher.test.js && node tests/server.test.js && node tests/groups.test.js && node tests/features.test.js && node tests/seo.test.js && node tests/pwa.test.js && node tests/questions.test.js && node tests/auth.test.js && node tests/backend.test.js && node tests/retention.test.js && node tests/legal.test.js && node tests/production.test.js",
+    "test": "node scripts/check-syntax.js && node tests/logic.test.js && node tests/units.test.js && node tests/matcher.test.js && node tests/server.test.js && node tests/groups.test.js && node tests/features.test.js && node tests/seo.test.js && node tests/pwa.test.js && node tests/questions.test.js && node tests/schedule.test.js && node tests/auth.test.js && node tests/backend.test.js && node tests/retention.test.js && node tests/legal.test.js && node tests/production.test.js",
     "test:logic": "node tests/logic.test.js",
     "test:features": "node tests/features.test.js",
     "test:units": "node tests/units.test.js",
@@ -30,7 +30,13 @@
     "questions:validate": "node scripts/questions/validate.js",
     "questions:generate": "node scripts/questions/generate.js --seed 2026 --out content/drafts",
     "questions:promote": "node scripts/questions/promote.js",
-    "questions:rework": "node scripts/questions/rework.js"
+    "questions:rework": "node scripts/questions/rework.js",
+    "questions:schedule": "node scripts/questions/schedule.js --build",
+    "questions:schedule:check": "node scripts/questions/schedule.js --check",
+    "questions:schedule:validate": "node scripts/questions/schedule.js --validate",
+    "questions:queue": "node scripts/questions/queue.js",
+    "questions:sources": "node scripts/questions/source-audit.js",
+    "test:schedule": "node tests/schedule.test.js"
   },
   "engines": {
     "node": ">=22.13"

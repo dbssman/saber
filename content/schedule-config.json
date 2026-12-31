@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "scheduleVersion": 1,
+  "startDate": "2026-12-24",
+  "releaseStartDate": "2027-01-01",
+  "horizonDays": 90,
+  "cooldownDays": 14,
+  "bufferTargetDays": 28,
+  "frozenThrough": "2027-01-01",
+  "presets": ["classic", "full", "general", "naming"],
+  "generatedAt": "2026-12-31T00:00:00Z",
+  "bankVersion": "2026-12-31",
+  "seed": "saber-schedule-v1"
+}

@@ -233,7 +233,7 @@ function checkHtmlAndClient() {
 
   const scripts = scriptSrcs(html);
   const names = scripts.map((s) => s.split('?')[0]);
-  assert.deepStrictEqual(names, ['questions.js', 'logic.js', 'i18n.js', 'auth.js', 'consent.js', 'app.js', 'groups.js', 'pwa.js'], 'script order (auth.js/consent.js before app.js, groups.js after app.js, pwa.js last)');
+  assert.deepStrictEqual(names, ['questions.js', 'questions-legacy.js', 'schedule.js', 'logic.js', 'i18n.js', 'auth.js', 'consent.js', 'app.js', 'groups.js', 'pwa.js'], 'script order (auth.js/consent.js before app.js, groups.js after app.js, pwa.js last)');
   for (const src of scripts) assert.match(src, /\?v=\d+$/, 'cache-busted script: ' + src);
   const css = linkTags(html, 'stylesheet');
   assert.match(css[0].href, /\?v=\d+$/, 'cache-busted stylesheet');
@@ -345,7 +345,7 @@ function checkServiceWorkerStatic() {
   assert.ok(precache.length >= 12, 'precache has the app shell + fonts + icons');
   assert.strictEqual(new Set(precache).size, precache.length, 'precache list has no duplicates');
   const required = [
-    '/', '/index.html', '/styles.css', '/app.js', '/groups.js', '/logic.js', '/questions.js', '/i18n.js',
+    '/', '/index.html', '/styles.css', '/app.js', '/groups.js', '/logic.js', '/questions.js', '/questions-legacy.js', '/schedule.js', '/i18n.js',
     '/auth.js', '/consent.js', '/pwa.js', '/manifest.webmanifest',
     '/fonts/fraunces-normal-latin.woff2', '/fonts/fraunces-normal-latin-ext.woff2',
     '/fonts/fraunces-italic-latin.woff2', '/fonts/fraunces-italic-latin-ext.woff2',

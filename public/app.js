@@ -181,18 +181,31 @@
 
   function challengeMixFromIds(raw) {
     if (!raw) return null;
-    var ids = String(raw).split(',').map(function (s) { return s.trim(); }).filter(Boolean);
-    if (ids.length !== 8) return null;
+    var tokens = String(raw).split(',').map(function (s) { return s.trim(); }).filter(Boolean);
+    if (tokens.length !== 8) return null;
     var seen = {}, out = [];
     var kinds = L.MIX_KINDS;
-    for (var i = 0; i < ids.length; i++) {
-      var id = ids[i];
-      if (seen[id]) return null;
+    for (var i = 0; i < tokens.length; i++) {
+      var token = tokens[i];
+      var variant = 0;
+      var id = token;
+      var at = token.lastIndexOf('@v');
+      if (at !== -1) {
+        id = token.slice(0, at);
+        var vRaw = token.slice(at + 2);
+        if (!/^\d+$/.test(vRaw)) return null;
+        variant = Number(vRaw);
+      }
+      if (!id || seen[id]) return null;
       seen[id] = 1;
       var found = null;
       for (var k = 0; k < kinds.length; k++) {
         var item = findItem(kinds[k], id);
-        if (item) { found = { kind: kinds[k], item: item }; break; }
+        if (!item) continue;
+        var resolved = variant ? L.resolveScheduledVariant(kinds[k], item, variant) : item;
+        if (!resolved) return null;
+        found = { kind: kinds[k], item: resolved, variant: variant };
+        break;
       }
       if (!found) return null;
       out.push(found);
@@ -425,12 +438,30 @@
   function findItem(kind, id) {
     var bank = L.bankForMixKind(D, kind);
     for (var i = 0; i < bank.length; i++) if (bank[i].id === id) return bank[i];
+    var legacy = (typeof window !== 'undefined' && window.SABER_LEGACY_DATA) ? L.bankForMixKind(window.SABER_LEGACY_DATA, kind) : [];
+    for (var j = 0; j < legacy.length; j++) if (legacy[j].id === id) return legacy[j];
     return null;
   }
   function itemTitle(kind, item) {
     if (!item) return '';
     var s = kind === 'rarity' ? pick(item.prompt) : pick(item.question);
     return s.length > 56 ? s.slice(0, 55) + '…' : s;
+  }
+  function safeHttpUrl(raw) {
+    var s = String(raw || '').trim();
+    return /^https?:\/\//i.test(s) ? s : '';
+  }
+  function sourceLinkHtml(item, cls) {
+    if (!item) return '';
+    var url = safeHttpUrl(item.source);
+    if (!url) return '';
+    var title = item.sourceTitle && (pick(item.sourceTitle) || item.sourceTitle.en) ? pick(item.sourceTitle) : '';
+    if (!title) {
+      try { title = new URL(url).hostname.replace(/^www\./, ''); } catch (e) { title = url; }
+    }
+    var label = t('sourceLabel') + ': ' + title;
+    return '<a class="fb-source' + (cls ? ' ' + cls : '') + '" href="' + esc(url) + '" target="_blank" rel="noopener noreferrer">' +
+      icon('bulb') + '<span>' + esc(label) + '</span></a>';
   }
   function rankFor(score, max) {
     var m = max || L.DAILY_MAX_POINTS;
@@ -1039,9 +1070,11 @@
   function finishRun() {
     clearTimer();
     var rawTotal = 0, rawMax = run.mix.length * L.POINTS_PER_PROMPT, marks = [], items = [];
-    run.answers.forEach(function (a) {
+    run.answers.forEach(function (a, ai) {
       rawTotal += a.pts; marks.push(L.emojiFor(a.pts, a.max));
-      items.push({ kind: a.kind, id: a.id, pts: a.pts, max: a.max });
+      var mixEntry = run.mix[ai];
+      var variantIdx = mixEntry && typeof mixEntry.variant === 'number' ? mixEntry.variant : 0;
+      items.push({ kind: a.kind, id: a.id, variant: variantIdx, pts: a.pts, max: a.max });
     });
     var normDaily = run.isDaily ? L.normalizeDailyScore(rawTotal, rawMax) : null;
     var total = normDaily ? normDaily.score : rawTotal;
@@ -1340,6 +1373,7 @@
       }
     }
     if (item.explain && kind !== 'rarity') html += '<div class="fb-explain">' + esc(pick(item.explain)) + '</div>';
+    html += sourceLinkHtml(item);
     return html;
   }
 
@@ -1804,7 +1838,7 @@
       var item = findItem(it.kind, it.id);
       var bdScoreCls = it.pts >= 4 ? 'good' : (it.pts > 0 ? 'partial' : 'bad');
       html += '<div class="bd-row ' + bdScoreCls + '"><div class="bd-kind ' + it.kind + '">' + kindIcon(it.kind) + '</div>' +
-        '<div class="bd-label">' + esc(itemTitle(it.kind, item)) + '</div>' +
+        '<div class="bd-label">' + esc(itemTitle(it.kind, item)) + sourceLinkHtml(item, 'bd-source') + '</div>' +
         '<div class="bd-pts">' + it.pts + '/5</div></div>';
     });
     html += '</div></section>';
@@ -2217,7 +2251,10 @@
     var r = chModal;
     var linkPreset = L.PRESETS[r.preset] ? r.preset : 'classic';
     var url = baseUrl() + '?ch=' + r.score + '&chdate=' + r.date + '&chmix=' + linkPreset;
-    var ids = (r.items || []).map(function (it) { return it.id; }).filter(Boolean);
+    var ids = (r.items || []).map(function (it) {
+      if (!it || !it.id) return '';
+      return it.variant > 0 ? (it.id + '@v' + it.variant) : it.id;
+    }).filter(Boolean);
     if (ids.length === 8) url += '&chitems=' + encodeURIComponent(ids.join(','));
     if (name) url += '&chn=' + encodeURIComponent(name);
     return url;

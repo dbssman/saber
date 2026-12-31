@@ -107,6 +107,24 @@ function normalizeSeed(raw, fileLabel, index) {
   if (raw.sourceAccessedAt !== undefined) seed.sourceAccessedAt = raw.sourceAccessedAt;
   if (raw.asOf !== undefined) seed.asOf = raw.asOf;
   if (raw.reviewAfter !== undefined) seed.reviewAfter = raw.reviewAfter;
+  if (raw.releaseDate !== undefined) {
+    if (typeof raw.releaseDate !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(raw.releaseDate)) {
+      errors.push(where + ': releaseDate must be YYYY-MM-DD');
+    } else seed.releaseDate = raw.releaseDate;
+  }
+  if (raw.source2 !== undefined) {
+    if (typeof raw.source2 !== 'string' || !/^https?:\/\/\S+$/i.test(raw.source2)) errors.push(where + ': source2 must be an http(s) URL');
+    else seed.source2 = raw.source2;
+  }
+  if (raw.sourceSnapshotUrl !== undefined) {
+    if (typeof raw.sourceSnapshotUrl !== 'string' || !/^https?:\/\/\S+$/i.test(raw.sourceSnapshotUrl)) errors.push(where + ': sourceSnapshotUrl must be an http(s) URL');
+    else seed.sourceSnapshotUrl = raw.sourceSnapshotUrl;
+  }
+  if (raw.languageReview !== undefined) {
+    if (!Array.isArray(raw.languageReview) || !raw.languageReview.length || raw.languageReview.some((l) => l !== 'en' && l !== 'es')) {
+      errors.push(where + ': languageReview must be an array containing only "en"/"es"');
+    } else seed.languageReview = raw.languageReview.slice();
+  }
 
   if (kind === 'mc') {
     if (!isBilingual(raw.question)) errors.push(where + ': question must have non-empty en and es');
@@ -258,6 +276,10 @@ function attachMeta(item, seed) {
   if (seed.sourceAccessedAt) item.sourceAccessedAt = seed.sourceAccessedAt;
   if (seed.asOf) item.asOf = seed.asOf;
   if (seed.reviewAfter !== undefined) item.reviewAfter = seed.reviewAfter;
+  if (seed.releaseDate) item.releaseDate = seed.releaseDate;
+  if (seed.source2) item.source2 = seed.source2;
+  if (seed.sourceSnapshotUrl) item.sourceSnapshotUrl = seed.sourceSnapshotUrl;
+  if (seed.languageReview) item.languageReview = seed.languageReview.slice();
   return item;
 }
 

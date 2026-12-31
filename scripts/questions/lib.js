@@ -278,6 +278,19 @@ function runtimeData(banks) {
   return data;
 }
 
+/** Retired items only, in bank order, projected to the same runtime shape.
+    Old archive/challenge links keep resolving against this map even though
+    retired items are excluded from the live `questions.js` bank. */
+function legacyData(banks) {
+  const data = {};
+  for (const kind of KINDS) {
+    const bank = banks[kind];
+    const items = bank && Array.isArray(bank.items) ? bank.items : [];
+    data[kind] = items.filter((it) => it && it.status === 'retired').map((it) => toRuntimeItem(kind, it));
+  }
+  return data;
+}
+
 module.exports = {
   ROOT,
   KINDS,
@@ -297,5 +310,6 @@ module.exports = {
   bankFile,
   readBanks,
   toRuntimeItem,
-  runtimeData
+  runtimeData,
+  legacyData
 };

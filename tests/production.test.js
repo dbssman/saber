@@ -758,7 +758,7 @@ async function checkSmokeScript() {
     assert.strictEqual(result.failed, 0);
     assert.strictEqual(result.passed, result.checks.length);
     assert.ok(result.checks.length >= 10, 'all smoke checks ran');
-    for (const name of ['GET /api/health', 'GET / (SEO + PWA shell)', 'GET /robots.txt', 'GET /sitemap.xml', 'GET /manifest.webmanifest', 'GET /sw.js', 'GET /og-image.png', 'GET /api/config', 'gzip compression', 'security headers']) {
+    for (const name of ['GET /api/health', 'GET / (SEO + PWA shell)', 'GET /robots.txt', 'GET /sitemap.xml', 'GET /manifest.webmanifest', 'GET /sw.js', 'GET /schedule.json (frozen daily manifest)', 'GET /og-image.png', 'GET /api/config', 'gzip compression', 'security headers']) {
       assert.ok(result.checks.some((c) => c.name === name && c.ok), 'smoke check passed: ' + name);
     }
     assert.ok(lines.every((line) => line.startsWith('ok   ')), 'per-check output lines: ' + lines.join(' | '));

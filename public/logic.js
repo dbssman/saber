@@ -351,10 +351,95 @@
     return buildPresetMix(data, rng || Math.random, preset, category);
   }
 
-  /** Deterministic daily mix for a built-in/custom preset + optional category. */
-  function dailyPresetMix(data, dateStr, preset, category) {
+  /** Number of phrasing choices for an item: base prompt (0) + variants (1..n). */
+  function variantCount(item) {
+    return 1 + (item && Array.isArray(item.variants) ? item.variants.length : 0);
+  }
+
+  /** Resolve a scheduled phrasing index (0 = base wording, 1.. = variants).
+      Returns null when the index is out of range or the variant is malformed. */
+  function resolveScheduledVariant(kind, item, variantIndex) {
+    if (!item) return null;
+    var idx = variantIndex == null ? 0 : variantIndex;
+    if (typeof idx !== 'number' || !Number.isInteger(idx) || idx < 0) return null;
+    var count = variantCount(item);
+    if (idx >= count) return null;
+    if (idx === 0) return item;
+    var v = item.variants[idx - 1];
+    if (!v || typeof v.en !== 'string' || !v.en || typeof v.es !== 'string' || !v.es) return null;
+    var field = kind === 'rarity' ? 'prompt' : 'question';
+    var copy = {};
+    Object.keys(item).forEach(function (k) { copy[k] = item[k]; });
+    copy[field] = { en: v.en, es: v.es };
+    return copy;
+  }
+
+  function findItemInBanks(banks, kind, id) {
+    if (!banks) return null;
+    var bankKind = MIX_TO_BANK[kind] || kind;
+    var list = banks[bankKind];
+    if (!Array.isArray(list)) return null;
+    for (var i = 0; i < list.length; i++) {
+      if (list[i] && list[i].id === id) return list[i];
+    }
+    return null;
+  }
+
+  /** Stable id for a preset passed as a string or preset object. */
+  function presetKeyOf(preset, resolved) {
+    if (typeof preset === 'string') return preset;
+    if (resolved && resolved.id) return resolved.id;
+    if (resolved) {
+      for (var k in PRESETS) {
+        if (Object.prototype.hasOwnProperty.call(PRESETS, k) && PRESETS[k] === resolved) return k;
+      }
+    }
+    return 'custom';
+  }
+
+  /** Resolve an exact frozen-schedule entry for date+preset (+ category).
+      Returns null when the date/preset/category is not in the manifest, so the
+      caller can fall back to the deterministic seeded builder. */
+  function scheduledDailyMix(data, dateStr, preset, category, schedule, legacy) {
+    var sched = schedule === undefined ? root.SABER_SCHEDULE : schedule;
+    if (!sched || !sched.days || typeof sched.days !== 'object') return null;
+    var day = sched.days[dateStr];
+    if (!day || typeof day !== 'object') return null;
     var p = resolvePreset(preset);
-    var key = typeof preset === 'string' ? preset : (p.id || 'custom');
+    var key = presetKeyOf(preset, p);
+    var catScoped = !!(category && category !== 'all' && CATEGORIES[category]);
+    var catKey = catScoped ? category : 'all';
+    var entry = day[key];
+    if (!entry) return null;
+    var slots = Array.isArray(entry) ? (catKey === 'all' ? entry : null) : (entry[catKey] || null);
+    if (!Array.isArray(slots) || !slots.length) return null;
+    var legacyBanks = legacy === undefined ? root.SABER_LEGACY_DATA : legacy;
+    var out = [];
+    for (var i = 0; i < slots.length; i++) {
+      var slot = slots[i];
+      if (!slot || typeof slot.id !== 'string') return null;
+      var kind = slot.kind;
+      if (!kind) return null;
+      var item = findItemInBanks(data, kind, slot.id);
+      if (!item) item = findItemInBanks(legacyBanks, kind, slot.id);
+      if (!item) return null;
+      var variant = slot.variant == null ? 0 : slot.variant;
+      var resolved = resolveScheduledVariant(kind, item, variant);
+      if (!resolved) return null;
+      out.push({ kind: kind, item: resolved, variant: variant });
+    }
+    return out;
+  }
+
+  /** Deterministic daily mix for a built-in/custom preset + optional category.
+      Manifest-first: dates in the frozen ahead-of-time schedule (window.schedule.js)
+      always return the stored item ids + phrasing variants. Dates outside the
+      manifest use the seeded fallback builder. */
+  function dailyPresetMix(data, dateStr, preset, category, schedule, legacy) {
+    var scheduled = scheduledDailyMix(data, dateStr, preset, category, schedule, legacy);
+    if (scheduled) return scheduled;
+    var p = resolvePreset(preset);
+    var key = presetKeyOf(preset, p);
     var catScoped = !!(category && category !== 'all' && CATEGORIES[category]);
     var seed = 'saber:daily:' + key + (catScoped ? ':' + category : '') + ':' + dateStr;
     return buildPresetMix(data, mulberry32(hashString(seed)), preset, category);
@@ -2042,7 +2127,8 @@
     bankForMixKind: bankForMixKind, bankItems: bankItems,
     patternForPreset: patternForPreset, countPattern: countPattern, presetCategories: presetCategories,
     itemCategories: itemCategories, itemMatchesCategories: itemMatchesCategories,
-    resolveItemVariant: resolveItemVariant,
+    resolveItemVariant: resolveItemVariant, resolveScheduledVariant: resolveScheduledVariant,
+    variantCount: variantCount, scheduledDailyMix: scheduledDailyMix, presetKeyOf: presetKeyOf,
     buildPresetMix: buildPresetMix, buildMix: buildMix, dailyPresetMix: dailyPresetMix,
     dailyMix: dailyMix, practicePresetMix: practicePresetMix, practiceMix: practiceMix,
     presetPreview: presetPreview, modesForMix: modesForMix,

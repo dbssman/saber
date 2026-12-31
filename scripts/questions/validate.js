@@ -65,6 +65,53 @@ function checkLengthWarnings(val, label, max, warnings) {
   }
 }
 
+/* EN/ES parity lint: warning-level checks that catch copy-editing slips
+   without rejecting legacy phrasing. Strict mode promotes them to errors. */
+function checkParity(kind, item, warnings) {
+  if (!isPlainObject(item)) return;
+  const id = nonEmptyString(item.id) ? item.id : '(missing id)';
+  const tag = kind + ' ' + id;
+  const prompt = kind === 'rarity' ? item.prompt : item.question;
+  function lintProse(obj, field) {
+    if (!isPlainObject(obj)) return;
+    const en = nonEmptyString(obj.en) ? obj.en.trim() : '';
+    const es = nonEmptyString(obj.es) ? obj.es.trim() : '';
+    if (es) {
+      if (es.indexOf('?') !== -1 && es.indexOf('¿') === -1) {
+        warnings.push(tag + ': ' + field + '.es contains "?" without opening "¿"');
+      }
+      if (es.indexOf('!') !== -1 && es.indexOf('¡') === -1) {
+        warnings.push(tag + ': ' + field + '.es contains "!" without opening "¡"');
+      }
+      if (field !== 'hint' && field !== 'unit' && /\d\.\d{1,2}(?!\d)/.test(es)) {
+        warnings.push(tag + ': ' + field + '.es uses a decimal point (Spanish uses a comma)');
+      }
+    }
+    const prose = field === 'question' || field === 'prompt' || field === 'explain';
+    if (prose && en && es && lib.normalizeText(en) === lib.normalizeText(es) && en.length > 15) {
+      warnings.push(tag + ': ' + field + '.en and .es are identical (expected a Spanish translation)');
+    }
+  }
+  lintProse(prompt, kind === 'rarity' ? 'prompt' : 'question');
+  lintProse(item.explain, 'explain');
+  lintProse(item.hint, 'hint');
+  lintProse(item.unit, 'unit');
+  if (Array.isArray(item.options)) {
+    item.options.forEach((opt, i) => lintProse(opt, 'option[' + i + ']'));
+  }
+  if (Array.isArray(item.variants)) {
+    item.variants.forEach((v, i) => lintProse(v, 'variant[' + i + ']'));
+  }
+  if (kind === 'rarity' && Array.isArray(item.answers)) {
+    item.answers.forEach((a, i) => {
+      if (!isPlainObject(a)) return;
+      if (!nonEmptyString(a.es) && nonEmptyString(a.en)) {
+        warnings.push(tag + ': answer[' + i + '] missing Spanish name');
+      }
+    });
+  }
+}
+
 function validateItem(kind, item, errors, warnings) {
   if (!isPlainObject(item)) {
     errors.push(kind + ': item is not an object');
@@ -135,11 +182,29 @@ function validateItem(kind, item, errors, warnings) {
   if (item.sourceTitle !== undefined) {
     checkBilingual(item.sourceTitle, tag + ' sourceTitle', errors);
   }
+  if (item.source2 !== undefined && (!nonEmptyString(item.source2) || !/^https?:\/\/\S+$/i.test(item.source2))) {
+    errors.push(tag + ': source2 must be an http(s) URL when present');
+  }
+  if (item.sourceSnapshotUrl !== undefined && (!nonEmptyString(item.sourceSnapshotUrl) || !/^https?:\/\/\S+$/i.test(item.sourceSnapshotUrl))) {
+    errors.push(tag + ': sourceSnapshotUrl must be an http(s) URL when present');
+  }
   if (item.asOf !== undefined && !nonEmptyString(item.asOf)) {
     errors.push(tag + ': asOf must be a non-empty string when present');
   }
   if (item.reviewAfter !== undefined && item.reviewAfter !== null && !isDateString(item.reviewAfter)) {
     errors.push(tag + ': reviewAfter must be YYYY-MM-DD or null');
+  }
+  if (item.releaseDate !== undefined && !isDateString(item.releaseDate)) {
+    errors.push(tag + ': releaseDate must be YYYY-MM-DD');
+  }
+  if (item.retiredAt !== undefined && item.retiredAt !== null && !isDateString(item.retiredAt)) {
+    errors.push(tag + ': retiredAt must be YYYY-MM-DD or null');
+  }
+  if (item.languageReview !== undefined) {
+    if (!Array.isArray(item.languageReview) || !item.languageReview.length ||
+        item.languageReview.some((l) => l !== 'en' && l !== 'es')) {
+      errors.push(tag + ': languageReview must be a non-empty array containing only "en"/"es"');
+    }
   }
 
   if (!STATUSES.includes(item.status)) {
@@ -165,8 +230,17 @@ function validateItem(kind, item, errors, warnings) {
       errors.push(tag + ': addedAt must be YYYY-MM-DD');
     }
   }
-  if (nonEmptyString(item.source) && !/^https?:\/\/\S+$/i.test(item.source)) {
-    warnings.push(tag + ': source is not an http(s) URL: ' + JSON.stringify(item.source));
+  if (nonEmptyString(item.source)) {
+    if (!/^https?:\/\/\S+$/i.test(item.source)) {
+      warnings.push(tag + ': source is not an http(s) URL: ' + JSON.stringify(item.source));
+    } else {
+      try {
+        const parsed = new URL(item.source);
+        if (!parsed.hostname) warnings.push(tag + ': source URL has no host: ' + JSON.stringify(item.source));
+      } catch (err) {
+        warnings.push(tag + ': source URL is not parseable: ' + JSON.stringify(item.source));
+      }
+    }
   }
 
   if (kind === 'mc') {
@@ -460,6 +534,7 @@ function validateBanks(banks, opts) {
         errors.push(kind + ' item[' + idx + ']: missing id');
       }
       validateItem(kind, item, errors, warnings);
+      if (isPlainObject(item) && item.status === 'published') checkParity(kind, item, warnings);
       if (!isPlainObject(item)) return;
       if (item.status === 'published') {
         counts.published += 1;
@@ -656,6 +731,7 @@ module.exports = {
   validateBanks,
   validateBankDir,
   validateItem,
+  checkParity,
   formatReport,
   main
 };

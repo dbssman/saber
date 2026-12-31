@@ -42,9 +42,13 @@ function promote(options) {
   const date = opts.date || today();
   const reviewer = opts.reviewer;
   const id = opts.id;
+  const releaseDate = opts.releaseDate;
   if (!id) errors.push('--id is required');
   if (!reviewer || !String(reviewer).trim()) errors.push('--reviewer is required');
   if (!isValidDate(date)) errors.push('--date must be YYYY-MM-DD');
+  if (releaseDate !== undefined && releaseDate !== null && releaseDate !== '') {
+    if (!isValidDate(releaseDate)) errors.push('--release-date must be YYYY-MM-DD');
+  }
   if (errors.length) return { ok: false, errors, warnings: [] };
 
   const draftsDir = path.resolve(opts.draftsDir || lib.DEFAULT_PATHS.drafts);
@@ -80,10 +84,19 @@ function promote(options) {
     return { ok: false, errors: ['draft ' + id + ' has no valid source URL; fact-check and fix the draft before promoting'], warnings: [] };
   }
 
+  const addedAt = item.addedAt || date;
+  const effectiveReleaseDate = (releaseDate && String(releaseDate)) || item.releaseDate;
+  if (effectiveReleaseDate !== undefined && !isValidDate(effectiveReleaseDate)) {
+    return { ok: false, errors: ['releaseDate must be YYYY-MM-DD'], warnings: [] };
+  }
+  if (effectiveReleaseDate && effectiveReleaseDate < addedAt) {
+    return { ok: false, errors: ['releaseDate ' + effectiveReleaseDate + ' cannot be before addedAt ' + addedAt], warnings: [] };
+  }
   const published = { id: item.id, category: item.category, status: 'published', source: item.source,
-    difficulty: item.difficulty, addedAt: item.addedAt || date, reviewedAt: date, reviewedBy: String(reviewer).trim() };
+    difficulty: item.difficulty, addedAt, reviewedAt: date, reviewedBy: String(reviewer).trim() };
+  if (effectiveReleaseDate) published.releaseDate = effectiveReleaseDate;
   for (const key of Object.keys(item)) {
-    if (['id', 'category', 'status', 'source', 'difficulty', 'addedAt', 'reviewedAt', 'reviewedBy', 'generatedFrom'].includes(key)) continue;
+    if (['id', 'category', 'status', 'source', 'difficulty', 'addedAt', 'reviewedAt', 'reviewedBy', 'releaseDate', 'generatedFrom'].includes(key)) continue;
     published[key] = item[key];
   }
 
@@ -148,8 +161,12 @@ function promoteAll(options) {
   const publicDir = path.resolve(opts.publicDir || lib.DEFAULT_PATHS.public);
   const reviewer = opts.reviewer;
   const date = opts.date || today();
+  const releaseDate = opts.releaseDate;
   if (!reviewer || !String(reviewer).trim()) return { ok: false, errors: ['--reviewer is required'], warnings: [], promoted: [] };
   if (!isValidDate(date)) return { ok: false, errors: ['--date must be YYYY-MM-DD'], warnings: [], promoted: [] };
+  if (releaseDate !== undefined && releaseDate !== null && releaseDate !== '' && !isValidDate(releaseDate)) {
+    return { ok: false, errors: ['--release-date must be YYYY-MM-DD'], warnings: [], promoted: [] };
+  }
 
   const ids = [];
   for (const kind of KINDS) {
@@ -163,7 +180,7 @@ function promoteAll(options) {
   const promoted = [];
   const warnings = [];
   for (const id of ids) {
-    const res = promote({ id, reviewer, date, draftsDir, bankDir, publicDir, rebuild: false });
+    const res = promote({ id, reviewer, date, releaseDate, draftsDir, bankDir, publicDir, rebuild: false });
     if (!res.ok) return { ok: false, errors: ['failed promoting ' + id + ': ' + res.errors.join('; ')], warnings, promoted };
     promoted.push(res.item);
     if (res.warnings && res.warnings.length) warnings.push.apply(warnings, res.warnings);
@@ -181,13 +198,14 @@ function main(argv) {
   const args = lib.parseArgs(argv || process.argv.slice(2));
   if (args.has('help')) {
     process.stdout.write('Usage: node scripts/questions/promote.js (--id <draft-id> | --all) --reviewer "<name>" [--date YYYY-MM-DD] ' +
-      '[--drafts content/drafts] [--bank content/bank] [--public public] [--no-build]\n');
+      '[--release-date YYYY-MM-DD] [--drafts content/drafts] [--bank content/bank] [--public public] [--no-build]\n');
     return 0;
   }
   if (args.has('all')) {
     const res = promoteAll({
       reviewer: args.get('reviewer'),
       date: args.get('date'),
+      releaseDate: args.get('release-date'),
       draftsDir: args.get('drafts', lib.DEFAULT_PATHS.drafts),
       bankDir: args.get('bank', lib.DEFAULT_PATHS.bank),
       publicDir: args.get('public', lib.DEFAULT_PATHS.public),
@@ -205,6 +223,7 @@ function main(argv) {
     id: args.get('id'),
     reviewer: args.get('reviewer'),
     date: args.get('date'),
+    releaseDate: args.get('release-date'),
     draftsDir: args.get('drafts', lib.DEFAULT_PATHS.drafts),
     bankDir: args.get('bank', lib.DEFAULT_PATHS.bank),
     publicDir: args.get('public', lib.DEFAULT_PATHS.public),

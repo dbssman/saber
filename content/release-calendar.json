@@ -1,0 +1,658 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-31T00:00:00Z",
+  "horizonStartDate": "2026-12-24",
+  "horizonEndDate": "2027-03-23",
+  "horizonDays": 90,
+  "releaseStartDate": "2027-01-01",
+  "cooldownDays": 14,
+  "bufferTargetDays": 28,
+  "futureDaysQueued": 82,
+  "meetsBufferTarget": true,
+  "presets": [
+    "classic",
+    "full",
+    "general",
+    "naming"
+  ],
+  "queued": [],
+  "days": {
+    "2026-12-24": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "mc-28",
+        "mag-draft-a17afa05",
+        "rar-draft-4fa44064",
+        "mc-27",
+        "mc-13",
+        "mag-draft-4a20d96f",
+        "rar-draft-7de3fe5d",
+        "mc-draft-bd21615c",
+        "mc-43",
+        "num-06",
+        "rar-06",
+        "mul-draft-ac221b0f",
+        "mag-14",
+        "siz-07",
+        "mc-draft-7493e74e",
+        "rar-04",
+        "mc-45",
+        "mul-draft-aaed63d7",
+        "mc-draft-66da4c87",
+        "mul-draft-e6b381d2",
+        "mc-25",
+        "mul-02",
+        "mc-40",
+        "mul-draft-737956ed",
+        "rar-11",
+        "mc-03",
+        "rar-12",
+        "mag-13",
+        "rar-draft-1d6a2d4b",
+        "mc-23",
+        "rar-draft-f2543aab",
+        "mag-23"
+      ]
+    },
+    "2026-12-25": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "mc-draft-b203d1d9",
+        "mag-16",
+        "rar-13",
+        "mc-47",
+        "mc-18",
+        "mag-11",
+        "rar-draft-fe5d281a",
+        "mc-44",
+        "num-draft-9af27212",
+        "rar-draft-4e81e25b",
+        "mul-06",
+        "mag-draft-55d0d657",
+        "siz-draft-ad261a35",
+        "mc-42",
+        "rar-draft-2e67b4b6",
+        "mc-15",
+        "mul-draft-5227a300",
+        "mc-08",
+        "mul-draft-ba863422",
+        "mc-30",
+        "mul-draft-c21b06a0",
+        "mc-draft-d3b0b98d",
+        "mul-draft-378df294",
+        "rar-02",
+        "mc-35",
+        "rar-draft-46c776ab",
+        "rar-draft-f1d33fcf",
+        "mc-33",
+        "rar-01",
+        "mag-draft-86119cea"
+      ]
+    },
+    "2026-12-26": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "mc-06",
+        "mag-08",
+        "rar-draft-039e7b32",
+        "mc-34",
+        "mag-19",
+        "mc-50",
+        "num-05",
+        "rar-08",
+        "mul-draft-6c245c38",
+        "siz-02",
+        "mc-09",
+        "rar-draft-37521410",
+        "mul-draft-12aceec4",
+        "mc-21",
+        "mul-draft-19353d57",
+        "mul-draft-30ce6e7f",
+        "mul-draft-8cce83f6",
+        "rar-draft-857a0ceb",
+        "mc-26",
+        "mag-18",
+        "rar-draft-8f6c9353",
+        "rar-05",
+        "mag-05"
+      ]
+    },
+    "2026-12-27": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "mc-10",
+        "mag-07",
+        "mc-12",
+        "mag-draft-b6a7175d",
+        "rar-draft-551162ac",
+        "mc-38",
+        "num-draft-2c52941e",
+        "mul-draft-ce5ac7b8",
+        "mag-17",
+        "siz-08",
+        "rar-draft-233ed83a",
+        "mul-draft-6651f40f",
+        "mul-draft-33c88e26",
+        "mc-36",
+        "mul-draft-f1e43821",
+        "mc-20",
+        "mul-draft-1b6a9796",
+        "mag-06",
+        "rar-15",
+        "rar-draft-026d9a28",
+        "mag-02"
+      ]
+    },
+    "2026-12-28": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "mc-02",
+        "mc-05",
+        "mag-09",
+        "rar-draft-3b7066ab",
+        "num-draft-c502d6bd",
+        "mul-draft-81d7fa07",
+        "siz-draft-034048c6",
+        "mc-draft-434340f8",
+        "rar-draft-c081ab7e",
+        "mc-draft-2c41e81f",
+        "mul-01",
+        "mc-22",
+        "mul-draft-1498389b",
+        "mc-draft-729cf7f6",
+        "mul-draft-0fd60936",
+        "rar-07",
+        "mag-draft-cacfe18a",
+        "rar-draft-c545e426",
+        "mag-draft-6131a831"
+      ]
+    },
+    "2026-12-29": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "mc-19",
+        "mag-21",
+        "mc-24",
+        "mc-31",
+        "rar-draft-3f37b850",
+        "mc-11",
+        "num-01",
+        "mul-draft-da3d64d2",
+        "mag-draft-492580a6",
+        "siz-05",
+        "rar-draft-9c2138af",
+        "mc-29",
+        "mul-draft-3175220f",
+        "mc-07",
+        "mul-draft-15c3933a",
+        "mul-draft-746ef403",
+        "mul-draft-28ed59c0",
+        "rar-draft-6f39a5fb",
+        "rar-16",
+        "rar-draft-76c85365",
+        "mag-12"
+      ]
+    },
+    "2026-12-30": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "mc-41",
+        "mc-draft-142c4137",
+        "num-draft-37d5e7ce",
+        "siz-draft-d2d8ae70",
+        "mc-14",
+        "mul-draft-d0c6f951",
+        "mul-12",
+        "mc-32",
+        "mul-08",
+        "rar-14"
+      ]
+    },
+    "2026-12-31": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "mc-48",
+        "mag-draft-2349d323",
+        "mc-37",
+        "mag-draft-a11963b4",
+        "rar-draft-74d97df0",
+        "num-08",
+        "siz-03",
+        "mul-draft-20262ccb",
+        "mul-10",
+        "mc-17",
+        "mul-draft-fe86249e",
+        "mc-49",
+        "mul-draft-cf6a4a09",
+        "rar-draft-9cd426e4",
+        "rar-draft-45a19e3a"
+      ]
+    },
+    "2027-01-01": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "mag-20",
+        "mc-46",
+        "num-03",
+        "mul-07",
+        "siz-draft-b905078a",
+        "mc-39",
+        "mc-16",
+        "mul-draft-6ee6ef33",
+        "mc-draft-72503f7b",
+        "mul-14",
+        "mul-11",
+        "rar-draft-070a96ba",
+        "rar-draft-95014f0a",
+        "rar-draft-b5213b36",
+        "mc-draft-3cf8dcec",
+        "rar-10"
+      ]
+    },
+    "2027-01-02": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "mc-01",
+        "rar-draft-50b319ff",
+        "num-07",
+        "siz-draft-2f2e7bb8",
+        "mul-draft-4b1992f3",
+        "mul-draft-31d681cc",
+        "mul-draft-fab6234b",
+        "mul-05",
+        "rar-draft-440ed3ec",
+        "rar-draft-2736a74e",
+        "mag-22",
+        "rar-draft-dc28ba6a"
+      ]
+    },
+    "2027-01-03": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "mag-10",
+        "num-10",
+        "siz-06",
+        "mul-03",
+        "mul-draft-82dc681b",
+        "mul-draft-f275bb8c",
+        "rar-draft-a5e2294d",
+        "rar-draft-2665344d",
+        "mag-24"
+      ]
+    },
+    "2027-01-04": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "rar-draft-1415ed9b",
+        "num-draft-0c06db0e",
+        "mul-draft-ab45c59e",
+        "siz-draft-0bb158af",
+        "mul-04",
+        "mul-draft-9429586f",
+        "rar-draft-24ca9457",
+        "rar-03",
+        "mag-04",
+        "rar-draft-d307c357",
+        "mag-15"
+      ]
+    },
+    "2027-01-05": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "mag-draft-870cfd03",
+        "num-draft-3ffcc4a9",
+        "siz-04",
+        "mul-draft-e7197029",
+        "mul-draft-8d1e0f12",
+        "mul-draft-0e2cdaac",
+        "rar-draft-c98a58c5"
+      ]
+    },
+    "2027-01-06": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "mc-draft-d7690a67",
+        "num-02",
+        "siz-draft-ad829f21",
+        "mul-draft-5a665463",
+        "mul-09",
+        "mul-draft-e27a1415",
+        "mul-13",
+        "rar-09",
+        "rar-draft-85576fc8"
+      ]
+    },
+    "2027-01-07": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "mag-01",
+        "num-draft-e1e9477f",
+        "mag-03",
+        "siz-draft-8ec30764",
+        "mc-04"
+      ]
+    },
+    "2027-01-08": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "num-draft-0f10a662",
+        "siz-draft-d4d7051b"
+      ]
+    },
+    "2027-01-09": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "num-04",
+        "siz-draft-81781471"
+      ]
+    },
+    "2027-01-10": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "num-draft-93b6bb99",
+        "siz-draft-746fb5c7"
+      ]
+    },
+    "2027-01-11": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "num-draft-4f6ceefa",
+        "siz-draft-7085312c"
+      ]
+    },
+    "2027-01-12": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "num-draft-6d51c4b9",
+        "siz-01"
+      ]
+    },
+    "2027-01-13": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "num-09",
+        "siz-draft-0507e04e"
+      ]
+    },
+    "2027-01-14": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "siz-draft-d3f4806e"
+      ]
+    },
+    "2027-01-15": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-16": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-17": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-18": {
+      "totalSlots": 32,
+      "firstAppearances": [
+        "num-draft-763f8c60"
+      ]
+    },
+    "2027-01-19": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-20": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-21": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-22": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-23": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-24": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-25": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-26": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-27": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-28": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-29": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-30": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-01-31": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-01": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-02": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-03": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-04": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-05": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-06": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-07": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-08": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-09": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-10": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-11": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-12": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-13": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-14": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-15": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-16": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-17": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-18": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-19": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-20": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-21": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-22": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-23": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-24": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-25": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-26": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-27": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-02-28": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-01": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-02": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-03": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-04": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-05": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-06": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-07": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-08": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-09": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-10": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-11": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-12": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-13": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-14": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-15": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-16": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-17": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-18": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-19": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-20": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-21": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-22": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    },
+    "2027-03-23": {
+      "totalSlots": 32,
+      "firstAppearances": []
+    }
+  }
+}
