@@ -1,4 +1,4 @@
-/* Saber — live groups API (zero dependencies; optional SQLite persistence).
+/* Saber — live groups API (PostgreSQL persistence via the shared db wrapper).
    Mounted from src/server.js at /api/groups...; scoring is authoritative on the
    server using public/logic.js + public/questions.js. Rooms live for 12 h of
    inactivity (polling refreshes the TTL). When a backend db is supplied the
@@ -35,74 +35,76 @@ function makeStore(options) {
     : (Number(opts.sweepIntervalMs) > 0 ? Number(opts.sweepIntervalMs) : SWEEP_INTERVAL_MS);
   const db = opts.db || null;
   const groups = new Map();
+  let initError = null;
 
   function lastActivity(group) {
     return Math.max(group.updatedAt || 0, group.seenAt || 0);
   }
-  function removeRow(code) {
+  async function removeRow(code) {
     if (!db) return;
-    try { db.prepare('DELETE FROM groups WHERE code = ?').run(code); } catch (err) { /* ignore */ }
+    try { await db.run('DELETE FROM groups WHERE code = ?', [code]); } catch (err) { /* ignore */ }
   }
-  function persist(group) {
+  async function persist(group) {
     if (!db || !group || !group.code) return;
     const nowMs = now();
     const expires = nowIso(lastActivity(group) + ttlMs);
     try {
-      db.prepare(
+      await db.run(
         'INSERT INTO groups (code, state_json, created_at, updated_at, seen_at, expires_at) VALUES (?, ?, ?, ?, ?, ?) ' +
-        'ON CONFLICT(code) DO UPDATE SET state_json = excluded.state_json, updated_at = excluded.updated_at, ' +
-        'seen_at = excluded.seen_at, expires_at = excluded.expires_at'
-      ).run(
-        group.code,
-        JSON.stringify(group),
-        nowIso(group.createdAt || nowMs),
-        nowIso(group.updatedAt || nowMs),
-        nowIso(group.seenAt || group.updatedAt || nowMs),
-        expires
+        'ON CONFLICT (code) DO UPDATE SET state_json = excluded.state_json, updated_at = excluded.updated_at, ' +
+        'seen_at = excluded.seen_at, expires_at = excluded.expires_at',
+        [
+          group.code,
+          JSON.stringify(group),
+          nowIso(group.createdAt || nowMs),
+          nowIso(group.updatedAt || nowMs),
+          nowIso(group.seenAt || group.updatedAt || nowMs),
+          expires
+        ]
       );
     } catch (err) { /* persistence must never break live gameplay */ }
   }
-  function loadRow(code) {
+  async function loadRow(code) {
     if (!db) return null;
     let row = null;
-    try { row = db.prepare('SELECT state_json FROM groups WHERE code = ?').get(code); } catch (err) { row = null; }
+    try { row = await db.get('SELECT state_json FROM groups WHERE code = ?', [code]); } catch (err) { row = null; }
     if (!row) return null;
     try {
       const parsed = JSON.parse(row.state_json);
       if (!parsed || typeof parsed !== 'object' || !Array.isArray(parsed.players)) {
-        removeRow(code);
+        await removeRow(code);
         return null;
       }
       return parsed;
     } catch (err) {
-      removeRow(code);
+      await removeRow(code);
       return null;
     }
   }
-  function cleanup(at) {
+  async function cleanup(at) {
     const t = at == null ? now() : at;
     const cutoff = t - ttlMs;
     let removed = 0;
     for (const [code, group] of groups) {
       if (lastActivity(group) < cutoff) {
         groups.delete(code);
-        removeRow(code);
+        await removeRow(code);
         removed++;
       }
     }
     if (db) {
-      try { db.prepare('DELETE FROM groups WHERE expires_at <= ?').run(nowIso(t)); } catch (err) { /* ignore */ }
+      try { await db.run('DELETE FROM groups WHERE expires_at <= ?', [nowIso(t)]); } catch (err) { /* ignore */ }
     }
     return removed;
   }
-  function get(code) {
+  async function get(code) {
     let group = groups.get(code);
     if (!group && db) {
-      const loaded = loadRow(code);
+      const loaded = await loadRow(code);
       if (!loaded) return null;
       group = loaded;
       if (lastActivity(group) < now() - ttlMs) {
-        removeRow(code);
+        await removeRow(code);
         return null;
       }
       groups.set(code, group);
@@ -110,39 +112,45 @@ function makeStore(options) {
     if (!group) return null;
     if (lastActivity(group) < now() - ttlMs) {
       groups.delete(code);
-      removeRow(code);
+      await removeRow(code);
       return null;
     }
     return group;
   }
 
+  let ready = Promise.resolve();
   if (db) {
-    try {
-      const rows = db.prepare('SELECT code, state_json FROM groups').all();
-      for (const row of rows) {
-        try {
-          const parsed = JSON.parse(row.state_json);
-          if (parsed && typeof parsed === 'object' && Array.isArray(parsed.players) && parsed.code) {
-            groups.set(parsed.code, parsed);
-          }
-        } catch (err) { /* skip corrupt row */ }
+    ready = (async () => {
+      try {
+        await db.ready;
+        const rows = await db.all('SELECT code, state_json FROM groups');
+        for (const row of rows) {
+          try {
+            const parsed = JSON.parse(row.state_json);
+            if (parsed && typeof parsed === 'object' && Array.isArray(parsed.players) && parsed.code) {
+              groups.set(parsed.code, parsed);
+            }
+          } catch (err) { /* skip corrupt row */ }
+        }
+        await cleanup();
+      } catch (err) {
+        initError = err;
       }
-    } catch (err) { /* ignore load errors */ }
-    cleanup();
+    })();
   }
 
   let timer = null;
   if (autoSweep && sweepIntervalMs > 0) {
-    timer = setInterval(() => cleanup(), sweepIntervalMs);
+    timer = setInterval(() => { cleanup().catch(() => {}); }, sweepIntervalMs);
     if (timer.unref) timer.unref();
   }
 
-  function save(group) {
-    persist(group);
+  async function save(group) {
+    await persist(group);
     return group;
   }
 
-  function saveMatch(group) {
+  async function saveMatch(group) {
     if (!db || !group || !group.session) return;
     const s = group.session;
     if (s.phase !== 'done') return;
@@ -151,21 +159,22 @@ function makeStore(options) {
     const doneAt = s.doneAt || now();
     const startedAt = s.startedAt || null;
     try {
-      db.prepare(
-        'INSERT OR IGNORE INTO group_matches (code, session_id, preset, started_at, done_at, player_count, players_json, results_json, totals_json, winner_ids_json, created_at) ' +
-        'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
-      ).run(
-        group.code,
-        s.id,
-        s.preset,
-        startedAt == null ? null : nowIso(startedAt),
-        nowIso(doneAt),
-        players.length,
-        JSON.stringify(players),
-        JSON.stringify(pub.results || {}),
-        JSON.stringify(pub.totals || {}),
-        JSON.stringify(pub.winnerIds || []),
-        nowIso(now())
+      await db.run(
+        'INSERT INTO group_matches (code, session_id, preset, started_at, done_at, player_count, players_json, results_json, totals_json, winner_ids_json, created_at) ' +
+        'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?) ON CONFLICT (session_id) DO NOTHING',
+        [
+          group.code,
+          s.id,
+          s.preset,
+          startedAt == null ? null : nowIso(startedAt),
+          nowIso(doneAt),
+          players.length,
+          JSON.stringify(players),
+          JSON.stringify(pub.results || {}),
+          JSON.stringify(pub.totals || {}),
+          JSON.stringify(pub.winnerIds || []),
+          nowIso(now())
+        ]
       );
     } catch (err) { /* match history must never break gameplay */ }
   }
@@ -174,6 +183,8 @@ function makeStore(options) {
     groups,
     ttlMs,
     now,
+    ready,
+    get initError() { return initError; },
     cleanup,
     get,
     save,
@@ -440,13 +451,13 @@ function createGroupsApi(options) {
   const store = opts.store || makeStore();
   const sendJson = typeof opts.sendJson === 'function' ? opts.sendJson : fallbackSendJson;
 
-  function touch(group) {
+  async function touch(group) {
     group.updatedAt = store.now();
-    if (typeof store.save === 'function') store.save(group);
+    if (typeof store.save === 'function') await store.save(group);
   }
-  function markSeen(group) {
+  async function markSeen(group) {
     group.seenAt = store.now();
-    if (typeof store.save === 'function') store.save(group);
+    if (typeof store.save === 'function') await store.save(group);
   }
 
   async function handle(req, res, url) {
@@ -454,6 +465,8 @@ function createGroupsApi(options) {
     const method = req.method || 'GET';
 
     if (parts[1] !== 'groups') return sendJson(req, res, 404, { error: 'not_found' });
+    if (store.ready) await store.ready;
+    if (store.initError) throw store.initError;
 
     // POST /api/groups — create
     if (parts.length === 2) {
@@ -475,18 +488,18 @@ function createGroupsApi(options) {
         session: null, createdAt: now, updatedAt: now, seenAt: now
       };
       store.groups.set(code, group);
-      if (typeof store.save === 'function') store.save(group);
+      if (typeof store.save === 'function') await store.save(group);
       return sendJson(req, res, 201, { code, playerId: hostId, group: publicGroup(group, hostId) });
     }
 
     const code = normalizeCode(parts[2]);
-    const group = code && store.get(code);
+    const group = code && await store.get(code);
     if (!group) return sendJson(req, res, 404, { error: 'not_found' });
 
     // GET /api/groups/:code?pid=...
     if (parts.length === 3 && method === 'GET') {
       const pid = url.searchParams.get('pid') || '';
-      markSeen(group); // polling counts as activity for the 12 h TTL without changing updatedAt
+      await markSeen(group); // polling counts as activity for the 12 h TTL without changing updatedAt
       return sendJson(req, res, 200, { group: publicGroup(group, pid) });
     }
 
@@ -508,7 +521,7 @@ function createGroupsApi(options) {
         if (existing) {
           const nm = cleanName(body.name, 24);
           if (nm) existing.name = nm;
-          touch(group);
+          await touch(group);
           return sendJson(req, res, 200, { code: group.code, playerId: existing.id, group: publicGroup(group, existing.id) });
         }
       }
@@ -517,7 +530,7 @@ function createGroupsApi(options) {
       if (group.players.length >= MAX_PLAYERS) return sendJson(req, res, 409, { error: 'group_full' });
       const np = { id: newId(), pubId: newId(), name, joinedAt: store.now() };
       group.players.push(np);
-      touch(group);
+      await touch(group);
       return sendJson(req, res, 201, { code: group.code, playerId: np.id, group: publicGroup(group, np.id) });
     }
 
@@ -536,7 +549,7 @@ function createGroupsApi(options) {
         id: newId(), preset, mix, qIndex: 0, phase: 'answer',
         startedAt: store.now(), doneAt: null, answers: {}
       };
-      touch(group);
+      await touch(group);
       return sendJson(req, res, 200, { group: publicGroup(group, player.id) });
     }
 
@@ -556,7 +569,7 @@ function createGroupsApi(options) {
       if (scored.error) return sendJson(req, res, 400, { error: scored.error });
       scored.at = store.now();
       s.answers[qi][player.id] = scored;
-      touch(group);
+      await touch(group);
       return sendJson(req, res, 200, { ok: true });
     }
 
@@ -568,7 +581,7 @@ function createGroupsApi(options) {
       if (s.phase !== 'answer') return sendJson(req, res, 409, { error: 'wrong_phase' });
       s.phase = 'reveal';
       s.revealedAt = store.now();
-      touch(group);
+      await touch(group);
       return sendJson(req, res, 200, { group: publicGroup(group, player.id) });
     }
 
@@ -581,12 +594,12 @@ function createGroupsApi(options) {
       if (s.qIndex + 1 >= s.mix.length) {
         s.phase = 'done';
         s.doneAt = store.now();
-        if (typeof store.saveMatch === 'function') store.saveMatch(group);
+        if (typeof store.saveMatch === 'function') await store.saveMatch(group);
       } else {
         s.qIndex += 1;
         s.phase = 'answer';
       }
-      touch(group);
+      await touch(group);
       return sendJson(req, res, 200, { group: publicGroup(group, player.id) });
     }
 

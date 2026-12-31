@@ -1,5 +1,5 @@
 /* Saber — custom backend authentication (Google OAuth 2.0 / OIDC + opaque
-   HttpOnly cookie sessions). Zero npm dependencies.
+   HttpOnly cookie sessions). Uses Node built-ins only.
 
    Security model:
    - Authorization Code flow with PKCE (S256), state and OIDC nonce.
@@ -291,11 +291,11 @@ function createAuthService(options) {
   const redirectUri = baseUrl + '/api/auth/google/callback';
   const jwksCache = { keys: null, fetchedAt: 0 };
 
-  function cleanupExpired() {
+  async function cleanupExpired() {
     const stamp = nowIso(now());
     try {
-      db.prepare('DELETE FROM oauth_transactions WHERE expires_at <= ?').run(stamp);
-      db.prepare('DELETE FROM sessions WHERE expires_at <= ?').run(stamp);
+      await db.run('DELETE FROM oauth_transactions WHERE expires_at <= ?', [stamp]);
+      await db.run('DELETE FROM sessions WHERE expires_at <= ?', [stamp]);
     } catch (err) { /* cleanup must never break requests */ }
   }
 
@@ -327,7 +327,7 @@ function createAuthService(options) {
     return clearCookie(SESSION_COOKIE, { path: '/', httpOnly: true, sameSite: 'Lax', secure: cookieSecure });
   }
 
-  function getSessionUser(req) {
+  async function getSessionUser(req) {
     if (!req || !req.headers) return null;
     const cookies = parseCookies(req.headers.cookie);
     const token = cookies[SESSION_COOKIE];
@@ -335,11 +335,12 @@ function createAuthService(options) {
     const hash = sha256Hex(token);
     let row;
     try {
-      row = db.prepare(
+      row = await db.get(
         'SELECT s.token_hash, s.expires_at, s.last_seen_at, s.revoked_at, ' +
         'u.id, u.google_sub, u.email, u.email_verified, u.display_name, u.avatar_url, u.locale, u.created_at, u.updated_at ' +
-        'FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = ?'
-      ).get(hash);
+        'FROM sessions s JOIN users u ON u.id = s.user_id WHERE s.token_hash = ?',
+        [hash]
+      );
     } catch (err) {
       return null;
     }
@@ -347,19 +348,19 @@ function createAuthService(options) {
     const nowMs = now();
     const expiresMs = Date.parse(row.expires_at);
     if (!Number.isFinite(expiresMs) || expiresMs <= nowMs) {
-      try { db.prepare('DELETE FROM sessions WHERE token_hash = ?').run(hash); } catch (err) { /* ignore */ }
+      try { await db.run('DELETE FROM sessions WHERE token_hash = ?', [hash]); } catch (err) { /* ignore */ }
       return null;
     }
     // Slide last_seen_at at most once per hour (cheap write, keeps sessions active).
     const lastSeenMs = Date.parse(row.last_seen_at);
     if (!Number.isFinite(lastSeenMs) || nowMs - lastSeenMs > 60 * 60 * 1000) {
-      try { db.prepare('UPDATE sessions SET last_seen_at = ? WHERE token_hash = ?').run(nowIso(nowMs), hash); } catch (err) { /* ignore */ }
+      try { await db.run('UPDATE sessions SET last_seen_at = ? WHERE token_hash = ?', [nowIso(nowMs), hash]); } catch (err) { /* ignore */ }
     }
     return { user: publicUser(row), session: { tokenHash: hash, expiresAt: row.expires_at } };
   }
 
-  function requireSession(req) {
-    const session = getSessionUser(req);
+  async function requireSession(req) {
+    const session = await getSessionUser(req);
     if (!session) throw new AuthError(401, 'unauthorized', 'authentication required');
     return session;
   }
@@ -379,28 +380,29 @@ function createAuthService(options) {
     res.end();
   }
 
-  function startGoogle(req, res, url, sendJson) {
+  async function startGoogle(req, res, url, sendJson) {
     if (!enabled) {
       return sendJson(req, res, 503, { error: 'auth_not_configured' });
     }
-    cleanupExpired();
+    await cleanupExpired();
     const returnTo = validateReturnTo(url.searchParams.get('next'));
     const pkce = createPkcePair();
     const state = base64Url(crypto.randomBytes(32));
     const nonce = base64Url(crypto.randomBytes(32));
     const txnId = newId();
     const nowMs = now();
-    db.prepare(
+    await db.run(
       'INSERT INTO oauth_transactions (id, state_hash, pkce_verifier, nonce_hash, return_to, created_at, expires_at) ' +
-      'VALUES (?, ?, ?, ?, ?, ?, ?)'
-    ).run(
-      txnId,
-      sha256Hex(state),
-      pkce.verifier,
-      sha256Hex(nonce),
-      returnTo,
-      nowIso(nowMs),
-      nowIso(nowMs + OAUTH_MAX_AGE_SEC * 1000)
+      'VALUES (?, ?, ?, ?, ?, ?, ?)',
+      [
+        txnId,
+        sha256Hex(state),
+        pkce.verifier,
+        sha256Hex(nonce),
+        returnTo,
+        nowIso(nowMs),
+        nowIso(nowMs + OAUTH_MAX_AGE_SEC * 1000)
+      ]
     );
     const authorize = new URL(google.authorizeUrl);
     authorize.searchParams.set('response_type', 'code');
@@ -419,7 +421,7 @@ function createAuthService(options) {
     if (!enabled) {
       return sendJson(req, res, 503, { error: 'auth_not_configured' });
     }
-    cleanupExpired();
+    await cleanupExpired();
     const cookies = parseCookies(req.headers && req.headers.cookie);
     const txnId = cookies[OAUTH_COOKIE];
     const clearOauth = clearOauthCookie();
@@ -428,8 +430,8 @@ function createAuthService(options) {
     }
     let txn = null;
     try {
-      txn = db.prepare('SELECT * FROM oauth_transactions WHERE id = ?').get(txnId);
-      if (txn) db.prepare('DELETE FROM oauth_transactions WHERE id = ?').run(txnId);
+      txn = await db.get('SELECT * FROM oauth_transactions WHERE id = ?', [txnId]);
+      if (txn) await db.run('DELETE FROM oauth_transactions WHERE id = ?', [txnId]);
     } catch (err) {
       txn = null;
     }
@@ -504,79 +506,87 @@ function createAuthService(options) {
     const avatarUrl = typeof claims.picture === 'string' ? claims.picture.trim().slice(0, 512) || null : null;
     const locale = normalizeLocale(claims.locale);
     const stamp = nowIso(nowMs);
-    let userRow = db.prepare('SELECT * FROM users WHERE google_sub = ?').get(sub);
+    let userRow = await db.get('SELECT * FROM users WHERE google_sub = ?', [sub]);
     let userId;
     if (userRow) {
       userId = userRow.id;
-      db.prepare(
+      await db.run(
         'UPDATE users SET email = ?, email_verified = ?, display_name = ?, avatar_url = ?, ' +
-        'locale = COALESCE(locale, ?), updated_at = ? WHERE id = ?'
-      ).run(email, emailVerified ? 1 : 0, displayName || userRow.display_name, avatarUrl || userRow.avatar_url, locale, stamp, userId);
+        'locale = COALESCE(locale, ?), updated_at = ? WHERE id = ?',
+        [email, emailVerified ? 1 : 0, displayName || userRow.display_name, avatarUrl || userRow.avatar_url, locale, stamp, userId]
+      );
     } else {
       userId = newId();
-      db.prepare(
+      await db.run(
         'INSERT INTO users (id, google_sub, email, email_verified, display_name, avatar_url, locale, created_at, updated_at) ' +
-        'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)'
-      ).run(userId, sub, email, emailVerified ? 1 : 0, displayName, avatarUrl, locale, stamp, stamp);
+        'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        [userId, sub, email, emailVerified ? 1 : 0, displayName, avatarUrl, locale, stamp, stamp]
+      );
     }
 
     const sessionToken = base64Url(crypto.randomBytes(32));
     const tokenHash = sha256Hex(sessionToken);
     const expiresAt = nowIso(nowMs + SESSION_MAX_AGE_SEC * 1000);
-    db.prepare(
-      'INSERT INTO sessions (token_hash, user_id, created_at, last_seen_at, expires_at, revoked_at) VALUES (?, ?, ?, ?, ?, NULL)'
-    ).run(tokenHash, userId, stamp, stamp, expiresAt);
+    await db.run(
+      'INSERT INTO sessions (token_hash, user_id, created_at, last_seen_at, expires_at, revoked_at) VALUES (?, ?, ?, ?, ?, NULL)',
+      [tokenHash, userId, stamp, stamp, expiresAt]
+    );
 
     const sessionCookieHeader = sessionCookie(sessionToken, SESSION_MAX_AGE_SEC);
     const destination = appendAuthQuery(returnTo, { auth: 'callback' });
     sendRedirect(res, 303, destination, [sessionCookieHeader, clearOauth]);
   }
 
-  function logout(req) {
+  async function logout(req) {
     const cookies = parseCookies(req && req.headers && req.headers.cookie);
     const token = cookies[SESSION_COOKIE];
     if (token) {
-      try { db.prepare('DELETE FROM sessions WHERE token_hash = ?').run(sha256Hex(token)); } catch (err) { /* ignore */ }
+      try { await db.run('DELETE FROM sessions WHERE token_hash = ?', [sha256Hex(token)]); } catch (err) { /* ignore */ }
     }
     return { setCookie: clearSessionCookie() };
   }
 
-  function deleteAccount(req, body) {
-    const session = requireSession(req);
+  async function deleteAccount(req, body) {
+    const session = await requireSession(req);
     if (!body || body.confirm !== true) {
       throw new AuthError(400, 'confirmation_required', 'body.confirm must be true', ['body.confirm must be true']);
     }
-    db.prepare('DELETE FROM users WHERE id = ?').run(session.user.id);
+    await db.run('DELETE FROM users WHERE id = ?', [session.user.id]);
     return { ok: true, setCookie: clearSessionCookie() };
   }
 
-  function exportData(req) {
-    const session = requireSession(req);
+  async function exportData(req) {
+    const session = await requireSession(req);
     const userId = session.user.id;
     const parse = (raw, fallback) => {
       if (raw == null) return fallback;
       try { const v = JSON.parse(raw); return v == null ? fallback : v; } catch (err) { return fallback; }
     };
-    const settingsRow = db.prepare('SELECT lang, mix, client_updated_at FROM user_settings WHERE user_id = ?').get(userId);
-    const dailyRows = db.prepare(
+    const settingsRow = await db.get('SELECT lang, mix, client_updated_at FROM user_settings WHERE user_id = ?', [userId]);
+    const dailyRows = await db.all(
       'SELECT date, preset, score, max_score, marks_json, items_json, answers_json, fun, repair_json, client_updated_at, updated_at ' +
-      'FROM daily_results WHERE user_id = ? ORDER BY date DESC'
-    ).all(userId);
-    const runRows = db.prepare(
+      'FROM daily_results WHERE user_id = ? ORDER BY date DESC',
+      [userId]
+    );
+    const runRows = await db.all(
       'SELECT client_id, date, mode, preset, score, max_score, fun, client_updated_at, created_at ' +
-      'FROM runs WHERE user_id = ? ORDER BY date DESC, created_at DESC'
-    ).all(userId);
-    const presetRows = db.prepare(
+      'FROM runs WHERE user_id = ? ORDER BY date DESC, created_at DESC',
+      [userId]
+    );
+    const presetRows = await db.all(
       'SELECT id, slug, name_en, name_es, categories_json, config_json, created_at, updated_at ' +
-      'FROM user_presets WHERE user_id = ? ORDER BY updated_at DESC'
-    ).all(userId);
-    const tournamentRows = db.prepare(
+      'FROM user_presets WHERE user_id = ? ORDER BY updated_at DESC',
+      [userId]
+    );
+    const tournamentRows = await db.all(
       'SELECT id, name_en, name_es, preset_id, category, days, start_date, config_json, created_at, updated_at ' +
-      'FROM tournaments WHERE user_id = ? ORDER BY updated_at DESC'
-    ).all(userId);
-    const suggestionRows = db.prepare(
-      'SELECT id, prompt_id, suggestion, lang, status, created_at FROM question_suggestions WHERE user_id = ? ORDER BY id DESC'
-    ).all(userId);
+      'FROM tournaments WHERE user_id = ? ORDER BY updated_at DESC',
+      [userId]
+    );
+    const suggestionRows = await db.all(
+      'SELECT id, prompt_id, suggestion, lang, status, created_at FROM question_suggestions WHERE user_id = ? ORDER BY id DESC',
+      [userId]
+    );
 
     return {
       ok: true,

@@ -1,6 +1,6 @@
 /* Saber — custom backend progress/scores sync, custom presets and tournaments.
-   Zero npm dependencies; all reads/writes are parameterized SQLite queries
-   scoped by the authenticated session user id. Merge rules are deterministic:
+   All reads/writes are parameterized PostgreSQL queries scoped by the
+   authenticated session user id; writes run in one transaction. Merge rules:
 
    - settings:      last-writer-wins by clientUpdatedAt
    - daily_results: one row per (user, date); higher score wins, tie -> latest
@@ -13,7 +13,7 @@
 */
 'use strict';
 
-const { nowIso, newId, parseJson, withTransaction } = require('./db');
+const { nowIso, newId, parseJson } = require('./db');
 
 const MAX_SYNC_BODY = 64 * 1024;
 const MAX_DAILY_RESULTS = 400;
@@ -483,22 +483,27 @@ function createSyncService(options) {
   if (!db) throw new Error('createSyncService requires a db');
   const now = typeof opts.now === 'function' ? opts.now : () => Date.now();
 
-  function getState(userId) {
-    const settingsRow = db.prepare(
-      'SELECT lang, mix, client_updated_at FROM user_settings WHERE user_id = ?'
-    ).get(userId);
-    const dailyRows = db.prepare(
-      'SELECT * FROM daily_results WHERE user_id = ? ORDER BY date DESC LIMIT ?'
-    ).all(userId, MAX_DAILY_RESULTS);
-    const runRows = db.prepare(
-      'SELECT * FROM runs WHERE user_id = ? ORDER BY date DESC, created_at DESC LIMIT ?'
-    ).all(userId, MAX_RUNS);
-    const presetRows = db.prepare(
-      'SELECT * FROM user_presets WHERE user_id = ? ORDER BY updated_at DESC LIMIT ?'
-    ).all(userId, MAX_PRESETS);
-    const tournamentRows = db.prepare(
-      'SELECT * FROM tournaments WHERE user_id = ? ORDER BY updated_at DESC LIMIT ?'
-    ).all(userId, MAX_TOURNAMENTS);
+  async function getState(userId) {
+    const settingsRow = await db.get(
+      'SELECT lang, mix, client_updated_at FROM user_settings WHERE user_id = ?',
+      [userId]
+    );
+    const dailyRows = await db.all(
+      'SELECT * FROM daily_results WHERE user_id = ? ORDER BY date DESC LIMIT ?',
+      [userId, MAX_DAILY_RESULTS]
+    );
+    const runRows = await db.all(
+      'SELECT * FROM runs WHERE user_id = ? ORDER BY date DESC, created_at DESC LIMIT ?',
+      [userId, MAX_RUNS]
+    );
+    const presetRows = await db.all(
+      'SELECT * FROM user_presets WHERE user_id = ? ORDER BY updated_at DESC LIMIT ?',
+      [userId, MAX_PRESETS]
+    );
+    const tournamentRows = await db.all(
+      'SELECT * FROM tournaments WHERE user_id = ? ORDER BY updated_at DESC LIMIT ?',
+      [userId, MAX_TOURNAMENTS]
+    );
     return {
       settings: settingsRow ? {
         lang: settingsRow.lang,
@@ -513,40 +518,43 @@ function createSyncService(options) {
     };
   }
 
-  function mergeSettings(userId, incoming, stamp) {
-    const existing = db.prepare('SELECT * FROM user_settings WHERE user_id = ?').get(userId);
+  async function mergeSettings(tx, userId, incoming, stamp) {
+    const existing = await tx.get('SELECT * FROM user_settings WHERE user_id = ?', [userId]);
     const incomingMs = timestampMs(incoming.clientUpdatedAt);
     if (!existing) {
-      db.prepare(
-        'INSERT INTO user_settings (user_id, lang, mix, client_updated_at, updated_at) VALUES (?, ?, ?, ?, ?)'
-      ).run(userId, incoming.lang != null ? incoming.lang : null, incoming.mix != null ? incoming.mix : null, incoming.clientUpdatedAt, stamp);
+      await tx.run(
+        'INSERT INTO user_settings (user_id, lang, mix, client_updated_at, updated_at) VALUES (?, ?, ?, ?, ?)',
+        [userId, incoming.lang != null ? incoming.lang : null, incoming.mix != null ? incoming.mix : null, incoming.clientUpdatedAt, stamp]
+      );
       return;
     }
     const existingMs = timestampMs(existing.client_updated_at);
     if (incomingMs < existingMs) return;
-    db.prepare(
-      'UPDATE user_settings SET lang = ?, mix = ?, client_updated_at = ?, updated_at = ? WHERE user_id = ?'
-    ).run(
-      incoming.lang !== undefined ? incoming.lang : existing.lang,
-      incoming.mix !== undefined ? incoming.mix : existing.mix,
-      incoming.clientUpdatedAt,
-      stamp,
-      userId
+    await tx.run(
+      'UPDATE user_settings SET lang = ?, mix = ?, client_updated_at = ?, updated_at = ? WHERE user_id = ?',
+      [
+        incoming.lang !== undefined ? incoming.lang : existing.lang,
+        incoming.mix !== undefined ? incoming.mix : existing.mix,
+        incoming.clientUpdatedAt,
+        stamp,
+        userId
+      ]
     );
   }
 
-  function mergeDailyResult(userId, rec, stamp) {
-    const existing = db.prepare('SELECT * FROM daily_results WHERE user_id = ? AND date = ?').get(userId, rec.date);
+  async function mergeDailyResult(tx, userId, rec, stamp) {
+    const existing = await tx.get('SELECT * FROM daily_results WHERE user_id = ? AND date = ?', [userId, rec.date]);
     if (!existing) {
-      db.prepare(
+      await tx.run(
         'INSERT INTO daily_results (user_id, date, preset, score, max_score, marks_json, items_json, answers_json, fun, repair_json, client_updated_at, updated_at) ' +
-        'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
-      ).run(
-        userId, rec.date, rec.preset, rec.score, rec.maxScore,
-        JSON.stringify(rec.marks), JSON.stringify(rec.items), JSON.stringify(rec.answers),
-        rec.fun == null ? null : (rec.fun ? 1 : 0),
-        rec.repair == null ? null : JSON.stringify(rec.repair),
-        rec.clientUpdatedAt, stamp
+        'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        [
+          userId, rec.date, rec.preset, rec.score, rec.maxScore,
+          JSON.stringify(rec.marks), JSON.stringify(rec.items), JSON.stringify(rec.answers),
+          rec.fun == null ? null : (rec.fun ? 1 : 0),
+          rec.repair == null ? null : JSON.stringify(rec.repair),
+          rec.clientUpdatedAt, stamp
+        ]
       );
       return;
     }
@@ -559,32 +567,35 @@ function createSyncService(options) {
     }
     const version = nowIso(Math.max(existingMs, incomingMs));
     if (incomingWinsScore) {
-      db.prepare(
+      await tx.run(
         'UPDATE daily_results SET preset = ?, score = ?, max_score = ?, marks_json = ?, items_json = ?, answers_json = ?, ' +
-        'fun = ?, repair_json = ?, client_updated_at = ?, updated_at = ? WHERE user_id = ? AND date = ?'
-      ).run(
-        rec.preset, rec.score, rec.maxScore,
-        JSON.stringify(rec.marks), JSON.stringify(rec.items), JSON.stringify(rec.answers),
-        fun == null ? null : (fun ? 1 : 0),
-        rec.repair == null ? null : JSON.stringify(rec.repair),
-        version, stamp, userId, rec.date
+        'fun = ?, repair_json = ?, client_updated_at = ?, updated_at = ? WHERE user_id = ? AND date = ?',
+        [
+          rec.preset, rec.score, rec.maxScore,
+          JSON.stringify(rec.marks), JSON.stringify(rec.items), JSON.stringify(rec.answers),
+          fun == null ? null : (fun ? 1 : 0),
+          rec.repair == null ? null : JSON.stringify(rec.repair),
+          version, stamp, userId, rec.date
+        ]
       );
     } else if ((fun == null ? null : !!fun) !== (existing.fun == null ? null : !!existing.fun)) {
-      db.prepare(
-        'UPDATE daily_results SET fun = ?, updated_at = ? WHERE user_id = ? AND date = ?'
-      ).run(fun == null ? null : (fun ? 1 : 0), stamp, userId, rec.date);
+      await tx.run(
+        'UPDATE daily_results SET fun = ?, updated_at = ? WHERE user_id = ? AND date = ?',
+        [fun == null ? null : (fun ? 1 : 0), stamp, userId, rec.date]
+      );
     }
   }
 
-  function mergeRun(userId, rec, stamp) {
-    const existing = db.prepare('SELECT * FROM runs WHERE user_id = ? AND client_id = ?').get(userId, rec.clientId);
+  async function mergeRun(tx, userId, rec, stamp) {
+    const existing = await tx.get('SELECT * FROM runs WHERE user_id = ? AND client_id = ?', [userId, rec.clientId]);
     if (!existing) {
-      db.prepare(
+      await tx.run(
         'INSERT INTO runs (user_id, client_id, date, mode, preset, score, max_score, fun, client_updated_at, created_at) ' +
-        'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
-      ).run(
-        userId, rec.clientId, rec.date, rec.mode, rec.preset, rec.score, rec.maxScore,
-        rec.fun == null ? null : (rec.fun ? 1 : 0), rec.clientUpdatedAt, stamp
+        'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        [
+          userId, rec.clientId, rec.date, rec.mode, rec.preset, rec.score, rec.maxScore,
+          rec.fun == null ? null : (rec.fun ? 1 : 0), rec.clientUpdatedAt, stamp
+        ]
       );
       return;
     }
@@ -593,64 +604,69 @@ function createSyncService(options) {
     const existingMs = timestampMs(existing.client_updated_at);
     const incomingMs = timestampMs(rec.clientUpdatedAt);
     if (existingFun != null && incomingMs < existingMs) return;
-    db.prepare(
-      'UPDATE runs SET fun = ?, client_updated_at = ? WHERE user_id = ? AND client_id = ?'
-    ).run(rec.fun ? 1 : 0, nowIso(Math.max(existingMs, incomingMs)), userId, rec.clientId);
-  }
-
-  function mergePreset(userId, preset, stamp) {
-    const existing = db.prepare('SELECT * FROM user_presets WHERE user_id = ? AND slug = ?').get(userId, preset.slug);
-    const categoriesJson = JSON.stringify(preset.categories);
-    const configJson = JSON.stringify(preset.config);
-    if (!existing) {
-      db.prepare(
-        'INSERT INTO user_presets (user_id, id, slug, name_en, name_es, categories_json, config_json, created_at, updated_at) ' +
-        'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)'
-      ).run(userId, preset.id, preset.slug, preset.name.en, preset.name.es, categoriesJson, configJson, stamp, stamp);
-      return;
-    }
-    db.prepare(
-      'UPDATE user_presets SET name_en = ?, name_es = ?, categories_json = ?, config_json = ?, updated_at = ? ' +
-      'WHERE user_id = ? AND slug = ?'
-    ).run(preset.name.en, preset.name.es, categoriesJson, configJson, stamp, userId, preset.slug);
-  }
-
-  function mergeTournament(userId, tournament, stamp) {
-    const configJson = JSON.stringify({ doneDays: tournament.doneDays });
-    const existing = db.prepare('SELECT * FROM tournaments WHERE user_id = ? AND id = ?').get(userId, tournament.id);
-    if (!existing) {
-      db.prepare(
-        'INSERT INTO tournaments (user_id, id, name_en, name_es, preset_id, category, days, start_date, config_json, created_at, updated_at) ' +
-        'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)'
-      ).run(
-        userId, tournament.id, tournament.name.en, tournament.name.es, tournament.presetId,
-        tournament.category, tournament.days, tournament.startDate, configJson,
-        tournament.createdAt || stamp, stamp
-      );
-      return;
-    }
-    db.prepare(
-      'UPDATE tournaments SET name_en = ?, name_es = ?, preset_id = ?, category = ?, days = ?, start_date = ?, config_json = ?, updated_at = ? ' +
-      'WHERE user_id = ? AND id = ?'
-    ).run(
-      tournament.name.en, tournament.name.es, tournament.presetId, tournament.category,
-      tournament.days, tournament.startDate, configJson, stamp, userId, tournament.id
+    await tx.run(
+      'UPDATE runs SET fun = ?, client_updated_at = ? WHERE user_id = ? AND client_id = ?',
+      [rec.fun ? 1 : 0, nowIso(Math.max(existingMs, incomingMs)), userId, rec.clientId]
     );
   }
 
-  function applySync(userId, payload) {
+  async function mergePreset(tx, userId, preset, stamp) {
+    const existing = await tx.get('SELECT * FROM user_presets WHERE user_id = ? AND slug = ?', [userId, preset.slug]);
+    const categoriesJson = JSON.stringify(preset.categories);
+    const configJson = JSON.stringify(preset.config);
+    if (!existing) {
+      await tx.run(
+        'INSERT INTO user_presets (user_id, id, slug, name_en, name_es, categories_json, config_json, created_at, updated_at) ' +
+        'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        [userId, preset.id, preset.slug, preset.name.en, preset.name.es, categoriesJson, configJson, stamp, stamp]
+      );
+      return;
+    }
+    await tx.run(
+      'UPDATE user_presets SET name_en = ?, name_es = ?, categories_json = ?, config_json = ?, updated_at = ? ' +
+      'WHERE user_id = ? AND slug = ?',
+      [preset.name.en, preset.name.es, categoriesJson, configJson, stamp, userId, preset.slug]
+    );
+  }
+
+  async function mergeTournament(tx, userId, tournament, stamp) {
+    const configJson = JSON.stringify({ doneDays: tournament.doneDays });
+    const existing = await tx.get('SELECT * FROM tournaments WHERE user_id = ? AND id = ?', [userId, tournament.id]);
+    if (!existing) {
+      await tx.run(
+        'INSERT INTO tournaments (user_id, id, name_en, name_es, preset_id, category, days, start_date, config_json, created_at, updated_at) ' +
+        'VALUES (?, ?, ?, ?, ?, ?, ?, ?, ?, ?, ?)',
+        [
+          userId, tournament.id, tournament.name.en, tournament.name.es, tournament.presetId,
+          tournament.category, tournament.days, tournament.startDate, configJson,
+          tournament.createdAt || stamp, stamp
+        ]
+      );
+      return;
+    }
+    await tx.run(
+      'UPDATE tournaments SET name_en = ?, name_es = ?, preset_id = ?, category = ?, days = ?, start_date = ?, config_json = ?, updated_at = ? ' +
+      'WHERE user_id = ? AND id = ?',
+      [
+        tournament.name.en, tournament.name.es, tournament.presetId, tournament.category,
+        tournament.days, tournament.startDate, configJson, stamp, userId, tournament.id
+      ]
+    );
+  }
+
+  async function applySync(userId, payload) {
     const stamp = nowIso(now());
-    withTransaction(db, () => {
-      if (payload.settings) mergeSettings(userId, payload.settings, stamp);
-      for (const rec of payload.dailyResults || []) mergeDailyResult(userId, rec, stamp);
-      for (const rec of payload.runs || []) mergeRun(userId, rec, stamp);
-      for (const preset of payload.presets || []) mergePreset(userId, preset, stamp);
-      for (const tournament of payload.tournaments || []) mergeTournament(userId, tournament, stamp);
+    await db.transaction(async (tx) => {
+      if (payload.settings) await mergeSettings(tx, userId, payload.settings, stamp);
+      for (const rec of payload.dailyResults || []) await mergeDailyResult(tx, userId, rec, stamp);
+      for (const rec of payload.runs || []) await mergeRun(tx, userId, rec, stamp);
+      for (const preset of payload.presets || []) await mergePreset(tx, userId, preset, stamp);
+      for (const tournament of payload.tournaments || []) await mergeTournament(tx, userId, tournament, stamp);
       for (const slug of payload.deletedPresets || []) {
-        db.prepare('DELETE FROM user_presets WHERE user_id = ? AND slug = ?').run(userId, slug);
+        await tx.run('DELETE FROM user_presets WHERE user_id = ? AND slug = ?', [userId, slug]);
       }
       for (const id of payload.deletedTournaments || []) {
-        db.prepare('DELETE FROM tournaments WHERE user_id = ? AND id = ?').run(userId, id);
+        await tx.run('DELETE FROM tournaments WHERE user_id = ? AND id = ?', [userId, id]);
       }
     });
     return getState(userId);

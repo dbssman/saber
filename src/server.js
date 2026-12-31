@@ -1,9 +1,9 @@
 #!/usr/bin/env node
-/* Saber — zero-dependency static server + custom backend.
+/* Saber — static server + custom backend (PostgreSQL persistence).
    Run: node src/server.js   (PORT env or 4173, HOST env or 127.0.0.1 in dev,
    0.0.0.0 when NODE_ENV=production)
    Static assets are served from public/ only. The custom backend stores all
-   persistent data in SQLite (src/db.js + src/migrations/): Google OAuth and
+   persistent data in PostgreSQL (src/db.js + src/migrations/): Google OAuth and
    HttpOnly cookie sessions (src/auth.js), score/progress sync + custom presets
    and tournaments (src/sync.js), suggestions, and live groups with match-score
    persistence (src/groups.js).
@@ -541,24 +541,7 @@ function createSaberServer(options) {
   });
   const fetchImpl = opts.fetchImpl || ((url, init) => fetch(url, init));
   const now = typeof opts.now === 'function' ? opts.now : () => Date.now();
-  let db = null;
-  let storageFallback = false;
-  if (opts.db) {
-    db = opts.db;
-  } else {
-    try {
-      db = openDatabase({ path: config.databasePath });
-    } catch (err) {
-      if (config.databasePath === ':memory:') throw err;
-      // Keep the public app playable if a configured persistent volume is
-      // temporarily unwritable; log the exact path/permission diagnostics.
-      if (typeof logger.error === 'function') {
-        logger.error('Saber: persistent database unavailable, falling back to in-memory storage: ' + (err && err.message ? err.message : err));
-      }
-      db = openDatabase({ path: ':memory:' });
-      storageFallback = true;
-    }
-  }
+  const db = opts.db || openDatabase(config.databaseUrl ? { url: config.databaseUrl } : { path: ':memory:' });
   const ownsDb = !opts.db;
   const authService = createAuthService({
     db,
@@ -661,17 +644,18 @@ function createSaberServer(options) {
     const cookies = parseCookies(req.headers && req.headers.cookie);
     let userId = null;
     if (cookies[SESSION_COOKIE]) {
-      const session = authService.getSessionUser(req);
+      const session = await authService.getSessionUser(req);
       if (!session) return sendJson(req, res, 401, { error: 'invalid_session' });
       userId = session.user.id;
     }
     try {
-      const info = db.prepare(
-        'INSERT INTO question_suggestions (user_id, prompt_id, suggestion, lang, status, created_at) VALUES (?, ?, ?, ?, ?, ?)'
-      ).run(userId, payload.promptId, payload.text, payload.lang, 'pending', nowIso(now()));
-      return sendJson(req, res, 201, { ok: true, stored: true, id: Number(info.lastInsertRowid) });
+      const inserted = await db.get(
+        'INSERT INTO question_suggestions (user_id, prompt_id, suggestion, lang, status, created_at) VALUES (?, ?, ?, ?, ?, ?) RETURNING id',
+        [userId, payload.promptId, payload.text, payload.lang, 'pending', nowIso(now())]
+      );
+      return sendJson(req, res, 201, { ok: true, stored: true, id: Number(inserted.id) });
     } catch (err) {
-      if (typeof logger.error === 'function') logger.error('Saber: suggestion insert failed');
+      if (typeof logger.error === 'function') logger.error('Saber: suggestion insert failed: ' + (err && err.message ? err.message : err));
       return sendJson(req, res, 500, { error: 'storage_error' });
     }
   }
@@ -690,7 +674,7 @@ function createSaberServer(options) {
       if (req.method !== 'GET' && req.method !== 'HEAD') {
         return sendJson(req, res, 405, { error: 'method_not_allowed' }, { Allow: 'GET, HEAD' });
       }
-      const session = authService.getSessionUser(req);
+      const session = await authService.getSessionUser(req);
       return sendJson(req, res, 200, session
         ? { authenticated: true, user: session.user }
         : { authenticated: false, user: null });
@@ -699,7 +683,7 @@ function createSaberServer(options) {
       if (req.method !== 'POST') return sendJson(req, res, 405, { error: 'method_not_allowed' }, { Allow: 'POST' });
       req.resume();
       if (!isAllowedOrigin(req)) return sendJson(req, res, 403, { error: 'forbidden_origin' });
-      const result = authService.logout(req);
+      const result = await authService.logout(req);
       res.writeHead(204, { 'Cache-Control': 'no-store', 'Set-Cookie': [result.setCookie] });
       return res.end();
     }
@@ -718,7 +702,7 @@ function createSaberServer(options) {
         return sendJson(req, res, 400, { error: 'invalid_payload', details: ['body must be valid JSON'] });
       }
       try {
-        const result = authService.deleteAccount(req, parsed.value);
+        const result = await authService.deleteAccount(req, parsed.value);
         res.writeHead(204, { 'Cache-Control': 'no-store', 'Set-Cookie': [result.setCookie] });
         return res.end();
       } catch (err) {
@@ -733,7 +717,7 @@ function createSaberServer(options) {
         return sendJson(req, res, 405, { error: 'method_not_allowed' }, { Allow: 'GET, HEAD' });
       }
       try {
-        return sendJson(req, res, 200, authService.exportData(req));
+        return sendJson(req, res, 200, await authService.exportData(req));
       } catch (err) {
         if (err && err.code && err.status) {
           return sendJson(req, res, err.status, { error: err.code, details: err.details });
@@ -748,13 +732,13 @@ function createSaberServer(options) {
     if (req.method !== 'GET' && req.method !== 'POST') {
       return sendJson(req, res, 405, { error: 'method_not_allowed' }, { Allow: 'GET, POST' });
     }
-    const session = authService.getSessionUser(req);
+    const session = await authService.getSessionUser(req);
     if (!session) {
       if (req.method === 'POST') req.resume();
       return sendJson(req, res, 401, { error: 'unauthorized' });
     }
     if (req.method === 'GET') {
-      const state = syncService.getState(session.user.id);
+      const state = await syncService.getState(session.user.id);
       return sendJson(req, res, 200, Object.assign({ ok: true, user: session.user }, state));
     }
     if (!isAllowedOrigin(req)) {
@@ -772,10 +756,10 @@ function createSaberServer(options) {
       return sendJson(req, res, 400, { error: 'invalid_payload', details: validation.details });
     }
     try {
-      const state = syncService.applySync(session.user.id, validation.value);
+      const state = await syncService.applySync(session.user.id, validation.value);
       return sendJson(req, res, 200, Object.assign({ ok: true, user: session.user }, state));
     } catch (err) {
-      if (typeof logger.error === 'function') logger.error('Saber: sync write failed');
+      if (typeof logger.error === 'function') logger.error('Saber: sync write failed: ' + (err && err.message ? err.message : err));
       return sendJson(req, res, 500, { error: 'storage_error' });
     }
   }
@@ -783,7 +767,8 @@ function createSaberServer(options) {
   async function handleApi(req, res, url) {
     if (url.pathname === '/api/health') {
       if (req.method !== 'GET') return sendJson(req, res, 405, { error: 'method_not_allowed' }, { Allow: 'GET' });
-      groupsApi.store.cleanup();
+      if (groupsApi.store.ready) await groupsApi.store.ready;
+      await groupsApi.store.cleanup();
       return sendJson(req, res, 200, {
         ok: true,
         app: 'saber',
@@ -918,8 +903,8 @@ function createSaberServer(options) {
 
   server.on('close', () => {
     if (groupsApi.store && typeof groupsApi.store.stop === 'function') groupsApi.store.stop();
-    if (ownsDb) {
-      try { db.close(); } catch (err) { /* ignore */ }
+    if (ownsDb && db && typeof db.close === 'function') {
+      Promise.resolve().then(() => db.close()).catch(() => {});
     }
   });
 
@@ -930,7 +915,6 @@ function createSaberServer(options) {
     groups: groupsApi.store,
     storeGroups: groupsApi.store.groups,
     db,
-    storageFallback,
     auth: authService,
     sync: syncService
   };
@@ -1002,6 +986,9 @@ async function startServer(options) {
   if (opts.config) serverOptions.config = Object.assign({}, opts.config);
   const created = createSaberServer(serverOptions);
   const { server, config, logger } = created;
+  if (created.db && created.db.ready) {
+    await created.db.ready;
+  }
 
   await new Promise((resolve, reject) => {
     function cleanup() {

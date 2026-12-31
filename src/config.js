@@ -3,8 +3,6 @@
    can construct config without mutating process.env. */
 'use strict';
 
-const path = require('path');
-
 const DEFAULT_PORT = 4173;
 const DEFAULT_HOST = '127.0.0.1';
 const PRODUCTION_HOST = '0.0.0.0';
@@ -20,17 +18,6 @@ function parsePort(value) {
   const port = Number(raw);
   if (!Number.isInteger(port) || port < 0 || port > 65535) return DEFAULT_PORT;
   return port;
-}
-
-function defaultDatabasePath(source, nodeEnv) {
-  const explicit = String(source.DATABASE_PATH || '').trim();
-  if (explicit) return explicit;
-  const dataDir = String(source.DATA_DIR || '').trim();
-  if (dataDir) return path.join(dataDir, 'saber.sqlite');
-  if (String(nodeEnv).toLowerCase() === 'production') {
-    return path.join(process.cwd(), '.data', 'saber.sqlite');
-  }
-  return ':memory:';
 }
 
 function parseCookieSecure(source, siteUrl) {
@@ -53,13 +40,13 @@ function loadConfig(env = process.env) {
     ? 'https://' + railwayDomain
     : 'http://localhost:' + port;
   const siteUrl = String(source.SITE_URL || '').trim() || fallbackSiteUrl;
-  const databasePath = defaultDatabasePath(source, nodeEnv);
+  const databaseUrl = String(source.DATABASE_URL || '').trim();
   return {
     port,
     host,
     nodeEnv,
     siteUrl,
-    databasePath,
+    databaseUrl,
     googleClientId: String(source.GOOGLE_CLIENT_ID || '').trim(),
     googleClientSecret: String(source.GOOGLE_CLIENT_SECRET || '').trim(),
     cookieSecure: parseCookieSecure(source, siteUrl),
@@ -85,7 +72,6 @@ module.exports = {
   getAuthConfig,
   parsePort,
   parseCookieSecure,
-  defaultDatabasePath,
   DEFAULT_PORT,
   DEFAULT_HOST,
   PRODUCTION_HOST
